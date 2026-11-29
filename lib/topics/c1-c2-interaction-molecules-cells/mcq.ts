@@ -345,6 +345,121 @@ export const mcqPapers: Paper[] = [
           "Trace the exact event immediately between depolarization of the presynaptic knob and vesicle fusion.",
         ],
       },
+      {
+        id: "c1-c2-interaction-molecules-cells-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "enzymes-metabolism",
+        question:
+          "A catalase solution is chilled from 37 °C down to 4 °C, slowing its reaction rate sharply, and is then gently warmed back to 37 °C. What happens to its catalytic activity upon rewarming?",
+        options: [
+          "Activity remains at zero because freezing temperatures permanently break tertiary hydrogen bonds",
+          "Activity recovers to its normal 37 °C rate because low temperature only slowed molecular collisions",
+          "Activity doubles permanently because cold exposure widens the globular active site cleft",
+          "Activity stays low because chilling hydrolyses peptide bonds along the primary polypeptide chain",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Cooling to 4 °C reduces kinetic energy and collision frequency reversibly without distorting the active site, so normal catalysis resumes upon warming to 37 °C. A common misconception is thinking cold temperatures denature or 'kill' enzymes in the same way excessive heat does.",
+        hints: [
+          "Does low temperature break the non-covalent bonds holding an enzyme's 3D shape, or simply reduce molecular speed?",
+          "Contrast reversible kinetic slowing in the cold with irreversible thermal denaturation above the optimum.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "When gastric juice carries the stomach protease pepsin (optimum pH ≈ 2) into the alkaline small intestine (pH ≈ 8), pepsin stops digesting protein. What causes this loss of function?",
+        options: [
+          "Altered H⁺ concentration changes R-group ionization, disrupting ionic bonds and denaturing the active site",
+          "Alkaline intestinal fluid removes all kinetic energy from peptide substrates so collisions stop",
+          "Higher pH converts pepsin covalently into trypsin by hydrolysing its primary amino-acid sequence",
+          "Hydroxide ions permanently consume the substrates before pepsin can lower the free-energy change",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Shifting pepsin from pH 2 to pH 8 alters the charge (ionization) of acidic and basic amino-acid R-groups, breaking ionic and hydrogen bonds that maintain its 3D active site. Students often confuse tertiary denaturation with breaking covalent peptide bonds or slowing kinetic energy.",
+        hints: [
+          "How does a huge shift in H⁺ concentration affect charged amino-acid side chains (R-groups)?",
+          "Which level of protein folding relies on ionic and hydrogen bonds between R-groups?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m1-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Which combination correctly describes the structure of adenosine triphosphate (ATP) and the reaction that supplies immediate free energy for cellular work?",
+        options: [
+          "Adenine, deoxyribose, and two phosphates; condensation with water builds an extra phosphate bond",
+          "Adenine, glucose, and three phosphates; oxidation into carbon dioxide releases stored heat",
+          "Adenine, ribose, and three phosphates; hydrolysis of the terminal phosphate bond forms ADP and Pᵢ",
+          "Guanine, ribose, and three phosphates; hydrolysis of all three bonds produces free adenine directly",
+        ],
+        answerIndex: 2,
+        explanation:
+          "ATP consists of the base adenine, the pentose sugar ribose, and three phosphate groups; cleaving the terminal phosphate bond by hydrolysis (ATP + H₂O → ADP + Pᵢ) releases immediate usable energy. A frequent trap is confusing ribose with deoxyribose (found in DNA) or condensation with hydrolysis.",
+        hints: [
+          "Check the pentose sugar in ATP: is it ribose or deoxyribose?",
+          "Does releasing energy from ATP break a phosphate bond by hydrolysis or build one by condensation?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Under dim morning light at a plant's light compensation point, a green leaf shows zero net uptake or release of carbon dioxide. What is occurring inside the leaf cells?",
+        options: [
+          "Both photosynthesis and cellular respiration have stopped completely due to insufficient photons",
+          "Gross photosynthesis equals the rate of ongoing cellular respiration, balancing CO₂ use and release",
+          "Chloroplasts have shut down while mitochondria absorb atmospheric CO₂ to synthesize glucose",
+          "Stomata are impermeable to oxygen so respiration stops until midday light intensity rises",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because Net rate = Gross photosynthesis − Respiration, zero net gas exchange at the compensation point means CO₂ fixed by chloroplasts exactly matches CO₂ released by continuously respiring mitochondria. A classic misconception is assuming plant cells stop respiring during daylight.",
+        hints: [
+          "Recall the equation linking net gas exchange, gross photosynthesis, and cellular respiration.",
+          "Do living plant cells ever pause cellular respiration while exposed to light?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Why does a nerve impulse travel in only one direction across a chemical cholinergic synapse — strictly from the presynaptic terminal to the postsynaptic membrane?",
+        options: [
+          "Sodium ions can diffuse only downward with gravity from the axon knob into the dendrite",
+          "Myelin sheaths coat the postsynaptic dendrite and block backward diffusion of acetylcholine",
+          "Acetylcholinesterase is stored inside presynaptic vesicles and destroys reverse electrical currents",
+          "Neurotransmitter vesicles exist only in the presynaptic knob and complementary receptors only on the postsynaptic membrane",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Chemical synapses are structurally asymmetric: vesicles storing acetylcholine (and voltage-gated Ca²⁺ channels) reside solely in the presynaptic knob, whereas complementary ligand-gated Na⁺ receptors occur solely on the postsynaptic membrane. Students frequently confuse synaptic one-way polarity with the axonal refractory period.",
+        hints: [
+          "Compare the structures located on the presynaptic side versus the postsynaptic side of the cleft.",
+          "Notice this question asks about the SYNAPSE itself, not unidirectional travel along the axon shaft.",
+        ],
+      },
     ],
   },
 
@@ -690,6 +805,121 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Which channel must open first for an axon to depolarize past −55 mV?",
           "Local anaesthetics act reversibly on peripheral sensory nerves, not by destroying myelin or brain tissue.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Distinguish",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Which pairing correctly distinguishes a linear metabolic pathway from a cyclic metabolic pathway in eukaryotic cells?",
+        options: [
+          "Krebs cycle is linear because it breaks citrate into water; glycolysis is cyclic because it regenerates glucose",
+          "Calvin cycle is linear because it exports triose phosphate; glycolysis is cyclic because it reuses pyruvate",
+          "Glycolysis is linear converting glucose to pyruvate; the Krebs cycle is cyclic by regenerating oxaloacetate",
+          "Link reaction is cyclic regenerating acetyl-CoA; the Calvin cycle is linear consuming RuBP permanently",
+        ],
+        answerIndex: 2,
+        explanation:
+          "In a linear pathway such as glycolysis, each intermediate feeds forward until the final product (pyruvate) exits, whereas in a cyclic pathway such as the Krebs cycle (or Calvin cycle), the final intermediate regenerates the starting acceptor molecule (oxaloacetate or RuBP). A common trap is confusing exported products like TP with a non-cyclic pathway.",
+        hints: [
+          "What defines a cyclic metabolic pathway chemically?",
+          "Which acceptor molecule must be regenerated at the end of the Krebs cycle (4C) and Calvin cycle (5C)?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Molecular oxygen ({{O_2}}) is not a direct reactant in either the link reaction or the Krebs cycle, yet both pathways halt rapidly when a cell becomes completely anoxic. Why?",
+        options: [
+          "Without oxygen, pyruvate cannot diffuse out of the chloroplast stroma into the mitochondrial matrix",
+          "Oxygen is required as an allosteric activator of hexokinase during cytosolic glycolysis",
+          "Lack of oxygen immediately denatures oxaloacetate and citrate inside the inner mitochondrial membrane",
+          "Without oxygen accepting terminal electrons, the ETC backs up and NADH cannot be re-oxidised to NAD⁺",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because O₂ is the terminal electron acceptor of the ETC, oxygen deprivation stalls electron transport, leaving reduced coenzymes (NADH and FADH₂) trapped in their reduced forms. Without regenerated NAD⁺ and FAD to accept electrons, oxidative steps in both the link reaction and Krebs cycle stop. Students often mistakenly assume O₂ reacts directly with acetyl-CoA in the Krebs cycle.",
+        hints: [
+          "Which oxidised coenzymes are required by both the link reaction and the Krebs cycle?",
+          "Where are NADH and FADH₂ normally re-oxidised back to NAD⁺ and FAD?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Why do chloroplasts run cyclic photophosphorylation at Photosystem I alongside non-cyclic photophosphorylation during active photosynthesis?",
+        options: [
+          "Cyclic flow splits extra water molecules by photolysis to double oxygen release into the stroma",
+          "Cyclic flow returns electrons from PSI to the ETC to produce extra ATP without making NADPH or O₂",
+          "Cyclic flow reduces extra NADP⁺ into NADPH to replace electrons lost during Calvin cycle fixation",
+          "Cyclic flow pumps H⁺ ions out of the thylakoid lumen into the cytosol to raise lumen pH above 8",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because synthesizing one glucose in the Calvin cycle demands 18 ATP but only 12 NADPH (a 3:2 ratio), cyclic photophosphorylation recycles photo-excited electrons from PSI back to the ETC to pump extra H⁺ and generate additional ATP without making NADPH or splitting water. A frequent trap is claiming cyclic photophosphorylation generates NADPH or releases O₂ (which only PSII photolysis does).",
+        hints: [
+          "Compare the ATP and NADPH requirements of the Calvin cycle per glucose: 18 ATP vs 12 NADPH.",
+          "Does cyclic photophosphorylation involve Photosystem II or photolysis of water?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Outline",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Which sequence accurately describes how a hydrophobic steroid hormone such as testosterone or progesterone alters cellular activity in its target tissue?",
+        options: [
+          "Binds a plasma-membrane GPCR → activates adenylyl cyclase → synthesizes cAMP → activates kinases",
+          "Binds a ligand-gated Na⁺ channel → opens central pore → rapidly depolarizes the cell to +30 mV",
+          "Diffuses across the lipid bilayer → binds an intracellular receptor → acts as a transcription factor on DNA",
+          "Binds a receptor tyrosine kinase → autophosphorylates → triggers exocytosis of GLUT4 vesicles",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Non-polar steroid hormones (oestradiol, progesterone, testosterone) cross the phospholipid bilayer by simple diffusion, bind complementary intracellular receptors in the cytoplasm or nucleus, and bind DNA hormone-response elements as transcription factors to alter mRNA synthesis. Students frequently confuse steroid signaling with transmembrane GPCR or RTK pathways used by hydrophilic hormones.",
+        hints: [
+          "Can lipid-soluble steroid hormones cross the hydrophobic interior of the plasma membrane directly?",
+          "Once the hormone–receptor complex reaches nuclear DNA, what molecular process does it regulate?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "When a fingertip presses firmly against a table rather than touching it lightly, how does a single sensory axon encode the stronger stimulus intensity?",
+        options: [
+          "By firing identical +30 mV action potentials at a higher frequency per second",
+          "By increasing the peak amplitude of each action potential from +30 mV up to +90 mV",
+          "By raising the resting potential permanently from −70 mV up to 0 mV along the axon",
+          "By reversing the polarity of voltage-gated K⁺ channels so spikes travel backward",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Under the all-or-nothing law, any suprathreshold stimulus produces action potentials of identical amplitude (~+30 mV); stronger stimuli are encoded by a higher firing frequency (impulses per second). A classic IB exam misconception is claiming stronger stimuli generate 'taller' action potential spikes.",
+        hints: [
+          "Recall the all-or-nothing law on an oscilloscope trace: does peak voltage change with stimulus strength?",
+          "If every spike has the same height (+30 mV), what feature of a train of spikes can vary?",
         ],
       },
     ],
@@ -1038,6 +1268,1537 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Recall the IB definition of an emergent property: the whole exhibits capabilities absent from isolated parts.",
           "Can a single isolated neuron experience consciousness?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m3-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "enzymes-metabolism",
+        question:
+          "At low substrate concentration ({{4 mmol dm^(-3)}}), Inhibitor Q cuts an enzyme's initial rate from 24 to {{12 μmol min^(-1)}}. At saturating substrate ({{250 mmol dm^(-3)}}), the uninhibited rate is {{96 μmol min^(-1)}} while the rate with Inhibitor Q plateaus at {{48 μmol min^(-1)}}. What is Inhibitor Q?",
+        options: [
+          "A competitive inhibitor that is completely displaced from the active site at saturation",
+          "An allosteric activator that raises substrate affinity without changing maximum velocity",
+          "A substrate analogue that increases apparent Km while leaving Vmax unchanged at 96",
+          "A non-competitive inhibitor binding an allosteric site and halving Vmax at all [S]",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Inhibitor Q causes 50% inhibition at low [S] (24 → 12) AND still causes 50% inhibition at saturating [S] (96 → 48), halving Vmax permanently. Because excess substrate cannot displace it, it binds an allosteric site (non-competitive). Students often jump to 'competitive' whenever they see a 50% drop at low [S] without checking the saturating plateau.",
+        hints: [
+          "Compare percentage inhibition at low [S] (4 mmol dm⁻³) with percentage inhibition at saturation (250 mmol dm⁻³).",
+          "If raising [S] more than 60-fold fails to restore Vmax, can the inhibitor be competing for the active site?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m3-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "A suspension of photosynthesizing algae under bright light and ample {{CO_2}} is suddenly plunged into total darkness while {{CO_2}} remains abundant. What happens immediately to stromal concentrations of GP and RuBP?",
+        options: [
+          "GP falls immediately while RuBP accumulates sharply because RuBisCO stops fixing CO₂",
+          "GP rises while RuBP falls because fixation continues briefly without ATP or NADPH for reduction",
+          "Both GP and RuBP surge rapidly because cyclic photophosphorylation accelerates in the dark",
+          "Both GP and RuBP stay unchanged because the Calvin cycle is independent of light products",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Without light, the thylakoid reactions stop supplying ATP and NADPH within seconds. RuBisCO still fixes CO₂ onto existing RuBP to produce GP, so GP accumulates while GP → TP reduction and TP → RuBP regeneration stall, draining RuBP. A notorious trap is assuming 'light-independent' means the Calvin cycle continues uninterrupted in darkness.",
+        hints: [
+          "Which two light-dependent products run out within seconds once illumination stops?",
+          "Trace the Calvin cycle ring: which step consumes ATP and NADPH (causing the compound BEFORE it to pile up)?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m3-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During a **single turn** of the Krebs cycle in the mitochondrial matrix (starting from one 2C acetyl-CoA joining 4C oxaloacetate), what is the exact yield of {{CO_2}}, NADH, {{FADH_2}}, and ATP?",
+        options: [
+          "4 CO₂, 6 NADH, 2 FADH₂, and 2 ATP",
+          "1 CO₂, 1 NADH, 1 FADH₂, and 2 ATP",
+          "2 CO₂, 4 NADH, 2 FADH₂, and 1 ATP",
+          "2 CO₂, 3 NADH, 1 FADH₂, and 1 ATP",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Each single turn of the Krebs cycle oxidises one 2C acetyl-CoA back to 4C oxaloacetate via two decarboxylations and four oxidations, producing exactly 2 CO₂, 3 NADH, 1 FADH₂, and 1 ATP. A frequent exam slip is reporting the doubled per-glucose totals (4 CO₂, 6 NADH, 2 FADH₂, 2 ATP) even when asked for a single turn.",
+        hints: [
+          "Read carefully: does the question ask per molecule of glucose (2 turns) or for a SINGLE turn (1 acetyl-CoA)?",
+          "Count how many carbons enter in 1 acetyl-CoA (2C) — that equals the number of CO₂ released per turn.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "In a liver cell GPCR cascade, 1 epinephrine molecule activates 8 G-proteins (each activating 1 adenylyl cyclase), each adenylyl cyclase produces 40 cAMP molecules (each activating 1 kinase), and each kinase phosphorylates 25 glycogen phosphorylase enzymes. How many glycogen phosphorylase enzymes are activated by 3 epinephrine molecules?",
+        options: [
+          "24,000 enzymes",
+          "8,000 enzymes",
+          "960 enzymes",
+          "219 enzymes",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Signal amplification multiplies at every catalytic step: per epinephrine ligand, 8 × 40 × 25 = 8,000 active enzymes; for 3 ligands, 3 × 8,000 = 24,000 enzymes. Common student traps include forgetting to multiply by 3 ligands (giving 8,000) or adding the cascade steps instead of multiplying them (giving 219).",
+        hints: [
+          "First multiply the three amplification factors for ONE epinephrine molecule: 8 × 40 × 25.",
+          "Then multiply that single-ligand total by the 3 epinephrine molecules.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "On an oscilloscope trace of an action potential, membrane voltage dips briefly below resting potential (−70 mV) down to roughly −80 mV (hyperpolarization) before stabilizing. What causes this undershoot?",
+        options: [
+          "Voltage-gated Na⁺ channels open a second time to pump Na⁺ actively into the cytoplasm",
+          "The Na⁺/K⁺ ATPase pump reverses direction momentarily to export Cl⁻ ions rapidly",
+          "Voltage-gated K⁺ channels close slowly, allowing extra K⁺ efflux past −70 mV",
+          "Acetylcholinesterase enters the axon shaft and binds intracellular organic anions",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because voltage-gated K⁺ channels are slow to close after repolarization reaches −70 mV, K⁺ continues diffusing outward briefly, making the axon interior temporarily more negative (~−80 mV) until the gates shut and the Na⁺/K⁺ pump and leak channels restore −70 mV. Students often mistakenly credit the Na⁺/K⁺ pump with causing either repolarization or the undershoot.",
+        hints: [
+          "Which voltage-gated channels are open during the falling repolarization phase?",
+          "What happens to membrane voltage if those outward-conducting positive-ion channels stay open slightly too long?",
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 4: MCQ PAPER 4 — SL CORE APPLICATIONS: ENZYMES, BIOENERGETICS & NEURONS
+  // answerIndex: [1, 3, 0, 2, 0, 3, 1, 2, 3, 0, 1, 2, 0, 3, 1, 2, 3, 0, 2, 1] (5,5,5,5)
+  // =========================================================================
+  {
+    id: "c1-c2-interaction-molecules-cells-m4",
+    title: "MCQ Paper 4 · SL Core Applications: Enzymes, Bioenergetics & Neurons",
+    level: "SL",
+    questions: [
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Which cellular process is an example of **anabolism** requiring ATP hydrolysis and condensation reactions?",
+        options: [
+          "Hydrolysis of dietary starch into maltose by salivary amylase inside the mouth",
+          "Assembly of glycogen polymers from glucose monomers inside liver and muscle cells",
+          "Complete oxidation of glucose into carbon dioxide and water during aerobic respiration",
+          "Digestion of dietary polypeptides into free amino acids by pepsin in gastric juice",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Anabolism builds larger macromolecules from smaller monomers via condensation reactions and requires energy input (ATP), as in glycogen or protein synthesis. Starch digestion, protein digestion, and glucose oxidation are all catabolic reactions that break bonds and release energy — a common exam mix-up is reversing the prefixes ana- (building up) and cata- (breaking down).",
+        hints: [
+          "Recall that anabolism builds complex polymers from monomers and consumes energy.",
+          "Eliminate digestive hydrolysis and cellular respiration, which break molecules down.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "When investigating enzyme kinetics, why do biochemists measure the **initial reaction rate** (tangent at {{t = 0}}) rather than averaging product formation over 15 minutes?",
+        options: [
+          "Enzymes are permanently consumed as reactants within the first two minutes of every assay",
+          "Activation energy increases steadily with time until the free-energy change becomes positive",
+          "Temperature drops to freezing whenever products accumulate inside a buffered test tube",
+          "Substrate concentration is accurately known before substrate depletion or product inhibition occurs",
+        ],
+        answerIndex: 3,
+        explanation:
+          "At t = 0, substrate concentration [S] equals the exact starting value, no substrate has been depleted, and no end-product has accumulated to inhibit the enzyme or drive reverse reactions. Measuring over 15 minutes underestimates true velocity because the curve flattens as substrate runs out — a classic practical error in IB IA kinetics labs.",
+        hints: [
+          "Look at a product-vs-time curve: why does its gradient get flatter as minutes pass?",
+          "At t = 0, what do you know for sure about [S] and product concentration?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "At constant enzyme concentration, temperature, and pH, increasing substrate concentration [S] eventually causes the reaction rate to level off at a horizontal plateau ({{V_max}}). What causes this plateau?",
+        options: [
+          "All enzyme active sites are saturated with substrate, making enzyme concentration limiting",
+          "High substrate concentration alters solution pH enough to denature every active site",
+          "Substrate molecules fuse together via condensation, lowering their collision energy",
+          "The enzyme permanently changes the equilibrium constant so product formation halts",
+        ],
+        answerIndex: 0,
+        explanation:
+          "At saturating [S], virtually every enzyme molecule is continuously occupied in an enzyme–substrate complex, so adding more substrate cannot speed up turnover; only adding more enzyme raises Vmax. Students often confuse a Vmax plateau with enzyme denaturation (which causes rate to fall, not stay flat at maximum speed).",
+        hints: [
+          "Imagine 20 cashiers working at full speed with a growing queue of shoppers — why does checkout rate level off?",
+          "Is the enzyme damaged at the plateau, or working as fast as its active sites allow?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "enzymes-metabolism",
+        question:
+          "In a milk-processing assay at 37 °C, immobilized lactase hydrolyses 18.0 mg of lactose during the first 15 seconds. What is the initial reaction rate in {{mg min^(-1)}}?",
+        options: [
+          "1.2 mg min⁻¹",
+          "4.5 mg min⁻¹",
+          "72.0 mg min⁻¹",
+          "45.0 mg min⁻¹",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Convert 15 seconds to minutes: 15 / 60 = 0.25 min. Divide mass hydrolysed by time in minutes: 18.0 ÷ 0.25 = 72.0 mg min⁻¹. Two common traps are forgetting the unit conversion (giving 1.2 mg s⁻¹) or multiplying 18.0 × 0.25 instead of dividing (giving 4.5).",
+        hints: [
+          "Express 15 seconds as a fraction of one minute (15 / 60 = 0.25 min).",
+          "Divide 18.0 mg by 0.25 min (equivalent to multiplying 18.0 by 4).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Why does a prolonged human core body temperature above 42 °C become life-threatening even though moderate warming initially speeds metabolic reactions?",
+        options: [
+          "Excess thermal vibration breaks non-covalent tertiary bonds, irreversibly denaturing vital enzymes",
+          "High body temperature converts all anabolic enzymes into catabolic proteases permanently",
+          "Fever above 42 °C snaps covalent peptide bonds along primary polypeptide backbones instantly",
+          "Elevated temperature prevents water from dissolving ATP so all substrates crystallize",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Above mammalian optimum temperature, intense thermal vibration disrupts weak hydrogen bonds and hydrophobic interactions maintaining 3D tertiary folding, denaturing active sites of essential enzymes irreversibly. A frequent exam mistake is stating that fever breaks covalent peptide bonds in the primary structure.",
+        hints: [
+          "Which bonds stabilize an enzyme's 3D active site — weak non-covalent bonds or covalent peptide bonds?",
+          "Connect loss of tertiary shape directly to substrate binding and cellular metabolism.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Pepsin functions fastest at pH 2 in the stomach, salivary amylase at pH 7 in the mouth, and trypsin at pH 8 in the small intestine. What best explains why these three enzymes have different optimum pH values?",
+        options: [
+          "Each enzyme uses a different pentose sugar inside its active site to buffer acid",
+          "Pepsin lacks amino-acid R-groups altogether so stomach hydrochloric acid cannot affect it",
+          "Digestive enzymes adjust their primary amino-acid sequence dynamically as food moves along",
+          "Each enzyme's specific active-site R-groups achieve ideal charge and folding at its native pH",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Different primary sequences place distinct acidic and basic amino-acid R-groups around each active site; each enzyme folds into its catalytically optimal 3D charge geometry at the H⁺ concentration of its native compartment. Students sometimes mistakenly believe enzymes rewrite their amino-acid sequence to adapt to new pH environments.",
+        hints: [
+          "What part of an amino acid responds to changes in H⁺ concentration (pH)?",
+          "Recall how an enzyme's genetically encoded R-groups determine its optimal folding environment.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q07",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Why do cells transfer energy from glucose oxidation into many small ATP molecules rather than releasing all 2870 kJ mol⁻¹ of glucose energy in a single combustion step?",
+        options: [
+          "Glucose cannot react chemically with oxygen inside eukaryotic cytoplasm or mitochondria",
+          "ATP releases manageable energy packets (~30.5 kJ mol⁻¹) without damaging cells with excess heat",
+          "ATP is stored permanently for decades in fat vacuoles without ever undergoing hydrolysis",
+          "Combusting glucose in one step would produce ethanol instead of carbon dioxide and water",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Releasing 2870 kJ mol⁻¹ in one burst would waste energy as lethal heat that denatures proteins; packaging energy into water-soluble, rapidly diffusing ATP delivers immediate ~30.5 kJ mol⁻¹ packets directly to enzymes and pumps. A common trap is assuming ATP serves as a long-term energy store — cells turn over their entire mass in ATP daily.",
+        hints: [
+          "Think about what would happen to cell proteins if 2870 kJ of heat were released instantaneously.",
+          "Contrast immediate energy currency (ATP) with long-term energy stores (glycogen, triglycerides).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Which cellular process directly consumes free energy released by ATP hydrolysis?",
+        options: [
+          "Simple diffusion of non-polar oxygen molecules across an alveolar plasma membrane",
+          "Passive outward movement of potassium ions through open K⁺ leak channels at rest",
+          "Active pumping of 3 Na⁺ ions out and 2 K⁺ ions into an axon by Na⁺/K⁺ ATPase",
+          "Osmotic movement of water molecules down a water-potential gradient across aquaporins",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Active transport against electrochemical gradients (such as the Na⁺/K⁺ pump), anabolic macromolecule synthesis, and mechanical movement (myosin cross-bridges) directly require ATP hydrolysis. Simple diffusion, osmosis, and ion movement through leak channels are passive processes driven strictly by concentration or electrochemical gradients.",
+        hints: [
+          "Distinguish active cellular work (moving against a gradient) from passive diffusion.",
+          "Notice the suffix '-ase' in Na⁺/K⁺ ATPase — it literally hydrolyses ATP.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "When baker's yeast ferments sugars anaerobically in bread dough, the dough expands with gas pockets, whereas anaerobic respiration in sprinting human muscle generates no gas bubbles. Why?",
+        options: [
+          "Yeast runs the Krebs cycle anaerobically while human muscle cells lack glycolytic enzymes",
+          "Yeast produces oxygen gas from water hydrolysis whereas muscle cells consume all oxygen",
+          "Yeast generates 36 ATP per glucose anaerobically while human muscle generates only 2 ATP",
+          "Yeast converts glucose into 2 ethanol plus 2 CO₂ gas, whereas muscle forms 2 lactate with zero CO₂",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In yeast, 3C pyruvate is decarboxylated into 2C ethanol plus 1C CO₂ gas (trapped in gluten to leaven bread), whereas human skeletal muscle reduces 3C pyruvate directly into 3C lactate with zero carbon lost as CO₂. Both yield only 2 net ATP per glucose in the cytosol — a common trap is thinking yeast fermentation releases O₂.",
+        hints: [
+          "Compare the products of yeast fermentation vs mammalian anaerobic respiration.",
+          "Which gas inflates bread dough during rising?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "A student sets up a closed respirometer with aerobically respiring barley seeds (using carbohydrate reserves) but forgets to place KOH or soda lime inside the chamber. What happens to the manometer droplet over 20 minutes?",
+        options: [
+          "It barely moves because the volume of CO₂ released equals the volume of O₂ absorbed",
+          "It shoots rapidly away from the seeds because anaerobic lactate releases extra nitrogen gas",
+          "It moves twice as fast toward the seeds because CO₂ pulls oxygen across the capillary",
+          "It moves rapidly toward the seeds at first because carbohydrate oxidation uses no CO₂",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In aerobic oxidation of glucose (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O), 6 moles of CO₂ enter the chamber air for every 6 moles of O₂ removed, keeping total gas volume unchanged unless KOH absorbs the CO₂. Students frequently assume oxygen uptake alone will still move the droplet even without a CO₂ absorber.",
+        hints: [
+          "Compare the stoichiometric coefficients of the two gases in C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.",
+          "If 6 gas molecules are removed and 6 gas molecules are added back, what is the net change in gas pressure?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "On a spinach leaf chromatogram, β-carotene has an {{R_f}} value of 0.95. If the organic solvent front travelled 12.0 cm from the pencil origin line, how far from the origin did the β-carotene spot travel?",
+        options: [
+          "0.6 cm",
+          "11.4 cm",
+          "12.6 cm",
+          "9.5 cm",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Rearranging Rf = d_pigment / d_solvent gives d_pigment = Rf × d_solvent = 0.95 × 12.0 = 11.4 cm. Dividing 12.0 by 0.95 gives 12.6 cm — physically impossible because a pigment can never overtake the solvent front!",
+        hints: [
+          "Start from Rf = d_pigment / d_solvent and solve for d_pigment.",
+          "Multiply 0.95 by 12.0 cm, and check that your distance is slightly LESS than 12.0 cm.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During thin-layer chromatography of leaf extract using a non-polar organic solvent, β-carotene produces a much higher {{R_f}} value than chlorophyll b. Why do these two pigments separate to different heights?",
+        options: [
+          "β-carotene absorbs green light strongly so photons push it faster up the silica plate",
+          "Chlorophyll b has no affinity for the stationary phase and evaporates into the air",
+          "β-carotene is more non-polar, dissolving better in the mobile solvent and adsorbing less to the plate",
+          "Chlorophyll b breaks down into glucose molecules that stay permanently glued at the origin",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Chromatography separates pigments by differential solubility in the mobile solvent and affinity (adsorption) for the stationary phase: highly non-polar β-carotene dissolves readily in the non-polar organic mobile phase and travels near the solvent front, whereas more polar chlorophyll b adsorbs more strongly to the stationary phase. Students sometimes misattribute pigment separation solely to light absorption.",
+        hints: [
+          "Think about the two competing phases in chromatography: the non-polar mobile solvent vs the polar stationary plate.",
+          "Which pigment spends more time dissolved in the moving non-polar solvent?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q13",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "At 20 °C in bright light, a submerged *Elodea* shoot shows a net oxygen release of {{14.0 mm^3 min^(-1)}}. In complete darkness at 20 °C, the same shoot absorbs oxygen at {{4.5 mm^3 min^(-1)}}. What is its gross rate of photosynthetic oxygen production?",
+        options: [
+          "18.5 mm³ min⁻¹",
+          "9.5 mm³ min⁻¹",
+          "14.0 mm³ min⁻¹",
+          "3.1 mm³ min⁻¹",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because Net rate = Gross photosynthesis − Respiration, rearranging gives Gross photosynthesis = Net output + Respiration = 14.0 + 4.5 = 18.5 mm³ min⁻¹. Subtracting 4.5 (giving 9.5) is the classic sign-error trap when students forget that chloroplasts must first cover the plant's own 4.5 mm³ min⁻¹ respiratory O₂ consumption before releasing any net O₂.",
+        hints: [
+          "Remember that cellular respiration continues in bright light at the same temperature.",
+          "Total O₂ made by chloroplasts = O₂ escaping to the water (net) PLUS O₂ consumed by mitochondria (respiration).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q14",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "neural-signaling",
+        question:
+          "What is the specialized structural function of **Schwann cells** associated with peripheral mammalian motor axons?",
+        options: [
+          "Secreting acetylcholinesterase directly into the neuromuscular synaptic cleft",
+          "Pumping calcium ions continuously out of the presynaptic terminal vesicles",
+          "Generating excitatory postsynaptic potentials at the dendritic axon hillock",
+          "Wrapping insulating lipid-rich myelin layers around axon internodes between nodes of Ranvier",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Schwann cells spiral repeatedly around peripheral axon segments to form the insulating myelin sheath, leaving narrow exposed gaps (nodes of Ranvier) where saltatory depolarization occurs. A frequent slip is attributing neurotransmitter synthesis or breakdown to Schwann cells rather than neurons and synaptic cleft enzymes.",
+        hints: [
+          "Which insulating structure wraps around mammalian peripheral axons in segments?",
+          "Recall the gaps left between adjacent Schwann cells along an axon.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Why does the {{Na^+/K^+}} ATPase pump NOT directly drive the rapid depolarization or repolarization spikes of a 1-millisecond action potential?",
+        options: [
+          "The Na⁺/K⁺ pump operates only inside myelinated internodes and is absent from nodes",
+          "Active pumping moves only ~10² ions s⁻¹, far slower than passive channel diffusion (~10⁷ ions s⁻¹)",
+          "The Na⁺/K⁺ pump transports only Ca²⁺ ions during an impulse and ignores Na⁺ and K⁺",
+          "ATP hydrolysis reverses membrane polarity only when extracellular K⁺ exceeds intracellular K⁺",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Active transport via the Na⁺/K⁺ ATPase turns over roughly 10² ions per second per pump, whereas open voltage-gated Na⁺ and K⁺ channels conduct passive facilitated diffusion at ~10⁷ ions per second — fast enough to flip membrane voltage within a millisecond. A common misconception is claiming the Na⁺/K⁺ pump actively causes repolarization.",
+        hints: [
+          "Compare the transport speed of an active ATP-driven carrier pump versus an open passive ion channel.",
+          "How fast must membrane voltage change during a single action potential spike (~1 ms)?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "How do unmyelinated **giant axons** in squids achieve fast escape-reflex impulse conduction without possessing Schwann-cell myelin sheaths?",
+        options: [
+          "They replace sodium ions with divalent calcium ions throughout the entire axon shaft",
+          "They maintain a resting potential of +70 mV so depolarization needs no voltage-gated channels",
+          "They evolved a huge axon diameter that markedly lowers internal resistance to local current flow",
+          "They eliminate all chemical synapses so impulses cross muscles exclusively by steroid diffusion",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Unmyelinated axons conduct faster when their diameter is very large because greater cross-sectional area reduces internal cytoplasmic resistance to longitudinal local currents (the evolutionary strategy of squid giant axons, whereas vertebrates achieved even higher speeds compactly via myelination).",
+        hints: [
+          "Besides myelination, what physical dimension of an unmyelinated axon affects electrical resistance?",
+          "Why is the squid's escape neuron literally called a 'giant' axon?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "neural-signaling",
+        question:
+          "Compare two axons that are each 0.90 m long: an unmyelinated fibre conducting at {{1.5 m s^(-1)}} and a myelinated fibre conducting at {{90 m s^(-1)}}. How many milliseconds faster does an impulse traverse the myelinated fibre?",
+        options: [
+          "60 ms",
+          "88.5 ms",
+          "610 ms",
+          "590 ms",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Unmyelinated time = 0.90 / 1.5 = 0.60 s = 600 ms; myelinated time = 0.90 / 90 = 0.010 s = 10 ms. Difference = 600 − 10 = 590 ms. Common student slips include adding the times (610 ms), taking their ratio (60), or subtracting the speeds directly (88.5).",
+        hints: [
+          "Calculate travel time t = d / v for EACH axon separately and convert both from seconds to milliseconds.",
+          "Subtract the shorter myelinated time (10 ms) from the longer unmyelinated time (600 ms).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "neural-signaling",
+        question:
+          "After acetylcholinesterase (AChE) hydrolyses acetylcholine into acetate and choline in the synaptic cleft, what happens to the **choline**?",
+        options: [
+          "It is reabsorbed by the presynaptic neuron and reused to resynthesize acetylcholine",
+          "It diffuses through postsynaptic Na⁺ channels to repolarize the muscle fibre to −80 mV",
+          "It binds covalently to voltage-gated Ca²⁺ channels to lock them permanently shut",
+          "It enters the blood plasma to activate insulin receptor tyrosine kinases in the liver",
+        ],
+        answerIndex: 0,
+        explanation:
+          "AChE splits ACh into inactive acetate and choline so postsynaptic receptors clear promptly; the presynaptic terminal actively reabsorbs choline to resynthesize fresh acetylcholine packaged into synaptic vesicles. Students frequently forget that choline is recycled presynaptically rather than entering the postsynaptic cell.",
+        hints: [
+          "How does a busy presynaptic terminal keep refilling synaptic vesicles with fresh acetylcholine?",
+          "Does choline enter the postsynaptic neuron or return to the presynaptic terminal?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "neural-signaling",
+        question:
+          "A physiologist bathes a cholinergic synapse in an experimental solution containing zero extracellular {{Ca^{2+}}} ions (while keeping {{Na^+}} and {{K^+}} normal) and triggers an action potential down the presynaptic axon. What is observed?",
+        options: [
+          "The presynaptic axon fails to conduct any action potential past the first node of Ranvier",
+          "Synaptic vesicles fuse spontaneously and cause continuous tetanic postsynaptic firing",
+          "The action potential arrives at the presynaptic terminal, but vesicles fail to fuse and no ACh is released",
+          "Acetylcholine diffuses directly across the intact membrane without vesicles to hyperpolarize the dendrite",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Axonal propagation depends on Na⁺ and K⁺, so the impulse reaches the presynaptic terminal normally; however, without extracellular Ca²⁺ to diffuse inward through voltage-gated Ca²⁺ channels, synaptic vesicles cannot fuse by exocytosis and no ACh enters the cleft. Omitting Ca²⁺'s specific role in exocytosis is a classic IB exam error.",
+        hints: [
+          "Which ions drive the action potential along the axon shaft versus triggering vesicle exocytosis at the terminal?",
+          "If voltage-gated Ca²⁺ channels open when extracellular [Ca²⁺] is zero, can Ca²⁺ diffuse in?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m4-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Besides raising conduction velocity more than twenty-fold, why does axonal myelination greatly reduce the long-term ATP consumption of an active neuron?",
+        options: [
+          "Myelin membranes contain chloroplasts that synthesize ATP directly from interstitial fluid",
+          "Na⁺ influx and K⁺ efflux occur only at narrow nodes of Ranvier, so far fewer ions must be pumped back",
+          "Myelinated axons fire action potentials using passive osmosis instead of sodium or potassium gradients",
+          "Schwann cells eliminate the need for any resting membrane potential across the entire motor neuron",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because insulating myelin restricts transmembrane Na⁺ entry and K⁺ exit strictly to exposed nodes of Ranvier rather than the entire axon surface area, far fewer ions cross the membrane per impulse — slashing the ATP needed by Na⁺/K⁺ ATPase pumps to restore resting gradients. Students often remember the speed boost of myelin while overlooking its huge metabolic energy saving.",
+        hints: [
+          "Which membrane protein consumes huge amounts of ATP to restore Na⁺ and K⁺ gradients after impulses fire?",
+          "Compare how much membrane area allows Na⁺ and K⁺ to cross in a myelinated vs unmyelinated axon.",
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 5: MCQ PAPER 5 — SL & HL SYNTHESIS: KINETICS, PATHWAYS, RECEPTORS & SYNAPSES
+  // answerIndex: [2, 0, 3, 1, 0, 2, 1, 3, 2, 0, 3, 1, 3, 0, 2, 1, 3, 2, 0, 1] (5,5,5,5)
+  // =========================================================================
+  {
+    id: "c1-c2-interaction-molecules-cells-m5",
+    title: "MCQ Paper 5 · SL & HL Synthesis: Kinetics, Pathways, Receptors & Synapses",
+    level: "SL",
+    questions: [
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q01",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Distinguish",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Which pairing correctly classifies **intracellular** versus **extracellular** enzymes according to their site of catalytic action?",
+        options: [
+          "Intracellular: digestive lipases in the gut lumen; Extracellular: catalase inside peroxisomes",
+          "Intracellular: fungal cellulases secreted onto dead wood; Extracellular: glycolysis enzymes in cytosol",
+          "Intracellular: Krebs-cycle enzymes in mitochondrial matrix; Extracellular: digestive proteases in gut lumen",
+          "Intracellular: salivary amylase in the mouth cavity; Extracellular: RuBisCO inside chloroplast stroma",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Intracellular enzymes operate within cell compartments (glycolysis in cytosol, Krebs cycle in mitochondrial matrix, catalase in peroxisomes), whereas extracellular enzymes are exported by exocytosis to act outside cells (digestive proteases/lipases in the gut lumen, fungal cellulases). A common trap is misclassifying gut-lumen enzymes as intracellular just because they reside inside the human body.",
+        hints: [
+          "Ask whether the gut lumen is INSIDE a cell's cytoplasm or OUTSIDE the plasma membrane of gut lining cells.",
+          "Contrast organelle compartments (matrix, peroxisomes, stroma) with secreted enzymes acting externally.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "In end-product feedback inhibition of amino-acid biosynthesis (such as isoleucine inhibiting threonine deaminase), why is it advantageous for the end product to inhibit the **first committed enzyme** rather than the final enzyme?",
+        options: [
+          "It halts the pathway at the start, preventing wasteful buildup of unused intermediate compounds",
+          "Only the first enzyme in any metabolic chain possesses tertiary hydrogen bonds or an active site",
+          "Inhibiting the final enzyme would permanently denature all upstream enzymes by covalent cross-linking",
+          "Blocking the first enzyme converts the linear pathway into a cyclic pathway that generates ATP",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Switching off Enzyme 1 (threonine deaminase) stops the entire pathway immediately whenever isoleucine is abundant, conserving both initial precursor (threonine) and cellular ATP while preventing toxic or wasteful accumulation of intermediate metabolites. Inhibiting only the final enzyme would let intermediates pile up uselessly — a frequent conceptual oversight.",
+        hints: [
+          "Trace what happens to intermediates B, C, and D in a pathway A → B → C → D → E if only the last step (D → E) is blocked.",
+          "Compare conserving resources at step 1 versus running steps 1–3 unnecessarily.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Although the vast majority of biological enzymes are globular proteins, what rare class of non-protein molecules can also fold into specific catalytic active sites?",
+        options: [
+          "Saturated triglycerides forming hydrophobic droplets inside adipose cytoplasm",
+          "Inorganic calcium alginate monomers lining bacterial plasma membranes",
+          "Double-stranded glycogen polymers catalyzing condensation inside vacuoles",
+          "Catalytic RNA molecules known as ribozymes capable of lowering activation energy",
+        ],
+        answerIndex: 3,
+        explanation:
+          "While nearly all cellular enzymes are globular proteins, rare catalytic RNA molecules called ribozymes fold into complex 3D shapes that catalyse specific reactions (such as peptide-bond formation in ribosomes). Students often assume exclusively proteins can exhibit biological catalysis.",
+        hints: [
+          "Recall the nucleic acid that can both carry sequence information and fold into catalytic 3D structures.",
+          "Look for the term combining 'ribo-' (RNA) and '-zyme' (enzyme).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "enzymes-metabolism",
+        question:
+          "An uninhibited enzyme catalyses substrate conversion at an initial velocity of {{60 μmol min^(-1)}}. Adding a fixed concentration of a non-competitive inhibitor produces **45% inhibition** under identical conditions. What is the inhibited initial reaction rate?",
+        options: [
+          "27 μmol min⁻¹",
+          "33 μmol min⁻¹",
+          "15 μmol min⁻¹",
+          "45 μmol min⁻¹",
+        ],
+        answerIndex: 1,
+        explanation:
+          "45% inhibition means the rate drops by 0.45 × 60 = 27 μmol min⁻¹, leaving an inhibited velocity of 60 − 27 = 33 μmol min⁻¹ (equivalently 55% remaining activity: 0.55 × 60 = 33). The classic student trap is stopping at 27 μmol min⁻¹ (the reduction in rate rather than the new rate) or subtracting 45 directly from 60 to get 15.",
+        hints: [
+          "45% inhibition leaves 100% − 45% = 55% of the original enzyme activity remaining.",
+          "Calculate 55% of 60 μmol min⁻¹ (or find 45% of 60 and subtract it from 60).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "After penicillin reacts with bacterial transpeptidase (DD-peptidase), why does washing away free penicillin or adding huge excess cell-wall substrate fail to restore activity to those enzyme molecules?",
+        options: [
+          "Penicillin forms a permanent covalent bond inside the active site via mechanism-based inhibition",
+          "Penicillin binds non-covalently to an allosteric site that requires ATP to reopen",
+          "Penicillin lowers the cytoplasmic temperature below 4 °C so substrate collisions cease",
+          "Penicillin converts transpeptidase into a competitive inhibitor of bacterial ATP synthase",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Penicillin is a mechanism-based irreversible inhibitor that reacts chemically to form a permanent covalent bond within transpeptidase's active site; neither dilution nor excess substrate can displace it, so activity returns only if the cell synthesizes new enzyme. Students often confuse irreversible covalent inhibitors with reversible non-competitive inhibitors.",
+        hints: [
+          "Distinguish weak reversible non-covalent binding from permanent covalent bond formation.",
+          "Can high substrate concentration break a covalent bond inside an active site?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "At 25 °C and 0.04% {{CO_2}}, a leaf's photosynthetic rate rises with light intensity and plateaus at 35 arbitrary units. When {{CO_2}} is raised to 0.12% at 25 °C under the same bright light, the plateau climbs to 68 arbitrary units. What was the limiting factor along the 35-unit plateau?",
+        options: [
+          "Light intensity, because bright light already saturated both photosynthetic curves",
+          "Temperature, because 25 °C denatured RuBisCO along the lower plateau completely",
+          "Carbon dioxide concentration, because supplying additional CO₂ immediately raised the plateau",
+          "Chlorophyll concentration, because raising CO₂ doubled the number of chloroplasts instantly",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because raising CO₂ from 0.04% to 0.12% at a constant 25 °C and bright light lifted the maximum plateau from 35 to 68 units, CO₂ supply was unambiguously the factor limiting rate along the lower plateau. A common exam trap is naming the x-axis variable (light intensity) as limiting even along the flat horizontal plateau.",
+        hints: [
+          "Which single variable was changed between the two trials that caused the plateau to rise from 35 to 68?",
+          "Remember: changing a NON-limiting factor never increases reaction rate.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During cytosolic **glycolysis** of one molecule of glucose (6C) into two pyruvate molecules (3C), what is the exact ATP investment, gross ATP production, and net ATP yield?",
+        options: [
+          "1 ATP invested, 2 ATP gross, 1 ATP net (plus 4 NADH)",
+          "2 ATP invested, 4 ATP gross, 2 ATP net (plus 2 NADH)",
+          "4 ATP invested, 6 ATP gross, 2 ATP net (plus 2 FADH₂)",
+          "2 ATP invested, 36 ATP gross, 34 ATP net (plus 2 CO₂)",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Glycolysis invests 2 ATP to phosphorylate glucose before splitting it into two 3C triose phosphates, then oxidises them to 2 pyruvate, generating 4 ATP gross (2 ATP net) and 2 NADH with zero CO₂ released. Students frequently mix up the 4 ATP gross yield with the 2 ATP net yield, or mistakenly claim CO₂ or FADH₂ is made in glycolysis.",
+        hints: [
+          "Check how many ATP molecules phosphorylate glucose at the start of glycolysis.",
+          "Subtract the ATP invested from the gross ATP synthesized (4 − 2 = net yield).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Why is it structurally advantageous for mitochondria to pump {{H^+}} ions into the tiny **intermembrane space** — and chloroplasts into the tiny **thylakoid lumen** — rather than into a huge cellular compartment?",
+        options: [
+          "Small compartments allow H⁺ ions to bond covalently with oxygen gas without enzymes",
+          "Tiny volumes prevent ATP synthase from rotating so protons stay stored indefinitely",
+          "Small compartments eliminate the need for electron transport chains across cristae",
+          "A very small enclosed volume rapidly develops a steep H⁺ concentration gradient using few ions",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because concentration equals moles divided by volume, pumping relatively few H⁺ ions into a very narrow enclosed space (intermembrane space or thylakoid lumen) rapidly builds a steep electrochemical gradient (low pH) to power ATP synthase efficiently. Students often overlook the physical link between compartment volume and proton-motive force.",
+        hints: [
+          "Recall how concentration depends on volume: C = n / V.",
+          "If V is tiny, does it take many protons or relatively few protons to create a huge concentration difference?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Although lipids yield roughly twice as much energy per gram as carbohydrates, human skeletal muscle cells rely exclusively on carbohydrates rather than fatty acids during strictly **anaerobic** sprinting. Why?",
+        options: [
+          "Fatty acids cannot cross plasma membranes into muscle fibres under any physiological conditions",
+          "Fatty acids yield fewer C–H bonds per gram than glucose during intense muscular contraction",
+          "Fatty-acid β-oxidation produces acetyl-CoA, which requires the Krebs cycle and O₂-dependent ETC",
+          "Anaerobic muscle enzymes convert fatty acids directly into toxic ethanol and carbon dioxide",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Fatty acids are broken down via β-oxidation into 2C acetyl-CoA units that can be oxidised ONLY inside mitochondria via the Krebs cycle and aerobic ETC; they cannot generate ATP anaerobically via cytosolic glycolysis. A common trap is thinking fatty acids have lower energy density rather than recognizing their strict oxygen dependence.",
+        hints: [
+          "Where do the 2C acetyl-CoA units from fatty-acid β-oxidation enter cellular respiration?",
+          "Which single respiratory pathway can still produce net ATP when O₂ is absent?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During synthesis of **2 molecules of glucose** ({{C_6H_12O_6}}) in the Calvin cycle, how many ATP molecules are consumed strictly for **regenerating RuBP** from triose phosphate (excluding the ATP used to reduce GP)?",
+        options: [
+          "12 ATP",
+          "6 ATP",
+          "24 ATP",
+          "36 ATP",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Per 1 glucose (6 CO₂ fixed), 12 ATP + 12 NADPH reduce 12 GP → 12 TP, and 6 ATP regenerate 6 RuBP from 10 TP (total = 18 ATP). For 2 glucose molecules, RuBP regeneration alone consumes 2 × 6 = 12 ATP. Tempting distractors include 36 ATP (total ATP for 2 glucose), 24 ATP (GP-reduction ATP for 2 glucose), and 6 ATP (regeneration for 1 glucose only).",
+        hints: [
+          "Recall the 1-glucose split: out of 18 total ATP per glucose, 12 ATP reduce GP and 6 ATP regenerate RuBP.",
+          "Multiply the regeneration requirement per glucose (6 ATP) by 2 molecules of glucose.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Epinephrine circulates uniformly through human blood plasma, yet it stimulates rapid glycogen breakdown in hepatocytes while provoking no response in neighbouring cells that lack β-adrenergic receptors. Why?",
+        options: [
+          "Capillary walls actively filter epinephrine molecules exclusively into liver sinusoids",
+          "Hydrophilic epinephrine crosses only liver plasma membranes via simple lipid diffusion",
+          "Non-target cells instantly digest circulating epinephrine with extracellular acetylcholinesterase",
+          "Chemical signaling requires specific non-covalent binding to a complementary receptor protein",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Ligand–receptor signaling is strictly specific: a cell responds to a circulating hormone only if it expresses the complementary receptor protein on its membrane (or inside the cell for steroids); cells lacking that receptor ignore the ligand entirely. Students sometimes wrongly assume hormones are physically steered through blood vessels only to target organs.",
+        hints: [
+          "Does the bloodstream deliver hormones only to target organs, or throughout the whole circulation?",
+          "What specific membrane protein must a target cell express to detect epinephrine?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Outline",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "How does a **nicotinic acetylcholine receptor** convert extracellular acetylcholine binding into rapid postsynaptic depolarization?",
+        options: [
+          "It activates a G-protein that stimulates adenylyl cyclase to synthesize cytoplasmic cAMP",
+          "Binding of two ACh molecules changes its conformation, opening an integral pore for Na⁺ influx",
+          "It autophosphorylates intracellular tyrosine residues to fuse GLUT4 vesicles with the membrane",
+          "It transports intact acetylcholine molecules into the nucleus to activate sodium-channel genes",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The nicotinic acetylcholine receptor is a ligand-gated ion channel: non-covalent binding of two ACh molecules induces a conformational shift that opens its central transmembrane channel, letting Na⁺ flood inward within milliseconds without any second messenger. A classic IB error is stating that ACh itself enters the cell or uses cAMP at a nicotinic receptor.",
+        hints: [
+          "Classify the nicotinic ACh receptor among the three transmembrane classes: ion channel, GPCR, or RTK?",
+          "How many milliseconds does synaptic depolarization take — fast enough for a direct pore or a multi-step cascade?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Within the epinephrine GPCR pathway of a hepatocyte, what is the direct biochemical function of the activated **G-protein**?",
+        options: [
+          "It hydrolyses glycogen directly into free glucose-1-phosphate inside the plasma membrane",
+          "It transports epinephrine across the phospholipid bilayer into the hepatocyte nucleus",
+          "It phosphorylates extracellular receptor tyrosine residues using cytoplasmic NADH",
+          "It exchanges GDP for GTP upon receptor binding and activates membrane-bound adenylyl cyclase",
+        ],
+        answerIndex: 3,
+        explanation:
+          "When epinephrine binds the 7-transmembrane GPCR, the associated intracellular G-protein swaps bound GDP for GTP, switching ON and moving along the inner membrane leaflet to activate adenylyl cyclase (which then makes cAMP from ATP). Students frequently skip adenylyl cyclase and claim the G-protein makes cAMP or breaks down glycogen directly.",
+        hints: [
+          "Trace the exact relay order: GPCR → G-protein → which membrane-bound enzyme?",
+          "What nucleotide switch activates a G-protein (GDP ↔ GTP)?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Why is quorum-sensing regulation of bioluminescence in *Vibrio fischeri* inside the Hawaiian bobtail squid's ventral light organ ecologically adaptive for both partners?",
+        options: [
+          "Synchronized glow at high density camouflages the squid's shadow while saving bacterial ATP at low density",
+          "Bioluminescence enables free-living single bacteria in open ocean water to photosynthesize glucose",
+          "Autoinducer hormones kill rival marine predators by blocking voltage-gated Na⁺ channels",
+          "Continuous luciferase transcription at low density warms seawater inside the squid's gills",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In open seawater, a lone glowing bacterium would waste ATP producing invisible light; only at dense colony numbers inside the squid's ventral light organ does accumulated autoinducer activate *lux* genes synchronously, producing bright counter-illumination that hides the squid's shadow from predators below while the squid supplies nutrients to the bacteria.",
+        hints: [
+          "Would a single isolated bacterium glowing in the open ocean produce enough light to be useful?",
+          "How does downward light emission from the squid's belly protect it against moonlit ocean surfaces?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "A skeletal muscle fibre displays 4000 functional insulin receptor tyrosine kinases on its plasma membrane. After a carbohydrate-rich meal, blood insulin produces **35% receptor occupancy**. How many receptors currently have bound insulin?",
+        options: [
+          "2600 receptors",
+          "1143 receptors",
+          "1400 receptors",
+          "350 receptors",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Bound receptors = 35% of 4000 = 0.35 × 4000 = 1400 receptors. A common careless error is reporting 2600 (the 65% unoccupied receptors) or misplacing a decimal point to get 350.",
+        hints: [
+          "Convert 35% to the decimal 0.35.",
+          "Multiply 0.35 × 4000 (or compute 10% = 400, so 35% = 3.5 × 400).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "In multiple sclerosis, autoimmune attack progressively strips myelin sheaths off central nervous system axons while leaving neuronal cell bodies and synapses intact. Why does this impair motor coordination?",
+        options: [
+          "Loss of myelin permanently prevents acetylcholinesterase from hydrolysing neurotransmitters",
+          "Stripped internodes allow ion current leakage, disrupting saltatory conduction so impulses slow or fail",
+          "Without myelin, the resting membrane potential reverses permanently from −70 mV to +30 mV",
+          "Demyelinated axons cannot synthesize ATP inside their cell-body mitochondria",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Myelin insulates internodes so local depolarizing currents leap rapidly between nodes of Ranvier (saltatory conduction). When myelin is destroyed, currents leak across exposed internodal membranes that lack dense voltage-gated Na⁺ channels, drastically slowing or blocking action-potential propagation. Students sometimes wrongly blame synaptic enzymes when myelin loss is strictly an axonal conduction defect.",
+        hints: [
+          "What electrical function does the lipid-rich myelin sheath perform along axon internodes?",
+          "If current leaks out before reaching the next node of Ranvier, can threshold still be crossed rapidly?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Why does acetylcholine (ACh) NOT enter the cytoplasm of the postsynaptic neuron or muscle fibre to initiate depolarization?",
+        options: [
+          "Acetylcholine is immediately converted into sodium ions inside the synaptic cleft before binding",
+          "Voltage-gated Ca²⁺ channels on the postsynaptic membrane actively pump ACh back into vesicles",
+          "Myelin sheaths covering the postsynaptic receptors repel all hydrophilic neurotransmitters",
+          "Acetylcholine binds extracellular ligand-gated receptor sites, opening pores through which Na⁺ enters",
+        ],
+        answerIndex: 3,
+        explanation:
+          "ACh is a hydrophilic ligand that binds solely to extracellular binding pockets on postsynaptic ligand-gated Na⁺ channels; it is the influx of Na⁺ ions through the opened channels — never ACh entering the cell — that depolarizes the postsynaptic membrane. Saying 'ACh diffuses into the postsynaptic neuron' is one of the most heavily penalised IB exam mistakes.",
+        hints: [
+          "What exact charged particle crosses the postsynaptic membrane to raise voltage toward −55 mV?",
+          "Does ACh cross the postsynaptic bilayer, or stay on the outside bound to its receptor?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "neural-signaling",
+        question:
+          "What is the specific biological role of **nociceptors** within mammalian peripheral tissues?",
+        options: [
+          "Secreting inhibitory GABA across neuromuscular junctions to relax skeletal muscles",
+          "Producing insulating myelin sheaths around unmyelinated pain fibres in skin",
+          "Detecting tissue-damaging stimuli and initiating pain action potentials toward the CNS",
+          "Hydrolysing local anaesthetics such as lidocaine before depolarization reaches threshold",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Nociceptors are specialized sensory nerve endings that detect harmful mechanical, thermal, or chemical tissue damage and transmit action potentials along sensory axons to the central nervous system, where pain is perceived. Students occasionally confuse nociceptors with nicotinic ACh receptors because both terms start with 'n-'.",
+        hints: [
+          "The root 'noci-' comes from Latin nocere, meaning 'to harm or injure'.",
+          "Which sensory receptors initiate pain signals when skin is burned or cut?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "neural-signaling",
+        question:
+          "A myelinated mammalian axon has an absolute refractory period of **2.0 ms**, during which inactivated {{Na^+}} channels prevent any new action potential from starting. What is its maximum theoretical firing frequency?",
+        options: [
+          "500 Hz",
+          "200 Hz",
+          "0.5 Hz",
+          "2000 Hz",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Convert 2.0 ms into seconds: 2.0 / 1000 = 0.0020 s. Maximum firing frequency f_max = 1 / T = 1 / 0.0020 = 500 impulses per second (500 Hz). Failing to convert milliseconds to seconds yields the classic trap answer 0.5 Hz (which is actually impulses per millisecond).",
+        hints: [
+          "Recall that frequency in hertz (s⁻¹) equals 1 divided by period in SECONDS.",
+          "Equivalently, divide 1000 ms (one second) by 2.0 ms per impulse.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Compare",
+        guideRef: "neural-signaling",
+        question:
+          "Which row accurately pairs excitatory and inhibitory neurotransmitters with the postsynaptic ion channel flux they trigger?",
+        options: [
+          "Glutamate opens Cl⁻ channels producing an EPSP; GABA opens Na⁺ channels producing an IPSP",
+          "Glutamate or ACh opens Na⁺ channels producing an EPSP; GABA opens Cl⁻ or K⁺ channels producing an IPSP",
+          "GABA opens Ca²⁺ channels producing an EPSP; ACh closes K⁺ channels producing an IPSP",
+          "ACh opens Cl⁻ channels producing an EPSP; glutamate pumps 3 Na⁺ out producing an IPSP",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Excitatory neurotransmitters such as acetylcholine and glutamate open ligand-gated Na⁺ channels (Na⁺ influx → depolarization = EPSP), whereas inhibitory neurotransmitters such as GABA open Cl⁻ channels (Cl⁻ influx) or K⁺ channels (K⁺ efflux), hyperpolarizing the postsynaptic membrane (IPSP). A frequent trap is reversing which neurotransmitter opens Cl⁻ vs Na⁺ channels.",
+        hints: [
+          "Match EPSP (more positive inside → Na⁺ entering) vs IPSP (more negative inside → Cl⁻ entering or K⁺ leaving).",
+          "Recall that GABA is the primary inhibitory neurotransmitter named in the guide.",
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 6: MCQ PAPER 6 — HL MASTERY & DATA ANALYSIS: KINETICS, CHEMIOSMOSIS, SIGNALING & INTEGRATION
+  // answerIndex: [0, 3, 1, 2, 3, 0, 2, 1, 3, 2, 0, 1, 2, 3, 0, 1, 2, 0, 3, 1] (5,5,5,5)
+  // =========================================================================
+  {
+    id: "c1-c2-interaction-molecules-cells-m6",
+    title: "MCQ Paper 6 · HL Mastery & Data Analysis: Kinetics, Chemiosmosis, Signaling & Integration",
+    level: "HL",
+    questions: [
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q01",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Analyse",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Two enzymes catalyse the same reaction with identical {{V_max}} values. Enzyme A has {{K_m = 2.0 mmol dm^(-3)}} whereas Enzyme B has {{K_m = 15.0 mmol dm^(-3)}}. What does this kinetic comparison reveal?",
+        options: [
+          "Enzyme A reaches half-Vmax at a much lower [S], showing higher apparent substrate affinity than Enzyme B",
+          "Enzyme B binds the substrate more tightly because a higher Km signifies stronger active-site fit",
+          "Enzyme A must be denatured at physiological substrate levels because its Km is smaller",
+          "Enzyme B operates at a lower activation energy because it requires more substrate to saturate",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Km is the substrate concentration required to achieve ½ Vmax; a LOWER Km (2.0 vs 15.0 mmol dm⁻³) means less substrate is needed to saturate half the active sites, indicating higher apparent affinity for the substrate. Students very often reverse this inverse relationship and assume 'bigger Km = better binding'.",
+        hints: [
+          "Recall the operational definition of Km: the substrate concentration [S] where v = ½ Vmax.",
+          "If Enzyme A needs only 2.0 mmol dm⁻³ while Enzyme B needs 15.0 mmol dm⁻³ to reach half-maximal speed, which grabs the substrate more readily?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q02",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "enzymes-metabolism",
+        question:
+          "An enzyme follows Michaelis–Menten kinetics with uninhibited {{V_max = 80 μmol min^(-1)}} and {{K_m = 5.0 mmol dm^(-3)}}. A pure non-competitive inhibitor lowers {{V_max}} to {{48 μmol min^(-1)}} while leaving {{K_m}} unchanged. What is the inhibited reaction velocity at {{[S] = 5.0 mmol dm^(-3)}}?",
+        options: [
+          "40 μmol min⁻¹",
+          "48 μmol min⁻¹",
+          "16 μmol min⁻¹",
+          "24 μmol min⁻¹",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because [S] = 5.0 mmol dm⁻³ equals Km exactly, the reaction velocity is strictly ½ of the new Vmax: v = (48 × 5) / (5 + 5) = 24 μmol min⁻¹. Common traps include taking half of the uninhibited Vmax (40) or reporting the new Vmax itself (48) without halving it at [S] = Km.",
+        hints: [
+          "Notice that the chosen substrate concentration [S] = 5.0 mmol dm⁻³ is EQUAL to Km!",
+          "By definition, what fraction of Vmax is achieved whenever [S] = Km? Apply that to the inhibited Vmax (48).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Statin drugs competitively inhibit HMG-CoA reductase in hepatocytes. If intracellular concentrations of the natural substrate HMG-CoA rose dramatically while statin concentration stayed fixed, why would cholesterol synthesis recover toward normal {{V_max}}?",
+        options: [
+          "Excess HMG-CoA covalently cleaves statin molecules into inactive cholesterol precursors",
+          "Excess HMG-CoA outcompetes reversible statin molecules for occupancy of the enzyme's active site",
+          "High HMG-CoA binds an allosteric site on the statin drug and denatures it permanently",
+          "Excess HMG-CoA shifts the pathway from linear synthesis into cyclic photophosphorylation",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Because statins are reversible competitive inhibitors occupying the active site, high concentrations of the natural substrate HMG-CoA increase the probability of substrate-active-site collisions, outcompeting the drug and restoring velocity toward Vmax. Students sometimes mistake statins for irreversible covalent drugs like penicillin.",
+        hints: [
+          "Where do statins bind on HMG-CoA reductase — the active site or an allosteric site?",
+          "In reversible active-site competition, what happens when substrate molecules hugely outnumber inhibitor molecules?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "enzymes-metabolism",
+        question:
+          "At a high substrate concentration equal to {{20 * K_m}}, adding Inhibitor Y reduces an enzyme's initial velocity by 50%. Raising substrate concentration five-fold to {{100 * K_m}} still leaves the initial velocity reduced by 50%. What can be deduced about Inhibitor Y?",
+        options: [
+          "Inhibitor Y is a competitive inhibitor that structurally mimics the substrate at the active site",
+          "Inhibitor Y raises apparent Km while allowing the enzyme to reach its full original Vmax",
+          "Inhibitor Y acts as a non-competitive inhibitor binding an allosteric site distinct from the active site",
+          "Inhibitor Y is an enzyme activator that stabilizes the enzyme–substrate transition state",
+        ],
+        answerIndex: 2,
+        explanation:
+          "If Inhibitor Y were competitive, raising [S] from 20 Km to 100 Km would markedly lower percentage inhibition as substrate outcompeted it; constant 50% inhibition regardless of excess [S] proves non-competitive allosteric inhibition lowering Vmax. A common slip is failing to check whether increasing [S] actually reduces percentage inhibition.",
+        hints: [
+          "Did increasing substrate concentration five-fold at high [S] relieve the 50% inhibition at all?",
+          "Which inhibition mode CANNOT be overcome by raising [S]?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Why does bacterial end-product feedback regulation of **threonine deaminase** by **isoleucine** depend on reversible non-covalent allosteric binding rather than permanent covalent modification?",
+        options: [
+          "Covalent bonds cannot form between any amino acid and an enzyme inside prokaryotic cells",
+          "Non-covalent binding raises the activation energy permanently so threonine turns into glucose",
+          "Reversible binding destroys threonine deaminase immediately so bacteria save amino acids",
+          "Isoleucine can dissociate when cellular levels drop, allowing synthesis to resume without making new enzyme",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Feedback regulation must switch pathways OFF during surplus and rapidly back ON during demand: weak non-covalent allosteric binding lets isoleucine unbind as soon as intracellular isoleucine falls, restoring threonine deaminase's active-site shape immediately without wasting energy resynthesizing enzyme. Contrast this with irreversible covalent penicillin binding.",
+        hints: [
+          "Think about what the bacterium needs to happen five minutes later when its isoleucine reserve runs low.",
+          "If isoleucine bonded covalently like penicillin, could the existing threonine deaminase ever turn back ON?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q06",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Compare",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "How does the metabolic effect of **cyanide** (which blocks electron transfer to {{O_2}} at Complex IV of the mitochondrial ETC) differ from an **uncoupling protein** such as thermogenin (which makes the inner membrane leaky to {{H^+}})?",
+        options: [
+          "Cyanide halts both ATP synthesis and O₂ uptake, whereas an uncoupler collapses ATP while increasing O₂ uptake and heat",
+          "Cyanide accelerates O₂ uptake and heat output, whereas an uncoupler halts electron flow completely",
+          "Both cyanide and thermogenin double ATP synthesis by opening extra channels in ATP synthase",
+          "Cyanide affects only cytosolic glycolysis, whereas thermogenin blocks RuBisCO inside chloroplasts",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Blocking the terminal ETC carrier with cyanide stops electron flow entirely, halting both O₂ reduction and H⁺ pumping (stopping ATP synthesis and O₂ uptake). An uncoupler leaves electron flow running freely without proton back-pressure, so ATP synthesis collapses while O₂ consumption and heat production surge. Students often lump all mitochondrial toxins together as 'decreasing O₂ consumption'.",
+        hints: [
+          "Trace electron flow to O₂ in BOTH scenarios: does cyanide block electron transfer to O₂, or speed it up?",
+          "Now ask what happens to electron flow to O₂ when protons leak back into the matrix through thermogenin.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q07",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "When **3 molecules of pyruvate (3C)** enter the mitochondrial matrix and undergo complete aerobic oxidation via the link reaction and Krebs cycle, how many molecules of {{CO_2}} and NADH are produced in total?",
+        options: [
+          "6 CO₂ and 9 NADH",
+          "18 CO₂ and 24 NADH",
+          "9 CO₂ and 12 NADH",
+          "9 CO₂ and 15 NADH",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Per single pyruvate: link reaction yields 1 CO₂ + 1 NADH, and one Krebs cycle turn yields 2 CO₂ + 3 NADH → subtotal = 3 CO₂ + 4 NADH per pyruvate. For 3 pyruvates: 3 × 3 = 9 CO₂ and 3 × 4 = 12 NADH. Watch the classic traps: doubling unnecessarily as if 3 glucose entered (18 CO₂, 24 NADH), omitting the link reaction (6 CO₂, 9 NADH), or wrongly adding cytosolic glycolysis NADH (15 NADH).",
+        hints: [
+          "Check the starting substrate carefully: 3 molecules of PYRUVATE (not 3 molecules of glucose!).",
+          "Sum link reaction (1 CO₂, 1 NADH) + Krebs cycle (2 CO₂, 3 NADH) per pyruvate, then multiply by 3.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Why do both eukaryotic **mitochondria** and **chloroplasts** synthesize ATP via Peter Mitchell's chemiosmotic proton-gradient mechanism across internal membranes?",
+        options: [
+          "Both organelles bud continuously off the nuclear envelope during eukaryotic mitosis",
+          "Both evolved via endosymbiosis from ancestral prokaryotes using membrane ETCs and ATP synthase",
+          "Both organelles use identical chlorophyll pigments to split water and reduce molecular oxygen",
+          "Both rely exclusively on anaerobic glycolysis inside their outer phospholipid membranes",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Mitochondria and chloroplasts both descended through endosymbiosis from free-living prokaryotes (aerobic bacteria and photosynthetic cyanobacteria) that already coupled membrane electron transport chains to proton gradients and ATP synthase. A common misconception is assuming their internal membranes originate from the eukaryotic nucleus or share the same terminal acceptor.",
+        hints: [
+          "Recall the evolutionary origin of mitochondria and chloroplasts inside ancestral eukaryotic cells.",
+          "What shared bioenergetic machinery did ancestral aerobic and photosynthetic bacteria already possess?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q09",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "In the Calvin cycle, fixing 6 molecules of {{CO_2}} onto 6 RuBP (5C) generates 12 triose phosphate (3C) molecules containing 36 carbon atoms in total. How are those 36 carbons partitioned between net hexose export and RuBP regeneration?",
+        options: [
+          "18 carbons exit as 3 glucose molecules and 18 carbons regenerate 3 RuBP",
+          "12 carbons exit as 2 glucose molecules and 24 carbons regenerate 6 RuBP",
+          "3 carbons exit as 1 triose phosphate and 33 carbons regenerate 11 RuBP",
+          "6 carbons exit as 2 triose phosphates (1 glucose) and 30 carbons regenerate 6 RuBP",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Out of 12 TP (36C), exactly 2 TP (6C) exit to build 1 molecule of glucose (matching the 6 fixed CO₂ carbons!), while the remaining 10 TP (30C) undergo ATP-driven rearrangement to regenerate 6 molecules of 5C RuBP (6 × 5C = 30C). Conservation of carbon immediately eliminates options whose exported carbons do not equal the 6 newly fixed CO₂ carbons.",
+        hints: [
+          "Apply conservation of carbon: if 6 new carbons enter as 6 CO₂, how many carbons can leave as net product per cycle?",
+          "Verify that regenerated RuBP carbons equal 6 × 5C = 30 carbons (= 10 TP).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During bright illumination, why does the pH inside the **thylakoid lumen** drop well below the pH of the surrounding chloroplast stroma?",
+        options: [
+          "RuBisCO secretes acidic glycerate 3-phosphate directly across the thylakoid membrane into the lumen",
+          "ATP synthase actively pumps H⁺ ions from the stroma into the thylakoid lumen using NADPH",
+          "Photolysis of water releases H⁺ inside the lumen while the thylakoid ETC pumps additional H⁺ from the stroma",
+          "Carbon dioxide dissolves inside the lumen to form lactic acid during cyclic photophosphorylation",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Two processes acidify the thylakoid lumen simultaneously: photolysis of water (2 H₂O → 4 H⁺ + 4 e⁻ + O₂) releases protons directly into the lumen, and the ETC between PSII and PSI actively pumps H⁺ from the stroma into the lumen. A frequent mistake is reversing ATP synthase's direction — protons diffuse OUT of the lumen into the stroma through ATP synthase.",
+        hints: [
+          "Recall that lower pH means HIGHER H⁺ concentration.",
+          "Identify BOTH sources that increase [H⁺] inside the thylakoid lumen during light-dependent reactions.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q11",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Researchers pre-treat liver cells with a specific inhibitor of **protein kinase A (PKA)**, then add either epinephrine OR membrane-permeable cAMP. Neither treatment triggers glycogen breakdown. What does this experiment confirm?",
+        options: [
+          "Protein kinase A acts downstream of both the GPCR and cAMP in the phosphorylation cascade",
+          "Epinephrine crosses the plasma membrane directly and binds PKA inside the hepatocyte nucleus",
+          "Membrane-permeable cAMP breaks down glycogen directly without needing any kinase enzymes",
+          "Adenylyl cyclase acts downstream of PKA and is irreversibly denatured by extracellular epinephrine",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In the epinephrine cascade (GPCR → G-protein → adenylyl cyclase → cAMP → PKA → glycogen phosphorylase), adding cAMP bypasses an upstream adenylyl cyclase block, yet CANNOT bypass a downstream PKA block because cAMP depends on functional PKA to phosphorylate downstream enzymes. Students frequently confuse bypassing an upstream block with bypassing a downstream block.",
+        hints: [
+          "Write out the cascade order: epinephrine → GPCR → G-protein → adenylyl cyclase → cAMP → PKA → glycogen phosphorylase.",
+          "If you block step 6 (PKA), can adding step 5 (cAMP) get past the roadblock?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Analyse",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Treating uterine cells with a drug that blocks **RNA polymerase** abolishes their cellular response to **oestradiol**, whereas treating liver cells with the same drug has no effect on rapid **epinephrine**-triggered glycogen breakdown. What explains this difference?",
+        options: [
+          "Liver cells do not contain nuclear DNA or RNA polymerase inside their hepatocytes",
+          "Oestradiol acts via gene transcription to make new proteins, whereas epinephrine modifies pre-existing enzymes",
+          "Epinephrine inhibits RNA polymerase naturally so liver cells switch to steroid receptors instead",
+          "Oestradiol binds plasma-membrane GPCRs whose cAMP second messenger is made by RNA polymerase",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Hydrophobic oestradiol forms a nuclear hormone–receptor complex acting as a transcription factor that requires RNA polymerase to transcribe new target mRNAs, so blocking RNA polymerase abolishes its action. Epinephrine activates pre-existing glycogen phosphorylase via a cAMP phosphorylation cascade without needing transcription. Students often forget that steroid responses strictly require transcription and translation.",
+        hints: [
+          "What enzyme does an intracellular steroid hormone–receptor complex recruit at DNA hormone-response elements?",
+          "Does epinephrine need to synthesize brand-new glycogen phosphorylase molecules, or switch ON molecules already present?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Distinguish",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "How does initial signal transduction by an **insulin receptor tyrosine kinase** differ mechanically from that of an **epinephrine GPCR**?",
+        options: [
+          "The insulin receptor sits inside the nucleus whereas the epinephrine GPCR spans the plasma membrane",
+          "The insulin receptor opens a direct Na⁺ channel pore whereas the epinephrine GPCR opens Cl⁻ pores",
+          "Insulin triggers autophosphorylation of paired intracellular tyrosine domains rather than G-protein/cAMP activation",
+          "Insulin hydrolyses cAMP into ADP whereas epinephrine synthesizes GLUT4 channels directly from glycogen",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Both receptors are transmembrane proteins for hydrophilic ligands, but insulin binds paired receptor tyrosine kinase subunits triggering intracellular tyrosine autophosphorylation (leading to GLUT4 exocytosis), whereas epinephrine activates a 7-transmembrane GPCR coupled to a G-protein and adenylyl cyclase (generating cAMP). A common slip is claiming insulin uses a GPCR and cAMP.",
+        hints: [
+          "Check the receptor class for each hormone: insulin = RTK; epinephrine = GPCR.",
+          "What happens directly to the cytoplasmic tails of insulin's paired receptor subunits upon binding?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "A mutation in skeletal muscle and adipose cells leaves insulin binding and tyrosine autophosphorylation normal, yet prevents intracellular **GLUT4 vesicles** from fusing with the plasma membrane. What is the direct physiological consequence after a meal?",
+        options: [
+          "Glucose enters muscle cells faster via simple diffusion across the phospholipid bilayer",
+          "Muscle cells break down glycogen immediately because cAMP surges inside the vesicles",
+          "Blood glucose falls dangerously low as excess insulin digests extracellular plasma glucose",
+          "Facilitated diffusion of glucose into muscle and fat cells fails to rise, leaving blood glucose elevated",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Polar glucose cannot cross the bilayer rapidly by simple diffusion and relies on GLUT4 carrier proteins inserted by vesicle exocytosis to accelerate facilitated diffusion into muscle and adipose cells; blocking vesicle fusion traps glucose in blood plasma despite normal insulin secretion (paralleling insulin resistance). Students sometimes mislabel GLUT4 uptake as active transport.",
+        hints: [
+          "How does glucose normally cross the plasma membrane of muscle and fat cells once GLUT4 is inserted?",
+          "If GLUT4 vesicles stay stuck inside the cytoplasm, what happens to glucose concentration in blood plasma?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q15",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "chemical-signaling-hl",
+        question:
+          "Why does epinephrine signaling rely on a multi-step **cAMP phosphorylation cascade** rather than having one membrane receptor activate a single glycogen phosphorylase molecule directly?",
+        options: [
+          "Each catalytic step activates many downstream molecules, amplifying a trace hormone signal massively in under a second",
+          "Phosphorylation cascades slow down liver responses over several days so glycogen stores never empty quickly",
+          "A multi-step cascade allows hydrophilic epinephrine to diffuse across the nuclear envelope to bind DNA",
+          "Phosphorylation cascades eliminate the need for ATP anywhere in the liver cell's metabolism",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because one receptor activates multiple G-proteins, each adenylyl cyclase makes hundreds of cAMP molecules, and each activated kinase phosphorylates many enzymes, a tiny nanomolar hormone surge is amplified up to 10⁵-fold within a second for rapid fight-or-flight mobilization. A frequent misconception is thinking multi-step cascades exist to slow a response down.",
+        hints: [
+          "Think about multiplying amplification factors at each enzymatic step (10 × 100 × 50).",
+          "How fast and how large a glucose surge does an animal need when confronting a predator?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "neural-signaling",
+        question:
+          "A postsynaptic neuron rests at −70 mV (threshold −55 mV) and simultaneously receives one IPSP of **−5 mV** alongside identical excitatory inputs of **+4 mV** each from separate converging synapses. What is the **minimum number** of +4 mV EPSPs needed to fire an action potential?",
+        options: [
+          "4 EPSPs",
+          "5 EPSPs",
+          "6 EPSPs",
+          "3 EPSPs",
+        ],
+        answerIndex: 1,
+        explanation:
+          "To rise from −70 mV to threshold (−55 mV) requires a net change of at least +15 mV. Counteracting the −5 mV IPSP requires excitatory input of at least +20 mV: 20 ÷ 4 = 5 EPSPs (−70 − 5 + 5×4 = −55 mV, crossing threshold). Choosing 4 EPSPs leaves the membrane at −59 mV (subthreshold, a classic slip when forgetting to offset the IPSP first).",
+        hints: [
+          "First find the total depolarization needed from −70 mV to −55 mV (+15 mV), then account for the −5 mV IPSP pulling it down to −75 mV.",
+          "How many +4 mV EPSPs raise −75 mV up to −55 mV?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "neural-signaling",
+        question:
+          "A single excitatory presynaptic neuron generates a **+10 mV** EPSP on a postsynaptic neuron resting at −70 mV (threshold −55 mV); the EPSP still retains **+7 mV** after 2 ms but decays completely back to −70 mV after 12 ms. Which event will trigger a postsynaptic action potential?",
+        options: [
+          "Two impulses arriving 15 ms apart, because successive EPSPs always add regardless of timing",
+          "One impulse driven by a stronger stimulus that doubles presynaptic spike amplitude to +60 mV",
+          "Two impulses arriving 2 ms apart, combining via temporal summation to cross −55 mV",
+          "One impulse paired with GABA release opening Cl⁻ channels to amplify membrane depolarization",
+        ],
+        answerIndex: 2,
+        explanation:
+          "A single +10 mV EPSP reaches only −60 mV (subthreshold). When a second impulse from the same presynaptic neuron arrives just 2 ms later while +7 mV remains, temporal summation lifts membrane voltage to −70 + 7 + 10 = −53 mV, crossing the −55 mV threshold. Waiting 15 ms lets the first EPSP decay fully back to −70 mV, and a stronger stimulus cannot increase spike amplitude above +30 mV under the all-or-nothing law.",
+        hints: [
+          "Calculate the postsynaptic voltage for a single +10 mV EPSP (−70 + 10 = −60 mV) and compare it to threshold (−55 mV).",
+          "Check what remains of the first EPSP at 2 ms (+7 mV) versus 15 ms (0 mV) when the second +10 mV EPSP arrives.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Why does reaching the **−55 mV threshold** at the axon hillock trigger an explosive, near-vertical depolarization rise to **+30 mV**?",
+        options: [
+          "Initial Na⁺ entry depolarizes the membrane further, opening more voltage-gated Na⁺ channels by positive feedback",
+          "Reaching −55 mV switches on the Na⁺/K⁺ ATPase pump in reverse so it actively imports 3 Na⁺ per ATP",
+          "Crossing −55 mV closes all intracellular anion pumps, causing Cl⁻ ions to flood out instantaneously",
+          "Reaching −55 mV triggers Schwann cells to inject extracellular K⁺ directly through the myelin sheath",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Depolarization above threshold operates by rapid positive feedback: initial opening of voltage-gated Na⁺ channels admits Na⁺, shifting membrane potential even more positive and recruiting neighbouring voltage-gated Na⁺ channels almost simultaneously until the spike peaks near +30 mV. Students often overlook this self-reinforcing positive-feedback loop.",
+        hints: [
+          "How does letting a small amount of positive Na⁺ inside change membrane voltage, and how do nearby voltage-gated Na⁺ channels respond?",
+          "Is the rising phase an example of negative feedback or positive feedback?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "neural-signaling",
+        question:
+          "Using microelectrodes on an axon resting at −70 mV (threshold −55 mV), a researcher applies three separate brief voltage stimuli raising the axon hillock to **−58 mV**, **−50 mV**, and **−35 mV**. Which oscilloscope outcome obeys the **all-or-nothing law**?",
+        options: [
+          "A small +5 mV spike at −58 mV, a +30 mV spike at −50 mV, and a +45 mV spike at −35 mV",
+          "Identical +30 mV action potentials triggered by all three stimuli regardless of threshold",
+          "No action potential at −58 mV or −50 mV, followed by a single +30 mV spike at −35 mV",
+          "No action potential at −58 mV, and identical +30 mV action potentials at both −50 mV and −35 mV",
+        ],
+        answerIndex: 3,
+        explanation:
+          "−58 mV remains below the −55 mV threshold, so voltage-gated Na⁺ channels fail to launch positive feedback (zero spike); both −50 mV and −35 mV exceed threshold and therefore trigger identical all-or-nothing +30 mV spikes. A classic misconception is expecting the larger −35 mV stimulus to produce a taller peak (+45 mV).",
+        hints: [
+          "Check each of the three voltages against the −55 mV threshold: which ones are MORE positive than −55 mV?",
+          "Once threshold is crossed, does a bigger initial depolarization make a taller action potential?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m6-q20",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "When a dentist injects the local anaesthetic **novocaine** near a sensory nerve in the jaw, the patient feels no sharp tooth pain yet remains fully awake and conscious. Why?",
+        options: [
+          "Novocaine selectively degrades myelin inside the cerebral cortex while leaving jaw axons intact",
+          "Novocaine blocks voltage-gated Na⁺ channels in peripheral sensory axons, stopping pain spikes from reaching the CNS",
+          "Novocaine inhibits acetylcholinesterase across all skeletal muscles so jaw pain signals cancel out",
+          "Novocaine binds intracellular steroid receptors inside tooth enamel to halt nociceptor transcription",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Local anaesthetics such as lidocaine and novocaine diffuse into peripheral nociceptor axons at the injection site and reversibly block voltage-gated Na⁺ channels, halting depolarization locally so pain impulses never ascend to the brain — while leaving large-scale cortical networks responsible for emergent consciousness completely unaffected.",
+        hints: [
+          "Where does a local anaesthetic act — on the whole cerebral cortex, or locally on peripheral sensory axons?",
+          "Which exact voltage-gated ion channel is blocked by lidocaine and novocaine?",
         ],
       },
     ],
