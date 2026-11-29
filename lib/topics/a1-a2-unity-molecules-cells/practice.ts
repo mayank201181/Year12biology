@@ -507,10 +507,10 @@ export const practice: TopicPractice = {
             "Compare thermal conductivity and insulating adaptations (blubber vs feathers).",
           ],
           modelAnswer:
-            "Water has much higher density and buoyancy than air, supporting the heavy body of the ringed seal effortlessly during diving, whereas air provides minimal buoyancy so the loon requires hollow lightweight bones and wings for flight. However, water has far greater viscosity than air, generating high drag that both animals overcome with streamlined bodies and flippers or webbed feet. Finally, water has roughly 25 times greater thermal conductivity than air, accelerating heat loss; seals counter this with thick insulating blubber while loons trap warm air inside oil-waterproofed feathers.",
+            "Water has much higher density and buoyancy than air, supporting the heavy body of the ringed seal effortlessly during diving, whereas air provides minimal buoyancy so the loon relies on large wings for lift in flight, while its dense, relatively solid bones reduce buoyancy when diving. However, water has far greater viscosity than air, generating high drag that both animals overcome with streamlined bodies and flippers or webbed feet. Finally, water has roughly 25 times greater thermal conductivity than air, accelerating heat loss; seals counter this with thick insulating blubber while loons trap warm air inside oil-waterproofed feathers.",
           markScheme: [
             {
-              point: "Higher buoyancy in water supports body weight (seal), whereas low buoyancy in air requires lightweight/hollow bones or lift (loon).",
+              point: "Higher buoyancy in water supports body weight (seal), whereas low buoyancy in air requires wings generating lift (loon), whose dense bones aid diving.",
               keywords: ["buoyancy"],
             },
             {
@@ -1157,7 +1157,7 @@ export const practice: TopicPractice = {
             "Contrast host survival/release (rapid lysis vs dormant copying via binary fission) and stress induction.",
           ],
           modelAnswer:
-            "Both pathways begin when phage tail fibres bind E. coli surface receptors and inject linear dsDNA into the cytoplasm while leaving the protein capsid outside. In the lytic cycle, host DNA is degraded, host ribosomes immediately manufacture phage DNA and capsids, and lysozyme bursts (lyses) the bacterium to release new virions. In contrast, during the lysogenic cycle phage DNA integrates into the host chromosome as a dormant prophage silenced by a repressor protein, allowing the bacterium to survive and copy the prophage during binary fission. Environmental stress such as UV radiation can induce prophage excision, switching the virus into the lytic pathway.",
+            "Both pathways begin when phage tail fibres bind E. coli surface receptors and inject linear dsDNA into the cytoplasm while leaving the protein capsid outside. In the lytic cycle, host DNA is degraded, host enzymes replicate phage DNA and host ribosomes synthesize phage capsid proteins, and lysozyme bursts (lyses) the bacterium to release new virions. In contrast, during the lysogenic cycle phage DNA integrates into the host chromosome as a dormant prophage silenced by a repressor protein, allowing the bacterium to survive and copy the prophage during binary fission. Environmental stress such as UV radiation can induce prophage excision, switching the virus into the lytic pathway.",
           markScheme: [
             {
               point: "Similarity: both begin with tail-fibre attachment and injection of phage dsDNA into the bacterium.",

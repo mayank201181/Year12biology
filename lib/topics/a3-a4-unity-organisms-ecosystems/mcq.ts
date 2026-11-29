@@ -429,7 +429,7 @@ export const mcqPapers: Paper[] = [
           "The Caribbean monk seal (*Neomonachus tropicalis*) across shallow Caribbean coral reefs",
           "The North Island giant moa (*Dinornis novaezealandiae*) across New Zealand forests",
           "The Sunda pangolin (*Manis javanica*) across Southeast Asian lowland dipterocarp reserves",
-          "The Japanese canopy plant (*Paris japonica*) across subalpine mountain meadows",
+          "The Japanese woodland herb (*Paris japonica*) across subalpine forest floors",
         ],
         answerIndex: 1,
         explanation:
@@ -514,7 +514,7 @@ export const mcqPapers: Paper[] = [
           "The flowering plant *Paris japonica* has a genome almost 50 times larger than the human genome, demonstrating that total DNA content (much of which is repetitive non-coding DNA and polyploid copies) does not scale linearly with organismal complexity.",
         hints: [
           "Compare *Homo sapiens* (3.1 Gbp) with *Paris japonica* (149 Gbp).",
-          "Does having almost 50 times more DNA make a canopy plant 50 times more complex than a human?",
+          "Does having almost 50 times more DNA make a woodland herb 50 times more complex than a human?",
         ],
       },
       {
@@ -1295,7 +1295,7 @@ export const mcqPapers: Paper[] = [
           "Over ~540 Ma, global biodiversity generally rose despite five natural mass extinctions, whose recoveries took millions of years. Today's human-driven extinction rate is estimated at **100–1,000 times** natural background rates — vastly faster than evolution can replace lost species.",
         hints: [
           "Compare today's extinction pace (centuries) with the geological timescale of speciation (hundreds of thousands to millions of years).",
-          "IPBES estimates modern extinction rates at 100–1,000× background levels.",
+          "Widely cited estimates put modern extinction rates at 100–1,000× background levels.",
         ],
       },
       {
@@ -2678,7 +2678,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alongside hexaploid bread wheat (*Triticum aestivum*) and Japanese knotweed (*Fallopia* / *Persicaria*), species within genus ***Allium*** (onions, leeks, chives) exemplify **polyploid speciation** in angiosperms. A frequent exam trap is confusing *Allium* (polyploidy) with *Howea* (Lord Howe Island palms—temporal isolation), *Pan* (chimpanzees/bonobos—allopatric speciation), or *Manis* (Sunda pangolin—EDGE conservation).",
+          "Alongside hexaploid bread wheat (*Triticum aestivum*) and knotweeds (genus *Persicaria*, the current IB example), species within genus ***Allium*** (onions, leeks, chives) exemplify **polyploid speciation** in angiosperms. A frequent exam trap is confusing *Allium* (polyploidy) with *Howea* (Lord Howe Island palms—temporal isolation), *Pan* (chimpanzees/bonobos—allopatric speciation), or *Manis* (Sunda pangolin—EDGE conservation).",
         hints: [
           "Match each named genus to its exact Theme A case study: apes, island palms, pangolins, or onions/leeks.",
           "Look for the bulbous plant genus famous for multiple chromosome sets (polyploidy).",

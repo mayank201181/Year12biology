@@ -223,7 +223,7 @@ export const practice: TopicPractice = {
         "First, the biological species concept cannot be applied to asexual organisms such as bacteria or parthenogenetic lineages because they do not interbreed sexually (and prokaryotes also exchange DNA via horizontal gene transfer). Second, it cannot be tested directly on extinct fossil organisms or geographically separated populations, and some distinct species occasionally produce viable or partially fertile hybrids.",
       markScheme: [
         {
-          point: "Cannot classify asexual organisms (e.g. bacteria/fungi) or prokaryotes undergoing horizontal gene transfer.",
+          point: "Cannot classify asexual organisms (e.g. bacteria) or prokaryotes undergoing horizontal gene transfer.",
           keywords: ["asexual", "binary fission", "horizontal gene transfer", "do not interbreed"],
         },
         {

@@ -48,7 +48,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain why neither diploid chromosome number nor total genome size predicts organismal complexity, supporting your answer with named eukaryotic species.",
         modelAnswer:
-          "Diploid chromosome number is characteristic of each species yet varies wildly without reflecting anatomical complexity: humans (*Homo sapiens*) have {{2n = 46}}, whereas the adder's-tongue fern (*Ophioglossum reticulatum*) carries {{2n = 1260}} chromosomes. Similarly, haploid genome size displays the C-value paradox: *Homo sapiens* has roughly 3.1 Gbp of DNA while the Japanese canopy plant *Paris japonica* has about 149 Gbp—nearly fifty times larger—largely due to vast amounts of non-coding repetitive DNA and ancient polyploidy rather than more complex organ systems.",
+          "Diploid chromosome number is characteristic of each species yet varies wildly without reflecting anatomical complexity: humans (*Homo sapiens*) have {{2n = 46}}, whereas the adder's-tongue fern (*Ophioglossum reticulatum*) carries {{2n = 1260}} chromosomes. Similarly, haploid genome size displays the C-value paradox: *Homo sapiens* has roughly 3.1 Gbp of DNA while the Japanese woodland herb *Paris japonica* has about 149 Gbp—nearly fifty times larger—largely due to vast amounts of non-coding repetitive DNA and ancient polyploidy rather than more complex organ systems.",
         markScheme: [
           {
             point: "Provides named chromosome-count counterexample (e.g. adder's-tongue fern *Ophioglossum reticulatum* {{2n = 1260}} vs *Homo sapiens* {{2n = 46}}).",

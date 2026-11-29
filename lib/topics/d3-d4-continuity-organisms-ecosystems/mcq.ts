@@ -123,7 +123,7 @@ export const mcqPapers: Paper[] = [
           "Check the suffix: *genesis* means synthesis (building glycogen from glucose).",
         ],
         explanation:
-          "High blood glucose stimulates pancreatic **β cells** in the islets of Langerhans to secrete **insulin**, which opens GLUT4 uptake channels in muscle/adipose tissue and stimulates **glycogenesis** (converting glucose to stored glycogen) in the liver. Glucagon from α cells acts during fasting to *raise* blood glucose.",
+          "High blood glucose stimulates pancreatic **β cells** in the islets of Langerhans to secrete **insulin**, which triggers insertion of GLUT4 glucose transporters into muscle/adipose cell membranes and stimulates **glycogenesis** (converting glucose to stored glycogen) in the liver. Glucagon from α cells acts during fasting to *raise* blood glucose.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m1-q06",
@@ -660,7 +660,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "natural-selection-hardy-weinberg",
         question:
-          "A storm blows 12 lizards from a large mainland population onto an uninhabited volcanic island. By chance, 4 of the 12 carry a rare neutral allele found in only 1% of the mainland population, so the new island population reaches 33% frequency. Which evolutionary mechanism occurred?",
+          "A storm blows 12 lizards from a large mainland population onto an uninhabited volcanic island. By chance, 4 of the 12 carry a rare neutral allele found in only 1% of the mainland population, so carriers make up 33% of the new island population. Which evolutionary mechanism occurred?",
         options: [
           "Directional natural selection favouring adaptive traits on volcanic rock",
           "Continuous gene flow equalising allele frequencies between island and mainland",
@@ -2662,7 +2662,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "inheritance-linked-chi",
         question:
-          "Crossing two heterozygous codominant snapdragons (`C^R C^W × C^R C^W`) produces **100** plants: **22 red, 54 pink, and 24 white**. Testing against a 1 : 2 : 1 expectation (`E = 25, 50, 25`; `p = 0.05` critical value for `df = 2` is **5.991**), what is `χ²` and the correct statistical conclusion?",
+          "Crossing two heterozygous snapdragons showing incomplete dominance (`C^R C^W × C^R C^W`) produces **100** plants: **22 red, 54 pink, and 24 white**. Testing against a 1 : 2 : 1 expectation (`E = 25, 50, 25`; `p = 0.05` critical value for `df = 2` is **5.991**), what is `χ²` and the correct statistical conclusion?",
         options: [
           "{{χ^2 = 0.72}}; fail to reject `H₀` because observed counts fit the 1 : 2 : 1 expectation",
           "{{χ^2 = 0.72}}; reject `H₀` because `0.72` is smaller than the critical value `5.991`",

@@ -791,7 +791,7 @@ export const mcqPapers: Paper[] = [
           "Think about which polysaccharide gives plant cells high tensile strength to withstand turgor pressure.",
         ],
         explanation:
-          "Water enters both cells by osmosis in hypotonic rainwater, but the plant cell's strong **cellulose cell wall** exerts inward wall pressure (turgor) preventing lysis. Animal cells lack cell walls, so unchecked swelling ruptures the plasma membrane.",
+          "Water enters both cells by osmosis in hypotonic rainwater, but the plant cell's strong **cellulose cell wall** resists expansion as turgor pressure builds, so the wall's inward pressure prevents lysis. Animal cells lack cell walls, so unchecked swelling ruptures the plasma membrane.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m2-q15",
@@ -1455,10 +1455,10 @@ export const mcqPapers: Paper[] = [
         question:
           "The **black-throated loon** (*Gavia arctica*) flies rapidly through air and dives deeply through cold lakes. Which pairing accurately links its structural adaptations to the physical properties of **air** and **water**?",
         options: [
-          "Hollow lightweight bones for low-buoyancy air; streamlined torso and rear webbed feet for high-viscosity water",
+          "Large wings for lift in low-buoyancy air; dense, relatively solid bones, streamlined torso and rear webbed feet for diving in high-viscosity water",
           "Dense heavy blubber for low-viscosity air; broad flat feathers to reduce buoyancy in low-density water",
           "Thick skeletal marrow for high-buoyancy air; rough scaly skin to increase drag in low-viscosity water",
-          "Solid heavy bones for high thermal conductivity in air; tiny wings to maximize upward buoyancy in air",
+          "Hollow air-filled bones for high thermal conductivity in air; tiny wings to maximize upward buoyancy in air",
         ],
         answerIndex: 0,
         hints: [
@@ -1466,7 +1466,7 @@ export const mcqPapers: Paper[] = [
           "Recall how the loon solves flight lift in air versus drag and rapid heat loss underwater.",
         ],
         explanation:
-          "Because air offers negligible **buoyancy**, the black-throated loon relies on lightweight hollow bones and large wings for aerodynamic lift; underwater, high **viscosity** creates substantial drag overcome by a streamlined body and posteriorly placed webbed feet (with oil-waterproofed feathers curbing heat loss). Confusing water as having lower viscosity than air is a classic reversal error.",
+          "Because air offers negligible **buoyancy**, the black-throated loon relies on large wings for aerodynamic lift, while its dense, relatively solid (less air-filled) bones reduce buoyancy for diving; underwater, high **viscosity** creates substantial drag overcome by a streamlined body and posteriorly placed webbed feet (with oil-waterproofed feathers curbing heat loss). Confusing water as having lower viscosity than air is a classic reversal error.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m4-q04",
@@ -1494,7 +1494,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "water-nucleic-acids",
         question:
-          "Large marine mammals such as ringed seals and baleen whales grow far heavier than terrestrial mammals without collapsing under their own mass. Which physical property of liquid water directly reduces their skeletal load?",
+          "Large marine mammals such as blue whales and other baleen whales grow far heavier than terrestrial mammals without collapsing under their own mass. Which physical property of liquid water directly reduces their skeletal load?",
         options: [
           "Water's high specific heat capacity preventing heat loss from deep bone tissue",
           "Water's high surface tension suspending submerged animals above the seabed",
@@ -1875,7 +1875,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Think about the extreme surface heat of newly accreted Earth ~4.5 Ga ago.",
-          "Recall how water arrived during the Late Heavy Bombardment and stayed once Earth cooled.",
+          "Recall how water was delivered later by water-rich asteroid impacts and stayed once Earth cooled.",
         ],
         explanation:
           "When Earth first formed ~4.5 Ga ago, molten surface temperatures were **too high to retain volatile water**. Much of Earth's ocean water was delivered later by colliding **water-rich asteroids (carbonaceous chondrites)** and retained once Earth cooled enough for liquid water under sufficient gravity. Attributing Earth's oceans to biological photosynthesis reverses the timeline, since liquid water preceded life.",

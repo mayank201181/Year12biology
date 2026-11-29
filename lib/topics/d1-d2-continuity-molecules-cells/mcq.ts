@@ -2594,7 +2594,7 @@ export const mcqPapers: Paper[] = [
           "Solve {{-180 = Ψ_s + 340}} by subtracting 340 from both sides.",
         ],
         explanation:
-          "From {{Ψ = Ψ_s + Ψ_p}}, solving {{-180 = Ψ_s + 340}} yields {{Ψ_s = -180 - 340 = -520}} kPa. Positive values (+160 kPa or +520 kPa) violate the fundamental rule that dissolved solutes always make {{Ψ_s <= 0}}, while −160 kPa results from adding +340 onto −180 instead of subtracting it.",
+          "From {{Ψ = Ψ_s + Ψ_p}}, solving {{-180 = Ψ_s + 340}} yields {{Ψ_s = -180 - 340 = -520}} kPa. Positive values (+160 kPa or +520 kPa) violate the fundamental rule that dissolved solutes always make {{Ψ_s <= 0}}, while −160 kPa comes from taking the difference between 340 and 180 and wrongly keeping a negative sign (adding +340 onto −180 actually gives +160 kPa).",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m6-q07",

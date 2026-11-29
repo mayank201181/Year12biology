@@ -436,7 +436,7 @@ export const mcqPapers: Paper[] = [
           "Distinguish direct chemical warfare against competitors from cooperative resource sharing.",
         ],
         explanation:
-          "Allelopathy occurs when an organism secretes chemical inhibitors (such as juglone from black walnut or penicillin from *Penicillium*) into its environment to suppress competing species. A common misconception is confusing allelopathy with resource partitioning, which reduces competition by dividing niches rather than chemically inhibiting rivals.",
+          "Allelopathy occurs when an organism secretes chemical inhibitors (such as juglone from black walnut) into its environment to suppress competing plants; secretion of antibiotics such as penicillin by *Penicillium* is the closely related microbial form of chemical inhibition. A common misconception is confusing allelopathy with resource partitioning, which reduces competition by dividing niches rather than chemically inhibiting rivals.",
       },
       {
         id: "c3-c4-interaction-organisms-ecosystems-m1-q19",

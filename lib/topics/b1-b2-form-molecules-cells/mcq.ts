@@ -2625,7 +2625,7 @@ export const mcqPapers: Paper[] = [
           "Remember that a mitochondrion is enclosed by a **double membrane** (outer membrane + inner cristae membrane).",
         ],
         explanation:
-          "Entering the cell crosses **1** plasma membrane bilayer, and reaching the mitochondrial matrix crosses both the **outer** and **inner** mitochondrial membranes (**2** more bilayers), totalling **3 phospholipid bilayers**. Choosing 2 forgets that mitochondria have a double membrane, while 4 confuses bilayers with single phospholipid monolayers (which would be 6).",
+          "Entering the cell crosses **1** plasma membrane bilayer, and reaching the mitochondrial matrix crosses both the **outer** and **inner** mitochondrial membranes (**2** more bilayers), totalling **3 phospholipid bilayers**. Choosing 2 forgets that mitochondria have a double membrane, while 4 adds a membrane that is not there, such as treating the plasma membrane as double (counting single phospholipid monolayers would give 6).",
       },
       {
         id: "b1-b2-form-molecules-cells-m6-q12",
@@ -2786,7 +2786,7 @@ export const mcqPapers: Paper[] = [
           "Verify whether developmental potency narrows or expands as an embryo develops from morula to blastocyst.",
         ],
         explanation:
-          "Potency narrows progressively during embryogenesis: cells of the 4-cell morula are **totipotent** (forming both embryo and placenta), whereas cells of the blastocyst inner cell mass have restricted to **pluripotent** (forming all three germ layers of the body, but not placenta). Selecting pluripotent → multipotent skips the earliest totipotent stage.",
+          "Potency narrows progressively during embryogenesis: cells of the 4-cell embryo are **totipotent** (forming both embryo and placenta), whereas cells of the blastocyst inner cell mass have restricted to **pluripotent** (forming all three germ layers of the body, but not placenta). Selecting pluripotent → multipotent skips the earliest totipotent stage.",
       },
       {
         id: "b1-b2-form-molecules-cells-m6-q19",

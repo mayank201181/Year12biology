@@ -734,7 +734,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Each Vibrio fischeri cell secretes autoinducer. Only when population density is high does extracellular autoinducer cross the threshold needed to enter cells, bind intracellular receptors, and activate luciferase gene transcription.",
+          "Each Vibrio fischeri cell secretes autoinducer. Only when population density is high does extracellular autoinducer rise above the threshold concentration at which enough diffuses into cells to bind intracellular LuxR receptors, and activate luciferase gene transcription.",
         hints: [
           "What does the word 'quorum' mean in a meeting — a minimum number of members present!",
           "How do bacteria 'count' how many neighbours are nearby?",
@@ -1552,7 +1552,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Releasing 2870 kJ mol⁻¹ in one burst would waste energy as lethal heat that denatures proteins; packaging energy into water-soluble, rapidly diffusing ATP delivers immediate ~30.5 kJ mol⁻¹ packets directly to enzymes and pumps. A common trap is assuming ATP serves as a long-term energy store — cells turn over their entire mass in ATP daily.",
+          "Releasing 2870 kJ mol⁻¹ in one burst would waste energy as lethal heat that denatures proteins; packaging energy into water-soluble, rapidly diffusing ATP delivers immediate ~30.5 kJ mol⁻¹ packets directly to enzymes and pumps. A common trap is assuming ATP serves as a long-term energy store — the human body recycles roughly its own body mass of ATP every day.",
         hints: [
           "Think about what would happen to cell proteins if 2870 kJ of heat were released instantaneously.",
           "Contrast immediate energy currency (ATP) with long-term energy stores (glycogen, triglycerides).",
@@ -2703,7 +2703,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "To rise from −70 mV to threshold (−55 mV) requires a net change of at least +15 mV. Counteracting the −5 mV IPSP requires excitatory input of at least +20 mV: 20 ÷ 4 = 5 EPSPs (−70 − 5 + 5×4 = −55 mV, crossing threshold). Choosing 4 EPSPs leaves the membrane at −59 mV (subthreshold, a classic slip when forgetting to offset the IPSP first).",
+          "To rise from −70 mV to threshold (−55 mV) requires a net change of at least +15 mV. Counteracting the −5 mV IPSP requires excitatory input of at least +20 mV: 20 ÷ 4 = 5 EPSPs (−70 − 5 + 5×4 = −55 mV, reaching threshold). Choosing 4 EPSPs leaves the membrane at −59 mV (subthreshold, a classic slip when forgetting to offset the IPSP first).",
         hints: [
           "First find the total depolarization needed from −70 mV to −55 mV (+15 mV), then account for the −5 mV IPSP pulling it down to −75 mV.",
           "How many +4 mV EPSPs raise −75 mV up to −55 mV?",

@@ -1268,7 +1268,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "gas-exchange-haemoglobin",
         question:
-          "Bar-headed geese migrate over the Himalayas at 8000 m altitude where ambient {{pO_2}} is under one-third of sea level. Which haemoglobin adaptation best supports oxygen uptake during such high-altitude flight?",
+          "Bar-headed geese migrate over the Himalayas at 8000 m altitude where ambient {{pO_2}} is only about one-third of sea level. Which haemoglobin adaptation best supports oxygen uptake during such high-altitude flight?",
         options: [
           "A right-shifted dissociation curve with higher P₅₀ so lungs reject excess oxygen at low altitude",
           "A left-shifted dissociation curve with lower P₅₀, enhancing O₂ loading in hypoxic mountain air",
@@ -1359,7 +1359,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         commandTerm: "Explain",
         guideRef: "transport-circulation-plants",
-        question: "What causes the brief upward bump known as the **dicrotic notch** on the aortic pressure curve early in ventricular diastole?",
+        question: "What causes the brief dip and rebound known as the **dicrotic notch** on the aortic pressure curve early in ventricular diastole?",
         options: [
           "Elastic recoil of the stretched aortic wall rebounding blood against the newly closed aortic semilunar valve",
           "Sudden contraction of the left atrium forcing extra blood backward through the open bicuspid valve",
@@ -1368,7 +1368,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "As the left ventricle relaxes at the onset of diastole, aortic blood briefly reverses toward the ventricle and snaps the aortic semilunar valve shut (S2, 'dub'); elastic recoil of the distended aortic wall then bounces off the closed valve cusps, creating the transient pressure uptick called the dicrotic notch. Students often mistakenly attribute the notch to atrial systole or a second ventricular beat.",
+          "As the left ventricle relaxes at the onset of diastole, aortic blood briefly reverses toward the ventricle and snaps the aortic semilunar valve shut (S2, 'dub'); elastic recoil of the distended aortic wall then bounces off the closed valve cusps, creating the brief dip-then-uptick in pressure called the dicrotic notch. Students often mistakenly attribute the notch to atrial systole or a second ventricular beat.",
         hints: [
           "Check which heart valve snaps shut right where the dicrotic notch appears on the Wiggers trace.",
           "Think about the elastic arterial wall recoiling against a suddenly closed one-way valve.",
@@ -1851,7 +1851,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Carnivorous pitcher plants and Venus flytraps have green chlorophyll-rich tissues and perform photosynthesis, yet they expend energy building traps and digestive enzymes to capture insects. What essential resource do they primarily acquire from insect prey?",
         options: [
-          "Mineral nitrogen (such as amino acids/ammonium) scarce in waterlogged acidic bog soils",
+          "Nitrogen (such as amino acids/ammonium) scarce in waterlogged acidic bog soils",
           "Organic glucose and ATP because bog sunlight is too weak to power chlorophyll excitation",
           "Liquid fresh water because carnivorous bog plants lack functional root xylem vessels",
           "Atmospheric carbon dioxide because bog plants keep their stomata permanently closed",
@@ -2590,7 +2590,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "During late ventricular diastole (~0.4 s phase), left ventricular pressure drops below left atrial pressure; the pressure gradient passively pushes the AV valve open so blood returning continuously from the veins streams into the relaxed ventricle—atrial systole (~0.1 s) merely tops up the final fraction of volume. A common misconception is assuming ventricles remain empty until atrial systole pumps all blood inside.",
+          "During ventricular diastole (~0.4 s, before atrial systole), left ventricular pressure drops below left atrial pressure; the pressure gradient passively pushes the AV valve open so blood returning continuously from the veins streams into the relaxed ventricle—atrial systole (~0.1 s) merely tops up the final fraction of volume. A common misconception is assuming ventricles remain empty until atrial systole pumps all blood inside.",
         hints: [
           "Recall that heart valves respond purely passively to pressure differences across them.",
           "What happens the instant ventricular pressure falls beneath atrial pressure during diastole?",
