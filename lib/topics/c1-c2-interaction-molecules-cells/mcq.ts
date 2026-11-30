@@ -1204,19 +1204,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "neural-signaling",
         question:
-          "Which membrane event directly causes the rapid depolarization phase of an action potential from resting potential toward +30 mV?",
+          "Why is a nerve impulse travelling along an axon described as an electrical signal?",
         options: [
-          "Voltage-gated Na⁺ channels open, allowing Na⁺ ions to diffuse passively into the axon down their electrochemical gradient",
-          "The Na⁺/K⁺ pump reverses direction and uses ATP to transport Na⁺ rapidly into the axoplasm",
-          "Voltage-gated K⁺ channels open, allowing K⁺ ions to diffuse passively into the axon cytoplasm",
-          "Negatively charged intracellular proteins exit the axon through open voltage-gated channels",
+          "It involves the movement of positively charged ions (Na⁺ and K⁺) across the axon membrane, changing the membrane potential",
+          "Free electrons flow through the axon cytoplasm in the same way as a current in a copper wire",
+          "Neurotransmitter molecules carry negative charge along the whole length of the axon to the terminal",
+          "ATP molecules are passed from one end of the axon to the other, transferring their phosphate charge",
         ],
         answerIndex: 0,
         explanation:
-          "During depolarization, voltage-gated Na⁺ channels snap open and Na⁺ ions rush passively into the axon by facilitated diffusion down their steep concentration and electrical gradients, reversing membrane polarity to roughly +30 mV. The Na⁺/K⁺ pump does not reverse direction, and large organic anions remain trapped inside the cell.",
+          "A nerve impulse (action potential) is a brief change in the potential difference across the axon membrane caused by positively charged sodium and potassium ions moving across that membrane. No electrons flow along the axon as they do in a metal wire, and neurotransmitters act only at synapses, not along the axon.",
         hints: [
-          "Identify which positively charged ion is concentrated outside the resting axon.",
-          "Determine whether depolarization uses passive diffusion through voltage-gated channels or active pumping.",
+          "Which charged particles are unequally distributed across the membrane of a resting neuron?",
+          "Compare charge carriers in a metal wire (electrons) with charge carriers in living cells (ions).",
         ],
       },
       {
@@ -1227,19 +1227,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "neural-signaling",
         question:
-          "Why does an action potential initiated near a neuron's cell body propagate only forward toward the axon terminal rather than reversing backward?",
+          "Why does a signal pass in only one direction across a chemical synapse, from the presynaptic neuron to the postsynaptic cell?",
         options: [
-          "The myelin sheath contains one-way physical valves that mechanically block backward ion flow",
-          "Axon cytoplasm flows rapidly toward the terminal by bulk osmosis, sweeping Na⁺ ions forward",
-          "The membrane region just behind the impulse is in a refractory period with inactivated Na⁺ channels",
-          "Voltage-gated Na⁺ channels are absent from the proximal half of the axon near the cell body",
+          "The synaptic cleft contains one-way physical valves that mechanically block backward diffusion",
+          "Cytoplasm flows by bulk osmosis from the presynaptic neuron into the postsynaptic cell, carrying the signal",
+          "Neurotransmitter vesicles are found only in the presynaptic terminal and the receptors only on the postsynaptic membrane",
+          "The postsynaptic membrane contains no sodium or potassium ions, so it cannot send a signal back",
         ],
         answerIndex: 2,
         explanation:
-          "Immediately after depolarizing, voltage-gated Na⁺ channels enter an inactivated state during the refractory period while the membrane repolarizes. Because this upstream patch cannot fire again immediately, local depolarization only triggers a new action potential in the fresh resting membrane ahead, enforcing strictly unidirectional propagation.",
+          "Neurotransmitter is stored in vesicles and released by exocytosis only from the presynaptic terminal, and the receptors that bind it are located only on the postsynaptic membrane. Neurotransmitter can therefore diffuse across the cleft and trigger a response in one direction only; the postsynaptic cell has no vesicles to release toward the presynaptic neuron.",
         hints: [
-          "Compare the readiness of voltage-gated Na⁺ channels just behind versus just ahead of the moving action potential.",
-          "Recall the name and physiological effect of the brief recovery interval immediately after firing.",
+          "On which side of the synaptic cleft are the vesicles of neurotransmitter stored?",
+          "On which membrane are the receptors that bind the neurotransmitter located?",
         ],
       },
       {
@@ -2931,19 +2931,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Distinguish",
         guideRef: "neural-signaling",
         question:
-          "Which statement correctly distinguishes active transport from passive diffusion during the resting potential and action potential of an axon?",
+          "Which statement correctly distinguishes the dendrites from the axon of a typical motor neuron?",
         options: [
-          "Depolarization and repolarization both require ATP hydrolysis at every voltage-gated channel",
-          "The {{Na^+/K^+}} pump uses ATP to maintain ion gradients, while depolarization and repolarization occur by passive diffusion through channels",
-          "The {{Na^+/K^+}} pump moves ions passively down gradients, while depolarization uses active transport of {{Na^+}}",
-          "Repolarization is powered directly by the {{Na^+/K^+}} pump moving {{K^+}} rapidly out of the axon",
+          "Dendrites are surrounded by a myelin sheath, whereas the axon is never myelinated",
+          "Dendrites are multiple short branched fibres that receive signals, whereas the axon is a single long fibre that carries impulses to its terminals",
+          "Dendrites contain the nucleus of the neuron, whereas the axon contains all of the mitochondria",
+          "Dendrites release neurotransmitter onto effector cells, whereas the axon only receives neurotransmitter",
         ],
         answerIndex: 1,
         explanation:
-          "The Na⁺/K⁺ pump actively hydrolyses ATP to maintain steep concentration gradients (high Na⁺ outside, high K⁺ inside). During an action potential, both depolarization (Na⁺ influx) and repolarization (K⁺ efflux) occur via ultra-fast passive facilitated diffusion through open voltage-gated channels.",
+          "A neuron has a cell body containing the nucleus, with nerve fibres projecting from it. Dendrites are multiple short, branched fibres that receive signals and conduct them toward the cell body; the axon is a single elongated fibre that conducts impulses away from the cell body to its terminals, where neurotransmitter is released. The nucleus lies in the cell body, not in the dendrites.",
         hints: [
-          "Do voltage-gated Na⁺ and K⁺ channels hydrolyse ATP when ions rush through them?",
-          "Recall which membrane protein maintains the concentration gradients that channels exploit.",
+          "How many axons does a typical motor neuron have, and how does its length compare with that of a dendrite?",
+          "Which fibres bring signals toward the cell body, and which fibre carries impulses away from it?",
         ],
       },
       {
@@ -3000,19 +3000,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Predict",
         guideRef: "neural-signaling",
         question:
-          "In demyelinating disorders where the myelin sheath around CNS axons is progressively damaged, what is the direct physiological consequence for nerve impulse transmission?",
+          "Measurements on non-myelinated nerve fibres show a strong positive correlation between fibre diameter and conduction speed. A squid has ordinary non-myelinated fibres about 1 µm in diameter and giant non-myelinated fibres about 500 µm in diameter. What is predicted for nerve impulses in the giant fibres?",
         options: [
-          "Action potential conduction velocity increases because ions can cross every part of the axon",
-          "Synaptic vesicles stop fusing with presynaptic membranes due to absence of myelin in the cleft",
-          "Impulse conduction slows dramatically or fails because insulating myelin no longer prevents current leakage",
-          "Resting potential reverses permanently from −70 mV to +70 mV throughout the entire axon",
+          "They travel more slowly, because ions take longer to diffuse across the wider fibre",
+          "They travel at the same speed, because only myelination can alter conduction speed",
+          "They travel much faster, allowing a rapid escape response",
+          "They cannot be propagated, because fibres wider than 100 µm cannot maintain a resting potential",
         ],
         answerIndex: 2,
         explanation:
-          "Myelin electrically insulates axon internodes so impulses propagate rapidly between uncovered nodes of Ranvier. Stripping away myelin exposes leaky internode membrane lacking dense Na⁺ channels, dissipating local currents and causing conduction velocity to plunge or fail altogether.",
+          "A positive correlation means conduction speed rises as fibre diameter rises, so the giant fibres conduct much faster (roughly 20–25 m s⁻¹, compared with about 1 m s⁻¹ or less in the 1 µm fibres). A wider fibre offers less resistance to the flow of ions along its interior. This lets the squid contract its mantle muscles quickly to escape predators without needing myelin.",
         hints: [
-          "What electrical advantage does the insulating myelin sheath normally confer on conduction speed?",
-          "What happens to local electrical currents along an axon when insulation is stripped away?",
+          "In a positive correlation, what happens to one variable as the other increases?",
+          "Wider non-myelinated fibres offer less resistance to ion flow along the fibre. What does that do to conduction speed?",
         ],
       },
       {

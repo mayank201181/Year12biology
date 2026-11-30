@@ -402,7 +402,7 @@ export const morePapers: Paper[] = [
           "Explicitly state that bioaccumulation occurs within ONE individual over time whereas biomagnification occurs across HIGHER trophic levels because ~90% of biomass is lost at each step.",
         ],
         modelAnswer:
-          "When excess nitrates and phosphates leach from farmland into lakes or estuaries, they stimulate an explosive algal bloom on the surface that blocks sunlight from reaching submerged aquatic plants. Deprived of light, submerged plants and dense surface algae die and sink as organic detritus. Aerobic saprotrophic bacteria multiply rapidly while decomposing this dead biomass, driving up biochemical oxygen demand (BOD) and depleting dissolved oxygen to hypoxic or anoxic levels that suffocate fish and invertebrates. Separately, bioaccumulation is the gradual buildup of a persistent, non-biodegradable, fat-soluble chemical (such as DDT or methylmercury) inside a single organism over its lifetime when intake exceeds excretion. By contrast, biomagnification is the sharp increase in toxin concentration across successively higher trophic levels because roughly 90% of biomass is respired away at each trophic transfer while nearly all of the persistent toxin is retained by predators.",
+          "When excess nitrates and phosphates leach from farmland into lakes or estuaries, they stimulate an explosive algal bloom on the surface that blocks sunlight from reaching submerged aquatic plants. Deprived of light, submerged plants and dense surface algae die and sink as organic detritus. Aerobic saprotrophic bacteria multiply rapidly while decomposing this dead biomass, driving up biochemical oxygen demand (BOD) and depleting dissolved oxygen to hypoxic or anoxic levels that suffocate fish and invertebrates. Separately, bioaccumulation is the gradual buildup of a persistent, non-biodegradable, fat-soluble chemical (such as DDT or methylmercury) inside a single organism over its lifetime when intake exceeds excretion. By contrast, biomagnification is the sharp increase in toxin concentration across successively higher trophic levels because each consumer eats many times its own body mass of contaminated food: roughly 90% of that ingested biomass is lost through respiration, egestion and excretion, while nearly all of the persistent toxin is retained in the consumer's tissues.",
         markScheme: [
           {
             point: "Excess nitrates and phosphates trigger a rapid surface algal bloom that blocks light to submerged plants.",
@@ -421,7 +421,7 @@ export const morePapers: Paper[] = [
             keywords: ["single organism", "lifetime", "exceeds excretion"],
           },
           {
-            point: "Biomagnification is increasing toxin concentration across higher trophic levels as biomass is lost via respiration while persistent toxin is retained.",
+            point: "Biomagnification is increasing toxin concentration across higher trophic levels as most ingested biomass is lost (respiration, egestion, excretion) while persistent toxin is retained.",
             keywords: ["higher trophic levels", "90%", "retained"],
           },
         ],

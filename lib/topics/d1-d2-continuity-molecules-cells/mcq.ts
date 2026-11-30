@@ -540,21 +540,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "dna-replication-protein-synthesis",
-        strategy: "PCR exponential amplification formula N = N₀ × 2ⁿ",
+        strategy: "Solve N = N₀ × 2ⁿ for the minimum number of PCR cycles n",
         question:
-          "A cheek-swab DNA sample contains **6** intact copies of a target STR locus before PCR begins. Assuming 100% amplification efficiency, how many copies exist after **7** complete PCR cycles?",
+          "A cheek-swab DNA sample contains **6** intact copies of a target STR locus before PCR begins. Assuming 100% amplification efficiency, what is the **minimum** number of complete PCR cycles needed to produce at least **1 500** copies?",
         options: [
-          "84 copies",
-          "768 copies",
-          "384 copies",
-          "192 copies",
+          "7 cycles",
+          "8 cycles",
+          "250 cycles",
+          "9 cycles",
         ],
         answerIndex: 1,
         explanation:
-          "Each PCR cycle doubles the number of target DNA copies according to N = N₀ × 2ⁿ. Substituting N₀ = 6 and n = 7 gives 6 × 2⁷ = 6 × 128 = 768 copies. Multiplying linearly (6 × 2 × 7 = 84) ignores exponential doubling, while using 2⁶ (64) yields 384.",
+          "Each PCR cycle doubles the number of target copies, so N = N₀ × 2ⁿ. With N₀ = 6, seven cycles give 6 × 128 = 768 (too few) and eight cycles give 6 × 256 = 1 536, the first total above 1 500, so 8 cycles is the minimum. Dividing 1 500 by 6 to get 250 treats the growth as linear instead of repeated doubling.",
         hints: [
           "Use the exponential amplification equation N = N₀ × 2ⁿ.",
-          "Compute 2⁷ = 128 first, then multiply by the 6 initial copies.",
+          "Keep doubling from 6 and count the cycles until the total first passes 1 500.",
         ],
       },
       {
@@ -1242,21 +1242,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Identify",
         guideRef: "mutations-division-cancer",
-        strategy: "Match interphase sub-phases G₁, S, and G₂ with cellular functions",
+        strategy: "Nuclear division must precede cytokinesis so that no daughter cell is anucleate",
         question:
-          "Which cellular processes take place during the **G₁** and **G₂** phases of interphase rather than during mitosis itself?",
+          "Which statement identifies why nuclear division (mitosis or meiosis) must be completed **before** cytokinesis divides the cytoplasm of a cell?",
         options: [
-          "Homologous chromosome pairing, chiasmata formation, and haploid gamete release",
-          "Centromere division, cleavage furrow pinching, and separation of sister chromatids",
-          "Cell growth, protein synthesis, organelle duplication, and metabolic preparation for division",
-          "Disintegration of the nuclear envelope and attachment of spindle fibres to centromeres",
+          "Cytokinesis is the stage in which DNA is replicated, so the nucleus must already have divided to supply templates",
+          "Nuclear division halves the mass of DNA in every chromosome so that daughter cells stay small enough to divide",
+          "Each daughter cell must receive a nucleus; otherwise an anucleate cell is produced that lacks the genes needed to make proteins",
+          "Spindle microtubules can only form once the cytoplasm has already been split into two separate cells",
         ],
         answerIndex: 2,
         explanation:
-          "Interphase (G₁, S, G₂) is an intensely active metabolic period during which cells increase in volume, transcribe genes, synthesize proteins, duplicate mitochondria/chloroplasts, and replicate DNA (S phase) in preparation for nuclear division.",
+          "Cytokinesis splits the cytoplasm of a parent cell between two daughter cells. If the nucleus had not already divided, one daughter cell would keep the only nucleus and the other would be anucleate, with no genes to transcribe and so no ability to synthesize proteins, grow or divide. DNA replication happens earlier, before nuclear division begins, and the spindle is assembled and used before the cytoplasm divides.",
         hints: [
-          "Remember that interphase is NOT a 'resting phase'—cells carry out growth and biosynthesis before dividing.",
-          "Eliminate events belonging specifically to nuclear division (mitosis or meiosis).",
+          "Think about what one of the two daughter cells would be missing if the cytoplasm divided first.",
+          "Eliminate statements that place DNA replication or spindle formation after the cytoplasm has divided.",
         ],
       },
       {
@@ -1362,9 +1362,9 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "mutations-division-cancer",
-        strategy: "Random orientation combinations = 2ⁿ using haploid number n",
+        strategy: "Convert chromatid count to bivalent number n, then random orientation combinations = 2ⁿ",
         question:
-          "A diploid mammal has {{2n = 18}} chromosomes in its somatic cells. Ignoring crossing over, how many distinct maternal–paternal chromosome combinations can **random orientation** in Metaphase I produce in a single gamete?",
+          "A cell of a diploid mammal in Metaphase I of meiosis contains **36 chromatids**. Ignoring crossing over, how many distinct maternal–paternal chromosome combinations can **random orientation** produce in a single gamete of this mammal?",
         options: [
           "512",
           "36",
@@ -1373,10 +1373,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "First find the haploid number of homologous pairs: n = 18 / 2 = 9. Each pair orients independently in 2 ways along the Metaphase I equator, producing 2ⁿ = 2⁹ = 512 possible combinations per gamete. Using 2n (2¹⁸ = 262,144) instead of n is a classic IB exam error.",
+          "Every chromosome in Metaphase I consists of two sister chromatids, so 36 chromatids means 36 / 2 = 18 chromosomes (2n = 18), arranged as n = 9 homologous pairs. Each pair orients independently in 2 ways on the equator, producing 2ⁿ = 2⁹ = 512 possible combinations per gamete. Using the chromosome number (2¹⁸ = 262,144) instead of the number of pairs is a classic IB exam error.",
         hints: [
-          "Find the haploid number n (number of homologous pairs) by dividing 2n = 18 by 2.",
-          "Calculate 2ⁿ using n = 9, NOT 2n = 18.",
+          "Halve the chromatid count to get the number of chromosomes, then halve again to get the number of homologous pairs n.",
+          "Calculate 2ⁿ using n = 9, NOT 18 or 36.",
         ],
       },
       {
@@ -2003,9 +2003,9 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "A 5.0% NaCl solution has a much higher solute concentration (hypertonic) than blood cell cytoplasm (~0.9% NaCl). Water therefore moves out of red blood cells by osmosis, causing them to shrink and develop scalloped edges (**crenation**). Swelling and lysis occur in hypotonic fluids, and animal cells lack cellulose walls.",
+          "A 5.0% NaCl solution has a much higher solute concentration (hypertonic) than red blood cell cytoplasm, which is isotonic with ~0.9% NaCl. Water therefore moves out of red blood cells by osmosis, causing them to shrink and develop scalloped edges (**crenation**). Swelling and lysis occur in hypotonic fluids, and animal cells lack cellulose walls.",
         hints: [
-          "Compare the solute concentration of 5.0% NaCl against normal cytoplasm (~0.9% NaCl).",
+          "Compare the solute concentration of 5.0% NaCl against the 0.9% NaCl solution that is isotonic with normal cytoplasm.",
           "Determine the direction of net water flow and recall the term for shrivelled animal cells.",
         ],
       },
@@ -2040,21 +2040,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "water-potential-osmosis",
-        strategy: "Compute %Δm = ((m_f − m_i) / m_i) × 100%",
+        strategy: "Rearrange %Δm = ((m_f − m_i) / m_i) × 100% to find the final mass",
         question:
-          "A carrot tissue cylinder has an initial blotted mass of **4.00 g**. After soaking for 45 minutes in `0.5 mol dm⁻³` sucrose solution, its final blotted mass is **3.48 g**. What is its percentage change in mass?",
+          "A carrot tissue cylinder has an initial blotted mass of **4.00 g**. After soaking for 45 minutes in `0.5 mol dm⁻³` sucrose solution, its percentage change in mass is **−13.0%**. What is its final blotted mass?",
         options: [
-          "−13.0%",
-          "−14.9%",
-          "+13.0%",
-          "−0.52%",
+          "3.48 g",
+          "3.54 g",
+          "4.52 g",
+          "3.87 g",
         ],
         answerIndex: 0,
         explanation:
-          "Mass change = final mass − initial mass = 3.48 − 4.00 = −0.52 g. Percentage change = (−0.52 ÷ 4.00) × 100% = −13.0%. Dividing by the final mass (3.48 g) instead of the initial mass produces the common exam trap −14.9%, while dropping the negative sign flips mass loss into mass gain.",
+          "A negative change of 13.0% means the cylinder lost 13.0% of its initial mass: 0.130 × 4.00 g = 0.52 g. Final mass = 4.00 − 0.52 = 3.48 g. Adding 0.52 g instead (4.52 g) ignores the negative sign, which shows that water left the tissue by osmosis; subtracting 0.13 g (3.87 g) treats the percentage as if it were a mass in grams.",
         hints: [
-          "Subtract initial mass from final mass first: 3.48 − 4.00 = −0.52 g.",
-          "Always divide mass change by the INITIAL mass (4.00 g), then multiply by 100%.",
+          "Find 13.0% of the INITIAL mass (4.00 g) first.",
+          "A negative percentage change means mass was lost, so subtract that amount from 4.00 g.",
         ],
       },
       {
@@ -2088,21 +2088,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Explain",
         guideRef: "water-potential-osmosis",
-        strategy: "Dynamic equilibrium in an isotonic solution means equal opposing fluxes",
+        strategy: "Solvation: orientation of polar water molecules around dissolved ions",
         question:
-          "A potato cylinder immersed in `0.34 mol dm⁻³` sucrose shows a `0.0%` change in mass after one hour. Which statement best describes water movement across its cell membranes at this concentration?",
+          "When sodium chloride dissolves, water acts as the solvent. Which statement best explains how water molecules keep Na⁺ and Cl⁻ ions in solution?",
         options: [
-          "Water molecules stop crossing the plasma membrane completely in both directions",
-          "Water molecules continue crossing into and out of cells at equal rates, giving zero net movement",
-          "Active transport pumps water inward at the exact speed sucrose diffuses into the vacuole",
-          "The cellulose cell wall seals all aquaporins closed as soon as sucrose touches the outside",
+          "Water molecules form covalent bonds with each ion, converting the ions into uncharged molecules",
+          "Partially negative oxygen atoms of water are attracted to Na⁺ and partially positive hydrogen atoms to Cl⁻, forming shells of water around each ion",
+          "Water molecules are non-polar, so they slip between the ions without being attracted to them",
+          "Partially positive oxygen atoms of water are attracted to Cl⁻ and partially negative hydrogen atoms to Na⁺, forming shells of water around each ion",
         ],
         answerIndex: 1,
         explanation:
-          "In an isotonic solution (`%Δm = 0%`), cells are in dynamic equilibrium: water molecules still diffuse passively across the membrane in both directions continuously, but inward and outward rates are equal so **net** water movement is zero.",
+          "Water is a polar molecule: its oxygen atom carries a partial negative charge and its hydrogen atoms carry partial positive charges. The oxygen poles are attracted to positively charged Na⁺ ions and the hydrogen poles to negatively charged Cl⁻ ions, so each ion becomes surrounded by a shell of water molecules that keeps it separated and dissolved. No covalent bonds form between water and the ions. Because water molecules are attracted to solute particles in this way, there is net movement of water by osmosis towards the more concentrated solution.",
         hints: [
-          "Do water molecules ever stop moving thermally at room temperature?",
-          "Distinguish 'no movement at all' from 'no NET movement'.",
+          "Recall which atom in a water molecule carries the partial negative charge.",
+          "Opposite charges attract: match each pole of the water molecule to the ion it would face.",
         ],
       },
       {
@@ -2184,9 +2184,9 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "dna-replication-protein-synthesis",
-        strategy: "Meselson–Stahl hybrid duplex fraction f = 2 / 2ⁿ = 1 / 2^(n−1)",
+        strategy: "Count ¹⁵N strands as a fraction of all single strands: 2 / (2 × 2ⁿ)",
         question:
-          "In a Meselson–Stahl experiment, *E. coli* containing purely heavy (`¹⁵N/¹⁵N`) DNA are transferred to light (`¹⁴N`) medium and allowed to undergo **4** consecutive rounds of semi-conservative replication. What percentage of the resulting DNA double helices will be intermediate hybrid (`¹⁵N/¹⁴N`) molecules?",
+          "In a Meselson–Stahl experiment, *E. coli* containing purely heavy (`¹⁵N/¹⁵N`) DNA are transferred to light (`¹⁴N`) medium and allowed to undergo **3** consecutive rounds of semi-conservative replication. What percentage of all the **single polynucleotide strands** now present contain `¹⁵N`?",
         options: [
           "25.0%",
           "12.5%",
@@ -2195,10 +2195,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Starting from 1 heavy duplex (2 original ¹⁵N single strands), 4 rounds of replication produce 2⁴ = 16 double helices in total. Because the 2 original ¹⁵N strands remain intact and pair with new ¹⁴N strands, exactly 2 out of 16 duplexes are hybrid (¹⁵N/¹⁴N): (2 / 16) × 100% = 12.5% (while 87.5% are purely light ¹⁴N/¹⁴N).",
+          "Starting from 1 heavy duplex (2 original ¹⁵N single strands), 3 rounds of replication produce 2³ = 8 double helices, which is 16 single strands in total. The 2 original ¹⁵N strands are conserved intact and every newly built strand is ¹⁴N, so 2 out of 16 strands contain ¹⁵N: (2 / 16) × 100% = 12.5%. The figure of 25% is the proportion of hybrid double helices (2 out of 8), not of single strands.",
         hints: [
-          "Calculate total DNA double helices formed from 1 parent molecule after 4 rounds: 2⁴ = 16.",
-          "Remember that the 2 original ¹⁵N single strands never break apart, so exactly 2 hybrid molecules persist in every generation.",
+          "Count single strands, not double helices: 3 rounds give 2³ = 8 double helices, so 16 strands.",
+          "The 2 original ¹⁵N single strands are never broken up or copied as ¹⁵N, so their number stays at 2.",
         ],
       },
     ],
@@ -2744,9 +2744,9 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "dna-replication-protein-synthesis",
-        strategy: "Solve PCR equation N = N₀ × 2ⁿ backwards for initial copy number N₀",
+        strategy: "Track doubling cycle by cycle: copies at the start of cycle n equal N₀ × 2^(n−1)",
         question:
-          "After **6** complete cycles of PCR running at 100% efficiency, a reaction tube contains **512** copies of a target DNA sequence. How many intact target copies were present before cycle 1 began?",
+          "A PCR begins with **1** double-stranded copy of a target DNA sequence and runs at 100% efficiency. How many copies are present at the **start of cycle 4**, ready to be denatured as templates?",
         options: [
           "8 copies",
           "16 copies",
@@ -2755,10 +2755,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Rearranging N = N₀ × 2ⁿ gives N₀ = N ÷ 2ⁿ. Because 2⁶ = 64, N₀ = 512 ÷ 64 = 8 initial copies. Confusing 2⁶ (64) with the answer itself or using 2⁵ (32 → 16 copies) are common slip-ups.",
+          "Each completed cycle doubles the number of copies: 1 becomes 2 after cycle 1, 4 after cycle 2 and 8 after cycle 3. The copies present at the start of cycle 4 are those made by the end of cycle 3, so there are 1 × 2³ = 8 copies. Sixteen is the number present once cycle 4 has finished, and 4 is the number after only two cycles.",
         hints: [
-          "First compute the amplification factor over 6 cycles: 2⁶ = 64.",
-          "Divide the final copy count (512) by 64 to recover the initial copy count.",
+          "Write out the number of copies at the end of each completed cycle, starting from 1.",
+          "Only three cycles have been completed when cycle 4 begins.",
         ],
       },
       {
@@ -2770,12 +2770,12 @@ export const mcqPapers: Paper[] = [
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Apply paternity DNA profiling rule: every non-maternal child band must match the biological father",
         question:
-          "In a paternity test using STR gel electrophoresis, a child's DNA profile displays **six** bands: bands **A, C, and E** match bands in the mother's lane. Which profile identifies the child's biological father?",
+          "In a paternity test using STR gel electrophoresis, a child's DNA profile displays **six** bands, labelled A to F: bands **A, C, and E** match bands in the mother's lane. Which profile identifies the child's biological father?",
         options: [
           "A male whose lane contains bands A, C, and E but none of bands B, D, or F",
           "A male whose lane matches bands B and D but completely lacks band F",
           "A male whose lane contains bands B, D, and F alongside additional uninherited bands",
-          "A male whose lane is 100% identical to the child's six bands with zero extra bands",
+          "A male whose lane shares none of its bands with any of the child's six bands",
         ],
         answerIndex: 2,
         explanation:

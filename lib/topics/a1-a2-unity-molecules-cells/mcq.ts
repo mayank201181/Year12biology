@@ -1054,7 +1054,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "water-nucleic-acids",
         question:
-          "A double-stranded DNA segment contains **250 base pairs** (**500 nucleotides** in total). Analysis reveals that **28%** of all nitrogenous bases are **adenine (A)**. How many **hydrogen bonds** hold the two complementary strands together across this segment?",
+          "A double-stranded DNA segment contains **250 base pairs** (**500 nucleotides** in total). Analysis reveals that **28%** of all nitrogenous bases are **adenine (A)**. Given that each A–T base pair is held together by 2 hydrogen bonds and each G–C base pair by 3 hydrogen bonds, how many **hydrogen bonds** hold the two complementary strands together across this segment?",
         options: [
           "500",
           "550",
@@ -2730,20 +2730,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "water-nucleic-acids",
         question:
-          "How does **purine–pyrimidine** complementary base pairing maintain the uniform **~2.0 nm** diameter of a DNA double helix?",
+          "Which feature of DNA structure allows each strand of the double helix to act as a **template**, so that genetic information is copied accurately when DNA is replicated?",
         options: [
-          "Two single-ring purines (C and T) always pair together across the helix to prevent excessive widening",
-          "Two double-ring pyrimidines (A and G) always pair together to maximize covalent bonding across the core",
-          "Each base pairs only with an identical copy of itself so both strands share the exact same chemical length",
-          "One double-ring purine (A or G) always pairs with one single-ring pyrimidine (T or C), spanning three rings across",
+          "Covalent bonds between the bases of opposite strands, which lock the two strands together permanently",
+          "The sugar–phosphate backbone, which is identical in every DNA molecule and so carries the genetic information",
+          "Pairing of each base with an identical base, so that both strands carry exactly the same base sequence",
+          "Complementary base pairing, in which adenine pairs only with thymine and cytosine pairs only with guanine",
         ],
         answerIndex: 3,
         hints: [
-          "Recall which bases are two-ring purines (A, G) and which are one-ring pyrimidines (C, T, U).",
-          "Check how many total rings span the interior of the double helix in both A–T and G–C base pairs.",
+          "Think about what determines which nucleotide is added opposite each base of an existing strand.",
+          "The two strands are held together by hydrogen bonds between specific pairs of bases, not by covalent bonds.",
         ],
         explanation:
-          "**Purines** (**A** and **G**, two carbon–nitrogen rings) always hydrogen-bond with **pyrimidines** (**T** and **C**, one ring), so every rung spans exactly three rings (~2.0 nm). Pairing two purines would bulge the helix outward, whereas pairing two pyrimidines would pinch it inward.",
+          "**Complementary base pairing** means adenine hydrogen-bonds only with thymine and cytosine only with guanine, so the base sequence of one strand fixes the sequence of the other. When the strands separate, each one acts as a **template** and the same sequence is rebuilt, which is why replication and expression of genetic information rely on base pairing. The bases of opposite strands are linked by hydrogen bonds rather than covalent bonds, and the sugar–phosphate backbone is the same along every DNA molecule, so it cannot store the information.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q27",
@@ -2756,17 +2756,17 @@ export const mcqPapers: Paper[] = [
           "During the assembly of a polynucleotide strand, which specific chemical groups react by **condensation** to form each covalent **phosphodiester bond**?",
         options: [
           "The nitrogenous base of one nucleotide reacts with the nitrogenous base of the next, absorbing one water molecule",
-          "The 3' hydroxyl (–OH) group on one pentose sugar reacts with the 5' phosphate group of the next, releasing one water molecule",
-          "The 2' oxygen atom of deoxyribose reacts with the 1' carbon of a neighbouring base, releasing oxygen gas",
+          "A hydroxyl (–OH) group on the pentose sugar of one nucleotide reacts with the phosphate group of the next nucleotide, releasing one water molecule",
+          "An oxygen atom of one pentose sugar reacts with a carbon atom of a neighbouring base, releasing oxygen gas",
           "Two adjacent phosphate groups react directly with each other while expelling both pentose sugars from the backbone",
         ],
         answerIndex: 1,
         hints: [
           "Remember that condensation reactions release a molecule of water when joining two monomers.",
-          "Identify which carbon positions on adjacent pentose sugars form the alternating sugar–phosphate backbone.",
+          "Identify which two components of adjacent nucleotides are joined to form the alternating sugar–phosphate backbone.",
         ],
         explanation:
-          "Polynucleotide strands elongate via **condensation reactions** between the **3' –OH** of one pentose sugar and the **5' phosphate** of the incoming nucleotide, eliminating one {{H_2}}O molecule and forging a strong covalent **phosphodiester bond**. Nitrogenous bases project inward and form hydrogen bonds between complementary strands rather than covalent backbone bonds.",
+          "Polynucleotide strands elongate via **condensation reactions** between a hydroxyl (**–OH**) group on the pentose sugar of one nucleotide and the **phosphate** group of the next nucleotide, eliminating one {{H_2}}O molecule and forging a strong covalent **phosphodiester bond**. Nitrogenous bases project inward and form hydrogen bonds between complementary strands rather than covalent backbone bonds.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q28",
@@ -2937,20 +2937,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Compare",
         guideRef: "cell-structure-microscopy",
         question:
-          "How do the atypical cellular architectures of **striated skeletal muscle fibres** and the giant marine alga ***Acetabularia*** differ from each other?",
+          "How do the atypical cell structures of **striated skeletal muscle fibres** and mature mammalian **red blood cells** differ from each other?",
         options: [
-          "Striated muscle fibres contain a single tiny nucleus, whereas *Acetabularia* contains hundreds of nuclei along its stalk",
-          "Striated muscle fibres are multinucleated from fused myoblasts, whereas giant *Acetabularia* grows centimetres tall with just one nucleus",
-          "Striated muscle fibres are prokaryotic syncytia lacking membranes, whereas *Acetabularia* is a multicellular land plant",
-          "Both structures completely lack DNA and nuclei after differentiation, matching mature mammalian red blood cells",
+          "Striated muscle fibres contain a single tiny nucleus, whereas mature red blood cells contain hundreds of nuclei",
+          "Striated muscle fibres are multinucleated, formed from many fused cells, whereas mature red blood cells have no nucleus at all",
+          "Striated muscle fibres are prokaryotic cells lacking membranes, whereas mature red blood cells are plant cells with cellulose walls",
+          "Both contain exactly one nucleus per cell, matching the typical animal cell shown in textbook diagrams",
         ],
         answerIndex: 1,
         hints: [
-          "Recall how many nuclei exist inside a single skeletal muscle fibre versus inside an entire *Acetabularia* individual.",
-          "Check that both organisms are eukaryotic, not prokaryotic.",
+          "Recall how many nuclei exist inside a single skeletal muscle fibre versus inside a mature mammalian red blood cell.",
+          "Check that both cell types are eukaryotic, not prokaryotic.",
         ],
         explanation:
-          "**Striated skeletal muscle fibres** are huge cylindrical eukaryotic cells containing **hundreds of nuclei** formed by embryonic myoblast fusion, whereas ***Acetabularia*** is a giant unicellular green alga (5–10 cm tall with rhizoid, stalk, and cap) controlled by a **single basal nucleus**. Both challenge the oversimplified stereotype of one small cell per single nucleus.",
+          "**Striated skeletal muscle fibres** are very long cylindrical eukaryotic cells containing **many nuclei**, formed by the fusion of many cells during development, whereas mature mammalian **red blood cells** lose their nucleus as they develop and so have **no nucleus**. Both are atypical because they depart from the usual pattern of one nucleus per eukaryotic cell.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q36",

@@ -1422,7 +1422,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "neural-signaling",
           question:
-            "A myelinated sensory neuron conducts an action potential continuously at **90 m s⁻¹** without any intermediate synapses, taking **12 ms** to travel from a toe receptor to the spinal cord. Calculate the length of this axon in metres (m).",
+            "A myelinated sensory neuron conducts an action potential at a constant **90 m s⁻¹** without any intermediate synapses, taking **12 ms** to travel from a toe receptor to the spinal cord. Calculate the length of this axon in metres (m).",
           answer: { type: "number", value: 1.08, tolerance: 0.01, display: "1.08 m" },
           traps: [
             {
@@ -1493,17 +1493,17 @@ export const practice: TopicPractice = {
           guideRef: "neural-signaling",
           marks: 3,
           question:
-            "Explain why nerve signals travel strictly in one direction both along a single axon and across a chemical junction between two neurons. [3 marks]",
+            "Explain why a signal can pass in only one direction across a chemical synapse between two neurons. [3 marks]",
           modelAnswer:
-            "Along an axon, the membrane patch immediately behind a travelling action potential enters a brief refractory period during which its voltage-gated sodium channels remain temporarily inactivated. As a result, local currents can only depolarize fresh resting membrane ahead, preventing backward propagation. Across a chemical synapse, synaptic vesicles storing neurotransmitter exist exclusively inside the presynaptic terminal while complementary neurotransmitter receptors sit exclusively on the postsynaptic membrane, ensuring transmission proceeds only from presynaptic to postsynaptic cell.",
+            "When an impulse arrives at the presynaptic terminal, calcium ions enter and neurotransmitter is released by exocytosis, and this release happens only from the presynaptic membrane. The neurotransmitter diffuses across the synaptic cleft and binds to receptors on the postsynaptic membrane, so a new impulse can be started only in the postsynaptic neuron. Synaptic vesicles storing neurotransmitter exist only inside the presynaptic terminal while the neurotransmitter receptors sit only on the postsynaptic membrane, so the postsynaptic neuron cannot release neurotransmitter back across the cleft and the presynaptic membrane could not respond to it: the signal cannot pass in the reverse direction.",
           markScheme: [
             {
-              point: "Behind the axonal impulse, the membrane enters a refractory period with inactivated voltage-gated Na⁺ channels",
-              keywords: ["refractory period", "inactivated", "voltage-gated"],
+              point: "Neurotransmitter is released (by exocytosis, after calcium ions enter) only from the presynaptic membrane",
+              keywords: ["exocytosis", "released", "calcium"],
             },
             {
-              point: "Therefore local depolarization only activates fresh membrane ahead, preventing backward firing",
-              keywords: ["preventing backward", "ahead", "resting membrane"],
+              point: "Neurotransmitter diffuses across the cleft and binds to receptors, so only the postsynaptic neuron is depolarized and the signal cannot pass back",
+              keywords: ["diffuses", "diffusion", "cannot pass back", "reverse direction"],
             },
             {
               point: "At chemical synapses, vesicles containing neurotransmitter are only presynaptic and receptors are only postsynaptic",
@@ -1511,13 +1511,13 @@ export const practice: TopicPractice = {
             },
           ],
           markbands: [
-            { band: "0", marks: [0, 0], descriptor: "No accurate explanation of unidirectional conduction." },
-            { band: "1–2", marks: [1, 2], descriptor: "Explains either axonal refractory period OR synaptic vesicle/receptor asymmetry accurately." },
-            { band: "3–3", marks: [3, 3], descriptor: "Clearly explains both axonal refractory inactivation of Na⁺ channels and synaptic asymmetry of vesicles versus receptors." },
+            { band: "0", marks: [0, 0], descriptor: "No accurate explanation of one-way transmission across a synapse." },
+            { band: "1–2", marks: [1, 2], descriptor: "Gives one or two of: release only from the presynaptic membrane; one-way diffusion to and binding at the postsynaptic membrane; vesicles only presynaptic and receptors only postsynaptic." },
+            { band: "3–3", marks: [3, 3], descriptor: "Clearly explains presynaptic-only release, diffusion to and binding at postsynaptic receptors, and why the asymmetry of vesicles versus receptors prevents the signal passing back." },
           ],
           hints: [
-            "Split your answer into two parts: (1) unidirectional conduction along an axon and (2) unidirectional transmission across a synapse.",
-            "Link axonal directionality to the refractory period (inactivated Na⁺ channels) and synaptic directionality to where vesicles vs receptors are located.",
+            "Think about which side of the synapse can release neurotransmitter and which side can detect it.",
+            "Link the one-way direction to where the vesicles are located and where the receptors are located.",
           ],
         },
       ],

@@ -492,20 +492,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "A domestic horse ({{2n = 64}}) and a donkey ({{2n = 62}}) can interbreed to produce a vigorous mule with **63 chromosomes** in its somatic cells. Why are mules almost always **sterile**, supporting the classification of horses and donkeys as separate biological species?",
+          "The cost of sequencing a whole human genome has fallen from billions of dollars to a few hundred dollars, and the process now takes hours rather than years. Why does this make **personalized medicine** a realistic future use of **whole genome sequencing**?",
         options: [
-          "Mule somatic cells cannot undergo mitosis because an odd chromosome count prevents DNA replication during interphase",
-          "Mule chromosomes cannot pair into matching homologous bivalents during meiosis I, preventing viable balanced gametes",
-          "Horses and donkeys use incompatible genetic codes, so mule cells fail to translate any structural proteins",
-          "Having 63 chromosomes makes mules haploid, so their reproductive organs never develop in adulthood",
+          "Sequencing permanently repairs every harmful mutation that it detects in a patient's body cells",
+          "A patient's own base sequence can reveal alleles that affect disease risk and response to drugs, so prevention and treatment can be matched to the individual",
+          "All humans have identical genomes, so a single reference sequence predicts how every patient will respond to every drug",
+          "Sequencing counts the chromosomes of a patient more quickly than a karyogram viewed with a light microscope",
         ],
         answerIndex: 1,
         hints: [
-          "Focus on what must happen to homologous chromosome pairs during prophase I of meiosis to make balanced gametes.",
-          "Notice that mules are healthy and grow by mitosis, so mitosis works normally — the bottleneck is meiosis.",
+          "Think about what differs between the genomes of two patients (alleles and single-base differences) and how that could change which drug or dose suits each of them.",
+          "Sequencing only reads the order of bases; it does not change the DNA.",
         ],
         explanation:
-          "A mule receives {{n = 32}} horse chromosomes and {{n = 31}} donkey chromosomes (63 total). Because 63 is odd and the horse and donkey chromosomes differ structurally, they cannot synapse into matching **homologous pairs during meiosis I**, preventing viable gamete formation. Under the **biological species concept**, inability to produce **fertile offspring** confirms horses and donkeys are separate species.",
+          "Fast, cheap **whole genome sequencing** allows the base sequence of an individual to be read and searched for alleles and SNPs linked to disease risk or to the way the person responds to particular drugs. Prevention and treatment can then be matched to the patient (**personalized medicine**). Sequencing reads DNA without altering it, and human genomes are very similar but not identical, which is exactly why an individual's own sequence is informative.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m1-q23",
@@ -1046,20 +1046,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Use the dichotomous key below to identify a marine invertebrate with a soft unsegmented body, no external shell, and eight muscular arms bearing suckers:\n\n1a. Hard external exoskeleton or shell present → go to 2\n1b. No external shell; soft body or spiny skin → go to 3\n2a. Jointed legs and segmented body → *Carcinus*\n2b. Hinged two-part shell, no jointed legs → *Mytilus*\n3a. Five-fold radial symmetry with spiny skin → *Asterias*\n3b. Bilateral symmetry with eight sucker-lined arms → *Octopus*",
+          "The list below gives the diploid chromosome number (2n) of six species. Which conclusion is supported by these data?\n\n*Homo sapiens* (human) → 46\n*Pan troglodytes* (chimpanzee) → 48\n*Canis familiaris* (dog) → 78\n*Oryza sativa* (rice) → 24\n*Solanum lycopersicum* (tomato) → 24\n*Parascaris equorum* (horse threadworm) → 4",
         options: [
-          "*Octopus*",
-          "*Mytilus*",
-          "*Asterias*",
-          "*Carcinus*",
+          "Each species has a characteristic, even diploid number, which unrelated species can share",
+          "The more complex an organism is, the more chromosomes its diploid body cells contain",
+          "Every plant species in the list has fewer chromosomes than every animal species listed",
+          "Two species with the same diploid chromosome number must belong to the same genus",
         ],
         answerIndex: 0,
         hints: [
-          "Start at couplet 1: does the specimen have a hard external shell/exoskeleton (1a) or no external shell (1b)?",
-          "Follow 1b directly to couplet 3 and match the symmetry and limb traits.",
+          "Test each statement against the list: look for an animal with very few chromosomes and for two species from different genera that share a number.",
+          "Diploid cells contain chromosomes in homologous pairs, so think about whether 2n can be an odd number.",
         ],
         explanation:
-          "At couplet 1, lacking an external shell leads via **1b** to couplet 3. At couplet 3, having eight sucker-lined arms instead of five-fold radial spiny skin leads via **3b** directly to ***Octopus***. *Mytilus* (bivalve mussel) and *Carcinus* (crab) both branch off at 1a.",
+          "Every value in the list is even because diploid nuclei contain **homologous pairs** of chromosomes, and each species has its own characteristic number. Rice and tomato belong to different genera yet both have 24; the horse threadworm (an animal) has only 4 while both plants have 24; and the dog has more chromosomes than the human. Chromosome number therefore does not indicate complexity, kingdom, or how closely species are related.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m2-q22",
@@ -1115,20 +1115,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Aside from reproducing asexually by binary fission, what additional prokaryotic phenomenon undermines applying the **biological species concept** to bacteria?",
+          "Two populations of one bird species have lived on separate islands for many generations without interbreeding and now differ slightly in song and plumage. Why can it be difficult to decide whether they are still one species or have become two?",
         options: [
-          "Bacteria undergo diploid meiosis with crossing over between 23 linear nuclear chromosome pairs",
-          "Bacteria never accumulate any DNA mutations, so every bacterial strain has an identical genome",
-          "Bacteria form strictly sterile F₁ mules whenever two different colonies touch on an agar plate",
-          "Bacteria exchange DNA directly across distantly related lineages via horizontal gene transfer using plasmids",
+          "Separated populations always become two new species within a single generation",
+          "Small differences in song and plumage prove that the two populations now have different chromosome numbers",
+          "Binomial names can only be given to populations that live together on the same island",
+          "Speciation is usually gradual, so diverging populations pass through stages at which the decision to split them into two species is arbitrary",
         ],
         answerIndex: 3,
         hints: [
-          "Recall how bacteria can acquire antibiotic-resistance genes from completely unrelated bacterial species.",
-          "Think of the four textbook limitations of Ernst Mayr's biological species concept.",
+          "Think about whether two populations become separate species suddenly or by the slow accumulation of differences.",
+          "Ask whether there is one clear moment at which a taxonomist could say that one species has become two.",
         ],
         explanation:
-          "In addition to asexual reproduction (no sexual interbreeding), prokaryotes frequently transfer DNA laterally between distantly related lineages via **horizontal gene transfer (HGT)** (for example through conjugative plasmids), blurring neat reproductive boundaries required by the biological species concept.",
+          "Populations that no longer interbreed **diverge gradually** as differences in their traits accumulate. There is no single moment at which one species becomes two, so for populations that are part-way through this process the decision to treat them as one species or as two is to some extent **arbitrary**, and biologists may reasonably disagree.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m2-q25",
@@ -1257,7 +1257,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Pollution: building wildlife bridges over highways; Overexploitation: freezing crop seeds in underground vaults",
           "Pollution: introducing native keystone herbivores; Overexploitation: banning commercial trawling inside marine reserves",
-          "Pollution: agricultural runoff triggering eutrophication and ocean acidification; Overexploitation: unsustainable fishing and illegal wildlife poaching",
+          "Pollution: fertilizer runoff from farmland causing eutrophication of lakes and rivers; Overexploitation: unsustainable fishing and illegal wildlife poaching",
           "Pollution: natural volcanic ash falls 66 million years ago; Overexploitation: selective pollination by native forest bees",
         ],
         answerIndex: 2,
@@ -1812,20 +1812,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "A student writes the following couplet in a **dichotomous key** intended to identify preserved insect specimens in a museum drawer:\n\n`2a. Hunts actively at night → go to 3`\n`2b. Forages mainly during daylight → go to 4`\n\nWhy does this couplet violate good scientific key design?",
+          "A student copies two approximate haploid genome sizes from a database:\n\n`Homo sapiens (human): about 3 100 million base pairs`\n`Paris japonica (a flowering plant): about 149 000 million base pairs`\n\nThe student concludes that *Paris japonica* must be a more complex organism with far more genes than a human. Why is this conclusion not valid?",
         options: [
-          "Dichotomous keys must always offer three or four options per step rather than just two contrasting choices",
-          "Good dichotomous keys must rely exclusively on DNA sequencing rather than observable physical anatomy",
-          "Behavioural timing cannot be observed on dead preserved specimens; keys should use objective, measurable morphological traits",
-          "Couplet 2 should identify a species name directly instead of branching onward to couplets 3 and 4",
+          "Genome sizes can only be compared between species that have the same chromosome number",
+          "Plant DNA is built from different bases from animal DNA, so the two genomes cannot be measured in the same units",
+          "Genome size is the total amount of DNA, much of which does not code for proteins, so it does not indicate gene number or complexity",
+          "The database values must be wrong, because no plant can have a larger genome than a mammal",
         ],
         answerIndex: 2,
         hints: [
-          "Imagine holding a pinned museum beetle in your hand — can you tell whether it hunted at night or during the day?",
-          "Recall the key rule for designing reliable dichotomous couplets: objective, unambiguous, observable anatomical traits.",
+          "Ask what genome size actually measures: the number of genes, or the total number of base pairs?",
+          "Recall that genomes contain large amounts of DNA that does not code for proteins, and that this amount varies widely between species.",
         ],
         explanation:
-          "A well-designed **dichotomous key** relies on **objective, unambiguous, measurable morphological traits** (such as leg count, wing venation, or antenna segments) that can be verified directly on any specimen. Activity timing or vague colour impressions cannot be checked on preserved specimens and vary with conditions.",
+          "**Genome size** is the total amount of DNA in one haploid set of chromosomes, measured in base pairs. It includes large and very variable amounts of **non-coding** and repeated DNA, so it is a poor guide to the number of genes or to the complexity of an organism. *Paris japonica* has one of the largest genomes known, nearly 50 times the size of the human genome, without being a more complex organism.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m3-q25",
@@ -2485,7 +2485,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Use the dichotomous key below to identify a woodland tree bearing woody seed cones and slender needle-like leaves grouped in bundles:\n\n1a. Broad flat leaves present; seeds enclosed in fruits → go to 2\n1b. Needle-like or fan-shaped leaves; naked seeds not enclosed in fruits → go to 3\n2a. Palmately lobed leaves with winged paired seeds → *Acer*\n2b. Deeply lobed leaves with acorns in scaly cups → *Quercus*\n3a. Slender needle-like leaves in bundles; woody cones → *Pinus*\n3b. Fan-shaped leaves with forked veins; fleshy seed coat → *Ginkgo*",
+          "Six trees are listed below with their binomial names. Which genus is represented by more than one species in the list?\n\nScots pine → *Pinus sylvestris*\nEnglish oak → *Quercus robur*\nMaidenhair tree → *Ginkgo biloba*\nSugar maple → *Acer saccharum*\nStone pine → *Pinus pinea*\nEuropean larch → *Larix decidua*",
         options: [
           "*Ginkgo*",
           "*Pinus*",
@@ -2494,11 +2494,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Start at couplet 1: needle-like leaves with woody seed cones match 1b rather than broad flat leaves.",
-          "Proceed to couplet 3 and match needle-like leaves in bundles with woody cones.",
+          "The first word of a binomial name, written with a capital letter, is the genus; the second word identifies the species.",
+          "Look for two trees whose scientific names begin with the same word.",
         ],
         explanation:
-          "At couplet 1, needle-like leaves and woody cones follow **1b** to couplet 3. At couplet 3, slender needle-like leaves grouped in bundles with woody cones identify ***Pinus*** (3a), distinguishing it from fan-leaved *Ginkgo* (3b) and broad-leaved angiosperms *Acer* and *Quercus*.",
+          "In the **binomial system** the first name is the **genus** and the second name identifies the **species**. Scots pine (*Pinus sylvestris*) and stone pine (*Pinus pinea*) share the genus name ***Pinus***, so they are two different species placed in the same genus. Each of the other genera in the list is represented by a single species.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m4-q23",
@@ -3277,20 +3277,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "evolution-speciation",
         question:
-          "A tropical cyclone blows just twelve birds from a large mainland forest onto a remote uninhabited island with a similar climate and food supply. Even if selection pressures closely resemble the mainland, why can the island population's allele frequencies still diverge rapidly from the mainland?",
+          "A storm carries a small flock of seed-eating birds from a mainland forest to a remote island where the only abundant food is large, hard-shelled nuts, and the birds never cross back. After many thousands of generations the island birds have much deeper, stronger beaks than the mainland birds, and the two groups can no longer interbreed. Which combination of processes best accounts for this outcome?",
         options: [
-          "Continuous migration back and forth across the ocean immediately creates new species on both land masses",
-          "The absence of predators on the island stops all DNA mutations from occurring during gamete formation",
-          "With gene flow halted, random sampling fluctuations (genetic drift) strongly shift allele frequencies in the tiny isolated founder population",
-          "Island birds inherit completely different amino acids because the genetic code is not universal on isolated islands",
+          "Individual birds strengthened their beaks by cracking nuts and passed this acquired change directly to their chicks",
+          "Continuous interbreeding with mainland birds supplied the island population with the alleles needed for deeper beaks",
+          "Geographical separation stopped interbreeding, and different selection pressures on the island and the mainland made the two populations diverge",
+          "Similar selection pressures in both places produced analogous beaks by convergent evolution",
         ],
         answerIndex: 2,
         hints: [
-          "Notice two key details: the founding island group is tiny (12 birds), and ocean water cuts off incoming gene flow.",
-          "Recall the random evolutionary force — alongside mutation and natural selection — that shifts allele frequencies powerfully in small isolated populations.",
+          "Two things are needed for one species to split into two: something that stops the populations interbreeding, and something that makes them change in different ways.",
+          "Compare the food available on the island with that on the mainland, and think about which heritable beak variants would leave more offspring in each place.",
         ],
         explanation:
-          "When a tiny founder group becomes geographically isolated (zero incoming **gene flow**), random chance in which alleles are carried by the founders and passed to offspring (**genetic drift**) causes rapid allele-frequency divergence alongside independent random mutations — accelerating **allopatric speciation** even in similar habitats.",
+          "Speciation requires **reproductive isolation** and **differential selection**. The sea prevents interbreeding between island and mainland birds, so the two populations are isolated. On the island, birds with heritable variation giving deeper, stronger beaks obtain more food and leave more offspring, whereas different beaks remain advantageous on the mainland. Over many generations the populations diverge until they can no longer interbreed. Changes acquired during an individual's lifetime are not inherited.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m5-q28",
@@ -3356,7 +3356,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Recall the absolute lower sanity bound for Simpson's reciprocal diversity index D (even in a single-species monoculture).",
-          "Check what value you get if you compute 1 / 4.14 instead of 4.14.",
+          "Try an example: if the correct value were about 4.14, dividing the wrong way round would give 1 / 4.14, which is about 0.24.",
         ],
         explanation:
           "**Simpson's reciprocal diversity index** {{D = (N(N - 1)) / (Σ n(n - 1))}} has an absolute minimum of **1** (for a monoculture) and increases toward or above the number of abundant species in diverse plots. Reporting {{D = 0.24}} (< 1) proves the student **inverted the fraction**, calculating the same-species probability {{(Σ n(n - 1)) / (N(N - 1))}} instead of its reciprocal.",
@@ -3839,7 +3839,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Use the dichotomous key below to identify an arthropod specimen displaying a segmented body, three pairs of jointed legs, and hardened front wing covers (elytra) shielding membranous hindwings:\n\n1a. More than 3 pairs of jointed legs → go to 2\n1b. Exactly 3 pairs of jointed legs → go to 3\n2a. 4 pairs of legs; body in two main regions → *Araneus*\n2b. Over 10 pairs of legs; elongated multi-segmented body → *Lithobius*\n3a. Front wings hardened into protective covers (elytra) → *Carabus*\n3b. All four wings membranous and covered in overlapping scales → *Papilio*",
+          "A student writes out the binomial names of six arthropods found in a garden survey, but only one name follows the conventions of the binomial system. Which genus appears in the correctly written name?\n\nViolet ground beetle → *Carabus violaceus*\nSwallowtail butterfly → *Papilio Machaon*\nGarden spider → *araneus diadematus*\nBrown centipede → *Lithobius Forficatus*\nSeven-spot ladybird → *coccinella septempunctata*\nHoney bee → *Apis Mellifera*",
         options: [
           "*Carabus*",
           "*Papilio*",
@@ -3848,11 +3848,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Begin at couplet 1: count the pairs of jointed legs on the specimen (3 pairs → 1b).",
-          "At couplet 3, match hardened front wing covers (elytra) to the correct beetle genus.",
+          "Check each name against the rules: the genus name comes first and begins with a capital letter.",
+          "The second (species) name must be written entirely in lower case.",
         ],
         explanation:
-          "Having exactly 3 pairs of jointed legs leads via **1b** to couplet 3. At couplet 3, hardened front wing covers (elytra) shielding membranous hindwings identify the beetle genus ***Carabus*** (3a), whereas *Papilio* (3b) has scale-covered butterfly wings and *Araneus*/*Lithobius* have more than 3 pairs of legs.",
+          "A binomial name consists of the **genus** name, beginning with a capital letter, followed by the **species** name written entirely in lower case. Only ***Carabus violaceus*** follows both rules. The names given for *Papilio*, *Lithobius* and *Apis* wrongly capitalise the species name, and those given for *Araneus* and *Coccinella* wrongly begin the genus name with a lower-case letter.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m6-q22",
@@ -3885,20 +3885,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Several species of desert whiptail lizards consist exclusively of females that reproduce asexually by parthenogenesis (unfertilized eggs develop directly into genetic clones of the mother). Why does Ernst Mayr's **biological species concept** break down for these lizards?",
+          "Two populations of small brown warblers are almost identical in size, plumage and skeleton and were originally described as a single species. Field studies then show that they breed in the same forests but never mate with one another, because the males sing different songs. How should the two populations be classified under the **biological species concept**, and why?",
         options: [
-          "Parthenogenetic lizards lack DNA genomes and therefore cannot carry binomial scientific names",
-          "Female-only lineages produce sterile F₁ mules every time they lay unfertilized eggs in desert burrows",
-          "Whiptail lizards transfer plasmids horizontally between unrelated vertebrate genera during mating",
-          "Because individuals never interbreed sexually, the criterion of interbreeding to produce fertile offspring cannot be tested",
+          "As one species, because organisms with the same morphology always belong to the same species",
+          "As one species, because they live in the same habitat and eat the same food",
+          "As two species, because populations with different songs must have different numbers of chromosomes",
+          "As two species, because they do not interbreed to produce fertile offspring even though they look alike",
         ],
         answerIndex: 3,
         hints: [
-          "Focus strictly on the operational definition of the biological species concept: interbreeding in nature to yield fertile offspring.",
-          "Notice that an exclusively asexual lineage never interbreeds at all, even within its own population.",
+          "The biological species concept is based on interbreeding and fertile offspring, not on appearance.",
+          "Ask whether alleles can pass between the two populations if their members never mate with one another.",
         ],
         explanation:
-          "Because parthenogenetic whiptail lizards (like bacteria and clonal fungi) reproduce **asexually without interbreeding**, biologists cannot test whether two populations interbreed to produce fertile offspring. Taxonomists therefore classify asexual lineages using morphological, ecological, and genomic similarity instead.",
+          "Under the **biological species concept** a species is a group of organisms that can interbreed to produce **fertile offspring**. The two warbler populations share a habitat but never interbreed, so they are separate species, even though the original description based on **morphology** could not tell them apart. Similar appearance alone does not show that organisms belong to one species.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m6-q24",

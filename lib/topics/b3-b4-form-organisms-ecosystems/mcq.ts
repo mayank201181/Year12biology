@@ -951,7 +951,7 @@ export const mcqPapers: Paper[] = [
           "Multiply the breathing frequency (breaths min⁻¹) by the tidal volume (0.48 dm³).",
         ],
         explanation:
-          "Breathing frequency per minute is {{f = 5 * (60 / 20) = 15}} breaths min⁻¹. Pulmonary ventilation rate {{V_E = V_T * f = 0.48 * 15 = 7.2}} {{dm^3 min^(-1)}}. Forgetting to convert 20 seconds to 1 minute yields the common slip {{5 * 0.48 = 2.4}} {{dm^3}}, while doubling instead of tripling yields 4.8 or 9.6.",
+          "Breathing frequency per minute is {{f = 5 * (60 / 20) = 15}} breaths min⁻¹. Pulmonary ventilation rate {{V_E = V_T * f = 0.48 * 15 = 7.2}} {{dm^3 min^(-1)}}. Forgetting to convert 20 seconds to 1 minute yields the common slip {{5 * 0.48 = 2.4}} {{dm^3}}, while doubling instead of tripling yields 4.8 {{dm^3 min^(-1)}} and treating the 20 seconds as 20 breaths per minute yields 9.6 {{dm^3 min^(-1)}}.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m2-q23",
@@ -1066,7 +1066,7 @@ export const mcqPapers: Paper[] = [
           "Recall that xylem transport is completely passive and relies on intermolecular hydrogen bonding.",
         ],
         explanation:
-          "Inside xylem vessels, **cohesion** (hydrogen bonds between neighbouring water molecules) prevents the water column from snapping under negative tension, while **adhesion** (hydrogen bonds between polar water molecules and hydrophilic cellulose/lignin xylem walls) helps support the vertical water column against gravity.",
+          "Inside xylem vessels, **cohesion** (hydrogen bonds between neighbouring water molecules) prevents the water column from snapping under negative tension, while **adhesion** (hydrogen bonds between polar water molecules and hydrophilic cellulose in xylem walls) helps support the vertical water column against gravity.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m2-q28",
@@ -2711,20 +2711,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Predict",
         guideRef: "gas-exchange-haemoglobin",
         question:
-          "A potted herbaceous plant is transferred from a moist greenhouse into a hot, dry, windy room with rapidly drying soil. Which physiological sequence explains how the plant limits severe wilting?",
+          "A clear nail-varnish cast of the **lower epidermis** of a leaf is viewed under a microscope whose field of view has an area of **0.125 mm²**. Four randomly chosen fields contain **22, 26, 25 and 27** stomata. Predict the best estimate of the total number of stomata on the lower surface of a leaf of area **12 cm²**.",
         options: [
-          "Guard cells actively pump K⁺ inward, lowering internal solute concentration so water exits by osmosis and opens stomata wider",
-          "Abscisic acid breaks down cellulose microfibrils in guard-cell walls so stomata permanently fuse open",
-          "Guard cells synthesize extra waxy cuticle inside the pore while xylem vessels switch from tension to positive root pumping",
-          "Drought triggers abscisic acid release, causing K⁺ efflux from guard cells so water leaves by osmosis and flaccid guard cells close stomata",
+          "2.4 × 10³ stomata",
+          "3.0 × 10⁴ stomata",
+          "3.75 × 10³ stomata",
+          "2.4 × 10⁵ stomata",
         ],
         answerIndex: 3,
         hints: [
-          "Recall which plant hormone signals drought stress to stomatal guard cells.",
-          "Trace the ion movement (K⁺ efflux), osmotic water exit, loss of turgor (flaccidity), and resulting stomatal closure.",
+          "Find the mean count per field of view, then divide by the field area (0.125 mm²) to get the stomatal density in stomata mm⁻².",
+          "Convert the leaf area to mm² (1 cm² = 100 mm²) before multiplying by the stomatal density.",
         ],
         explanation:
-          "Under water stress, plants produce **abscisic acid (ABA)**, which triggers **{{K^+}} efflux** out of guard cells. Lowering the internal solute concentration causes water to exit guard cells by **osmosis**; as turgor drops, the guard cells become **flaccid** and collapse inward to **close the stomata**, curbing transpiration.",
+          "Mean count per field = {{(22 + 26 + 25 + 27) / 4 = 25}} stomata. **Stomatal density** = {{25 / 0.125 = 200}} stomata mm⁻². Leaf area = {{12 * 100 = 1200}} {{mm^2}}, so the estimated total = {{200 * 1200 = 240000}} = 2.4 × 10⁵ stomata. Leaving the leaf area as 12 gives 2.4 × 10³, treating the mean count of 25 as a density per mm² gives 3.0 × 10⁴, and multiplying by the field area instead of dividing by it gives 3.75 × 10³.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m5-q25",
@@ -2734,20 +2734,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Compare",
         guideRef: "transport-circulation-plants",
         question:
-          "In mammalian **double circulation**, why is it functionally vital that the **pulmonary circuit** operates at a much **lower blood pressure** than the **systemic circuit**?",
+          "Blood enters **arteries** in high-pressure surges each time the ventricles contract. Compared with a **vein** of similar external diameter, which wall features allow an artery to withstand and maintain this high blood pressure?",
         options: [
-          "Lower pulmonary pressure protects delicate single-cell alveolar capillaries from fluid leakage while giving blood time to oxygenate fully",
-          "Lower pulmonary pressure forces blood to bypass capillaries completely so red blood cells travel straight from arteries into veins",
-          "Lower pulmonary pressure prevents oxygenated blood from entering the left atrium before systemic muscles finish exercising",
-          "Lower pulmonary pressure increases blood velocity tenfold across the lungs so carbon dioxide diffuses backward into plasma",
+          "A thicker wall with more elastic fibres that stretch and recoil and more smooth muscle, surrounding a narrower lumen",
+          "A thinner wall with pocket valves along its length and a wider lumen that is easily squeezed by skeletal muscles",
+          "A wall only one endothelial cell thick with pores that let plasma leak out to relieve the pressure",
+          "A rigid lignified wall with no living cells so the vessel diameter can never change",
         ],
         answerIndex: 0,
         hints: [
-          "Think about what would happen to thin alveolar walls and tiny pulmonary capillaries if blood slammed into them at 16 kPa systemic pressure.",
-          "Connect lower pressure with preventing alveolar fluid buildup (oedema) and maintaining adequate transit time for gas exchange.",
+          "Think about which vessel type must resist bursting at high pressure, and which tissue layers in its wall give strength and stretch.",
+          "Connect the stretch of elastic fibres during each pulse with their recoil between heartbeats, which keeps blood moving forward.",
         ],
         explanation:
-          "Separating the low-pressure **pulmonary circuit** (pumped by the thinner-walled right ventricle) from the high-pressure **systemic circuit** (pumped by the thick left ventricle) prevents high hydrostatic pressure from rupturing delicate alveolar capillaries or flooding alveoli with fluid (oedema), while allowing rapid high-pressure delivery to distant body tissues.",
+          "**Arteries** carry blood away from the heart at high pressure, so their walls are **thick** with abundant **elastic fibres**, **smooth muscle** and tough outer collagen around a relatively **narrow lumen**. The elastic fibres stretch as each pulse of blood arrives and then **recoil** between heartbeats, maintaining pressure and smoothing flow, while the muscle layer adjusts lumen diameter. Veins carry low-pressure blood and instead have thinner walls, wider lumens and pocket valves; walls one cell thick belong to capillaries.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m5-q26",

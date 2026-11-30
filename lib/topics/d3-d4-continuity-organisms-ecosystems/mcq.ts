@@ -1128,7 +1128,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "**Bioaccumulation** tracks the progressive concentration increase of a persistent lipophilic substance within an **individual organism** over time when uptake outpaces excretion. **Biomagnification** describes the sharp multiplication of toxin concentration across **higher trophic levels** in a food chain because ~90% of biomass is respired away at each link while the persistent toxin is retained.",
+          "**Bioaccumulation** tracks the progressive concentration increase of a persistent lipophilic substance within an **individual organism** over time when uptake outpaces excretion. **Biomagnification** describes the sharp multiplication of toxin concentration across **higher trophic levels** in a food chain because each consumer eats many times its own mass of food, most of which is lost through respiration and egestion while the persistent toxin is retained.",
         hints: [
           "Contrast 'within ONE individual over time' versus 'across MULTIPLE trophic levels up a food chain'.",
         ],
@@ -2648,20 +2648,20 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "reproduction-homeostasis",
         question:
-          "When a dry barley seed absorbs water under suitable temperature and oxygen availability, which hormonal and enzymatic sequence mobilizes its stored food reserves for embryonic growth?",
+          "When a dry barley seed absorbs water under suitable temperature and oxygen availability, how are its stored food reserves mobilized to support growth of the embryo?",
         options: [
           "Insulin diffuses into the endosperm and triggers glycogen synthesis from atmospheric carbon dioxide",
           "Progesterone activates lipase inside the seed coat to build insoluble cellulose from maltose",
           "Chlorophyll absorbs sunlight underground to hydrolyse proteins directly into amino acids",
-          "Embryonic gibberellin stimulates aleurone cells to synthesize amylase, hydrolysing insoluble starch into soluble maltose and glucose",
+          "Enzymes such as amylase hydrolyse insoluble starch in the food store into soluble sugars, which are transported to the embryo for respiration and growth",
         ],
         answerIndex: 3,
         hints: [
-          "Name the plant hormone released by a rehydrated cereal embryo during germination.",
+          "Stored starch is insoluble, so it cannot be moved to the growing embryo until it has been digested.",
           "Identify the digestive enzyme that converts insoluble starch reserves into soluble sugars.",
         ],
         explanation:
-          "Water uptake rehydrates seed tissues and stimulates the embryo to secrete **gibberellin**. Gibberellin induces outer aleurone cells to synthesize **amylase**, which hydrolyses insoluble **starch** in the endosperm into soluble **maltose and glucose** transported to the embryo for aerobic respiration and growth.",
+          "Water uptake rehydrates the seed tissues and activates metabolism, including hydrolytic enzymes. **Amylase** hydrolyses insoluble **starch** in the endosperm into soluble **maltose**, which is transported to the embryo and used for aerobic respiration and growth until the seedling can photosynthesize.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m5-q23",
@@ -2717,7 +2717,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "inheritance-linked-chi",
         question:
-          "Haemophilia is an X-linked recessive condition (`X^h`). A carrier woman (`X^H X^h`) and an unaffected man (`X^H Y`) learn via ultrasound that they are expecting a **son**. Given that the child is male, what is the probability that he will have haemophilia?",
+          "Haemophilia is an X-linked recessive condition (`X^h`). A carrier woman (`X^H X^h`) and a man with haemophilia (`X^h Y`) learn via ultrasound that they are expecting a **daughter**. Given that the child is female, what is the probability that she will have haemophilia?",
         options: [
           "50%",
           "25%",
@@ -2726,11 +2726,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Notice the conditional wording: you already KNOW the child is a boy (he received his father's Y chromosome).",
-          "Look only at the two equally likely male outcomes (`X^H Y` vs `X^h Y`) rather than all four offspring boxes.",
+          "Notice the conditional wording: you already KNOW the child is a girl, so she received her father's only X chromosome (`X^h`).",
+          "Look only at the two equally likely female outcomes (`X^H X^h` vs `X^h X^h`) rather than all four offspring boxes.",
         ],
         explanation:
-          "Because the child is known to be male, he definitely inherited his father's `Y` chromosome and receives either `X^H` or `X^h` with equal likelihood from his carrier mother (`X^H X^h`). Among sons alone (`X^H Y` and `X^h Y`), the probability of haemophilia is **50%** (whereas 25% is the probability among *all* offspring before sex is known).",
+          "Because the child is known to be female, she definitely inherited her father's `X^h` chromosome and receives either `X^H` or `X^h` with equal likelihood from her carrier mother (`X^H X^h`). Among daughters alone (`X^H X^h` carrier and `X^h X^h` affected), the probability of haemophilia is **50%** (whereas 25% is the probability of an affected daughter among *all* offspring before sex is known).",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m5-q26",
@@ -2799,7 +2799,7 @@ export const mcqPapers: Paper[] = [
           "State when resistance mutations arise relative to drug exposure and what role the antibiotic plays.",
         ],
         explanation:
-          "First, genetic mutations (or plasmid transfers) conferring resistance occur **randomly prior to** antibiotic exposure, never 'in order to adapt'. Second, prokaryotes lack an immune system, so populations evolve antibiotic **resistance** (not immunity) as the drug selects against susceptible cells and resistant survivors reproduce.",
+          "First, genetic mutations (or plasmid transfers) conferring resistance occur **randomly prior to** antibiotic exposure, never 'in order to adapt'. Second, immunity refers to the lymphocyte and antibody response of an animal to a pathogen, which bacteria do not have, so bacterial populations evolve antibiotic **resistance** (not immunity) as the drug selects against susceptible cells and resistant survivors reproduce.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m5-q29",
