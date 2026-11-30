@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
     "Flip a single **−OH group** on carbon-1 of glucose and the starch in your lunch turns into the wood of your desk. Fold a 20-letter amino-acid alphabet along hydrophobic and hydrophilic rules and it builds both oxygen-hauling haemoglobin and tendon-reinforcing collagen. And divide one giant blob into trillions of microscopic rooms and you bypass the brutal `6/L` geometric wall that stops any amoeba from growing as big as a whale.",
   didYouKnow: [
     "Roughly **20–40% of your resting daily ATP budget** (and up to **60% inside active neurons**) is consumed by a single membrane protein: the **Na⁺/K⁺-ATPase pump** exporting 3 Na⁺ and importing 2 K⁺ every cycle.",
-    "Unfolding all ~300 million alveoli in a pair of human lungs spreads out roughly **70 m² of wafer-thin Type I pneumocyte surface area** — almost half a doubles tennis court folded inside your ribcage.",
+    "Unfolding all ~300 million alveoli in a pair of human lungs spreads out roughly **70 m² of wafer-thin Type I pneumocyte surface area** — roughly a quarter of a doubles tennis court folded inside your ribcage.",
     "Antarctic icefish living in **−1.8 °C** polar oceans pack up to twice as many **cis-polyunsaturated omega-3 fatty acids** into their neuronal membranes as tropical fish so their bilayers stay fluid instead of freezing solid.",
     "A single mature human red blood cell ejects its nucleus and mitochondria during maturation so it can pack roughly **270 million haemoglobin tetramers** inside a high-SA:V biconcave disc — carrying over a billion O₂ molecules at once without burning a single one.",
     "Because cellulose uses β-1,4 linkages with alternating 180° monomer flips, a strand of plant cellulose has a **tensile strength per unit mass comparable to steel**, yet is assembled purely from glucose and hydrogen bonds.",
@@ -49,7 +49,7 @@ export const extras: TopicExtras = {
         "Relate the sudden spike to **phospholipid kinetic energy** increasing bilayer fluidity AND **thermal denaturation of integral membrane proteins**, creating leaky pores.",
       ],
       maths:
-        "Plot absorbance (arbitrary units) against temperature (°C) to identify the steep **inflection threshold** (~55 °C) where membrane integrity fails, and compare against the lipid-dissolving effect of non-polar ethanol.",
+        "Plot absorbance (arbitrary units) against temperature (°C) to identify the steep **inflection threshold** (~55 °C) where membrane integrity fails, and compare against the lipid-dissolving effect of the organic solvent ethanol.",
     },
     {
       title: "Paper-Strip R-Group Folding Model [HL]",

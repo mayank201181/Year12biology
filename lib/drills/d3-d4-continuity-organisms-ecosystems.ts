@@ -503,7 +503,7 @@ const reproductionHomeostasis: Drill = {
         const context = rng.pick(["after eating rice", "after drinking fruit juice", "30 minutes after breakfast", "after a high-starch lunch", "following a glucose tolerance drink"]);
         const fastCtx = rng.pick(["after an overnight fast", "after 90 minutes of running", "after skipping breakfast", "during prolonged endurance cycling", "after 14 hours without food"]);
         if (high) {
-          const g = roundTo(rng.int(74, 128) / 10, 1);
+          const g = roundTo(rng.int(62, 98) / 10, 1);
           return {
             prompt: `A healthy student's blood glucose rises to **${num(g)} mmol dm⁻³** ${context}. State the **hormone** secreted by pancreatic β cells to restore the setpoint.`,
             answer: { type: "text", accept: ["insulin"], display: "Insulin" },
@@ -592,7 +592,7 @@ const reproductionHomeostasis: Drill = {
     if (tier === 2) {
       if (rng.bool(0.5)) {
         // Blood glucose percentage drop after insulin response
-        const start = rng.pick([8.0, 9.0, 10.0, 11.0, 12.0, 12.5, 14.0, 15.0]);
+        const start = rng.pick([8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0]);
         const dropPct = rng.pick([20, 25, 30, 40, 50, 60]);
         const end = roundTo(start * (1 - dropPct / 100), 2);
         return {

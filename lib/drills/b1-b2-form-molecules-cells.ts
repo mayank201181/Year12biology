@@ -604,12 +604,12 @@ export const drills: Drill[] = [
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       if (tier === 1) {
         const specimen = rng.pick([
-          "hepatocyte sample",
-          "pancreatic biopsy",
-          "leaf mesophyll micrograph",
-          "human epithelial culture",
-          "mammalian kidney section",
-          "cultured yeast micrograph",
+          "eukaryotic cell sample",
+          "eukaryotic tissue biopsy",
+          "eukaryotic tissue micrograph",
+          "eukaryotic cell culture",
+          "eukaryotic tissue section",
+          "eukaryotic cell micrograph",
         ]);
         const code = rng.int(101, 989);
         const items: Array<{ clue: string; accept: string[]; explain: string }> = [
@@ -696,7 +696,7 @@ export const drills: Drill[] = [
           const cell = rng.pick(["a hepatocyte", "a palisade mesophyll cell", "a pancreatic acinar cell", "a skeletal muscle fibre"]);
           const org = rng.pick([
             { name: "mitochondrion", count: 2 },
-            { name: "chloroplast", count: 2 },
+            { name: "peroxisome", count: 1 },
             { name: "nucleus", count: 2 },
             { name: "lysosome", count: 1 },
             { name: "Golgi apparatus cisterna", count: 1 },

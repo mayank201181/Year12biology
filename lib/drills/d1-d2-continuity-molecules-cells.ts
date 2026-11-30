@@ -253,18 +253,18 @@ const transcriptionPcrDrill: Drill = {
 // DRILL 2 (SL, Level 1 — Sprint-ready): Mitotic Index & Division Counts
 // =============================================================================
 const ORGANISMS = [
-  "fruit fly",
-  "garden pea",
-  "onion",
-  "maize",
-  "honeybee",
-  "mosquito",
-  "frog",
-  "mouse",
-  "house cat",
-  "red fox",
-  "chimpanzee",
-  "potato",
+  "insect species",
+  "flowering plant species",
+  "lily species",
+  "grass species",
+  "beetle species",
+  "fly species",
+  "amphibian species",
+  "rodent species",
+  "mammal species",
+  "bird species",
+  "primate species",
+  "fern species",
 ] as const;
 
 const mitoticDivisionDrill: Drill = {
@@ -400,7 +400,7 @@ const mitoticDivisionDrill: Drill = {
     // Tier 3: inverse MI (interphase cells), non-disjunction zygote, chromatids after Meiosis I
     const mode = rng.int(1, 3);
     if (mode === 1) {
-      const total = rng.pick([120, 150, 160, 200, 240, 250, 300] as const);
+      const total = rng.pick([120, 150, 160, 200, 400, 250, 300] as const);
       const pctChoices = total === 120 ? [15, 20, 25, 30, 35] : total === 160 ? [15, 20, 25, 30, 35] : [12, 16, 18, 22, 24, 28, 32, 36];
       const pct = rng.pick(pctChoices);
       const mitotic = Math.round((pct * total) / 100);
@@ -647,7 +647,7 @@ const waterPotentialDrill: Drill = {
     const p1 = roundTo(slope * (cIso - c1), 1);
     const p2 = roundTo(-slope * (c2 - cIso), 1);
     return {
-      prompt: `In a ${tissue} osmosis experiment, strips gain **+${p1.toFixed(1)}%** mass at \`${c1.toFixed(2)} mol dm⁻³\` sucrose and lose **${num(p2)}%** mass at \`${c2.toFixed(2)} mol dm⁻³\`. Using linear interpolation, calculate the estimated **isotonic sucrose concentration** (in \`mol dm⁻³\`, to 2 d.p.).`,
+      prompt: `In a ${tissue} osmosis experiment, strips gain **+${p1.toFixed(1)}%** mass at \`${c1.toFixed(2)} mol dm⁻³\` sucrose and change by **${num(p2)}%** in mass at \`${c2.toFixed(2)} mol dm⁻³\`. Using linear interpolation, calculate the estimated **isotonic sucrose concentration** (in \`mol dm⁻³\`, to 2 d.p.).`,
       answer: { type: "number", value: cIso, tolerance: 0.006, display: `${cIso.toFixed(2)} mol dm⁻³` },
       hint: `Find gradient {{(${num(p2)} - ${p1.toFixed(1)}) / (${c2.toFixed(2)} - ${c1.toFixed(2)})}}, then solve for the concentration where %Δm = 0.`,
       solution: [

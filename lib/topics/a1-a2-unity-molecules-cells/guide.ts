@@ -38,7 +38,7 @@ Life originated in aqueous solution, and every metabolic reaction inside cytopla
 | **High thermal conductivity** | Closely packed H-bonded molecules transfer kinetic energy rapidly (~25× faster than air) | Marine endotherms lose heat quickly in cold water and need thick blubber (ringed seal) or trapped-air feathers (black-throated loon) |
 | **Buoyancy & viscosity** | High density (~{{1000}} kg m⁻³) gives upward buoyant force; H-bonds resist shear flow | Supports large aquatic organisms against gravity (reducing skeletal load), while demanding streamlined bodies (ringed seal, loon) to overcome drag |
 
-**Contrasting physical properties in air vs water (IB case study):** Compare the **black-throated loon** (*Gavia arctica*) and the **ringed seal** (*Pusa hispida*). In water, high buoyancy supports body mass effortlessly, whereas air provides negligible buoyancy — forcing the loon to rely on lightweight hollow bones and large wings for lift. Conversely, water's high viscosity creates substantial drag (solved by streamlined flippers and webbed feet placed posteriorly) and its high thermal conductivity drains body heat rapidly (countered by seal blubber and oil-waterproofed plumage).
+**Contrasting physical properties in air vs water (IB case study):** Compare the **black-throated loon** (*Gavia arctica*) and the **ringed seal** (*Pusa hispida*). In water, high buoyancy supports body mass effortlessly, whereas air provides negligible buoyancy — so in flight the loon must generate all of its lift with its wings (unusually for a bird, its bones are dense and solid, which helps it dive). Conversely, water's high viscosity creates substantial drag (solved by streamlined flippers and webbed feet placed posteriorly) and its high thermal conductivity drains body heat rapidly (countered by seal blubber and oil-waterproofed plumage).
 
 #### Extraplanetary Origin of Water & the Goldilocks Zone [HL]
 Earth formed ~4.5 billion years ago at temperatures too high to retain volatile surface water initially. Most planetary scientists explain Earth's abundant oceans through delivery by water-rich **asteroids** (carbonaceous chondrites) during the Late Heavy Bombardment, retained because Earth has sufficient **gravitational pull** to prevent water vapour escaping to space and moderate temperatures that keep water liquid. Astrobiologists searching for extraterrestrial life therefore prioritize exoplanets orbiting within their star's **habitable ("Goldilocks") zone** — the orbital distance range where surface temperatures permit stable **liquid water**.
@@ -441,9 +441,9 @@ For abiogenesis to transition from loose organic chemistry to a living cell, fou
 All cellular life — Bacteria, Archaea, and Eukarya — descends from the **Last Universal Common Ancestor (LUCA)**, an already cellular organism (not the very first protocell, but the most recent shared ancestor of all surviving lineages, since rival early lineages went extinct).
 
 - **Evidence for LUCA:** The **universal genetic code** (same triplet codons → same amino acids), universal use of **ATP** as energy currency, identical chirality (**L-amino acids** and **D-sugars**), shared core metabolic pathways (glycolysis), and conserved homologous genes (~355 core genes shared between deep bacterial and archaeal clades).
-- **Alkaline hydrothermal vents ("white smokers"):** Genomic reconstruction of LUCA's conserved genes suggests LUCA was an **obligate anaerobe**, **thermophile** (heat-loving), and **chemoautotroph** fixing {{CO_2}} using {{H_2}} and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents naturally provide warm, mineral-rich fluid, catalytic Fe–S surfaces, protection from lethal UV radiation, and **natural proton ({{H^+}}) concentration gradients** across thin porous mineral walls — mirroring modern chemiosmosis!
+- **Alkaline hydrothermal vents (e.g. Lost City):** Genomic reconstruction of LUCA's conserved genes suggests LUCA was an **obligate anaerobe**, **thermophile** (heat-loving), and **chemoautotroph** fixing {{CO_2}} using {{H_2}} and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents naturally provide warm, mineral-rich fluid, catalytic Fe–S surfaces, protection from lethal UV radiation, and **natural proton ({{H^+}}) concentration gradients** across thin porous mineral walls — mirroring modern chemiosmosis!
 - **Estimating the timing of early life & LUCA:**
-  - **Stromatolites** (layered fossilized microbial mats built by ancient prokaryotes): well-documented back to **~3.4–3.7 billion years ago (Ga)**.
+  - **Stromatolites** (layered fossilized microbial mats built by ancient prokaryotes): well-documented back to **~3.5 billion years ago (Ga)**, with contested claims to ~3.7 Ga.
   - **Isotopic carbon signatures:** Living enzymes preferentially fix lighter **¹²C** over **¹³C**; carbon-12-enriched graphite inclusions in ancient zircon/sedimentary rocks hint at biological carbon fixation by **~3.7–4.1 Ga**.
   - **Molecular clocks:** Comparing mutation accumulation in highly conserved ribosomal RNA and core genes places **LUCA** around **3.8–4.2 Ga**, soon after Earth's oceans stabilized.`,
       diagram: `<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-stage abiogenesis pathway from prebiotic Earth and Miller-Urey monomers, through amphipathic vesicle protocells and RNA World ribozymes, to LUCA at alkaline hydrothermal vents around 3.8 to 4.2 billion years ago.">
@@ -574,12 +574,12 @@ Bacteriophage λ is a **temperate phage** capable of two alternative replication
 
 1. **Lytic cycle (rapid host destruction):**
    - **Attachment & entry:** Tail fibres bind specific *E. coli* surface receptors; viral dsDNA is injected into the cytoplasm.
-   - **Biosynthesis:** Host chromosome is degraded; host RNA polymerase and 70S ribosomes transcribe and translate viral genes to copy phage DNA and assemble capsid/tail proteins.
+   - **Biosynthesis:** Host RNA polymerase and 70S ribosomes transcribe and translate viral genes to copy phage DNA and assemble capsid/tail proteins.
    - **Assembly & lysis:** New virions self-assemble; phage **lysozyme** digests the peptidoglycan cell wall, bursting (lysing) the bacterium and releasing dozens to hundreds of progeny phages.
 2. **Lysogenic cycle (dormant vertical transmission):**
    - After DNA injection, phage integrase inserts viral DNA directly into the host bacterial chromosome, forming a dormant **prophage**.
    - A phage **repressor protein** silences lytic genes so the bacterium survives and divides normally by binary fission, copying the prophage into every daughter cell.
-   - Under host **stress** (e.g. UV damage, nutrient depletion), the repressor breaks down, the prophage **excises** from the host chromosome, and the phage switches into the **lytic cycle** to escape a dying host!
+   - Under host **stress** (e.g. UV or chemical DNA damage), the repressor breaks down, the prophage **excises** from the host chromosome, and the phage switches into the **lytic cycle** to escape a dying host!
 
 ---
 
@@ -654,7 +654,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
   <!-- Lytic column -->
   <rect x="330" y="106" width="128" height="106" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
   <text x="394" y="124" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b">Lytic Cycle</text>
-  <text x="394" y="143" font-size="9.8" text-anchor="middle" fill="#334155">Host DNA degraded</text>
+  <text x="394" y="143" font-size="9.8" text-anchor="middle" fill="#334155">Host machinery hijacked</text>
   <text x="394" y="160" font-size="9.8" text-anchor="middle" fill="#334155">Copy phage DNA &amp; coats</text>
   <text x="394" y="177" font-size="9.8" text-anchor="middle" fill="#334155">Assemble virions</text>
   <text x="394" y="196" font-size="10" font-weight="700" text-anchor="middle" fill="#dc2626">Host lysis → release</text>
@@ -668,7 +668,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
   <!-- Induction arrow -->
   <path d="M 484 188 L 462 188" stroke="#d97706" stroke-width="2.5"/>
   <polygon points="462,183 454,188 462,193" fill="#d97706"/>
-  <text x="471" y="232" font-size="10" font-weight="700" text-anchor="middle" fill="#b45309">Host stress (UV / starvation) induces excision → Lytic cycle</text>
+  <text x="471" y="232" font-size="10" font-weight="700" text-anchor="middle" fill="#b45309">Host stress (UV / DNA damage) induces excision → Lytic cycle</text>
   <text x="471" y="246" font-size="9.8" text-anchor="middle" fill="#64748b">RNA viruses lack proofreading → rapid antigenic drift &amp; resistance</text>
 </svg>`,
       diagramCaption:
@@ -677,7 +677,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
         {
           title: "Viral Lytic Amplification & RNA Polymerase Error Rate [HL]",
           problem:
-            "(a) A single bacteriophage λ infects a dense *E. coli* culture and completes **3** consecutive lytic cycles with a burst size of **100** virions per infected host cell (assume every released virion infects a new cell). Calculate the total number of virions produced. (b) SARS-CoV-2 has a genome of **30 000** nucleotides and an RNA polymerase error rate of {{1.0 * 10^(-4)}} mutations per nucleotide copied. Calculate the expected average number of mutations per genome copy.",
+            "(a) A single bacteriophage λ infects a dense *E. coli* culture and completes **3** consecutive lytic cycles with a burst size of **100** virions per infected host cell (assume every released virion infects a new cell). Calculate the number of virions released at the end of the third cycle. (b) SARS-CoV-2 has a genome of **30 000** nucleotides and an RNA polymerase error rate of {{1.0 * 10^(-4)}} mutations per nucleotide copied. Calculate the expected average number of mutations per genome copy.",
           steps: [
             "(a) After {{k}} consecutive lytic cycles from {{N_0}} initial phage with burst size {{B}}, the virion count is {{N = N_0 * B^k}}.",
             "Substitute {{N_0 = 1}}, {{B = 100}}, {{k = 3}}: {{N = 1 * 100^3 = 1000000}} ({{1.0 * 10^6}}) virions.",
@@ -782,7 +782,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       },
       {
         front: "Contrast the lytic and lysogenic cycles of bacteriophage lambda.",
-        back: "Lytic: phage injects dsDNA, degrades host DNA, uses host machinery to build virions, and lyses (bursts) the bacterium. Lysogenic: phage DNA integrates into host chromosome as a dormant prophage copied during binary fission until stress induces excision into the lytic cycle.",
+        back: "Lytic: phage injects dsDNA, uses host machinery to build virions, and lyses (bursts) the bacterium. Lysogenic: phage DNA integrates into host chromosome as a dormant prophage copied during binary fission until stress induces excision into the lytic cycle.",
         level: "HL",
       },
       {

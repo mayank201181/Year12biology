@@ -27,7 +27,7 @@ export const extras: TopicExtras = {
         "Now simulate a **founder effect**: blindly pull just **6 beans** (3 founders) into a second cup and recalculate `p` and `q` — repeat 5 times to watch random genetic drift diverge wildly from 0.60 / 0.40!",
       ],
       maths:
-        "Expected genotypes under HWE: {{p^2 = 0.36}} (18 AA), {{2pq = 0.48}} (24 Aa), {{q^2 = 0.16}} (8 aa). Compute {{χ^2 = Σ((O - E)^2 / E)}} with {{df = 1}} (critical value `3.841` at `p = 0.05`).",
+        "Expected genotypes under HWE: {{p^2 = 0.36}} (18 AA), {{2pq = 0.48}} (24 Aa), {{q^2 = 0.16}} (8 aa). Compute {{χ^2 = Σ((O - E)^2 / E)}} with {{df = 2}} (critical value `5.991` at `p = 0.05`; three genotype classes and `p`, `q` fixed by the bag rather than estimated from your sample).",
     },
     {
       title: "Corn-Kernel Dihybrid χ² Goodness-of-Fit Investigation",
@@ -148,6 +148,6 @@ export const extras: TopicExtras = {
   history: {
     title: "The Fly Room & the World's First Chromosome Map (1910–1913)",
     story:
-      "In a cramped, banana-scented laboratory at Columbia University nicknamed the **Fly Room**, biologist **Thomas Hunt Morgan** bred millions of *Drosophila melanogaster* fruit flies in recycled milk bottles. When a single white-eyed male appeared in 1910, Morgan's crosses revealed that eye colour segregated strictly with biological sex — providing the first direct proof that Mendelian genes physically sit on chromosomes (X-linked inheritance). Soon after, Morgan's group crossed flies for two traits on the same chromosome and noticed a stunning anomaly: instead of Mendel's 1 : 1 : 1 : 1 test-cross ratio, parental combinations dominated while rare recombinant flies appeared in fixed percentages. In 1913, Morgan's 19-year-old undergraduate **Alfred Sturtevant** realised that recombination frequency measures physical distance along a chromosome; skipping his homework for one sleepless night, he drew the world's very first linear genetic map — establishing the exact recombination-frequency method still tested in IB Biology HL today.",
+      "In a cramped, banana-scented laboratory at Columbia University nicknamed the **Fly Room**, biologist **Thomas Hunt Morgan** bred millions of *Drosophila melanogaster* fruit flies in recycled milk bottles. When a single white-eyed male appeared in 1910, Morgan's crosses revealed that eye colour segregated strictly with biological sex — providing the first direct proof that Mendelian genes physically sit on chromosomes (X-linked inheritance). Soon after, Morgan's group crossed flies for two traits on the same chromosome and noticed a stunning anomaly: instead of Mendel's 1 : 1 : 1 : 1 test-cross ratio, parental combinations dominated while rare recombinant flies appeared in fixed percentages. In 1911, Morgan's 19-year-old undergraduate **Alfred Sturtevant** realised that recombination frequency measures physical distance along a chromosome; skipping his homework for one sleepless night, he drew the world's very first linear genetic map (published in 1913) — establishing the exact recombination-frequency method still tested in IB Biology HL today.",
   },
 };

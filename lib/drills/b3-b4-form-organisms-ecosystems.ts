@@ -577,7 +577,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         if (rng.bool(0.6)) {
           // Exact clean % of fundamental niche occupied as realized niche
-          const fundWidth = rng.pick([2.0, 2.5, 4.0, 5.0, 8.0, 10.0, 20.0, 40.0] as const);
+          const fundWidth = rng.pick([2.0, 3.0, 4.0, 5.0, 8.0, 10.0, 20.0, 40.0] as const);
           const pct = rng.pick([20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80] as const);
           const realWidth = roundTo((fundWidth * pct) / 100, 2);
           const base = roundTo(rng.int(1, 10) * 0.5, 1);
@@ -586,7 +586,7 @@ export const drills: Drill[] = [
           const axis = rng.pick([
             { label: "tidal elevation", unit: "m", species: "an intertidal barnacle" },
             { label: "soil salinity", unit: "‰", species: "a coastal halophyte" },
-            { label: "soil pH", unit: "pH units", species: "a wetland sedge" },
+            { label: "soil moisture", unit: "% water by mass", species: "a wetland sedge" },
             { label: "water temperature", unit: "°C", species: "a stream invertebrate" },
           ] as const);
           const lostPct = 100 - pct;

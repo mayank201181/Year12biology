@@ -181,7 +181,7 @@ export const guide: TopicGuide = {
         "[HL] To tell secondary from tertiary stabilization, ask: are the bonds between the **repeating peptide backbone** (2°) or between **variable R-groups** (3°)?",
       ],
       thinkDeeper:
-        "Why does substituting a single polar glutamate (Glu) for non-polar valine (Val) on the outer surface of haemoglobin's β-chain (sickle-cell mutation) cause haemoglobin tetramers to polymerize into rigid fibres under low oxygen?",
+        "Why does replacing a single polar glutamate (Glu) with non-polar valine (Val) on the outer surface of haemoglobin's β-chain (sickle-cell mutation) cause haemoglobin tetramers to polymerize into rigid fibres under low oxygen?",
     },
 
     // =========================================================================

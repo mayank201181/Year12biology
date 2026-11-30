@@ -70,7 +70,7 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
   <text x="190" y="230" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink-2)">Residual Volume (RV ≈ 1.2 dm³)</text>
   <!-- Y ticks -->
   <text x="46" y="62" text-anchor="end" font-size="10" fill="var(--ink-2)">6.0</text>
-  <text x="46" y="138" text-anchor="end" font-size="10" fill="var(--ink-2)">3.0</text>
+  <text x="46" y="156" text-anchor="end" font-size="10" fill="var(--ink-2)">3.0</text>
   <text x="46" y="212" text-anchor="end" font-size="10" fill="var(--ink-2)">1.2</text>
   <!-- Spirometer waveform -->
   <path d="M58 156 Q72 132 86 156 Q100 180 114 156 Q128 132 142 156 Q156 180 170 144 Q188 54 202 58 Q218 62 234 206 Q244 210 256 156 Q270 132 284 156 Q298 180 314 156" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
@@ -208,7 +208,7 @@ Each blood vessel class matches its structural form precisely to local blood pre
   2. **Ventricular systole (~0.3 s)**: Ventricular pressure spikes above atrial pressure → **AV valves slam shut ("lub" / S1)**. Pressure climbs until it exceeds aortic/pulmonary pressure → **semilunar valves open** and blood is ejected.
   3. **Diastole (~0.4 s)**: Ventricles relax; ventricular pressure falls below aortic pressure → **semilunar valves snap shut ("dub" / S2)** (producing the **dicrotic notch** on the aortic trace). When ventricular pressure falls below atrial pressure, AV valves reopen and passive filling resumes.
   - **Cardiac output**: {{CO = HR * SV}} (heart rate × stroke volume).
-- **Tissue fluid & lymph**: At the **arteriolar end** of a capillary bed, blood **hydrostatic pressure** (~4.3 kPa) exceeds plasma **oncotic (colloid osmotic) pressure** (~3.3 kPa from large plasma proteins like albumin), driving ultrafiltration of water, glucose, amino acids, and {{O_2}} out through fenestrations. At the **venular end**, hydrostatic pressure drops (~1.6 kPa) below oncotic pressure (~3.3 kPa), so ~90% of fluid returns by osmosis; the remaining ~10% (plus leaked proteins) drains into blind-ended **lymphatic capillaries** and re-enters the vena cava via the thoracic duct.
+- **Tissue fluid & lymph**: At the **arteriolar end** of a capillary bed, blood **hydrostatic pressure** (~4.3 kPa) exceeds plasma **oncotic (colloid osmotic) pressure** (~3.3 kPa from large plasma proteins like albumin), driving ultrafiltration of water, glucose, amino acids, and {{O_2}} out through fenestrations. At the **venular end**, hydrostatic pressure drops (~1.6 kPa) below oncotic pressure (~3.3 kPa), so ~90% of fluid returns by osmosis; the remaining ~10% (plus leaked proteins) drains into blind-ended **lymphatic capillaries** and re-enters the blood at the subclavian veins, mainly via the thoracic duct.
 - **Phloem pressure-flow (Münch) translocation**: Living **sieve tube elements** (perforated **sieve plates**, reduced cytoplasm, no nucleus) are metabolically supported via plasmodesmata by mitochondria-rich **companion cells**. At a **source** (photosynthesizing leaf or mobilized storage root), companion cells actively pump {{H^+}} ions out using ATP and cotransport **sucrose** into sieve tubes. High solute concentration lowers water potential, drawing water from adjacent xylem by osmosis and creating high **hydrostatic pressure**. At a **sink** (growing shoot tip, fruit, root), sucrose is actively or passively unloaded and respired or polymerized into insoluble **starch**, raising water potential so water exits back into xylem, sustaining bidirectional bulk mass flow along the pressure gradient.`,
       diagram: `<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left heart Wiggers cardiac cycle pressure graph on the left and phloem source to sink pressure-flow translocation beside xylem on the right">
   <rect x="0" y="0" width="720" height="300" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
@@ -388,7 +388,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
       diagram: `<svg viewBox="0 0 720 305" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of a relaxed sarcomere above and a contracted sarcomere below showing constant A-band and shortening I-band and H-zone">
   <rect x="0" y="0" width="720" height="305" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <!-- Top: Relaxed Sarcomere -->
-  <text x="360" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Relaxed Sarcomere (e.g. 2.6 μm) [HL]</text>
+  <text x="360" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Relaxed Sarcomere (e.g. 2.8 μm) [HL]</text>
   <!-- Z-lines (relaxed at x=80 and x=640) -->
   <line x1="80" y1="36" x2="80" y2="120" stroke="#112416" stroke-width="4.5"/>
   <line x1="640" y1="36" x2="640" y2="120" stroke="#112416" stroke-width="4.5"/>
@@ -423,7 +423,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
   <line x1="200" y1="132" x2="200" y2="274" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,4"/>
   <line x1="520" y1="132" x2="520" y2="274" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,4"/>
   <!-- Bottom: Contracted Sarcomere -->
-  <text x="360" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Contracted Sarcomere (e.g. 1.9 μm) — Z-lines Pulled Inward</text>
+  <text x="360" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Contracted Sarcomere (e.g. 2.2 μm) — Z-lines Pulled Inward</text>
   <!-- Z-lines moved inward by 60 px each -> x=140 and x=580 -->
   <line x1="140" y1="184" x2="140" y2="266" stroke="#112416" stroke-width="4.5"/>
   <line x1="580" y1="184" x2="580" y2="266" stroke="#112416" stroke-width="4.5"/>

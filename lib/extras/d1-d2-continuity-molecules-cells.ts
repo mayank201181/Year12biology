@@ -5,8 +5,8 @@ export const extras: TopicExtras = {
     "Every single human cell packs **2 metres of DNA** inside a nucleus only 6 μm wide, copies all 6.4 billion base pairs in a few hours with fewer than one error per billion bases, edits RNA transcripts into over 100,000 proteins, remembers which genes to silence via epigenetic tags [HL], and fights relentless osmotic water pressure across membranes only 7 nm thick. Welcome to the molecular and cellular engine of biological continuity and change.",
 
   didYouKnow: [
-    "In 1958, Matthew Meselson and Franklin Stahl proved semi-conservative DNA replication in what historian Frederic Holmes called **'the most beautiful experiment in biology'** — using nothing more than heavy ¹⁵N isotopes and a tabletop ultracentrifuge.",
-    "The thermostable **Taq DNA polymerase** that powers modern PCR tests was discovered in 1969 inside *Thermus aquaticus*, a pink heat-loving bacterium thriving at 75 °C in Mushroom Spring, Yellowstone National Park.",
+    "In 1958, Matthew Meselson and Franklin Stahl proved semi-conservative DNA replication in what molecular biologist John Cairns called **'the most beautiful experiment in biology'** — using heavy ¹⁵N isotopes and an analytical ultracentrifuge.",
+    "The thermostable **Taq DNA polymerase** that powers modern PCR tests comes from *Thermus aquaticus*, a heat-loving bacterium first described in 1969 (its polymerase was isolated in 1976) that grows best at about 70 °C and was found in Mushroom Spring, Yellowstone National Park.",
     "Humans have only ~20,000 protein-coding genes (fewer than a rice plant!), yet **alternative splicing** and post-translational modifications expand the human proteome past 100,000 distinct functional proteins.",
     "The **CRISPR–Cas9** gene-editing revolution began as a curiosity in yogurt-making bacteria (*Streptococcus thermophilus*): scientists noticed bacteria archiving tiny viral DNA spacers inside their own genome as an adaptive immune memory.",
     "Identical (monozygotic) twins share 100% of their nuclear DNA at birth, yet by age 50 their **epigenomes** differ at thousands of CpG methylation loci — explaining why one twin can develop asthma or diabetes while the other stays healthy.",
@@ -31,7 +31,7 @@ export const extras: TopicExtras = {
         "Read the x-intercept where `%Δm = 0%`: that molarity equals the isotonic osmolarity of your potato tissue!",
       ],
       maths:
-        "{{%Δm = ((m_f - m_i) / m_i) * 100%}}; linear interpolation between the bracketing positive and negative means estimates the exact isotonic point where {{Ψ_cell = Ψ_solution}} and {{Ψ_p = 0}}.",
+        "{{%Δm = ((m_f - m_i) / m_i) * 100%}}; linear interpolation between the bracketing positive and negative means estimates the exact isotonic point where {{Ψ_cell = Ψ_solution}}.",
     },
     {
       title: "Paper-Strip Frameshift vs Silent Mutation Lab",
@@ -87,6 +87,6 @@ export const extras: TopicExtras = {
   history: {
     title: "From Meselson & Stahl (1958) to Doudna & Charpentier's CRISPR Nobel (2020)",
     story:
-      "When Watson and Crick proposed the DNA double helix in 1953, they famously added one understated sentence: *'It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism.'* Five years later, two young researchers at Caltech—**Matthew Meselson** and **Franklin Stahl**—settled the debate between conservative, semi-conservative, and dispersive copying using heavy ¹⁵N isotopes and CsCl density centrifugation. Sixty-two years later, **Jennifer Doudna** and **Emmanuelle Charpentier** won the 2020 Nobel Prize in Chemistry for showing how a humble bacterial antiviral system (**CRISPR–Cas9**) could be reprogrammed with a single synthetic guide RNA to edit almost any gene on Earth—transforming humanity from passive readers of DNA continuity into precise authors of genetic change.",
+      "When Watson and Crick proposed the DNA double helix in 1953, they famously added one understated sentence: *'It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.'* Five years later, two young researchers at Caltech—**Matthew Meselson** and **Franklin Stahl**—settled the debate between conservative, semi-conservative, and dispersive copying using heavy ¹⁵N isotopes and CsCl density centrifugation. Sixty-two years later, **Jennifer Doudna** and **Emmanuelle Charpentier** won the 2020 Nobel Prize in Chemistry for showing how a humble bacterial antiviral system (**CRISPR–Cas9**) could be reprogrammed with a single synthetic guide RNA to edit almost any gene on Earth—transforming humanity from passive readers of DNA continuity into precise authors of genetic change.",
   },
 };

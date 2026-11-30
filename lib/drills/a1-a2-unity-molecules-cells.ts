@@ -665,8 +665,8 @@ const virusesReplicationDrill: Drill = {
         const n0 = rng.int(2, 25);
         const burst = rng.pick([30, 40, 50, 60, 80, 100, 120, 150, 200]);
         const ans = n0 * burst;
-        const host = rng.pick(["*Escherichia coli* cells", "bacterial host cells", "cultured epithelial cells", "helper T-lymphocytes"]);
-        const virus = rng.pick(["bacteriophage λ", "a lytic bacteriophage", "SARS-CoV-2", "influenza A"]);
+        const host = rng.pick(["*Escherichia coli* cells", "bacterial host cells", "cultured *E. coli* cells", "gut bacterial cells"]);
+        const virus = rng.pick(["bacteriophage λ", "a lytic bacteriophage", "bacteriophage T4", "a T2 bacteriophage"]);
         return {
           prompt: `During one lytic replication cycle of **${virus}**, **${n0}** infected ${host} each burst to release **${burst}** new virions. How many progeny virions are released in total?`,
           answer: { type: "number", value: ans, display: `${ans}` },

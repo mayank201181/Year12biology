@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
         "Slowly tilt the glass and pour an equal volume of **ice-cold alcohol** down the side so it forms a clear layer on top. Watch cloudy white threads of **precipitated DNA** rise at the interface (DNA is polar and insoluble in less-polar cold alcohol!).",
       ],
       maths:
-        "Strawberries are octoploid ({{8n = 56}} chromosomes per nucleus), giving **4× more DNA per cell** than diploid human cells! If each cell yields ~{{2.0 * 10^(-12)}} g of DNA, a visible {{10}} mg clump represents roughly {{(10 * 10^(-3)) / (2.0 * 10^(-12)) = 5 * 10^9}} lysed strawberry cells.",
+        "Strawberries are octoploid ({{8n = 56}} chromosomes per nucleus), giving **4× as many chromosome sets per cell** as a diploid organism (the strawberry genome is small, so each cell still holds less DNA than a human cell)! If each cell yields ~{{2.0 * 10^(-12)}} g of DNA, a visible {{10}} mg clump represents roughly {{(10 * 10^(-3)) / (2.0 * 10^(-12)) = 5 * 10^9}} lysed strawberry cells.",
     },
   ],
   bonusDiagrams: [
@@ -142,6 +142,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Fifteen Rejections and a Revolution: Lynn Margulis & Endosymbiosis",
     story:
-      "In 1966, a young American biologist named **Lynn Margulis** submitted a radical manuscript proposing that eukaryotic **mitochondria** and **chloroplasts** were once free-living bacteria engulfed by ancestral cells — turning evolutionary cooperation into the engine of complex life. Leading biology journals rejected her paper **fifteen times in a row**; one reviewer dismissed it outright as 'utter nonsense'. Yet Margulis persisted until the *Journal of Theoretical Biology* published it in 1967. Within fifteen years, rapid advances in electron microscopy and DNA sequencing vindicated her completely: mitochondrial and chloroplast genomes turned out to be **circular naked DNA** closely related to α-proteobacteria and cyanobacteria, translated on bacterial **70S ribosomes**! Like Erwin Chargaff dismantling the tetranucleotide dogma and Rosalind Franklin's sharp X-ray diffraction Photo 51 unlocking DNA's antiparallel helix, Margulis proved how stubborn empirical evidence eventually overturns even the most entrenched scientific orthodoxy.",
+      "In 1966, a young American biologist named **Lynn Margulis** submitted a radical manuscript proposing that eukaryotic **mitochondria** and **chloroplasts** were once free-living bacteria engulfed by ancestral cells — turning evolutionary cooperation into the engine of complex life. Leading biology journals rejected her paper **fifteen times in a row**; many biologists dismissed the idea outright. Yet Margulis persisted until the *Journal of Theoretical Biology* published it in 1967. Within fifteen years, rapid advances in electron microscopy and DNA sequencing vindicated her completely: mitochondrial and chloroplast genomes turned out to be **circular naked DNA** closely related to α-proteobacteria and cyanobacteria, translated on bacterial **70S ribosomes**! Like Erwin Chargaff dismantling the tetranucleotide dogma and Rosalind Franklin's sharp X-ray diffraction Photo 51 unlocking DNA's antiparallel helix, Margulis proved how stubborn empirical evidence eventually overturns even the most entrenched scientific orthodoxy.",
   },
 };

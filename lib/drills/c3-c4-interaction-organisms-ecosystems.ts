@@ -2,7 +2,7 @@ import type { Drill, Rng } from "./types.ts";
 import { big, clean, num, roundTo } from "./helpers.ts";
 
 const ACTIVITIES = [
-  "quiet resting",
+  "light jogging",
   "brisk walking",
   "steady jogging",
   "lap swimming",
@@ -451,7 +451,7 @@ export const drills: Drill[] = [
         }
 
         const species = rng.pick(MOTILE_SPECIES);
-        const qCount = rng.pick([10, 12, 15, 20]);
+        const qCount = rng.pick([10, 12, 16, 20]);
         const len = rng.int(4, 12) * 5;
         const wid = rng.int(3, 8) * 5;
         const area = len * wid;
@@ -758,7 +758,7 @@ export const drills: Drill[] = [
       const respPct = rng.pick([50, 60]);
       const nppPct = 100 - respPct; // 50% or 40%
       const npp = roundTo((gpp * nppPct) / 100, 0);
-      const e1 = rng.pick([10, 12, 15, 20]);
+      const e1 = rng.pick([5, 10, 15, 20]);
       const e2 = rng.pick([5, 8, 10]);
       const t2 = roundTo((npp * e1) / 100, 0);
       const t3 = roundTo((t2 * e2) / 100, 1);

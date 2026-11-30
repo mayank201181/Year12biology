@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Step onto the main trail of Singapore's **Bukit Timah Nature Reserve** — just 163 hectares of primary dipterocarp rainforest — and you are standing among **more native tree species than grow across the entire continent of North America**. Yet look inside the DNA of every tree, beetle, pangolin, and human walking that trail, and you will uncover the exact same four DNA bases, homologous chromosomes, and branching molecular family tree linking every living organism back to a single ancestor.",
+    "Step onto the main trail of Singapore's **Bukit Timah Nature Reserve** — just 163 hectares of primary dipterocarp rainforest — and you are standing in a forest famously said to hold **more tree species in a single hectare than grow across the whole of North America**. Yet look inside the DNA of every tree, beetle, pangolin, and human walking that trail, and you will uncover the exact same four DNA bases, homologous chromosomes, and branching molecular family tree linking every living organism back to a single ancestor.",
   didYouKnow: [
     "The tiny adder's-tongue fern (*Ophioglossum reticulatum*) packs an astonishing **{{2n = 1260}}** chromosomes into every somatic cell — over 27 times more than a human ({{2n = 46}}) — thanks to repeated ancient rounds of plant polyploidy!",
     "The rare Japanese canopy flower *Paris japonica* holds one of the largest known eukaryotic genomes at roughly **149 billion base pairs (149 Gbp)** — almost 50 times larger than the human genome (3.1 Gbp) — proving genome size does not equal organismal complexity.",

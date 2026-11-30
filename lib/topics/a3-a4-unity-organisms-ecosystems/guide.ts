@@ -624,7 +624,7 @@ Interspecific hybrids between two species with different chromosome sets are nor
 ### The Anthropogenic Biodiversity Crisis
 Over the past ~540 million years, fossil records show biodiversity generally rising despite five natural mass extinctions (such as the End-Cretaceous asteroid impact 66 Ma ago). Today, however, global assessments (IPBES, IUCN Red List) document extinction rates **100 to 1,000 times** higher than natural background rates — driven by human activity:
 - **Documented anthropogenic extinctions & ecosystem losses**: the North Island giant moa (*Dinornis novaezealandiae*, overhunted in New Zealand), the Caribbean monk seal (*Neomonachus tropicalis*, overexploited and disturbed), and massive clearance of mixed dipterocarp tropical rainforests in Southeast Asia for agriculture and logging.
-- **Five major drivers (HIPPO)**:
+- **Five major drivers** (compare the HIPPO mnemonic, whose second P is human Population growth):
   1. **Habitat destruction & fragmentation** (deforestation, agriculture, urbanisation — the single largest driver).
   2. **Invasive alien species** (outcompeting or preying on naive native species, e.g. brown tree snake in Guam, cane toad in Australia).
   3. **Pollution** (eutrophication, plastics, pesticides, oil spills, ocean acidification).

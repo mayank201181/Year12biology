@@ -715,7 +715,7 @@ export const drills: Drill[] = [
         const occ1Pct = rng.int(10, 18) * 5; // 50..90%
         const dropPct = rng.int(4, 14) * 5; // 20..70% relative reduction
         const r1 = roundTo((totalRec * occ1Pct) / 100, 0);
-        const r2 = roundTo(r1 * (1 - dropPct / 100), 1);
+        const r2 = roundTo(r1 * (1 - dropPct / 100), 0);
         const realDrop = roundTo(((r1 - r2) / r1) * 100, 1);
         const rem = roundTo(100 - realDrop, 1);
         return {

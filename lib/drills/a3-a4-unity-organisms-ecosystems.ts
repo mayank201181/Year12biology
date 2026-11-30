@@ -97,7 +97,7 @@ const ALLOPATRIC_CASES: ReadonlyArray<string> = [
 const SYMPATRIC_CASES: ReadonlyArray<string> = [
   "two *Howea* palm populations growing side-by-side on Lord Howe Island flowering six weeks apart due to soil pH",
   "two colour morphs of cichlid fish sharing one African crater lake mating exclusively with their own colour display",
-  "spontaneous genome doubling in an interspecific *Allium* grass hybrid creating a fertile tetraploid inside the parent meadow",
+  "spontaneous genome doubling in an interspecific *Allium* (wild onion) hybrid creating a fertile tetraploid inside the parent meadow",
   "two apple-maggot fly subpopulations in the same orchard switching to host fruits that ripen in different months",
   "two frog subpopulations living in the same rainforest pond diverging into distinct mating-call frequencies",
   "two insect subpopulations sharing one forest canopy becoming active at dawn versus midnight so they never mate",
@@ -296,10 +296,10 @@ export const drills: Drill[] = [
         if (rng.bool(0.5)) {
           // Sprint-friendly pre-summed exact clean D
           const cases: Array<[number, number]> = [
-            [10, 30], [10, 45], [10, 18], [12, 44], [12, 33], [12, 22], [12, 66],
-            [15, 60], [15, 70], [15, 42], [15, 35], [15, 105], [16, 48], [16, 60],
-            [16, 80], [16, 40], [16, 120], [20, 76], [20, 95], [20, 190], [21, 84],
-            [21, 105], [21, 140], [21, 70], [24, 138], [24, 184], [24, 276], [25, 100],
+            [10, 30], [10, 36], [10, 18], [12, 44], [12, 24], [12, 22], [12, 66],
+            [15, 60], [15, 70], [15, 42], [15, 84], [15, 28], [16, 48], [16, 60],
+            [16, 80], [16, 40], [16, 120], [20, 76], [20, 38], [20, 190], [21, 84],
+            [21, 120], [21, 140], [21, 70], [24, 138], [24, 184], [24, 276], [25, 100],
             [25, 120], [25, 150], [25, 200], [25, 300],
           ];
           const [N, sumNN] = rng.pick(cases);
@@ -660,7 +660,7 @@ export const drills: Drill[] = [
           };
         }
         // Sequence % identity
-        const L = rng.pick([200, 250, 400, 500, 800, 1000]);
+        const L = rng.pick([200, 300, 400, 500, 800, 1000]);
         const pctDiff = rng.int(2, 24);
         const d = clean((L * pctDiff) / 100);
         const pctId = 100 - pctDiff;
@@ -680,7 +680,7 @@ export const drills: Drill[] = [
 
       // Tier 3: Per-lineage rate molecular clock (watch factor of 2!)
       if (rng.bool(0.6)) {
-        const rL = rng.pick([0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.75, 0.8]);
+        const rL = rng.pick([0.1, 1, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.75, 0.8]);
         const rPair = clean(2 * rL);
         const step = rPair === 0.3 || rPair === 0.6 || rPair === 1.2 || rPair === 0.2 || rPair === 0.4 || rPair === 0.8 || rPair === 1.6 ? 5 : 2;
         const t = step * rng.int(3, 14);

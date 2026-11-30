@@ -492,7 +492,7 @@ To test whether two species (e.g., heather and bracken) are associated across N 
       level: "SL",
       discovery: {
         problem:
-          "Over 10 million kilojoules of sunlight hit a square metre of tropical grassland each year, yet lions sit at the very top of a food chain rarely longer than four links—and meanwhile the Mauna Loa CO₂ record rises every winter and dips every summer even while climbing relentlessly since 1958. Why can't food chains have ten trophic levels, and what makes Earth's atmosphere 'breathe' once a year?",
+          "Roughly 7 million kilojoules of sunlight hit a square metre of tropical grassland each year, yet lions sit at the very top of a food chain rarely longer than four links—and meanwhile the Mauna Loa CO₂ record rises every winter and dips every summer even while climbing relentlessly since 1958. Why can't food chains have ten trophic levels, and what makes Earth's atmosphere 'breathe' once a year?",
         idea:
           "At every trophic transfer, ~90% of chemical energy is lost—mostly as **respiratory heat** that cannot be re-captured—so by the 4th or 5th trophic level too little energy remains to support a viable predator population. Meanwhile, the annual CO₂ sawtooth reflects the **Northern Hemisphere growing season** (huge forests draw down CO₂ in May–September and release it via respiration/decay in October–April), superimposed on the long-term rise from burning fossil carbon.",
       },
@@ -729,7 +729,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
     ],
     mustKnow: [
       "Spinal reflex arcs bypass the brain for speed: receptor → sensory neuron (dorsal root) → relay neuron (grey matter) → motor neuron (ventral root) → effector.",
-      "Blood CO₂ drop in pH—not low O₂—is the main chemoreceptor trigger instructing the medulla oblongata to raise heart rate and ventilation rate.",
+      "A rise in blood CO₂ (which lowers blood pH)—not low O₂—is the main chemoreceptor trigger instructing the medulla oblongata to raise heart rate and ventilation rate.",
       "Blood clotting converts soluble fibrinogen to insoluble fibrin via thrombin, triggered by clotting factors from platelets.",
       "Adaptive immunity depends on antigen presentation by macrophages to helper T-cells, whose cytokines activate B-cell clonal expansion into plasma cells and memory cells.",
       "Antibiotic resistance evolves by natural selection of pre-existing randomly mutated bacteria under antibiotic selective pressure—never by bacteria 'deciding' to adapt.",
