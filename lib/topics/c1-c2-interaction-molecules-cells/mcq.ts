@@ -1133,7 +1133,7 @@ export const mcqPapers: Paper[] = [
           "Insulin binding activates intracellular tyrosine kinase domains to autophosphorylate, initiating a signaling cascade that recruits intracellular vesicles bearing GLUT4 carrier proteins to fuse with the plasma membrane by exocytosis.",
         hints: [
           "Recall the name of the glucose transport protein stored in cytoplasmic vesicles of muscle and fat cells.",
-          "Does insulin cause immediate exocytosis of pre-made GLUT4 channels or wait hours for transcription?",
+          "Does insulin cause immediate exocytosis of pre-made GLUT4 carriers or wait hours for transcription?",
         ],
       },
       {
