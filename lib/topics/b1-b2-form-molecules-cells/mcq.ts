@@ -474,6 +474,54 @@ export const mcqPapers: Paper[] = [
         explanation:
           "The **smooth ER** lacks ribosomes and specializes in **phospholipid and steroid hormone synthesis**, **drug detoxification** in liver hepatocytes, and **Ca²⁺ storage** (as sarcoplasmic reticulum in muscle). Students often confuse sER with rough ER, which carries 80S ribosomes to synthesize secreted proteins.",
       },
+      {
+        id: "b1-b2-form-molecules-cells-m1-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "carbohydrates-lipids-proteins",
+        strategy: "Steroid lipid structure and membrane permeability",
+        question:
+          "Steroid hormones such as **oestradiol** and **testosterone** enter target cells directly across the phospholipid bilayer without requiring transmembrane protein channels or ATP. What molecular feature of steroids enables this?",
+        options: [
+          "Their four fused non-polar carbon rings make them hydrophobic, allowing simple diffusion through the fatty-acid core",
+          "Their polar phosphate heads form transient hydrogen bonds with aquaporins that pull them across the membrane",
+          "Their branched α-glucose chains hydrolyse membrane ester bonds to open temporary pores through the bilayer",
+          "Their positively charged amine groups attract negatively charged ribosomes to drag them into the cytoplasm",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the chemical skeleton of all steroid lipids (cholesterol, oestradiol, testosterone).",
+          "Connect hydrophobic (non-polar) molecular solubility with simple diffusion across the interior of a phospholipid bilayer.",
+        ],
+        explanation:
+          "**Steroids** consist of **four fused carbon rings** and are predominantly **hydrophobic (non-polar)**, allowing them to dissolve through the hydrophobic fatty-acid tail core of the plasma membrane by passive **simple diffusion** to bind intracellular receptors. Unlike phospholipids or polar peptide hormones, steroids do not require channels or aquaporins.",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m1-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "membranes-transport",
+        strategy: "Integral vs peripheral proteins in the fluid mosaic model",
+        question:
+          "In the **Singer–Nicolson fluid mosaic model**, how does an **integral transmembrane protein** differ structurally from a **peripheral membrane protein**?",
+        options: [
+          "Integral proteins consist entirely of hydrophilic carbohydrates, whereas peripheral proteins are made of saturated triglycerides",
+          "Integral proteins float freely outside the cell in aqueous fluid, whereas peripheral proteins span both lipid leaflets",
+          "Integral proteins are permanently locked in rigid crystal lattices, whereas peripheral proteins diffuse through fatty-acid tails",
+          "Integral proteins are amphipathic and span the hydrophobic core, whereas peripheral proteins bind loosely to the polar surface",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Consider which part of a transmembrane protein contacts the hydrophobic fatty-acid tails versus the watery cytosol and extracellular fluid.",
+          "Remember that peripheral proteins sit on the inner or outer surface of the bilayer without penetrating its hydrophobic core.",
+        ],
+        explanation:
+          "**Integral transmembrane proteins** are **amphipathic**, carrying non-polar amino-acid regions anchored within the hydrophobic fatty-acid core and polar domains facing the aqueous surfaces. **Peripheral proteins** lack a membrane-spanning core and bind loosely to the hydrophilic phospholipid heads or to exposed surfaces of integral proteins.",
+      },
     ],
   },
 
@@ -945,6 +993,126 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "The **acrosome** is a lysosome-like vesicle packed with **hydrolytic enzymes** that digest through the outer layers/zona pellucida of the egg during fertilization. A frequent mix-up is assigning ATP generation to the acrosome instead of the mitochondrion-rich **midpiece**.",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "carbohydrates-lipids-proteins",
+        strategy: "Comparing lipid vs carbohydrate energy density",
+        question:
+          "Before a non-stop ocean crossing, a migratory shorebird stores **17.0 g** of triglyceride (energy density **38 kJ g⁻¹**). What mass of dry carbohydrate (energy density **17 kJ g⁻¹**) would be required to store the exact same total chemical energy?",
+        options: [
+          "7.6 g",
+          "21.0 g",
+          "38.0 g",
+          "64.6 g",
+        ],
+        answerIndex: 2,
+        hints: [
+          "First multiply lipid mass by lipid energy density: 17.0 g × 38 kJ g⁻¹ = 646 kJ.",
+          "Divide the total stored energy (646 kJ) by carbohydrate energy density (17 kJ g⁻¹).",
+        ],
+        explanation:
+          "Total stored chemical energy = {{17.0 * 38 = 646}} kJ. Dividing by carbohydrate energy density gives {{646 / 17 = 38.0}} g of dry carbohydrate (more than double the lipid mass, even before counting the extra hydration water bound to glycogen in vivo). Multiplying in the wrong ratio gives 7.6 g.",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "membranes-transport",
+        strategy: "Bulk vesicle transport: endocytosis vs exocytosis",
+        question:
+          "A white blood cell engulfs an invading bacterium by **endocytosis**, whereas a pancreatic beta cell releases stored insulin into the bloodstream by **exocytosis**. Which pair of features is shared by **both** processes?",
+        options: [
+          "Both require ATP energy and depend on membrane fluidity for vesicles to pinch off or fuse with the plasma membrane",
+          "Both are strictly passive processes that move macromolecules down concentration gradients through transmembrane channels",
+          "Both dissolve the phospholipid bilayer completely and synthesize a replacement cellulose wall around the cargo",
+          "Both move cargo exclusively through aquaporin pores without changing the surface area of the plasma membrane",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall whether bulk vesicle transport is passive or active (ATP-requiring).",
+          "Consider how the fluid phospholipid bilayer allows membranes to bud inward (endocytosis) and merge outward (exocytosis) without rupturing.",
+        ],
+        explanation:
+          "Both **endocytosis** (inward vesicle formation) and **exocytosis** (outward fusion of secretory vesicles with the plasma membrane) are **active processes requiring ATP** and rely on **membrane fluidity** so bilayers can pinch off and fuse seamlessly. Neither process passes bulk cargo through protein channels or aquaporins.",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "organelles-compartmentalization",
+        strategy: "Chloroplast ultrastructure–function matching",
+        question:
+          "Inside a plant leaf **chloroplast**, how do the stacked **thylakoid membranes (grana)** and surrounding **stroma** cooperate to maximize photosynthetic efficiency?",
+        options: [
+          "Thylakoids synthesize hydrolytic enzymes at pH 5, while the stroma digests old organelles by autophagy",
+          "Thylakoids expand light-harvesting membrane area and enclose a tiny lumen for H⁺ gradients, while the stroma concentrates carbon-fixation enzymes",
+          "Thylakoids carry 80S ribosomes for protein export, while the stroma stores calcium ions for smooth muscle contraction",
+          "Thylakoids pump sucrose directly into xylem vessels, while the stroma converts glucose into chitin cell walls",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Separate the membrane-based light-dependent stage (thylakoids/grana) from the fluid-phase carbon-fixation stage (stroma).",
+          "Notice the parallel between the tiny thylakoid lumen and the tiny mitochondrial intermembrane space for rapid H⁺ accumulation.",
+        ],
+        explanation:
+          "Stacked **thylakoid discs (grana)** maximize surface area for chlorophyll and light absorption while their tiny internal **thylakoid lumen** allows rapid buildup of a steep {{H^+}} gradient; the surrounding fluid **stroma** concentrates carbon-fixation enzymes (plus chloroplast circular DNA and 70S ribosomes).",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-specialization-sav",
+        strategy: "Spherical SA:V ratio formula (SA:V = 3 / r)",
+        question:
+          "Model a spherical coccus bacterium as a sphere of radius **0.75 μm** and a spherical unicellular green alga as a sphere of radius **6.0 μm**. Using {{SA:V = 3 / r}}, what is the **SA:V ratio** of each cell, and how many times larger is the bacterium's SA:V ratio?",
+        options: [
+          "Bacterium = 2.25 μm⁻¹; alga = 18.0 μm⁻¹; bacterium is 8 times smaller",
+          "Bacterium = 0.25 μm⁻¹; alga = 2.0 μm⁻¹; bacterium is 8 times smaller",
+          "Bacterium = 4.0 μm⁻¹; alga = 0.50 μm⁻¹; bacterium is 4 times larger",
+          "Bacterium = 4.0 μm⁻¹; alga = 0.50 μm⁻¹; bacterium is 8 times larger",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Substitute each radius directly into SA:V = 3 / r (remembering that 4πr² ÷ (4/3)πr³ simplifies to 3 / r).",
+          "Divide the bacterium's SA:V ratio (3 / 0.75) by the alga's SA:V ratio (3 / 6.0) to compare them.",
+        ],
+        explanation:
+          "For a sphere, {{SA:V = 3 / r}}. Bacterium: {{3 / 0.75 = 4.0}} μm⁻¹; green alga: {{3 / 6.0 = 0.50}} μm⁻¹. Comparing the two: {{4.0 / 0.50 = 8}} times larger SA:V in the bacterium (matching its 8× smaller radius). Multiplying {{3 * r}} instead of dividing {{3 / r}} is a common error that falsely gives larger cells higher SA:V.",
+      },
+      {
+        id: "b1-b2-form-molecules-cells-m2-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-specialization-sav",
+        strategy: "Specialized cell shapes overcoming SA:V diffusion limits",
+        question:
+          "How do the **biconcave disc shape** of mature mammalian red blood cells and the **microvilli** lining intestinal epithelial cells both solve the physical bottleneck of surface-area-to-volume (SA:V) limits?",
+        options: [
+          "Both double cytoplasmic volume without changing plasma membrane area so metabolic demand increases faster than diffusion",
+          "Both replace the phospholipid bilayer with permeable cellulose channels so solutes bypass simple diffusion completely",
+          "Both increase plasma membrane surface area relative to cell volume, shortening diffusion paths and raising exchange rates",
+          "Both eliminate every intracellular protein and enzyme so cells no longer need oxygen or nutrient transport",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about how flattening/indenting a disc or folding a membrane into finger-like projections affects surface area versus internal volume.",
+          "Connect higher SA:V directly to faster O₂ uptake in red blood cells and faster nutrient absorption in the small intestine.",
+        ],
+        explanation:
+          "Indenting red blood cells into **biconcave discs** raises SA:V and minimizes {{O_2}} diffusion distance to haemoglobin (while losing the nucleus/mitochondria maximizes haemoglobin space), and folding enterocyte membranes into **microvilli** vastly expands absorptive surface area without significantly adding volume — both boosting transmembrane exchange rates.",
       },
     ],
   },

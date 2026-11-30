@@ -387,6 +387,53 @@ export const morePapers: Paper[] = [
         commonError:
           "Stating that energy recycles inside a sealed mesocosm alongside nutrients, or failing to specify that rewetted peatlands become waterlogged, anaerobic, and acidic to suppress saprotrophs.",
       },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-p3-q11",
+        kind: "written",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "stability-climate-change",
+        marks: 5,
+        question:
+          "Explain the ecological sequence by which agricultural nutrient runoff causes freshwater hypoxia and aquatic animal deaths, and distinguish between bioaccumulation and biomagnification of persistent lipophilic pollutants. [5]",
+        hints: [
+          "Trace all eutrophication steps clearly: nitrates/phosphates → algal bloom blocking sunlight → plant death → aerobic saprotrophic bacteria surge → high BOD depleting dissolved O₂.",
+          "Explicitly state that bioaccumulation occurs within ONE individual over time whereas biomagnification occurs across HIGHER trophic levels because ~90% of biomass is lost at each step.",
+        ],
+        modelAnswer:
+          "When excess nitrates and phosphates leach from farmland into lakes or estuaries, they stimulate an explosive algal bloom on the surface that blocks sunlight from reaching submerged aquatic plants. Deprived of light, submerged plants and dense surface algae die and sink as organic detritus. Aerobic saprotrophic bacteria multiply rapidly while decomposing this dead biomass, driving up biochemical oxygen demand (BOD) and depleting dissolved oxygen to hypoxic or anoxic levels that suffocate fish and invertebrates. Separately, bioaccumulation is the gradual buildup of a persistent, non-biodegradable, fat-soluble chemical (such as DDT or methylmercury) inside a single organism over its lifetime when intake exceeds excretion. By contrast, biomagnification is the sharp increase in toxin concentration across successively higher trophic levels because roughly 90% of biomass is respired away at each trophic transfer while nearly all of the persistent toxin is retained by predators.",
+        markScheme: [
+          {
+            point: "Excess nitrates and phosphates trigger a rapid surface algal bloom that blocks light to submerged plants.",
+            keywords: ["nitrates", "phosphates", "algal bloom", "blocks sunlight"],
+          },
+          {
+            point: "Submerged plants and algae die, providing dead organic matter decomposed by proliferating aerobic saprotrophic bacteria.",
+            keywords: ["saprotrophic", "decomposing", "dead biomass"],
+          },
+          {
+            point: "Bacterial respiration raises biochemical oxygen demand (BOD), depleting dissolved O₂ so fish and invertebrates suffocate.",
+            keywords: ["biochemical oxygen demand", "bod", "dissolved oxygen", "suffocate"],
+          },
+          {
+            point: "Bioaccumulation is buildup of persistent fat-soluble toxins inside a single organism over its lifetime.",
+            keywords: ["single organism", "lifetime", "exceeds excretion"],
+          },
+          {
+            point: "Biomagnification is increasing toxin concentration across higher trophic levels as biomass is lost via respiration while persistent toxin is retained.",
+            keywords: ["higher trophic levels", "90%", "retained"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No accurate eutrophication cascade or toxin distinction given." },
+          { band: "1–2", marks: [1, 2], descriptor: "Mentions algal bloom or oxygen loss vaguely, or conflates bioaccumulation with biomagnification." },
+          { band: "3–4", marks: [3, 4], descriptor: "Explains bacterial BOD oxygen depletion accurately and defines either bioaccumulation or biomagnification with minor omissions." },
+          { band: "5", marks: [5, 5], descriptor: "Complete eutrophication sequence (nutrients → bloom → light block → saprotrophs → BOD → hypoxia) plus crisp distinction between single-organism bioaccumulation and trophic biomagnification." },
+        ],
+        commonError:
+          "Claiming that algae directly consume all the oxygen or directly poison all fish during eutrophication, instead of linking fish suffocation to aerobic saprotrophic bacterial decomposition raising BOD.",
+      },
     ],
   },
 

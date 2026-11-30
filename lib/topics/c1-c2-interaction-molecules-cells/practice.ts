@@ -789,6 +789,100 @@ export const practice: TopicPractice = {
             "Explain BOTH where ATP is spent (reduction AND RuBP regeneration) and the 1:5 export-to-regeneration split of TP.",
           ],
         },
+        {
+          id: "c1-c2-interaction-molecules-cells-p1-q16",
+          kind: "short",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "enzymes-metabolism",
+          question:
+            "In an enzyme assay at 25 °C, potato catalase decomposes hydrogen peroxide and releases **27.0 cm³** of oxygen gas during the first **36 seconds**. Calculate the initial rate of oxygen production in {{cm^3 min^(-1)}} (enter the numerical value).",
+          answer: { type: "number", value: 45, tolerance: 0.1, display: "45 cm³ min⁻¹" },
+          traps: [
+            {
+              spec: { type: "number", value: 0.75, tolerance: 0.01 },
+              feedback: "0.75 is the rate per SECOND (cm³ s⁻¹). Multiply by 60 to express the rate per MINUTE!",
+            },
+            {
+              spec: { type: "number", value: 16.2, tolerance: 0.1 },
+              feedback: "You multiplied 27.0 by 0.6 min instead of dividing by 0.6 min.",
+            },
+          ],
+          solution: [
+            "Convert 36 seconds into minutes: {{36 / 60 = 0.60 min}}.",
+            "Divide oxygen volume by time in minutes: {{27.0 / 0.60 = 45}} cm³ min⁻¹.",
+          ],
+          hints: [
+            "Convert 36 seconds into minutes (36 ÷ 60 = 0.60 min).",
+            "Divide 27.0 cm³ by 0.60 min.",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p1-q17",
+          kind: "short",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "cell-respiration-photosynthesis",
+          question:
+            "A thin-layer chromatogram of spinach leaf pigments has a solvent front distance of **12.0 cm** from the origin line. If a xanthophyll pigment has an {{R_f}} value of **0.65**, calculate the distance migrated by the xanthophyll spot in centimetres (cm).",
+          answer: { type: "number", value: 7.8, tolerance: 0.05, display: "7.8 cm" },
+          traps: [
+            {
+              spec: { type: "number", value: 18.46, tolerance: 0.1 },
+              feedback: "You divided 12.0 by 0.65 instead of multiplying! A pigment can never travel farther than the solvent front.",
+            },
+          ],
+          solution: [
+            "Rearrange {{R_f = d_pigment / d_solvent}} to solve for pigment distance: {{d_pigment = R_f * d_solvent}}.",
+            "Substitute values: {{d_pigment = 0.65 * 12.0 = 7.8 cm}}.",
+          ],
+          hints: [
+            "Start with Rf = distance moved by pigment ÷ distance moved by solvent front.",
+            "Multiply Rf (0.65) by the solvent front distance (12.0 cm).",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p1-q18",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Compare and contrast",
+          guideRef: "cell-respiration-photosynthesis",
+          marks: 4,
+          question:
+            "Compare and contrast aerobic and anaerobic pathways of glucose breakdown in human skeletal muscle cells. [4 marks]",
+          modelAnswer:
+            "Both pathways break down glucose inside muscle cells to phosphorylate ADP into usable ATP while releasing heat. However, aerobic respiration requires oxygen and proceeds across both the cytosol and mitochondria, completely oxidising glucose into carbon dioxide and water with a high yield of roughly 32–36 ATP per glucose. In contrast, anaerobic respiration occurs without oxygen exclusively in the cytosol, partially converting glucose into two molecules of lactate with zero carbon dioxide released and a low yield of only 2 net ATP per glucose.",
+          markScheme: [
+            {
+              point: "Similarity: both oxidise/break down glucose to synthesize ATP (and release heat)",
+              keywords: ["atp", "phosphorylate", "heat"],
+            },
+            {
+              point: "Oxygen & location: aerobic requires oxygen and uses cytosol + mitochondria, whereas anaerobic requires no oxygen and occurs only in the cytosol",
+              keywords: ["mitochondria", "cytosol", "without oxygen"],
+            },
+            {
+              point: "End products: aerobic produces carbon dioxide and water, whereas mammalian anaerobic produces lactate (lactic acid) and no carbon dioxide",
+              keywords: ["lactate", "lactic acid", "carbon dioxide and water"],
+            },
+            {
+              point: "ATP yield: aerobic yields a large amount (~32–36 ATP per glucose) compared with only 2 net ATP per glucose anaerobically",
+              keywords: ["32", "36", "2 net atp", "high yield"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "No relevant cellular respiration comparison provided." },
+            { band: "1–2", marks: [1, 2], descriptor: "Identifies oxygen requirement or products only, without location, ATP yield, or a clear similarity." },
+            { band: "3–4", marks: [3, 4], descriptor: "Accurately compares and contrasts similarity (ATP production), O₂ requirement/site, end products (CO₂ + H₂O vs lactate), and ATP yield." },
+          ],
+          hints: [
+            "Because the command term is 'Compare and contrast', include at least one explicit similarity as well as differences.",
+            "Contrast oxygen requirement, cellular compartment (mitochondria vs cytosol), waste products, and ATP yield per glucose.",
+          ],
+        },
       ],
     },
 
@@ -1290,6 +1384,140 @@ export const practice: TopicPractice = {
           hints: [
             "Name the two hydrolysis products of ACh (acetate + choline) and why clearing ACh matters.",
             "Note that neonicotinoids are NOT broken down by AChE and bind insect receptors tightly.",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p2-q16",
+          kind: "short",
+          difficulty: "warmup",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "neural-signaling",
+          question:
+            "To maintain the resting membrane potential of a neuron, the {{Na^+/K^+}} pump actively exports **3 {{Na^+}}** ions and imports **2 {{K^+}}** ions for each ATP hydrolysed. Calculate the number of ATP molecules hydrolysed to pump **450 {{Na^+}}** ions out of the axon.",
+          answer: { type: "number", value: 150, display: "150 ATP" },
+          traps: [
+            {
+              spec: { type: "number", value: 225 },
+              feedback: "225 divides 450 by 2 (the K⁺ stoichiometry) instead of 3 (the Na⁺ stoichiometry).",
+            },
+            {
+              spec: { type: "number", value: 90 },
+              feedback: "You divided by 5 (3 + 2 total ions) instead of dividing 450 Na⁺ by 3 Na⁺ per ATP.",
+            },
+          ],
+          solution: [
+            "Each ATP hydrolysed exports {{3}} {{Na^+}} ions.",
+            "Number of ATP molecules = {{450 / 3 = 150}} ATP.",
+          ],
+          hints: [
+            "Check how many Na⁺ ions are exported per single molecule of ATP hydrolysed (3 Na⁺).",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p2-q17",
+          kind: "short",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "neural-signaling",
+          question:
+            "A myelinated sensory neuron conducts an action potential continuously at **90 m s⁻¹** without any intermediate synapses, taking **12 ms** to travel from a toe receptor to the spinal cord. Calculate the length of this axon in metres (m).",
+          answer: { type: "number", value: 1.08, tolerance: 0.01, display: "1.08 m" },
+          traps: [
+            {
+              spec: { type: "number", value: 1080 },
+              feedback: "You multiplied 90 m s⁻¹ by 12 ms without converting milliseconds into seconds first!",
+            },
+          ],
+          solution: [
+            "Convert 12 ms into seconds: {{12 / 1000 = 0.012 s}}.",
+            "Multiply speed by time: {{d = v * t = 90 * 0.012 = 1.08 m}}.",
+          ],
+          hints: [
+            "Convert 12 milliseconds into seconds by dividing by 1000.",
+            "Rearrange v = d / t into d = v × t.",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p2-q18",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Outline",
+          guideRef: "neural-signaling",
+          marks: 5,
+          question:
+            "Outline the sequence of physiological events that converts an electrical impulse arriving at a presynaptic knob into depolarization of the next neuron across a cholinergic cleft. [5 marks]",
+          modelAnswer:
+            "Arrival of the nerve impulse depolarizes the presynaptic terminal and opens voltage-gated calcium (Ca²⁺) channels. Calcium ions diffuse inward down their concentration gradient into the cytoplasm. Elevated intracellular Ca²⁺ causes synaptic vesicles containing acetylcholine to migrate and fuse with the presynaptic membrane, releasing neurotransmitter into the gap by exocytosis. Acetylcholine diffuses across the narrow space and binds complementary receptor proteins on ligand-gated sodium channels embedded in the postsynaptic membrane. These channels open, permitting Na⁺ ions to rush into the postsynaptic cell by facilitated diffusion and initiate depolarization.",
+          markScheme: [
+            {
+              point: "Arrival of impulse opens voltage-gated Ca²⁺ channels in the presynaptic membrane",
+              keywords: ["voltage-gated", "calcium", "ca2+"],
+            },
+            {
+              point: "Ca²⁺ ions diffuse into the presynaptic cytoplasm",
+              keywords: ["diffuse inward", "inward", "cytoplasm", "gradient"],
+            },
+            {
+              point: "Synaptic vesicles containing acetylcholine fuse with the presynaptic membrane and release ACh by exocytosis",
+              keywords: ["vesicles", "exocytosis", "acetylcholine"],
+            },
+            {
+              point: "Acetylcholine diffuses across the gap and binds complementary receptors on the postsynaptic membrane",
+              keywords: ["diffuses", "receptors", "postsynaptic"],
+            },
+            {
+              point: "Ligand-gated Na⁺ channels open, allowing Na⁺ influx to depolarize the postsynaptic cell",
+              keywords: ["ligand-gated", "na+", "sodium", "influx"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "No accurate synaptic mechanism presented." },
+            { band: "1–2", marks: [1, 2], descriptor: "Mentions neurotransmitter diffusion across the cleft without Ca²⁺ influx or postsynaptic Na⁺ channels." },
+            { band: "3–4", marks: [3, 4], descriptor: "Traces vesicle exocytosis, ACh binding, and postsynaptic Na⁺ entry with minor omission (e.g., Ca²⁺ trigger)." },
+            { band: "5–5", marks: [5, 5], descriptor: "Complete chronological mechanism: voltage-gated Ca²⁺ influx → vesicle exocytosis of ACh → diffusion → postsynaptic receptors → Na⁺ influx." },
+          ],
+          hints: [
+            "Start with the exact ion that enters the presynaptic knob when the impulse arrives (Ca²⁺).",
+            "Trace vesicle exocytosis, diffusion of acetylcholine, receptor binding, and opening of postsynaptic Na⁺ channels.",
+          ],
+        },
+        {
+          id: "c1-c2-interaction-molecules-cells-p2-q19",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Explain",
+          guideRef: "neural-signaling",
+          marks: 3,
+          question:
+            "Explain why nerve signals travel strictly in one direction both along a single axon and across a chemical junction between two neurons. [3 marks]",
+          modelAnswer:
+            "Along an axon, the membrane patch immediately behind a travelling action potential enters a brief refractory period during which its voltage-gated sodium channels remain temporarily inactivated. As a result, local currents can only depolarize fresh resting membrane ahead, preventing backward propagation. Across a chemical synapse, synaptic vesicles storing neurotransmitter exist exclusively inside the presynaptic terminal while complementary neurotransmitter receptors sit exclusively on the postsynaptic membrane, ensuring transmission proceeds only from presynaptic to postsynaptic cell.",
+          markScheme: [
+            {
+              point: "Behind the axonal impulse, the membrane enters a refractory period with inactivated voltage-gated Na⁺ channels",
+              keywords: ["refractory period", "inactivated", "voltage-gated"],
+            },
+            {
+              point: "Therefore local depolarization only activates fresh membrane ahead, preventing backward firing",
+              keywords: ["preventing backward", "ahead", "resting membrane"],
+            },
+            {
+              point: "At chemical synapses, vesicles containing neurotransmitter are only presynaptic and receptors are only postsynaptic",
+              keywords: ["vesicles", "presynaptic", "receptors", "postsynaptic"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "No accurate explanation of unidirectional conduction." },
+            { band: "1–2", marks: [1, 2], descriptor: "Explains either axonal refractory period OR synaptic vesicle/receptor asymmetry accurately." },
+            { band: "3–3", marks: [3, 3], descriptor: "Clearly explains both axonal refractory inactivation of Na⁺ channels and synaptic asymmetry of vesicles versus receptors." },
+          ],
+          hints: [
+            "Split your answer into two parts: (1) unidirectional conduction along an axon and (2) unidirectional transmission across a synapse.",
+            "Link axonal directionality to the refractory period (inactivated Na⁺ channels) and synaptic directionality to where vesicles vs receptors are located.",
           ],
         },
       ],

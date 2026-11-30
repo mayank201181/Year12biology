@@ -931,6 +931,306 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Molecular phylogenetics shows that **mitochondrial** DNA and rRNA cluster closely with aerobic **α-proteobacteria**, whereas **chloroplast** DNA and rRNA cluster with photosynthetic **cyanobacteria** — directly confirming two separate bacterial engulfment events. Swapping α-proteobacteria and cyanobacteria is a frequent HL recall slip.",
       },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Water ({{H_2}}O, molar mass 18 g mol⁻¹) is a liquid across most of Earth's surface, whereas methane ({{CH_4}}, molar mass 16 g mol⁻¹) boils at −161.5 °C and is a gas. What molecular difference explains water's far higher boiling point?",
+        options: [
+          "Water molecules are polar and form extensive intermolecular hydrogen bonds that absorb large amounts of thermal energy before breaking",
+          "Water molecules contain ionic bonds between oxygen and hydrogen atoms that require extreme temperatures to dissociate into vapour",
+          "Methane molecules have a much smaller covalent radius and cannot form any covalent bonds between carbon and hydrogen atoms",
+          "Water has a much higher molar mass than methane, so gravitational attraction alone keeps liquid water molecules tightly packed",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare the polarity of O–H bonds in bent water molecules versus C–H bonds in symmetrical methane molecules.",
+          "Think about which intermolecular attraction must be overcome to separate liquid water molecules into gas.",
+        ],
+        explanation:
+          "Oxygen is much more electronegative than hydrogen, giving bent **water** molecules permanent dipoles that form **intermolecular hydrogen bonds** requiring substantial thermal energy to break. Non-polar **methane** lacks permanent dipoles and hydrogen bonds, so very little kinetic energy separates its molecules. A common error is confusing covalent O–H bonds with ionic bonds.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Both the ringed seal (*Pusa hispida*) and the black-throated loon (*Gavia arctica*) possess sleek, streamlined body profiles when swimming underwater. Which physical property of liquid water primarily drives this hydrodynamic adaptation?",
+        options: [
+          "Water's exceptionally low density reduces upward buoyancy so aquatic vertebrates must stay flat to avoid sinking rapidly",
+          "Water's poor solvent capacity prevents dissolved salts from lubricating the skin or plumage during rapid diving",
+          "Water's high viscosity resists shear flow and creates substantial drag that streamlined bodies and flippers minimize",
+          "Water's low specific heat capacity causes rapid overheating during swimming unless body shape maximizes friction",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the resistance experienced when pushing your hand quickly through water versus through air.",
+          "Identify the physical property caused by intermolecular hydrogen bonds resisting flow past a moving body.",
+        ],
+        explanation:
+          "Extensive hydrogen bonding gives liquid water much higher **viscosity** than air, generating strong drag against moving organisms; streamlined bodies, flippers, and posteriorly placed webbed feet minimize this resistance. Water actually has high density (giving strong buoyancy) and high specific heat capacity.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Why does liquid water serve as the universal **medium of metabolism** inside the cytoplasm of both prokaryotic and eukaryotic cells?",
+        options: [
+          "Water permanently converts all non-polar lipids into water-soluble carbohydrates before enzymes interact with them",
+          "Polar water molecules dissolve hydrophilic substrates and enzymes, allowing rapid diffusion and molecular collisions",
+          "Water lowers activation energy directly by donating phosphate groups to every catabolic enzyme in the cytosol",
+          "Water solidifies around active sites at 37 °C so substrates remain locked in fixed positions within the cytoplasm",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Consider what enzymes and polar substrates must be able to do inside cytoplasm for chemical reactions to occur.",
+          "Link water's solvent polarity to mobility and collisions between reactants.",
+        ],
+        explanation:
+          "As a polar solvent, **water** forms hydration shells around hydrophilic ions, substrates, and soluble enzymes so they move freely and collide frequently in cytoplasm to drive metabolic reactions. Water does not chemically turn hydrophobic lipids into carbohydrates or freeze at body temperature.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Which pairing correctly identifies a **pentose sugar** and a **nitrogenous base** found in **RNA** but absent from **DNA**?",
+        options: [
+          "Deoxyribose carrying –H on carbon-2' paired with the pyrimidine thymine",
+          "Glucose carrying six carbon atoms paired with the purine guanine",
+          "Deoxyribose carrying –OH on carbon-2' paired with the purine adenine",
+          "Ribose carrying –OH on carbon-2' paired with the pyrimidine uracil",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check which five-carbon sugar gives RNA its name (ribonucleic acid).",
+          "Recall which single-ring base replaces thymine inside RNA strands.",
+        ],
+        explanation:
+          "**RNA** nucleotides contain **ribose** (which has a reactive hydroxyl **–OH** group on carbon-2') and the pyrimidine base **uracil (U)** in place of thymine. **DNA** uses **deoxyribose** (lacking that oxygen on C2') and **thymine (T)**. Both DNA and RNA contain adenine, cytosine, and guanine.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Because each position along a single DNA strand can hold any one of four nitrogenous bases (A, T, C, or G), how many distinct nucleotide sequences are possible for a short DNA motif exactly **6 nucleotides** long?",
+        options: [
+          "4096",
+          "1296",
+          "24",
+          "720",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Each of the 6 positions has 4 independent choices of base, so apply the formula 4^n.",
+          "Multiply 4 × 4 × 4 × 4 × 4 × 4 step by step (note that 4³ = 64).",
+        ],
+        explanation:
+          "A sequence of length {{n}} built from 4 bases has {{4^n}} possible sequences. For {{n = 6}}, {{4^6 = 64 * 64 = 4096}} distinct sequences, illustrating DNA's immense information storage capacity. Computing {{6^4 = 1296}} reverses the base and exponent, while {{4 * 6 = 24}} erroneously multiplies instead of raising to a power.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q26",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-nucleic-acids",
+        question:
+          "A double-stranded DNA segment contains **250 base pairs** (**500 nucleotides** in total). Analysis reveals that **28%** of all nitrogenous bases are **adenine (A)**. How many **hydrogen bonds** hold the two complementary strands together across this segment?",
+        options: [
+          "500",
+          "550",
+          "610",
+          "750",
+        ],
+        answerIndex: 2,
+        hints: [
+          "First find how many A nucleotides are present out of 500 total nucleotides — each A pairs with one T to form one A–T base pair.",
+          "Subtract the number of A–T pairs from 250 total base pairs to find the number of G–C base pairs.",
+          "Count 2 hydrogen bonds per A–T pair and 3 hydrogen bonds per G–C pair, then sum.",
+        ],
+        explanation:
+          "Out of 500 nucleotides, {{0.28 * 500 = 140}} are adenine, pairing with 140 thymine nucleotides to form **140 A–T base pairs**. The remaining {{250 - 140 = 110}} base pairs are **G–C pairs** (110 G + 110 C). Total hydrogen bonds = {{(140 * 2) + (110 * 3) = 280 + 330 = 610}}. Using 2 H-bonds for every pair gives 500, while using 3 for every pair gives 750.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "Two membrane vesicles inside a eukaryotic cell are separated by **120 nm**. Under a compound light microscope they merge into a single blur, whereas under a transmission electron microscope (TEM) they appear as two distinct circles. What physical difference explains this?",
+        options: [
+          "Light microscopes lack glass objective lenses capable of magnifying images beyond ×100",
+          "Electrons have a much shorter wavelength than visible light, giving TEM vastly higher resolution",
+          "Visible light waves pass straight through all heavy-metal stains without ever diffracting",
+          "TEM uses living hydrated cells in air, preventing shrinkage of the gap between vesicles",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall the approximate resolution limit of visible-light microscopy (~200 nm) compared with 120 nm.",
+          "Connect resolution limits directly to the wavelength of the imaging radiation (light vs electron beam).",
+        ],
+        explanation:
+          "Visible light has wavelengths of ~400–700 nm, imposing a diffraction **resolution limit** of roughly **200 nm**, so objects only 120 nm apart blur together. Electron beams have wavelengths thousands of times shorter, allowing TEM to resolve points down to ~0.1–1 nm. TEM specimens must be dead, dehydrated, and placed in a vacuum.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A printed transmission electron micrograph of a yeast vacuole includes a scale bar labelled **`2.0 μm`** that measures **50 mm** long with a ruler. If the vacuole image measures **90 mm** across on the same micrograph, what is the **actual width** of the vacuole?",
+        options: [
+          "1.1 μm",
+          "2.5 μm",
+          "4.5 μm",
+          "3.6 μm",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Convert the measured scale bar length from mm to μm (50 mm = 50 000 μm) and divide by 2.0 μm to find the magnification.",
+          "Convert the vacuole image width (90 mm = 90 000 μm) and divide by the magnification (or use the direct ratio 90 / 50 × 2.0 μm).",
+        ],
+        explanation:
+          "Magnification {{M = 50000 / 2.0 = 25000}} (×25 000). Actual vacuole width {{A = I / M = 90000 / 25000 = 3.6}} μm (confirmed by proportion: {{(90 / 50) * 2.0 = 3.6}} μm). Inverting the ratio ({{(50 / 90) * 2.0 ≈ 1.1}} μm) is a common calculation slip.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "Which description accurately characterizes the **genetic material** and **ribosomes** visible in a transmission electron micrograph of the prokaryote *Escherichia coli*?",
+        options: [
+          "Linear chromosomes enclosed inside a double nuclear envelope alongside 80S ribosomes attached to rough ER",
+          "Multiple membrane-bound nuclei distributed through cytoplasm alongside chloroplasts containing 80S ribosomes",
+          "A single circular chromosome of naked DNA in a nucleoid region alongside smaller 70S ribosomes in cytoplasm",
+          "No DNA or ribosomes at all because prokaryotic metabolism relies solely on peptidoglycan cell walls",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall that prokaryotes lack a membrane-bound nucleus and lack membrane-bound organelles like rough ER.",
+          "Check the ribosome size (70S vs 80S) and DNA organization (circular naked DNA in a nucleoid) of bacteria.",
+        ],
+        explanation:
+          "Prokaryotes such as *E. coli* house a single **circular chromosome of naked DNA** within a non-membrane-bound **nucleoid** region, and translate proteins on **70S ribosomes** free in the cytoplasm. Linear nuclear chromosomes and 80S ribosomes bound to rough ER are eukaryotic features.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "Which comparison accurately distinguishes **flowering plant cells**, **animal cells**, and **fungal cells** across carbohydrate storage and cell-wall chemistry?",
+        options: [
+          "Plants store starch inside cellulose walls; animals store glycogen with no cell wall; fungi store glycogen inside chitin walls",
+          "Plants store glycogen inside chitin walls; animals store starch with cellulose walls; fungi store starch with no cell wall",
+          "Plants store cellulose inside starch walls; animals store chitin with no cell wall; fungi store starch inside cellulose walls",
+          "Plants store starch inside peptidoglycan walls; animals store glycogen inside chitin walls; fungi store starch with no cell wall",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Match each eukaryotic kingdom to its structural cell wall polymer: cellulose (plants), chitin (fungi), or none (animals).",
+          "Check which kingdom stores starch versus which two kingdoms store glycogen.",
+        ],
+        explanation:
+          "Flowering **plants** build **cellulose** cell walls and store **starch**; **animals** lack cell walls and store **glycogen**; **fungi** build **chitin** cell walls and also store **glycogen** (and lack chloroplasts). Peptidoglycan is characteristic of bacterial cell walls, not plants.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q31",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "Why is it impossible to observe **living, actively dividing cells** using either a conventional **transmission electron microscope (TEM)** or a **scanning electron microscope (SEM)**?",
+        options: [
+          "Electrons have wavelengths too long to bounce off hydrated plasma membranes without blurring",
+          "Electron beams require a high vacuum and dehydrated, chemically fixed or metal-coated samples, which kills cells",
+          "Living cells contain chlorophyll pigments that absorb all electrons before an image can form on screen",
+          "Both TEM and SEM magnify samples by less than ×400, which is too weak to visualize living eukaryotic nuclei",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about what happens to an electron beam if air molecules or liquid water vapour sit inside the microscope column.",
+          "Recall the sample preparation requirements (vacuum, ultrathin sectioning or heavy-metal coating) for TEM and SEM.",
+        ],
+        explanation:
+          "Air and water vapour scatter electrons, so conventional **TEM** and **SEM** operate under a **high vacuum** with chemically fixed, dehydrated, stained or metal-coated specimens — making it impossible to image living cells. Light microscopes work in air at atmospheric pressure and can observe living cells directly.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q32",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A typical plasma membrane phospholipid bilayer measures **7.5 nm** in thickness, whereas an animal epithelial cell measures **30 μm** in width. How many times wider is the epithelial cell than the thickness of its plasma membrane?",
+        options: [
+          "4 times",
+          "40 times",
+          "400 times",
+          "4000 times",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Convert both measurements into the exact same unit before dividing (1 μm = 1000 nm).",
+          "Express 30 μm in nanometres (30 000 nm), then divide by 7.5 nm.",
+        ],
+        explanation:
+          "Convert the cell width to nanometres: {{30 * 1000 = 30000}} nm. Divide by membrane thickness: {{30000 / 7.5 = 4000}} times wider. Forgetting to convert micrometres to nanometres gives the distractor {{30 / 7.5 = 4}}, off by a factor of 1000.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m2-q33",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A transmission electron micrograph of an unknown organism measuring **45 μm** across reveals a double-membrane nucleus, 80S ribosomes on rough ER, a cellulose cell wall, starch grains, a large central vacuole, and stacked thylakoid membranes, with no centrioles. What can be deduced about this cell?",
+        options: [
+          "It is a prokaryotic cyanobacterium that performs photosynthesis inside membrane-bound chloroplasts",
+          "It is a heterotrophic fungal cell adapted for extracellular digestion and glycogen storage",
+          "It is a photosynthetic eukaryotic plant cell capable of maintaining turgor and synthesizing starch",
+          "It is a mammalian ciliated epithelial cell specialized for rapid aerobic motility",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check the double-membrane nucleus and 80S ribosomes first to decide between prokaryote and eukaryote.",
+          "Combine the cellulose wall, starch grains, large central vacuole, and stacked thylakoid membranes (chloroplasts) to pinpoint the eukaryotic group.",
+        ],
+        explanation:
+          "A **double-membrane nucleus**, rough ER, and **80S ribosomes** confirm the cell is **eukaryotic**, while the **cellulose cell wall**, **large central vacuole** (turgor), **starch** store, absence of centrioles, and **thylakoids** (chloroplasts) uniquely identify a photosynthetic **plant cell**. Cyanobacteria are prokaryotes lacking nuclei and chloroplasts, and fungi have chitin walls and no plastids.",
+      },
     ],
   },
 
@@ -2306,6 +2606,398 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**HIV** is an enveloped **retrovirus** studded with **gp120/gp41** glycoproteins (binding CD4⁺ helper T-cells), carrying **two copies of +ssRNA** (diploid) inside a conical capsid alongside **reverse transcriptase** and integrase. By contrast, **bacteriophage λ** is a non-enveloped head-tail linear dsDNA virus infecting *E. coli*.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Even when rainfall is scarce, water rises upward through narrow microscopic channels in dry porous soil toward plant roots. Which molecular interaction primarily drives this upward **capillary action**?",
+        options: [
+          "Adhesion of polar water molecules via hydrogen bonds to polar or charged mineral surfaces in soil pores",
+          "Repulsion between non-polar soil grains and hydrophobic oxygen atoms forcing water upward",
+          "Covalent bonding between dissolved glucose molecules and mineral grains creating upward suction",
+          "High viscosity of liquid water preventing gravity from acting on molecules inside narrow spaces",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Distinguish water attracting another water molecule (cohesion) from water attracting a polar solid surface (adhesion).",
+          "Recall how hydrogen bonding between water and polar walls drives capillary rise in soil and cellulose cell walls.",
+        ],
+        explanation:
+          "**Adhesion** occurs when polar water molecules form **hydrogen bonds** with polar or charged surfaces such as soil minerals and hydrophilic cellulose cell walls, drawing water upward through narrow pores by **capillary action** (assisted by cohesion pulling trailing molecules along). Water molecules are polar, not hydrophobic, and do not form covalent bonds with soil grains.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Unlike most flying birds that possess lightweight hollow bones, the **black-throated loon** (*Gavia arctica*) has unusually dense, solid bones yet spends long periods diving in lakes and flying long migrations. How does this contrast reflect the physical properties of **water** versus **air**?",
+        options: [
+          "Air provides stronger upward buoyancy than water, so solid bones keep the loon from floating uncontrollably skyward",
+          "Dense bones reduce excessive positive buoyancy during underwater dives, while powerful wings must generate all lift in low-buoyancy air",
+          "Water has lower thermal conductivity than air, so dense bones store extra heat needed exclusively during aerial flight",
+          "Water has much lower viscosity than air, so heavy bones are needed to slow the loon down while chasing fish",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare the buoyant force exerted by dense liquid water (~1000 kg m⁻³) against thin air.",
+          "Think about why a diving bird benefits from higher body density underwater despite the flight penalty in air.",
+        ],
+        explanation:
+          "Liquid water has high density and exerts strong upward **buoyancy**, so dense solid bones make it easier for the **black-throated loon** to submerge and hunt underwater; conversely, air offers negligible buoyancy, requiring strong wing muscles to generate lift in flight. Water also has higher viscosity and ~25× higher thermal conductivity than air.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Which statement accurately contrasts liquid water's **specific heat capacity** with its **thermal conductivity** for organisms living in cold coastal seas?",
+        options: [
+          "Both properties are extremely low, causing sea temperature to swing wildly every hour while insulating diving seals",
+          "Specific heat capacity is low so oceans heat rapidly, whereas thermal conductivity is high so seals gain heat from ice",
+          "Specific heat capacity is high so water transfers heat slowly, while thermal conductivity prevents heat leaving a warm body",
+          "High specific heat capacity keeps sea temperature stable, whereas high thermal conductivity drains heat rapidly from warm bodies",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Separate how much energy is needed to change water's own temperature (specific heat capacity) from how fast heat moves through water (thermal conductivity).",
+          "Consider why oceans stay thermally stable yet a swimmer cools down far faster in 15 °C water than in 15 °C air.",
+        ],
+        explanation:
+          "Water's **high specific heat capacity** (4.18 J g⁻¹ °C⁻¹) buffers aquatic habitats against rapid temperature swings, whereas its **high thermal conductivity** (~25× air) transfers kinetic energy rapidly away from warm marine endotherms — explaining why ringed seals need thick blubber and loons need insulating plumage.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Apply",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Which grouping correctly separates solutes that dissolve freely in aqueous **blood plasma** via hydration shells from hydrophobic solutes requiring **lipoprotein** complexes for blood transport?",
+        options: [
+          "Dissolve freely: triglycerides and cholesterol; require lipoproteins: glucose, urea, and sodium ions",
+          "Dissolve freely: fatty acids and glucose; require lipoproteins: chloride ions, amino acids, and urea",
+          "Dissolve freely: glucose, amino acids, Na⁺, and urea; require lipoproteins: non-polar triglycerides and cholesterol",
+          "Dissolve freely: oxygen gas and triglycerides; require lipoproteins: polar amino acids and sodium ions",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall the rule of polarity: polar molecules and ions dissolve readily in polar water, whereas non-polar lipids are hydrophobic.",
+          "Check which substances carry hydroxyl/amine/ion charges versus long hydrocarbon chains.",
+        ],
+        explanation:
+          "Polar molecules (**glucose**, **amino acids**, **urea**) and charged ions (**{{Na^+}}**, **{{Cl^-}}**) interact with partial charges on water to form **hydration shells** and dissolve freely in blood plasma. Non-polar **triglycerides** and **cholesterol** are hydrophobic and must be packaged inside **lipoprotein** droplets for transport.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-nucleic-acids",
+        question:
+          "A coastal rock pool holds **500 g** of liquid water (specific heat capacity {{c = 4.18}} J g⁻¹ °C⁻¹). How much thermal energy in **kilojoules (kJ)** is released to the air when the pool cools by **4.0 °C** overnight?",
+        options: [
+          "8.36 kJ",
+          "2.09 kJ",
+          "16.72 kJ",
+          "83.6 kJ",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Apply the thermal energy equation Q = m × c × ΔT using mass in grams and temperature change in °C.",
+          "Convert your final answer from joules (J) into kilojoules (kJ) by dividing by 1000.",
+        ],
+        explanation:
+          "Using {{Q = m * c * ΔT}}: {{Q = 500 * 4.18 * 4.0 = 8360}} J. Dividing by 1000 gives **8.36 kJ** released as the water cools. Dividing by 100 instead of 1000 produces 83.6 kJ, while forgetting the 4.0 °C factor gives 2.09 kJ.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "water-nucleic-acids",
+        question:
+          "How does **purine–pyrimidine** complementary base pairing maintain the uniform **~2.0 nm** diameter of a DNA double helix?",
+        options: [
+          "Two single-ring purines (C and T) always pair together across the helix to prevent excessive widening",
+          "Two double-ring pyrimidines (A and G) always pair together to maximize covalent bonding across the core",
+          "Each base pairs only with an identical copy of itself so both strands share the exact same chemical length",
+          "One double-ring purine (A or G) always pairs with one single-ring pyrimidine (T or C), spanning three rings across",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall which bases are two-ring purines (A, G) and which are one-ring pyrimidines (C, T, U).",
+          "Check how many total rings span the interior of the double helix in both A–T and G–C base pairs.",
+        ],
+        explanation:
+          "**Purines** (**A** and **G**, two carbon–nitrogen rings) always hydrogen-bond with **pyrimidines** (**T** and **C**, one ring), so every rung spans exactly three rings (~2.0 nm). Pairing two purines would bulge the helix outward, whereas pairing two pyrimidines would pinch it inward.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-nucleic-acids",
+        question:
+          "During the assembly of a polynucleotide strand, which specific chemical groups react by **condensation** to form each covalent **phosphodiester bond**?",
+        options: [
+          "The nitrogenous base of one nucleotide reacts with the nitrogenous base of the next, absorbing one water molecule",
+          "The 3' hydroxyl (–OH) group on one pentose sugar reacts with the 5' phosphate group of the next, releasing one water molecule",
+          "The 2' oxygen atom of deoxyribose reacts with the 1' carbon of a neighbouring base, releasing oxygen gas",
+          "Two adjacent phosphate groups react directly with each other while expelling both pentose sugars from the backbone",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember that condensation reactions release a molecule of water when joining two monomers.",
+          "Identify which carbon positions on adjacent pentose sugars form the alternating sugar–phosphate backbone.",
+        ],
+        explanation:
+          "Polynucleotide strands elongate via **condensation reactions** between the **3' –OH** of one pentose sugar and the **5' phosphate** of the incoming nucleotide, eliminating one {{H_2}}O molecule and forging a strong covalent **phosphodiester bond**. Nitrogenous bases project inward and form hydrogen bonds between complementary strands rather than covalent backbone bonds.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-nucleic-acids",
+        question:
+          "A double-stranded DNA coding region contains **320 base pairs** (**640 nucleotides** in total). Biochemical measurement detects **96 guanine (G)** nucleotides in this region. How many **thymine (T)** nucleotides are present?",
+        options: [
+          "96",
+          "160",
+          "224",
+          "448",
+        ],
+        answerIndex: 2,
+        hints: [
+          "In double-stranded DNA, the number of cytosine nucleotides equals the number of guanine nucleotides.",
+          "Subtract G + C from 640 total nucleotides to find A + T, then divide by 2 because A = T.",
+        ],
+        explanation:
+          "Because C = G, there are **96 G** and **96 C** nucleotides ({{96 + 96 = 192}} nucleotides). The remaining {{640 - 192 = 448}} nucleotides are split equally between adenine and thymine, giving {{448 / 2 = 224}} **thymine (T)** nucleotides. Forgetting to divide A + T by 2 gives the distractor 448.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q29",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "water-nucleic-acids",
+        question:
+          "Chemical analysis of a purified nucleic acid isolated from a marine organism yields the following base composition: **31% A, 19% U, 27% C, and 23% G**. Which two structural conclusions can be deduced directly from these data?",
+        options: [
+          "The molecule is RNA because it contains uracil, and it is single-stranded because %A ≠ %U and %C ≠ %G",
+          "The molecule is double-stranded DNA because the four base percentages sum to 100% and contain cytosine and guanine",
+          "The molecule is double-stranded RNA because adenine and uracil together total exactly 50% of all bases",
+          "The molecule is single-stranded DNA because purines (A + G) exceed pyrimidines (U + C) across the backbone",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the list of four bases first: which nucleic acid contains uracil (U) instead of thymine (T)?",
+          "Test whether complementary base-pairing equality (%A = %U and %C = %G) holds in this sample.",
+        ],
+        explanation:
+          "The presence of **uracil (U)** instead of thymine identifies the nucleic acid as **RNA**. In any double-stranded nucleic acid, complementary pairing forces %A = %U (or %T) and %C = %G; because **31% A ≠ 19% U** and **27% C ≠ 23% G**, the sample must be **single-stranded RNA**. Having A + U = 50% does not imply double-stranded pairing when A and U are unequal.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "Which laboratory observation provides direct support for the cell-theory tenet that **new cells arise only from pre-existing cells**?",
+        options: [
+          "Isolated phospholipids spontaneously forming hollow spherical droplets when shaken in warm saline water",
+          "Measuring identical 70S ribosome diameters in samples taken from two unrelated bacterial genera",
+          "Observing that mature plant cells retain a rigid cellulose wall after cytoplasmic contents have dried out",
+          "Time-lapse light microscopy showing a dividing onion root meristem cell splitting into two daughter cells",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Focus on which observation shows living cell reproduction rather than non-living vesicle assembly or static anatomy.",
+          "Recall how cell division (mitosis or binary fission) demonstrates continuity from pre-existing cells.",
+        ],
+        explanation:
+          "Filming an existing meristem cell dividing into two daughter cells directly demonstrates that **new cells originate from pre-existing cells** rather than arising spontaneously from non-living matter. Lipid droplets forming in saline are non-living physical vesicles, not cells.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q31",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A spherical prokaryotic cyanobacterium has an actual diameter of **4.5 μm** and is photographed under a light microscope at a total magnification of **×1600**. What is the measured diameter of the cell on the printed photograph in **millimetres (mm)**?",
+        options: [
+          "0.72 mm",
+          "7.2 mm",
+          "72 mm",
+          "2.8 mm",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Rearrange M = I / A to solve for image size: I = A × M.",
+          "Calculate I in micrometres first (4.5 × 1600), then divide by 1000 to convert μm to mm.",
+        ],
+        explanation:
+          "Rearranging {{M = I / A}} gives {{I = A * M = 4.5 * 1600 = 7200}} μm. Converting micrometres to millimetres ({{1}} mm = {{1000}} μm): {{7200 / 1000 = 7.2}} mm. Dividing by 100 instead of 1000 yields the common slip 72 mm.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q32",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A high-resolution electron micrograph of a nuclear pore complex displays a scale bar labelled **`150 nm`**. When measured with a ruler on the printed page, the scale bar is **30 mm** long. What is the **magnification** of this micrograph?",
+        options: [
+          "×200",
+          "×20 000",
+          "×200 000",
+          "×500 000",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Convert 30 mm into nanometres carefully: 1 mm = 1000 μm and 1 μm = 1000 nm, so 1 mm = 1 000 000 nm.",
+          "Divide image length (30 000 000 nm) by actual length (150 nm).",
+        ],
+        explanation:
+          "Convert image size to nanometres: {{30 * 10^6 = 30000000}} nm. Apply {{M = I / A = 30000000 / 150 = 200000}} (**×200 000**). Missing one power of 10 gives ×20 000, while skipping unit conversion altogether gives 30 / 150 = 0.2 or ×200.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q33",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A plant biologist needs to measure the exact spacing between stacked internal **thylakoid membranes** (~15 nm apart) inside a spinach chloroplast. Which microscopy method is essential and why?",
+        options: [
+          "Transmission electron microscopy (TEM), because electrons pass through an ultrathin section to resolve 2D internal ultrastructure below 1 nm",
+          "Scanning electron microscopy (SEM), because electrons scan across intact leaf surfaces to display internal grana in natural green colour",
+          "Compound light microscopy, because visible light penetrates thick green leaves while resolving membranes separated by 15 nm",
+          "Immunofluorescence microscopy, because UV light has a wavelength shorter than 1 nm and eliminates all diffraction blur",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare 15 nm spacing with the ~200 nm resolution limit of light and standard fluorescence microscopy.",
+          "Decide between TEM (2D internal sections, ~0.1–1 nm resolution) and SEM (3D external surfaces, ~3–10 nm resolution).",
+        ],
+        explanation:
+          "**Transmission electron microscopy (TEM)** transmits an electron beam through an ultrathin specimen section to reveal **2D internal ultrastructure** at ~0.1–1 nm resolution, easily distinguishing 15 nm thylakoid membranes. SEM images 3D external surfaces rather than internal cross-sections, and light microscopy cannot resolve objects below ~200 nm.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q34",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "An unknown unicellular organism measures **1.8 μm** long, possesses a peptidoglycan cell wall, small accessory circular DNA rings (plasmids), and 70S ribosomes, and divides by binary fission. Which feature will be **absent** from this cell?",
+        options: [
+          "A selectively permeable plasma membrane enclosing the cytoplasm",
+          "Cytoplasmic enzymes catalysing core metabolic reactions in water",
+          "A single circular chromosomal DNA molecule inside a nucleoid",
+          "A double-membrane nuclear envelope perforated by nuclear pores",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Identify whether this 1.8 μm cell with peptidoglycan, plasmids, and 70S ribosomes is prokaryotic or eukaryotic.",
+          "Check which listed structure exists exclusively in eukaryotes.",
+        ],
+        explanation:
+          "Peptidoglycan walls, plasmids, 70S ribosomes, and binary fission identify a **prokaryotic** bacterial cell, which **lacks a nuclear envelope** and membrane-bound organelles. All cells — both prokaryotic and eukaryotic — share a plasma membrane, cytoplasm, DNA, and ribosomes.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q35",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "How do the atypical cellular architectures of **striated skeletal muscle fibres** and the giant marine alga ***Acetabularia*** differ from each other?",
+        options: [
+          "Striated muscle fibres contain a single tiny nucleus, whereas *Acetabularia* contains hundreds of nuclei along its stalk",
+          "Striated muscle fibres are multinucleated from fused myoblasts, whereas giant *Acetabularia* grows centimetres tall with just one nucleus",
+          "Striated muscle fibres are prokaryotic syncytia lacking membranes, whereas *Acetabularia* is a multicellular land plant",
+          "Both structures completely lack DNA and nuclei after differentiation, matching mature mammalian red blood cells",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall how many nuclei exist inside a single skeletal muscle fibre versus inside an entire *Acetabularia* individual.",
+          "Check that both organisms are eukaryotic, not prokaryotic.",
+        ],
+        explanation:
+          "**Striated skeletal muscle fibres** are huge cylindrical eukaryotic cells containing **hundreds of nuclei** formed by embryonic myoblast fusion, whereas ***Acetabularia*** is a giant unicellular green alga (5–10 cm tall with rhizoid, stalk, and cap) controlled by a **single basal nucleus**. Both challenge the oversimplified stereotype of one small cell per single nucleus.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q36",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "On a transmission electron micrograph of a liver cell, a scale bar labelled **`0.8 μm`** measures **32 mm** long. On the same printed image, a mitochondrion measures **72 mm** long and a nearby lysosome measures **16 mm** in diameter. What are the **actual length** of the mitochondrion and the **actual diameter** of the lysosome?",
+        options: [
+          "Mitochondrion = 0.36 μm; lysosome = 1.6 μm",
+          "Mitochondrion = 2.4 μm; lysosome = 0.8 μm",
+          "Mitochondrion = 1.8 μm; lysosome = 0.4 μm",
+          "Mitochondrion = 18 μm; lysosome = 4.0 μm",
+        ],
+        answerIndex: 2,
+        hints: [
+          "First find the micrograph magnification from the scale bar: convert 32 mm to 32 000 μm and divide by 0.8 μm.",
+          "Divide each organelle's printed size in micrometres (72 000 μm and 16 000 μm) by that magnification.",
+          "Notice that 16 mm is exactly half of 32 mm, so the lysosome must be half of 0.8 μm!",
+        ],
+        explanation:
+          "Scale-bar magnification {{M = 32000 / 0.8 = 40000}} (×40 000). Actual mitochondrion length {{= 72000 / 40000 = 1.8}} μm; actual lysosome diameter {{= 16000 / 40000 = 0.4}} μm (confirmed by proportion: 16 mm is half the 32 mm bar, so half of 0.8 μm is 0.4 μm). A decimal-place slip yields 18 μm and 4.0 μm, which are unrealistically large for these organelles.",
+      },
+      {
+        id: "a1-a2-unity-molecules-cells-m5-q37",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "cell-structure-microscopy",
+        question:
+          "A student constructs a diagnostic table for three eukaryotic specimens examined by electron microscopy and biochemical staining:\n\n| Specimen | Cell wall | Plastids | Carbohydrate store | Centrioles |\n|---|---|---|---|---|\n| **1** | Chitin | Absent | Glycogen | Absent |\n| **2** | Cellulose | Present | Starch | Absent |\n| **3** | Absent | Absent | Glycogen | Present |\n\nWhich sequence correctly identifies Specimens **1, 2, and 3**?",
+        options: [
+          "1 = Fungal cell; 2 = Flowering plant cell; 3 = Animal cell",
+          "1 = Flowering plant cell; 2 = Fungal cell; 3 = Animal cell",
+          "1 = Animal cell; 2 = Flowering plant cell; 3 = Fungal cell",
+          "1 = Fungal cell; 2 = Animal cell; 3 = Flowering plant cell",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Use the cell wall polymer column first: chitin uniquely identifies fungi, cellulose identifies plants, and no cell wall identifies animals.",
+          "Cross-check each match against plastids, starch vs glycogen storage, and centrioles.",
+        ],
+        explanation:
+          "Specimen **1** has a **chitin** wall, no plastids, and **glycogen** storage, identifying a **fungal cell**. Specimen **2** has a **cellulose** wall, plastids (chloroplasts), **starch**, and no centrioles, identifying a **flowering plant cell**. Specimen **3** lacks a cell wall and plastids, stores **glycogen**, and possesses **centrioles**, identifying an **animal cell**.",
       },
     ],
   },

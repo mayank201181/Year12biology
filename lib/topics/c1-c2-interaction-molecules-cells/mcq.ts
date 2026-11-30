@@ -922,6 +922,349 @@ export const mcqPapers: Paper[] = [
           "If every spike has the same height (+30 mV), what feature of a train of spikes can vary?",
         ],
       },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Which cellular process is an example of anabolism rather than catabolism?",
+        options: [
+          "Condensation of glucose monomers into glycogen inside liver cells using ATP",
+          "Hydrolysis of dietary starch into maltose by salivary amylase in the mouth",
+          "Complete aerobic oxidation of glucose into carbon dioxide and water",
+          "Digestion of dietary polypeptides into free amino acids by gastric proteases",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Anabolism constructs larger macromolecules from smaller subunits via condensation reactions and requires an input of metabolic energy (such as ATP), as in glycogen synthesis from glucose. Hydrolysis of starch or proteins and oxidation of glucose are catabolic pathways that break complex substrates into smaller molecules while releasing energy.",
+        hints: [
+          "Contrast building larger polymers via condensation (anabolism) with breaking polymers down via hydrolysis or oxidation (catabolism).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "When sucrase catalyses the hydrolysis of sucrose at 37 °C, how does the enzyme alter the energy profile of the reaction compared with the uncatalysed reaction?",
+        options: [
+          "It raises the free energy of the sucrose reactant while leaving the transition state unchanged",
+          "It lowers the free energy of the products so the reaction releases more net energy",
+          "It lowers the activation energy barrier while leaving the overall free-energy change unchanged",
+          "It transfers kinetic energy from ATP directly to sucrose molecules to break glycosidic bonds",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Enzymes accelerate reactions by stabilising the unstable transition state inside the active site, lowering the activation energy (Ea) so a larger fraction of collisions succeed. They are not consumed and do not alter the energy levels of reactants or products, so the net free-energy change (ΔG) stays identical.",
+        hints: [
+          "Does a biological catalyst change the starting energy of reactants or the final energy of products?",
+          "Identify which energy barrier between reactants and products decreases when an enzyme–substrate complex forms.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Why does shifting an enzyme's environment far away from its optimum pH sharply decrease its catalytic rate?",
+        options: [
+          "Excess H⁺ or OH⁻ ions hydrolyse the covalent peptide bonds linking amino acids in the primary chain",
+          "Altered H⁺ concentration changes the ionization of R-groups, disrupting ionic and hydrogen bonds in the active site",
+          "Extreme pH removes substrate molecules from solution by precipitating all carbohydrates instantly",
+          "Changing pH reduces the kinetic energy of substrate molecules so fewer collisions occur per second",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Shifting pH alters protonation of acidic and basic amino-acid R-groups, changing electrostatic charges inside the polypeptide. This disrupts ionic and hydrogen bonds holding the 3D tertiary structure and active-site shape, impairing substrate binding or causing denaturation; covalent peptide bonds remain unbroken.",
+        hints: [
+          "Consider how H⁺ ions interact with charged amino-acid side chains (R-groups) in a globular protein.",
+          "Remember that denaturation alters tertiary structure, not covalent primary peptide bonds.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "enzymes-metabolism",
+        question:
+          "At fixed enzyme concentration, temperature, and pH, the initial rate of an enzyme-catalysed reaction rises steeply at low substrate concentrations and then flattens into a horizontal plateau. What explains this plateau?",
+        options: [
+          "High substrate concentrations denature the globular enzyme and destroy its active site",
+          "The enzyme is permanently consumed as products accumulate during the first few seconds",
+          "Substrate molecules repel one another electrostatically so collisions with enzymes cease",
+          "All available enzyme active sites are saturated with substrate, making enzyme concentration limiting",
+        ],
+        answerIndex: 3,
+        explanation:
+          "At high substrate concentration, every enzyme molecule is continuously engaged in an enzyme–substrate complex, so active sites are fully saturated and turnover cannot increase further unless more enzyme is added. High substrate concentration does not denature or consume the enzyme.",
+        hints: [
+          "Think about the proportion of unoccupied active sites at low versus very high substrate concentration.",
+          "When every enzyme active site is already occupied, what factor limits the maximum rate?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q25",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "enzymes-metabolism",
+        question:
+          "In a controlled assay at 35 °C, invertase hydrolyses **42.0 mmol** of sucrose during the first **35 seconds**. What is the initial reaction rate in {{mmol min^(-1)}}?",
+        options: [
+          "72.0 mmol min⁻¹",
+          "24.5 mmol min⁻¹",
+          "1.20 mmol min⁻¹",
+          "84.0 mmol min⁻¹",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Convert 35 s to minutes: 35 / 60 = 7/12 min. Divide substrate hydrolysed by time in minutes: 42.0 ÷ (35 / 60) = (42.0 × 60) / 35 = 72.0 mmol min⁻¹. Dividing 42.0 by 35 without converting seconds to minutes gives the rate per second (1.20 mmol s⁻¹), while multiplying by 35/60 instead of dividing yields 24.5.",
+        hints: [
+          "First find the rate per second (42.0 ÷ 35), or convert 35 seconds into a fraction of one minute.",
+          "Multiply the per-second rate by 60 to express the initial rate per minute.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q26",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Outline",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Which statement accurately explains why ATP functions effectively as the universal immediate energy currency inside living cells?",
+        options: [
+          "ATP is an insoluble lipid stored long-term in adipose tissue until starvation occurs",
+          "ATP releases usable energy in a single hydrolysis step to ADP + Pᵢ and is rapidly regenerated by phosphorylation",
+          "ATP transfers all 2870 kJ of glucose energy in a single bond cleavage without losing heat",
+          "ATP diffuses across cell membranes freely between adjacent organs via the bloodstream",
+        ],
+        answerIndex: 1,
+        explanation:
+          "ATP is water-soluble, diffuses rapidly within the cell, releases manageable energy packets via single-step hydrolysis of its terminal phosphate bond (ATP + H₂O → ADP + Pᵢ), and is continuously recycled by phosphorylating ADP during cell respiration. It is not a long-term storage lipid and does not travel between organs in blood.",
+        hints: [
+          "Think about how ATP releases energy to power active transport or biosynthesis and how it is replenished.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "When baker's yeast (*Saccharomyces cerevisiae*) respires anaerobically inside sealed bread dough, what causes the dough to rise and how much net ATP is produced per glucose molecule?",
+        options: [
+          "Oxygen gas bubbles expand the dough; 32 net ATP are formed inside mitochondria",
+          "Carbon dioxide gas bubbles expand the dough alongside ethanol; 2 net ATP are formed in the cytosol",
+          "Lactate acidifies gluten proteins to release hydrogen gas; 2 net ATP are formed in the cytosol",
+          "Ethanol vapour bubbles expand the dough with zero carbon dioxide; 4 net ATP are formed",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In anaerobic respiration, yeast converts each glucose molecule in the cytosol into 2 ethanol + 2 CO₂ while yielding 2 net ATP. Trapped CO₂ bubbles cause the dough to rise, and ethanol evaporates during baking. Lactate (with zero CO₂) is the anaerobic product in mammalian muscle, not yeast.",
+        hints: [
+          "Distinguish the anaerobic respiration products of yeast from those of mammalian skeletal muscle.",
+          "Recall the cellular site and low net ATP yield of anaerobic respiration per glucose.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "A respirometer containing **4.0 g** of live woodlice and potassium hydroxide (KOH) pellets has a capillary bore of cross-sectional area **1.5 mm²**. Over **20 minutes**, the coloured manometer droplet moves **32 mm** toward the organisms. What is the rate of oxygen uptake in {{mm^3 g^(-1) min^(-1)}}?",
+        options: [
+          "2.40 mm³ g⁻¹ min⁻¹",
+          "1.60 mm³ g⁻¹ min⁻¹",
+          "0.40 mm³ g⁻¹ min⁻¹",
+          "0.60 mm³ g⁻¹ min⁻¹",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Volume of O₂ consumed = cross-sectional area × distance moved = 1.5 mm² × 32 mm = 48 mm³. Divide by both organism mass (4.0 g) and time (20 min): 48 ÷ (4.0 × 20) = 48 ÷ 80 = 0.60 mm³ g⁻¹ min⁻¹. Forgetting to divide by mass gives 2.40 mm³ min⁻¹, while omitting the 1.5 mm² cross-sectional area gives 0.40.",
+        hints: [
+          "First calculate total O₂ volume consumed using Volume = cross-sectional area × distance moved.",
+          "Then divide that volume by both the mass of woodlice (4.0 g) and the elapsed time (20 min).",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "On a spinach leaf thin-layer chromatogram run with a non-polar organic solvent, β-carotene produces a yellow-orange band near the solvent front ({{R_f}} ≈ 0.95) whereas chlorophyll b stays much closer to the origin ({{R_f}} ≈ 0.45). Why does β-carotene migrate farther?",
+        options: [
+          "β-carotene is more non-polar, so it dissolves more readily in the organic mobile phase and adsorbs less to the stationary phase",
+          "β-carotene absorbs green wavelengths, which pushes the pigment upward ahead of red-absorbing chlorophylls",
+          "β-carotene has a much greater molecular mass than chlorophyll b, giving it higher momentum in capillary flow",
+          "Chlorophyll b reacts covalently with the pencil origin line and cannot dissolve in any organic solvent",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Pigment separation in chromatography depends on differential solubility in the mobile solvent and affinity (adsorption) for the stationary phase. Non-polar β-carotene dissolves strongly in the non-polar organic mobile phase and interacts weakly with the polar stationary phase, travelling close to the solvent front. Neither light absorption nor momentum drives chromatographic migration.",
+        hints: [
+          "Recall the two competing physical interactions governing chromatography: solubility in the mobile solvent vs attraction to the stationary phase.",
+          "Why does a strongly non-polar molecule spend more time dissolved in a non-polar solvent?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q30",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "At 25 °C in bright light, an aquatic *Cabomba* shoot shows a **net** oxygen release rate of **14.4 mm³ min⁻¹**. When placed in complete darkness at 25 °C, the same shoot consumes oxygen at **3.6 mm³ min⁻¹**. What is the shoot's **gross** rate of photosynthetic oxygen production in bright light?",
+        options: [
+          "10.8 mm³ min⁻¹",
+          "14.4 mm³ min⁻¹",
+          "18.0 mm³ min⁻¹",
+          "4.0 mm³ min⁻¹",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Plants respire continuously in both light and darkness, so Net photosynthesis = Gross photosynthesis − Respiration. Rearranging gives Gross photosynthesis = Net O₂ release + O₂ consumed in respiration = 14.4 + 3.6 = 18.0 mm³ min⁻¹. Subtracting 3.6 from 14.4 (10.8) wrongly removes respiration a second time.",
+        hints: [
+          "Remember that cellular respiration continues in the light at approximately the same rate measured in darkness at the same temperature.",
+          "Apply Gross photosynthesis = Net oxygen release + Respiration oxygen uptake.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q31",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "neural-signaling",
+        question:
+          "What is the primary functional role of the myelin sheath wrapped around a mammalian peripheral motor axon by Schwann cells?",
+        options: [
+          "It synthesizes acetylcholine molecules and releases them into the extracellular tissue fluid",
+          "It electrically insulates the axon membrane, enabling far faster impulse conduction along the fibre",
+          "It actively pumps glucose molecules from capillary blood directly into the axon cytoplasm",
+          "It generates action potentials continuously along the entire length of the covered internode",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The lipid-rich myelin sheath secreted by Schwann cells acts as an electrical insulator around axon segments, preventing ion leakage across covered regions and allowing impulses to propagate rapidly between uncovered nodes of Ranvier. Schwann cells do not secrete acetylcholine or fire action potentials across myelinated internodes.",
+        hints: [
+          "Consider the electrical properties of a lipid-rich membrane wrapping around an axon.",
+          "Compare conduction velocities in myelinated versus unmyelinated fibres of similar diameter.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q32",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "neural-signaling",
+        question:
+          "Which stoichiometry of active ion pumping by the {{Na^+/K^+}} pump helps maintain a resting neuron's negative internal potential (~−70 mV)?",
+        options: [
+          "2 Na⁺ pumped into the axon and 3 K⁺ pumped out of the axon per ATP hydrolysed",
+          "3 Na⁺ pumped into the axon and 2 K⁺ pumped out of the axon per ATP hydrolysed",
+          "2 Na⁺ pumped out of the axon and 3 K⁺ pumped into the axon per ATP hydrolysed",
+          "3 Na⁺ pumped out of the axon and 2 K⁺ pumped into the axon per ATP hydrolysed",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The Na⁺/K⁺ ATPase exports 3 Na⁺ ions out of the neuron and imports 2 K⁺ ions into the neuron for every ATP molecule hydrolysed. This maintains high extracellular [Na⁺], high intracellular [K⁺], and a net outward transport of positive charge, working together with open K⁺ leak channels to sustain −70 mV.",
+        hints: [
+          "At rest, is Na⁺ more concentrated outside or inside the neuron?",
+          "Recall the exact 3 : 2 export-to-import ratio per ATP hydrolysed by the Na⁺/K⁺ pump.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q33",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Which membrane event directly causes the rapid depolarization phase of an action potential from resting potential toward +30 mV?",
+        options: [
+          "Voltage-gated Na⁺ channels open, allowing Na⁺ ions to diffuse passively into the axon down their electrochemical gradient",
+          "The Na⁺/K⁺ pump reverses direction and uses ATP to transport Na⁺ rapidly into the axoplasm",
+          "Voltage-gated K⁺ channels open, allowing K⁺ ions to diffuse passively into the axon cytoplasm",
+          "Negatively charged intracellular proteins exit the axon through open voltage-gated channels",
+        ],
+        answerIndex: 0,
+        explanation:
+          "During depolarization, voltage-gated Na⁺ channels snap open and Na⁺ ions rush passively into the axon by facilitated diffusion down their steep concentration and electrical gradients, reversing membrane polarity to roughly +30 mV. The Na⁺/K⁺ pump does not reverse direction, and large organic anions remain trapped inside the cell.",
+        hints: [
+          "Identify which positively charged ion is concentrated outside the resting axon.",
+          "Determine whether depolarization uses passive diffusion through voltage-gated channels or active pumping.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q34",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Why does an action potential initiated near a neuron's cell body propagate only forward toward the axon terminal rather than reversing backward?",
+        options: [
+          "The myelin sheath contains one-way physical valves that mechanically block backward ion flow",
+          "Axon cytoplasm flows rapidly toward the terminal by bulk osmosis, sweeping Na⁺ ions forward",
+          "The membrane region just behind the impulse is in a refractory period with inactivated Na⁺ channels",
+          "Voltage-gated Na⁺ channels are absent from the proximal half of the axon near the cell body",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Immediately after depolarizing, voltage-gated Na⁺ channels enter an inactivated state during the refractory period while the membrane repolarizes. Because this upstream patch cannot fire again immediately, local depolarization only triggers a new action potential in the fresh resting membrane ahead, enforcing strictly unidirectional propagation.",
+        hints: [
+          "Compare the readiness of voltage-gated Na⁺ channels just behind versus just ahead of the moving action potential.",
+          "Recall the name and physiological effect of the brief recovery interval immediately after firing.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m2-q35",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "neural-signaling",
+        question:
+          "An unmyelinated sensory axon of length **0.45 m** conducts an action potential at a steady velocity of **1.5 m s⁻¹**. How many milliseconds does the impulse require to traverse this axon?",
+        options: [
+          "30 ms",
+          "300 ms",
+          "675 ms",
+          "3.3 ms",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Using t = d / v, conduction time = 0.45 m ÷ 1.5 m s⁻¹ = 0.30 s. Multiplying by 1000 converts seconds into milliseconds: 0.30 × 1000 = 300 ms. Multiplying 0.45 × 1.5 gives 0.675 s (675 ms), while dividing 1.5 by 0.45 yields 3.33.",
+        hints: [
+          "Rearrange speed = distance ÷ time to solve for time in seconds.",
+          "Convert your answer from seconds to milliseconds by multiplying by 1000.",
+        ],
+      },
     ],
   },
 
@@ -2327,6 +2670,372 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Match EPSP (more positive inside → Na⁺ entering) vs IPSP (more negative inside → Cl⁻ entering or K⁺ leaving).",
           "Recall that GABA is the primary inhibitory neurotransmitter named in the guide.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "enzymes-metabolism",
+        question:
+          "When an aqueous catalase enzyme is heated to 85 °C and loses its catalytic function permanently, which molecular bonds are primarily disrupted?",
+        options: [
+          "Covalent peptide bonds linking consecutive amino acids along the primary polypeptide chain",
+          "Covalent phosphodiester bonds connecting sugar and phosphate groups in the enzyme backbone",
+          "Covalent glycosidic bonds holding branched polysaccharide chains around the active site",
+          "Hydrogen bonds, ionic bonds, and hydrophobic interactions maintaining the 3D tertiary structure",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Thermal denaturation increases atomic vibration sufficiently to break weak intramolecular interactions — hydrogen bonds, ionic bonds, and hydrophobic interactions — that stabilize tertiary folding and active-site geometry. Covalent peptide bonds in the primary structure remain intact at 85 °C.",
+        hints: [
+          "Recall which level of protein structure directly creates the 3D shape of an enzyme's active site.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "enzymes-metabolism",
+        question:
+          "According to the induced-fit model of enzyme catalysis, what happens immediately when a specific substrate binds to an enzyme's active site?",
+        options: [
+          "The substrate permanently fuses with the enzyme to form an irreversible covalent polymer",
+          "The active site undergoes a subtle conformational change that strains substrate bonds toward the transition state",
+          "The rigid active site remains completely unchanged while releasing ATP to heat the substrate",
+          "The enzyme unfolds into a linear polypeptide chain so the substrate can slide along its length",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In the induced-fit model, initial substrate binding induces a slight conformational shift in both the enzyme's active site and the substrate. This aligns catalytic R-groups and strains specific substrate bonds, lowering the activation energy needed to reach the transition state without consuming the enzyme or requiring ATP.",
+        hints: [
+          "Contrast a rigid lock-and-key fit with a flexible active site that adapts around its substrate.",
+          "How does straining bonds in the bound substrate help the reaction proceed faster?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "enzymes-metabolism",
+        question:
+          "Pepsin functions optimally around pH 2 in the human stomach, whereas trypsin functions optimally around pH 8 in the small intestine. What accounts for this difference in optimum pH?",
+        options: [
+          "Each enzyme possesses active-site R-groups whose charge distribution yields functional folding at its native pH",
+          "Pepsin is composed of lipids resistant to acid, whereas trypsin is composed of globular proteins",
+          "Trypsin operates at a higher body temperature in the small intestine than pepsin does in the stomach",
+          "Pepsin catalyses anabolic condensation reactions, whereas trypsin catalyses catabolic hydrolysis reactions",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Both pepsin and trypsin are globular protease proteins functioning at 37 °C to hydrolyse polypeptides, yet their different amino-acid sequences produce distinct R-group ionizations. Pepsin's active site folds correctly under strongly acidic conditions (pH 2), whereas trypsin's active site retains its functional charge pattern at mildly alkaline pH 8.",
+        hints: [
+          "Are both pepsin and trypsin proteases acting at 37 °C?",
+          "Link optimum pH to the amino-acid R-group charges that maintain active-site shape and catalysis.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "enzymes-metabolism",
+        question:
+          "A sample of salivary amylase is cooled from 37 °C down to 4 °C, causing starch digestion to nearly stop. When the sample is gently warmed back to 37 °C, full activity returns. What explains this observation?",
+        options: [
+          "Cooling to 4 °C breaks peptide bonds temporarily, and warming back to 37 °C re-forms them",
+          "Low temperature denatures the active site reversibly until body warmth re-synthesizes new enzymes",
+          "Low temperature decreases kinetic energy and collision frequency without denaturing the active site",
+          "Starch solidifies into cellulose at 4 °C and reverts to soluble starch only above 35 °C",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Chilling an enzyme reduces molecular kinetic energy, lowering the frequency and energy of enzyme–substrate collisions so reaction rate slows dramatically. Because cooling does not break the intramolecular bonds stabilizing tertiary structure, the active site is NOT denatured and normal activity resumes upon warming.",
+        hints: [
+          "Does refrigeration denature globular enzymes?",
+          "Connect lower temperature directly to molecular kinetic energy and collision frequency.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q25",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Justify",
+        guideRef: "enzymes-metabolism",
+        question:
+          "When investigating the effect of substrate concentration on catalase activity, why do biologists calculate the **initial** reaction rate from the tangent at {{t = 0}} rather than measuring average rate over 10 minutes?",
+        options: [
+          "Catalase requires 10 minutes at room temperature before any active sites can bind hydrogen peroxide",
+          "Product formation is always faster after 10 minutes because accumulated oxygen heats the mixture",
+          "Temperature fluctuates most rapidly during the first second and stabilizes only after 10 minutes",
+          "At {{t = 0}} the exact starting substrate concentration is known before substrate depletion slows the rate",
+        ],
+        answerIndex: 3,
+        explanation:
+          "As an enzyme reaction progresses, substrate is consumed and its concentration drops below the initial value, causing the rate to slow over time. Taking the initial rate at t = 0 guarantees that the measured rate reflects the controlled starting substrate concentration before depletion or product buildup interferes.",
+        hints: [
+          "What happens to substrate concentration as the reaction runs for several minutes?",
+          "Why does a product-versus-time graph curve downward and flatten as time increases?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q26",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Which statement correctly compares aerobic cell respiration with anaerobic cell respiration of one molecule of glucose?",
+        options: [
+          "Aerobic respiration requires oxygen and yields far more ATP across cytosol and mitochondria than anaerobic respiration",
+          "Anaerobic respiration occurs inside mitochondria and yields more ATP per glucose than aerobic respiration",
+          "Aerobic respiration releases lactate as its primary waste product while anaerobic respiration releases water",
+          "Both aerobic and anaerobic respiration require molecular oxygen and generate identical net amounts of ATP",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Aerobic respiration completely oxidises glucose using oxygen across the cytosol and mitochondria (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O), yielding ~32–36 ATP per glucose. Anaerobic respiration occurs without oxygen exclusively in the cytosol, yielding only 2 net ATP per glucose alongside lactate (mammals) or ethanol + CO₂ (yeast).",
+        hints: [
+          "Compare oxygen requirement, cellular location, and relative ATP yield between aerobic and anaerobic respiration.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "During an all-out 100 m sprint, why do human thigh muscle fibres rely heavily on anaerobic cell respiration despite its much lower ATP yield per glucose?",
+        options: [
+          "Anaerobic respiration converts lactate directly into oxygen inside muscle mitochondria",
+          "Anaerobic respiration yields 36 ATP per glucose faster than oxygen can diffuse into lungs",
+          "Anaerobic respiration supplies rapid bursts of ATP in the cytosol when oxygen delivery cannot meet demand",
+          "Muscle cells permanently lack mitochondria and can never carry out aerobic cell respiration",
+        ],
+        answerIndex: 2,
+        explanation:
+          "During maximum-intensity sprinting, ATP demand outstrips the circulatory system's rate of oxygen delivery to muscle fibres. Anaerobic respiration generates 2 net ATP per glucose very rapidly in the cytosol (producing lactate) to sustain intense contraction briefly until oxygen becomes available again.",
+        hints: [
+          "Consider the speed of ATP demand during a 10-second sprint compared with oxygen delivery rate.",
+          "Remember that muscle fibres still possess mitochondria and use aerobic respiration at lower intensities.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "In a simple respirometer setup measuring aerobic oxygen uptake by germinating barley seeds, why is an identical second tube containing glass beads of equal volume and KOH run simultaneously?",
+        options: [
+          "Glass beads release oxygen at a constant rate to calibrate the potassium hydroxide pellets",
+          "Glass beads absorb excess carbon dioxide that the potassium hydroxide fails to trap",
+          "The glass-bead control corrects for volume shifts caused by ambient temperature or pressure changes",
+          "The glass-bead control supplies water vapour to keep the germinating barley seeds moist",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Non-living glass beads match the volume of the seeds without respiring, functioning as a thermobarometer control. Any droplet movement in the control tube reflects physical gas expansion or contraction from external temperature or atmospheric pressure fluctuations, which can be subtracted from the experimental tube reading.",
+        hints: [
+          "What non-biological physical variables can cause trapped air in a sealed glass tube to expand or contract?",
+          "Why must the control contain an inert solid of the same volume as the seeds?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "How do accessory photosynthetic pigments such as carotenes and xanthophylls improve a leaf's overall photosynthetic efficiency?",
+        options: [
+          "They reflect blue and red light back out of the leaf so chlorophyll a avoids overheating",
+          "They directly convert green wavelengths into glucose without requiring carbon dioxide",
+          "They replace chlorophyll a completely in shade leaves so green light is absorbed most strongly",
+          "They absorb additional blue-green wavelengths weakly absorbed by chlorophyll, broadening the action spectrum",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Accessory carotenoids absorb light across blue and blue-green wavelengths where chlorophyll a absorption dips, passing harvested energy to photosynthesis and broadening the leaf's action spectrum. Leaves still appear green because green wavelengths (~550 nm) are largely reflected and transmitted.",
+        hints: [
+          "Compare the width of the leaf action spectrum against the absorption spectrum of purified chlorophyll a alone.",
+          "Which wavelengths do yellow-orange carotenoids absorb strongly?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "On a paper chromatogram of crushed geranium leaves, a yellow xanthophyll band migrates **4.2 cm** from the pencil origin while the solvent front travels **7.5 cm**. What is the {{R_f}} value of this pigment?",
+        options: [
+          "0.56",
+          "1.79",
+          "0.56 cm",
+          "0.33",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Retention factor Rf = distance travelled by pigment ÷ distance travelled by solvent front = 4.2 cm ÷ 7.5 cm = 0.56. Because cm ÷ cm cancels out, Rf is strictly dimensionless (no units) and always lies between 0 and 1. Dividing solvent front by pigment distance yields the invalid value 1.79.",
+        hints: [
+          "Apply the formula Rf = (distance moved by pigment) ÷ (distance moved by solvent front).",
+          "Check whether a retention factor carries units like cm or is a unitless ratio.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q31",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "cell-respiration-photosynthesis",
+        question:
+          "Why do plant ecologists invest in Free-Air {{CO_2}} Enrichment (FACE) rings in open forests and croplands rather than relying solely on enclosed greenhouse chambers to forecast future ecosystem photosynthesis?",
+        options: [
+          "FACE rings eliminate all wind and rainfall so atmospheric temperature stays strictly constant at 25 °C",
+          "Enclosed greenhouses prevent visible sunlight from reaching chlorophyll molecules inside plant leaves",
+          "FACE rings elevate {{CO_2}} under natural field weather, soil nutrient limits, and biotic interactions",
+          "FACE rings remove atmospheric oxygen completely so plants cannot waste carbon through respiration",
+        ],
+        answerIndex: 2,
+        explanation:
+          "FACE experiments release controlled CO₂ plumes across open-air rings of mature vegetation without walls or roofs. This reveals whether elevated CO₂ genuinely increases long-term photosynthesis and carbon storage under realistic soil nutrient availability, drought, temperature swings, and herbivory that artificial potted greenhouses mask.",
+        hints: [
+          "Think about ecological constraints (soil nitrogen, water, wind, pests) that differ between a greenhouse pot and a mature forest.",
+          "What does the word 'Free-Air' emphasize about FACE experimental design?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q32",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "neural-signaling",
+        question:
+          "Which statement correctly distinguishes active transport from passive diffusion during the resting potential and action potential of an axon?",
+        options: [
+          "Depolarization and repolarization both require ATP hydrolysis at every voltage-gated channel",
+          "The {{Na^+/K^+}} pump uses ATP to maintain ion gradients, while depolarization and repolarization occur by passive diffusion through channels",
+          "The {{Na^+/K^+}} pump moves ions passively down gradients, while depolarization uses active transport of {{Na^+}}",
+          "Repolarization is powered directly by the {{Na^+/K^+}} pump moving {{K^+}} rapidly out of the axon",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The Na⁺/K⁺ pump actively hydrolyses ATP to maintain steep concentration gradients (high Na⁺ outside, high K⁺ inside). During an action potential, both depolarization (Na⁺ influx) and repolarization (K⁺ efflux) occur via ultra-fast passive facilitated diffusion through open voltage-gated channels.",
+        hints: [
+          "Do voltage-gated Na⁺ and K⁺ channels hydrolyse ATP when ions rush through them?",
+          "Recall which membrane protein maintains the concentration gradients that channels exploit.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q33",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Outline",
+        guideRef: "neural-signaling",
+        question:
+          "Which chronological sequence accurately describes signal transmission across a chemical cholinergic synapse?",
+        options: [
+          "ACh enters presynaptic knob → Na⁺ vesicles undergo exocytosis → Ca²⁺ binds postsynaptic receptors",
+          "Action potential jumps electrically across cleft → postsynaptic Ca²⁺ influx → ACh pumped into cleft",
+          "Vesicles release Ca²⁺ into cleft → Ca²⁺ diffuses across cleft → postsynaptic K⁺ channels open",
+          "Action potential opens presynaptic {{Ca^(2+)}} channels → {{Ca^(2+)}} influx triggers ACh exocytosis → ACh opens postsynaptic {{Na^+}} channels",
+        ],
+        answerIndex: 3,
+        explanation:
+          "When an action potential arrives at the presynaptic terminal, voltage-gated Ca²⁺ channels open and Ca²⁺ diffuses inward. Elevated intracellular Ca²⁺ causes synaptic vesicles to fuse with the presynaptic membrane (exocytosis), releasing acetylcholine (ACh) to diffuse across the cleft and open ligand-gated Na⁺ channels on the postsynaptic membrane.",
+        hints: [
+          "Identify which specific ion enters the presynaptic terminal to trigger vesicle exocytosis.",
+          "Track the neurotransmitter from presynaptic vesicles to postsynaptic ligand-gated Na⁺ channels.",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q34",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "neural-signaling",
+        question:
+          "Immediately after acetylcholine binds receptors on a postsynaptic membrane, what happens to acetylcholine in the synaptic cleft of a healthy synapse?",
+        options: [
+          "Acetylcholinesterase hydrolyses it into acetate and choline, closing postsynaptic {{Na^+}} channels while choline is recycled",
+          "It diffuses through open {{Na^+}} channels into the postsynaptic cytoplasm to serve as a respiratory substrate",
+          "It remains permanently covalently bound to postsynaptic receptors so the membrane stays depolarized",
+          "Presynaptic {{Ca^(2+)}} pumps pull intact acetylcholine molecules back across the cleft by osmosis",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The enzyme acetylcholinesterase (AChE) in the synaptic cleft rapidly hydrolyses acetylcholine into inactive acetate and choline. This clears ACh from postsynaptic receptors so ligand-gated Na⁺ channels close and stimulation terminates cleanly, while choline is taken back into the presynaptic terminal to resynthesize ACh.",
+        hints: [
+          "Name the cleft enzyme responsible for stopping continuous postsynaptic stimulation.",
+          "Remember that acetylcholine never enters the postsynaptic neuron — only Na⁺ ions enter!",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q35",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "neural-signaling",
+        question:
+          "In demyelinating disorders where the myelin sheath around CNS axons is progressively damaged, what is the direct physiological consequence for nerve impulse transmission?",
+        options: [
+          "Action potential conduction velocity increases because ions can cross every part of the axon",
+          "Synaptic vesicles stop fusing with presynaptic membranes due to absence of myelin in the cleft",
+          "Impulse conduction slows dramatically or fails because insulating myelin no longer prevents current leakage",
+          "Resting potential reverses permanently from −70 mV to +70 mV throughout the entire axon",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Myelin electrically insulates axon internodes so impulses propagate rapidly between uncovered nodes of Ranvier. Stripping away myelin exposes leaky internode membrane lacking dense Na⁺ channels, dissipating local currents and causing conduction velocity to plunge or fail altogether.",
+        hints: [
+          "What electrical advantage does the insulating myelin sheath normally confer on conduction speed?",
+          "What happens to local electrical currents along an axon when insulation is stripped away?",
+        ],
+      },
+      {
+        id: "c1-c2-interaction-molecules-cells-m5-q36",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "neural-signaling",
+        question:
+          "A nerve signal travels along a **0.80 m** myelinated pathway at a speed of **80 m s⁻¹** and crosses **3** chemical synapses in series, each introducing a **0.7 ms** synaptic delay. What is the total transmission time?",
+        options: [
+          "10.0 ms",
+          "12.1 ms",
+          "10.7 ms",
+          "3.1 ms",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Axonal conduction time = d / v = 0.80 m ÷ 80 m s⁻¹ = 0.010 s = 10.0 ms. Total synaptic delay across 3 synapses = 3 × 0.7 ms = 2.1 ms. Adding both components gives 10.0 + 2.1 = 12.1 ms. Counting only one synapse yields 10.7 ms, while omitting synaptic delays altogether yields 10.0 ms.",
+        hints: [
+          "Compute axonal travel time using t = d / v and convert seconds into milliseconds.",
+          "Multiply the 0.7 ms synaptic delay by 3 synapses, then add it to the axonal conduction time.",
         ],
       },
     ],

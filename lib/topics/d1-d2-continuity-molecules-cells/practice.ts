@@ -1248,6 +1248,107 @@ export const practice: TopicPractice = {
             { band: "5", marks: [5, 5], descriptor: "Full quantitative reasoning from −350 kPa to +150 kPa equilibrium, explicitly proving cell remains weakly turgid and unplasmolysed." },
           ],
         },
+        {
+          id: "d1-d2-continuity-molecules-cells-p2-q16",
+          kind: "short",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "mutations-division-cancer",
+          strategy: "Exponential mitotic growth N = N₀ × 2ᵏ",
+          question:
+            "In a growing onion root tip, **3** diploid apical meristem cells each undergo **5** consecutive, synchronous rounds of mitosis with zero cell loss. Calculate the total number of diploid daughter cells present at the end of these five divisions.",
+          answer: { type: "number", value: 96, display: "96 cells" },
+          traps: [
+            {
+              spec: { type: "number", value: 30 },
+              feedback: "You multiplied 3 × 2 × 5 = 30 instead of using exponential doubling (3 × 2⁵).",
+            },
+            {
+              spec: { type: "number", value: 32 },
+              feedback: "32 is 2⁵ (starting from 1 cell). Do not forget to multiply by the 3 initial meristem cells!",
+            },
+          ],
+          hints: [
+            "Each round of mitosis doubles the cell count, following N = N₀ × 2ᵏ.",
+            "Compute 2⁵ = 32, then multiply by the 3 starting meristem cells.",
+          ],
+          solution: [
+            "Apply the mitotic population growth formula {{N = N_0 * 2^k}} with {{N_0 = 3}} and {{k = 5}}.",
+            "Compute {{2^5 = 32}}, then multiply: {{N = 3 * 32 = 96}} diploid cells.",
+          ],
+        },
+        {
+          id: "d1-d2-continuity-molecules-cells-p2-q17",
+          kind: "short",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Calculate",
+          guideRef: "water-potential-osmosis",
+          strategy: "Percentage mass change %Δm = ((m_f − m_i) / m_i) × 100%",
+          question:
+            "A blotted sweet-potato cylinder has an initial mass of **4.50 g**. After 45 minutes immersed in `0.6 mol dm⁻³` sucrose solution, its final blotted mass is **3.96 g**. Calculate its **percentage change in mass** (% — include the minus sign).",
+          answer: { type: "number", value: -12, tolerance: 0.1, display: "−12%" },
+          traps: [
+            {
+              spec: { type: "number", value: 12, tolerance: 0.1 },
+              feedback: "The cylinder LOST mass (water left by osmosis), so include the negative sign (−12%).",
+            },
+            {
+              spec: { type: "number", value: -13.6, tolerance: 0.2 },
+              feedback: "You divided −0.54 g by the final mass (3.96 g) instead of the initial mass (4.50 g).",
+            },
+          ],
+          hints: [
+            "Find the signed mass change first: final mass − initial mass = 3.96 − 4.50 = −0.54 g.",
+            "Divide −0.54 g by the INITIAL mass (4.50 g) and multiply by 100%.",
+          ],
+          solution: [
+            "Signed mass change: {{3.96 - 4.50 = -0.54}} g.",
+            "Percentage change in mass: {{(-0.54 / 4.50) * 100 = -12}}% (net water exited the cells into a hypertonic bath).",
+          ],
+        },
+        {
+          id: "d1-d2-continuity-molecules-cells-p2-q18",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Explain",
+          guideRef: "water-potential-osmosis",
+          strategy: "Link isotonicity (zero net osmosis) to clinical safety vs lysis and crenation",
+          marks: 4,
+          question:
+            "Explain why medical intravenous saline drips and donor-organ storage solutions must match the osmolarity of human blood plasma, predicting the cellular consequences if the fluid were either too dilute or too concentrated. [4]",
+          hints: [
+            "Name the three tonicity terms (isotonic, hypotonic, hypertonic) and state the exact net direction of osmosis in each.",
+            "Remember that human cells lack cellulose walls, so specify lysis (haemolysis) vs crenation clearly.",
+          ],
+          modelAnswer:
+            "Medical saline (0.9% NaCl) and transplant storage baths must be isotonic with human cytoplasm so water crosses cell membranes in both directions at equal rates, maintaining zero net movement and preserving normal cell volume. Because animal cells lack rigid cellulose walls, a too-dilute (hypotonic) fluid drives net passive water influx by osmosis, causing erythrocytes and tissue cells to swell and burst through lysis (haemolysis). Conversely, a too-concentrated (hypertonic) fluid causes net water efflux out of cells by osmosis, causing them to shrink and shrivel through crenation and suffer dehydration damage.",
+          markScheme: [
+            {
+              point: "Solution must be isotonic so inward and outward water fluxes balance with zero net osmotic movement.",
+              keywords: ["isotonic", "zero net", "equal rates"],
+            },
+            {
+              point: "Notes that animal/human cells lack rigid cell walls to resist osmotic volume shifts.",
+              keywords: ["lack rigid", "no cell wall", "cellulose walls"],
+            },
+            {
+              point: "Hypotonic (too dilute) fluid causes net water influx by osmosis, leading to swelling and cell lysis / haemolysis.",
+              keywords: ["hypotonic", "lysis", "haemolysis", "burst"],
+            },
+            {
+              point: "Hypertonic (too concentrated) fluid causes net water efflux by osmosis, leading to shrinking / crenation.",
+              keywords: ["hypertonic", "crenation", "shrivel", "efflux"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "No accurate osmotic reasoning provided." },
+            { band: "1–2", marks: [1, 2], descriptor: "Mentions isotonic fluids or bursting/shrinking loosely without accurate tonicity terms or net water direction." },
+            { band: "3–4", marks: [3, 4], descriptor: "Clearly explains isotonic dynamic equilibrium (zero net flow), absence of animal cell walls, hypotonic lysis, and hypertonic crenation." },
+          ],
+        },
       ],
     },
   ],

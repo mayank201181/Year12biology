@@ -974,6 +974,188 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Drained peat exposes ancient organic carbon to oxygen, enabling rapid aerobic decomposition and massive CO₂ release. Blocking ditches restores **waterlogged, anaerobic, acidic** conditions that strongly inhibit **saprotrophic decomposers**, preserving millennia of sequestered carbon. A common trap is confusing peatland carbon preservation with oxygen-rich breakdown or alkaline conditions.",
       },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q21",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "natural-selection-hardy-weinberg",
+        question:
+          "During the severe 1977 drought on Daphne Major in the Galápagos Islands, small soft seeds became scarce while large hard seeds remained abundant. Which sequence accurately explains how average beak depth increased in the *Geospiza fortis* finch population by 1978?",
+        options: [
+          "Pre-existing variation in beak depth allowed deeper-beaked finches to crack hard seeds, survive, and pass deeper-beak alleles to offspring",
+          "Individual finches stretched and thickened their beaks by chewing hard seeds and inherited that acquired wear directly",
+          "The drought triggered directed mutations in finch egg cells specifically encoding deeper, stronger beaks",
+          "Shallow-beaked finches consciously migrated to mainland forests to avoid competing for tough seeds",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Eliminate any Lamarckian phrasing claiming individuals change during their lifetime or mutate 'because they need to'.",
+          "Trace pre-existing heritable variation → selection pressure → differential survival and reproduction.",
+        ],
+        explanation:
+          "Natural selection operates strictly on **pre-existing heritable variation**: birds that already possessed alleles for deeper, stronger beaks survived the 1977 drought by cracking hard *Tribulus* seeds and produced more offspring, raising the frequency of deeper-beak alleles in the next generation.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q22",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Distinguish",
+        difficulty: "warmup",
+        guideRef: "natural-selection-hardy-weinberg",
+        question:
+          "Male red deer grow heavy antlers to wrestle rival stags for access to mates, whereas peahens select peacocks with the most symmetrical, iridescent trains. Which row correctly classifies these two mechanisms of sexual selection?",
+        options: [
+          "Stag antlers = intersexual mate choice; peacock train = intrasexual competition",
+          "Stag antlers = abiotic selection pressure; peacock train = asexual cloning",
+          "Stag antlers = intrasexual competition; peacock train = intersexual mate choice",
+          "Stag antlers = random mutation; peacock train = interspecific mutualism",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Use Latin roots: 'intra-' means within one sex (male vs male), whereas 'inter-' means between the two sexes (female choosing male).",
+        ],
+        explanation:
+          "Direct male–male combat using antlers is **intrasexual competition** (competition within one sex), whereas females evaluating elaborate ornamental plumage such as peacock trains is **intersexual mate choice** (selection between sexes). Both can evolve even when traits incur a survival cost.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q23",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "natural-selection-hardy-weinberg",
+        question:
+          "In 19th-century industrial Britain, coal soot darkened birch tree bark and the dark (melanic) form of the peppered moth (*Biston betularia*) increased sharply in frequency. What was the primary **selection pressure** driving this evolutionary shift?",
+        options: [
+          "Coal soot chemically dyed light moth wings black and mutated their DNA directly",
+          "Visual predation by insectivorous birds removed light moths more easily against soot-darkened bark",
+          "Dark moths photosynthesized using coal soot particles while light moths starved",
+          "Light moths voluntarily stopped reproducing until Clean Air legislation restored pale bark",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Identify the biotic factor that caused differential survival between light and dark moths resting on tree trunks.",
+          "Remember that camouflage alters vulnerability to visual predators.",
+        ],
+        explanation:
+          "Soot-blackened bark destroyed the camouflage of pale peppered moths, making them far easier for visual bird predators to spot and eat. Pre-existing dark melanic moths survived better on blackened trees, reproduced more, and increased melanic allele frequency; Clean Air laws later reversed this selection pressure.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q24",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "stability-climate-change",
+        question:
+          "During cultural eutrophication of a freshwater lake following heavy nitrate and phosphate fertilizer runoff, what **directly** causes mass mortality of fish and aquatic invertebrates?",
+        options: [
+          "Nitrate ions immediately react with dissolved oxygen to precipitate solid nitrogen gas",
+          "Floating algae consume all dissolved carbon dioxide so fish cannot photosynthesize",
+          "Excess phosphate turns lake water hypertonic, causing all freshwater fish to crenate instantly",
+          "Aerobic saprotrophic bacteria decomposing dead algae and plants surge in respiration, depleting dissolved oxygen",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Fertilizer runoff triggers an algal bloom that blocks light to submerged plants. When dense algae and plants die, **aerobic saprotrophic bacteria** multiply rapidly to decompose the organic detritus, causing biochemical oxygen demand (BOD) to spike and driving dissolved oxygen down to hypoxic/anoxic levels that suffocate fish and invertebrates.",
+        hints: [
+          "Follow the complete eutrophication cascade past the initial algal bloom.",
+          "Which organisms consume massive amounts of dissolved O₂ when dense algae and submerged plants die?",
+        ],
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q25",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Calculate",
+        difficulty: "core",
+        guideRef: "stability-climate-change",
+        question:
+          "Surface water in an agricultural watershed contains **0.004 ppm** of DDT. Lipid tissue sampled from a fish-eating bald eagle at the top of the local food web contains **14.0 ppm** of DDT. What is the overall biomagnification factor (BMF) from water to bald eagle?",
+        options: [
+          "350",
+          "56",
+          "3,500",
+          "35,000",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Apply the biomagnification factor formula BMF = C_predator ÷ C_prey (or water): 14.0 ppm ÷ 0.004 ppm = 14,000 ÷ 4 = 3,500. Shifting the decimal point by one place yields the common distractor traps 350 or 35,000.",
+        hints: [
+          "Divide the toxin concentration in the bald eagle (14.0 ppm) by the concentration in water (0.004 ppm).",
+          "Multiply numerator and denominator by 1000 to simplify: 14,000 ÷ 4.",
+        ],
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q26",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "stability-climate-change",
+        question:
+          "Ecologists warn that clearing roughly 20–25% of the Amazon rainforest could push the remaining intact forest across an irreversible **tipping point** into dry tropical savanna. What self-reinforcing mechanism drives this collapse?",
+        options: [
+          "Deforestation reduces tree transpiration and recycled rainfall, lengthening dry seasons and increasing fires that destroy more forest",
+          "Clearing trees raises soil nitrogen so rapidly that savanna grasses outcompete mature rainforest canopy trees overnight",
+          "Removing forest increases surface albedo so steeply that the Amazon basin freezes into Arctic tundra",
+          "Lost tree roots halt atmospheric nitrogen fixation, eliminating all oxygen from the regional troposphere",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Amazon rainforest trees recycle nearly half of regional precipitation through **transpiration**. Large-scale clearing weakens this moisture recycling, prolonging dry seasons, elevating tree mortality and wildfire frequency, and removing yet more canopy — a positive feedback loop flipping the biome into an alternative stable savanna state.",
+        hints: [
+          "Recall how dense rainforest canopies recycle regional rainfall back into the atmosphere.",
+          "Trace how drier air and wildfires further reduce tree cover in a positive feedback loop.",
+        ],
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q27",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Distinguish",
+        difficulty: "warmup",
+        guideRef: "stability-climate-change",
+        question:
+          "Which statement accurately distinguishes **bioaccumulation** from **biomagnification** for a persistent pollutant such as methylmercury?",
+        options: [
+          "Bioaccumulation occurs only in terrestrial ecosystems, whereas biomagnification occurs only in marine food chains",
+          "Bioaccumulation increases toxin concentration across higher trophic levels, whereas biomagnification occurs inside one organism",
+          "Bioaccumulation applies strictly to biodegradable nutrients, whereas biomagnification applies strictly to dissolved nitrates",
+          "Bioaccumulation is buildup inside a single organism over its lifetime, whereas biomagnification is increasing concentration up successive trophic levels",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Bioaccumulation** tracks the progressive concentration increase of a persistent lipophilic substance within an **individual organism** over time when uptake outpaces excretion. **Biomagnification** describes the sharp multiplication of toxin concentration across **higher trophic levels** in a food chain because ~90% of biomass is respired away at each link while the persistent toxin is retained.",
+        hints: [
+          "Contrast 'within ONE individual over time' versus 'across MULTIPLE trophic levels up a food chain'.",
+        ],
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m2-q28",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Calculate",
+        difficulty: "challenge",
+        guideRef: "stability-climate-change",
+        question:
+          "Summer sunlight delivers **320 W m⁻²** to a high-mountain valley. Bright glacier ice has an albedo of **0.80**, whereas exposed dark alpine rock underneath has an albedo of **0.15**. How much **more** solar power per m² is absorbed once glacier melt exposes the dark rock?",
+        options: [
+          "64 W m⁻²",
+          "208 W m⁻²",
+          "272 W m⁻²",
+          "256 W m⁻²",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Absorbed fraction = 1 − albedo. Glacier ice absorbs 320 × (1 − 0.80) = 320 × 0.20 = 64 W m⁻². Dark alpine rock absorbs 320 × (1 − 0.15) = 320 × 0.85 = 272 W m⁻². The additional solar power absorbed = 272 − 64 = 208 W m⁻². Reporting 272 W m⁻² forgets to subtract the 64 W m⁻² already absorbed by glacier ice.",
+        hints: [
+          "Compute absorbed power for each surface using Power_abs = 320 × (1 − albedo).",
+          "Subtract glacier ice absorption (64 W m⁻²) from dark rock absorption (272 W m⁻²).",
+        ],
+      },
     ],
   },
 
@@ -1918,6 +2100,52 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Sea ice absorbs {{250 * (1 - 0.85) = 250 * 0.15 = 37.5}} W m⁻², whereas open seawater absorbs {{250 * (1 - 0.06) = 250 * 0.94 = 235.0}} W m⁻². The increase in absorbed power is {{235.0 - 37.5 = 197.5}} W m⁻². A frequent calculation trap is reporting `235.0` W m⁻² (total seawater absorption) without subtracting the `37.5` W m⁻² already absorbed by sea ice.",
       },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m4-q21",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Distinguish",
+        difficulty: "core",
+        guideRef: "reproduction-homeostasis",
+        question:
+          "Which comparison accurately distinguishes **Type 1 diabetes** from **Type 2 diabetes** in human blood glucose homeostasis?",
+        options: [
+          "Type 1 results from target cells ignoring glucagon, whereas Type 2 results from autoimmune destruction of pancreatic α cells",
+          "Type 1 is managed strictly by carbohydrate restriction alone, whereas Type 2 always requires immediate pancreatic islet transplants",
+          "Type 1 results from autoimmune destruction of pancreatic β cells preventing insulin secretion, whereas Type 2 results from target-cell insulin resistance",
+          "Type 1 develops exclusively from high-sugar adult diets, whereas Type 2 is caused by viral destruction of liver glycogen stores",
+        ],
+        answerIndex: 2,
+        explanation:
+          "In **Type 1 diabetes** (typically early onset), autoimmune attack destroys insulin-secreting pancreatic **β cells**, requiring monitored insulin injections. In **Type 2 diabetes** (strongly linked to diet, obesity, and genetics), the pancreas initially produces insulin, but target liver, muscle, and adipose cells develop **insulin resistance** (downregulated or unresponsive insulin receptors).",
+        hints: [
+          "Recall which pancreatic cells secrete insulin (β cells) and which type of diabetes destroys them.",
+          "Contrast absence of insulin production (Type 1) with unresponsive target-cell receptors (Type 2).",
+        ],
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m4-q22",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "inheritance-linked-chi",
+        question:
+          "Why does human adult height exhibit **continuous variation** forming a smooth bell-shaped distribution across a population, whereas ABO blood group exhibits **discontinuous variation**?",
+        options: [
+          "Adult height is governed by a single recessive allele on the X chromosome without environmental input",
+          "ABO blood group is controlled by twenty additive polygenes interacting strongly with childhood nutrition",
+          "Adult height changes randomly after puberty due to somatic mutations in bone cells",
+          "Adult height is controlled by many additive genes (polygenic inheritance) modified by environmental factors such as nutrition",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Traits governed by **multiple genes** acting additively (**polygenic inheritance**, e.g., adult height and human skin pigmentation) generate numerous intermediate phenotypes that environmental influences (diet, health, UV light) smooth into a continuous bell-shaped distribution. Single-locus traits such as ABO blood group produce distinct discrete categories.",
+        hints: [
+          "Distinguish single-gene inheritance (discrete categories) from multi-gene additive inheritance.",
+          "Consider how environmental factors such as nutrition further smooth polygenic traits.",
+        ],
+      },
     ],
   },
 
@@ -2388,6 +2616,258 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Compounds such as **DDT, PCBs, and methylmercury** biomagnify because they are **persistent (non-biodegradable)** and **lipophilic (fat-soluble)**, storing in adipose tissue faster than organisms can metabolise or excrete them. Water-soluble biodegradable compounds are broken down or excreted in urine, preventing trophic amplification. Students sometimes wrongly assume toxins chemically multiply on their own.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q21",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "reproduction-homeostasis",
+        question:
+          "How do combined oral contraceptive pills containing steady daily doses of synthetic oestrogen and progesterone prevent ovulation?",
+        options: [
+          "They destroy ovarian oocytes directly inside primary follicles through autoimmune lysis",
+          "They maintain continuous negative feedback on the hypothalamus and anterior pituitary, suppressing FSH and preventing the LH surge",
+          "They stimulate massive daily surges of FSH and LH so all ovarian follicles rupture before puberty",
+          "They block pancreatic insulin secretion so uterine muscle contracts continuously every 24 hours",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall how elevated progesterone and steady oestrogen interact with the hypothalamus and anterior pituitary.",
+          "Which two pituitary hormones must rise for follicle development and Day-14 ovulation?",
+        ],
+        explanation:
+          "Steady synthetic oestrogen and progesterone lock **negative feedback** onto the hypothalamus and anterior pituitary. Suppressing **FSH** prevents ovarian follicles from maturing, and blocking the sustained natural oestrogen spike prevents the positive-feedback **LH surge** needed for ovulation.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q22",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Outline",
+        difficulty: "core",
+        guideRef: "reproduction-homeostasis",
+        question:
+          "When a dry barley seed absorbs water under suitable temperature and oxygen availability, which hormonal and enzymatic sequence mobilizes its stored food reserves for embryonic growth?",
+        options: [
+          "Insulin diffuses into the endosperm and triggers glycogen synthesis from atmospheric carbon dioxide",
+          "Progesterone activates lipase inside the seed coat to build insoluble cellulose from maltose",
+          "Chlorophyll absorbs sunlight underground to hydrolyse proteins directly into amino acids",
+          "Embryonic gibberellin stimulates aleurone cells to synthesize amylase, hydrolysing insoluble starch into soluble maltose and glucose",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Name the plant hormone released by a rehydrated cereal embryo during germination.",
+          "Identify the digestive enzyme that converts insoluble starch reserves into soluble sugars.",
+        ],
+        explanation:
+          "Water uptake rehydrates seed tissues and stimulates the embryo to secrete **gibberellin**. Gibberellin induces outer aleurone cells to synthesize **amylase**, which hydrolyses insoluble **starch** in the endosperm into soluble **maltose and glucose** transported to the embryo for aerobic respiration and growth.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q23",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Describe",
+        difficulty: "core",
+        guideRef: "reproduction-homeostasis",
+        question:
+          "After an overnight 12-hour fast, blood glucose concentration begins dipping below its homeostatic setpoint (~5 mmol dm⁻³). Which pancreatic response restores normal blood glucose?",
+        options: [
+          "Pancreatic α cells secrete glucagon, stimulating liver cells to hydrolyse glycogen into glucose (glycogenolysis)",
+          "Pancreatic β cells secrete insulin, stimulating liver cells to convert blood glucose into insoluble glycogen",
+          "Pancreatic α cells secrete insulin, accelerating glucose uptake into skeletal muscle through GLUT4 channels",
+          "Pancreatic β cells secrete glucagon, inhibiting hepatic glucose release so blood glucose falls further",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Match low blood glucose to the correct pancreatic islet cell type (α vs β) and hormone (glucagon vs insulin).",
+          "Does the liver need to BREAK DOWN glycogen (glycogenolysis) or BUILD glycogen (glycogenesis) during fasting?",
+        ],
+        explanation:
+          "When blood glucose falls during fasting, **α cells** in the islets of Langerhans secrete **glucagon**. Glucagon binds receptors on hepatocytes (liver cells), activating **glycogenolysis** (hydrolysing stored glycogen into glucose) and gluconeogenesis so glucose enters the bloodstream and restores the setpoint.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q24",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Calculate",
+        difficulty: "core",
+        guideRef: "inheritance-linked-chi",
+        question:
+          "A man with blood group **AB** (`I^A I^B`) and a woman with blood group **B** whose father had blood group **O** (`ii`) have a child. What is the probability that their child will have blood group **B**?",
+        options: [
+          "25%",
+          "0%",
+          "50%",
+          "75%",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Deduce the woman's exact genotype first: her blood group O (`ii`) father could only pass allele `i`.",
+          "Construct the 2 × 2 Punnett square for `I^A I^B` × `I^B i` and count all genotypes expressing blood group B.",
+        ],
+        explanation:
+          "Because the woman's father is `ii`, she must be heterozygous `I^B i`. Crossing `I^A I^B × I^B i` produces four equally likely genotypes: `I^A I^B` (AB), `I^A i` (A), `I^B I^B` (B), and `I^B i` (B). Two of the four outcomes express blood group B, giving a **50%** probability.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q25",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Calculate",
+        difficulty: "challenge",
+        guideRef: "inheritance-linked-chi",
+        question:
+          "Haemophilia is an X-linked recessive condition (`X^h`). A carrier woman (`X^H X^h`) and an unaffected man (`X^H Y`) learn via ultrasound that they are expecting a **son**. Given that the child is male, what is the probability that he will have haemophilia?",
+        options: [
+          "50%",
+          "25%",
+          "0%",
+          "100%",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice the conditional wording: you already KNOW the child is a boy (he received his father's Y chromosome).",
+          "Look only at the two equally likely male outcomes (`X^H Y` vs `X^h Y`) rather than all four offspring boxes.",
+        ],
+        explanation:
+          "Because the child is known to be male, he definitely inherited his father's `Y` chromosome and receives either `X^H` or `X^h` with equal likelihood from his carrier mother (`X^H X^h`). Among sons alone (`X^H Y` and `X^h Y`), the probability of haemophilia is **50%** (whereas 25% is the probability among *all* offspring before sex is known).",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q26",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Deduce",
+        difficulty: "core",
+        guideRef: "inheritance-linked-chi",
+        question:
+          "In a human pedigree chart, two phenotypically **unaffected** parents have an **affected daughter**. Why does this single parent–offspring trio prove the condition is **autosomal recessive** rather than X-linked recessive?",
+        options: [
+          "An unaffected mother can never pass an X-linked recessive allele to any female child",
+          "An affected daughter requires two recessive alleles, so an X-linked recessive trait would require her father to be affected (`X^h Y`)",
+          "Fathers pass only Y chromosomes to daughters, preventing fathers from transmitting any X-linked traits to girls",
+          "Two unaffected parents having an affected child proves the condition is caused by a dominant allele",
+        ],
+        answerIndex: 1,
+        hints: [
+          "First note that two unaffected parents producing an affected child confirms a **recessive** allele.",
+          "If the trait were X-linked recessive, write the genotype of the affected daughter (`X^h X^h`) and trace where her paternal X chromosome came from.",
+        ],
+        explanation:
+          "Two unaffected parents having an affected child proves the trait is **recessive**. If it were X-linked recessive, the affected daughter (`X^h X^h`) would have to inherit one `X^h` from her father — making him affected (`X^h Y`). Because her father is unaffected, X-linked recessive is ruled out and the condition must be **autosomal recessive** (`Aa × Aa → aa`).",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q27",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Identify",
+        difficulty: "core",
+        guideRef: "natural-selection-hardy-weinberg",
+        question:
+          "Natural selection can shift allele frequencies across generations only when heritable genetic variation already exists in a population. Which biological processes randomly generate this heritable variation in sexually reproducing eukaryotes?",
+        options: [
+          "Somatic tissue repair via mitosis, hormonal negative feedback, and acquired muscle strength",
+          "Purposeful DNA editing by organisms in response to drought, predators, or cold winters",
+          "Random germ-line mutations, meiotic crossing over and random orientation, and random fertilization",
+          "Cloning via vegetative runners, binary fission, and identical mitotic divisions of body cells",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Distinguish random molecular and meiotic processes from non-heritable somatic changes or asexual cloning.",
+          "Name the ultimate source of new alleles (mutation) plus sexual reshuffling during meiosis and fertilization.",
+        ],
+        explanation:
+          "New alleles originate randomly via **germ-line DNA mutations**, while **crossing over** (Prophase I), **random orientation** of homologous pairs (Metaphase I), and **random fertilization** of gametes continually recombine alleles into diverse heritable phenotypes for natural selection to act upon.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q28",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Evaluate",
+        difficulty: "core",
+        guideRef: "natural-selection-hardy-weinberg",
+        question:
+          "A student writes: *'When hospitals prescribe methicillin, Staphylococcus aureus bacteria mutate in order to become immune to the drug.'* Which scientific correction fixes **both** biological errors in this statement?",
+        options: [
+          "Methicillin kills viruses rather than bacteria, and bacteria inherit immunity through memory B-cells",
+          "Antibiotics induce mutations only in resistant bacteria, which then develop active antibody immunity",
+          "Susceptible bacteria learn to thicken their cell walls during treatment and pass that learned habit to offspring",
+          "Resistance mutations arise randomly before antibiotic exposure, and bacteria become resistant (not immune) through natural selection",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Spot two classic IB exam errors in the student's sentence: Lamarckian purpose ('mutate in order to') and misusing the word 'immune' for prokaryotes.",
+          "State when resistance mutations arise relative to drug exposure and what role the antibiotic plays.",
+        ],
+        explanation:
+          "First, genetic mutations (or plasmid transfers) conferring resistance occur **randomly prior to** antibiotic exposure, never 'in order to adapt'. Second, prokaryotes lack an immune system, so populations evolve antibiotic **resistance** (not immunity) as the drug selects against susceptible cells and resistant survivors reproduce.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q29",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "warmup",
+        guideRef: "stability-climate-change",
+        question:
+          "Why do synthetic **microplastics** (< 5 mm plastic fragments) pose persistent threats across marine food webs when ingested by filter-feeding zooplankton and fish?",
+        options: [
+          "They do not biodegrade, can physically obstruct digestive tracts reducing nutrient uptake, and carry adsorbed lipophilic toxins into food chains",
+          "They rapidly ferment into dissolved nitrates that immediately oxygenate deep anoxic ocean trenches",
+          "They dissolve completely in seawater within hours, neutralizing ocean carbonic acid back to pH 9",
+          "They serve as high-energy photosynthetic substrates replacing phytoplankton as marine primary producers",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about both the physical indigestibility of synthetic plastics and their hydrophobic surface affinity for organic pollutants.",
+        ],
+        explanation:
+          "Microplastics are synthetic, **non-biodegradable** polymers that accumulate inside marine organisms. Ingested fragments can cause gut blockage and false satiation (starvation) while also adsorbing persistent lipophilic chemicals (such as PCBs and DDT) on their surfaces, transferring toxins up marine trophic levels.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q30",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Explain",
+        difficulty: "core",
+        guideRef: "stability-climate-change",
+        question:
+          "As global warming pushes temperature zones steadily upslope in mountain ranges, why do high-altitude alpine species face an elevated risk of local extinction known as the **'summit trap'**?",
+        options: [
+          "Higher altitudes receive zero sunlight, preventing alpine plants from photosynthesizing as they move up",
+          "Atmospheric carbon dioxide vanishes completely above 2,000 m, halting plant carbon fixation",
+          "Suitable cool habitat area narrows progressively toward mountain peaks until no higher elevation remains to colonize",
+          "Upslope migration forces alpine mammals to switch from aerobic respiration to yeast fermentation",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Visualize the conical geometry of a mountain as you climb closer to its peak.",
+          "What happens to cool habitat space when warming reaches the very top of a mountain?",
+        ],
+        explanation:
+          "Because mountains taper toward their summits, shifting upslope to track cooler temperatures progressively compresses a species' suitable habitat into smaller, fragmented patches while lowland competitors advance from below. Once warming reaches the peak, alpine species have nowhere higher to move and face local extinction.",
+      },
+      {
+        id: "d3-d4-continuity-organisms-ecosystems-m5-q31",
+        kind: "mcq",
+        level: "SL",
+        commandTerm: "Calculate",
+        difficulty: "challenge",
+        guideRef: "stability-climate-change",
+        question:
+          "Marine phytoplankton contain **0.015 ppm** of persistent methylmercury. Along a 4-level pelagic food chain (phytoplankton → krill → herring → ringed seal), methylmercury concentration multiplies by a factor of **8** at each trophic transfer. What methylmercury concentration is predicted in ringed seal tissue?",
+        options: [
+          "0.36 ppm",
+          "7.68 ppm",
+          "0.96 ppm",
+          "61.4 ppm",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Count the exact number of trophic transfers between Level 1 (phytoplankton) and Level 4 (ringed seal): 3 transfers, not 4!",
+          "Multiply 0.015 ppm by 8³ (= 512): 0.015 × 8 → 0.12 (krill) → 0.96 (herring) → 7.68 (seal).",
+        ],
+        explanation:
+          "There are **3** trophic transfers from phytoplankton to ringed seal: krill = 0.015 × 8 = 0.12 ppm; herring = 0.12 × 8 = 0.96 ppm; ringed seal = 0.96 × 8 = **7.68 ppm** (equivalently 0.015 × 8³ = 7.68 ppm). Multiplying by 8⁴ (61.4 ppm) counts four transfers instead of three, while multiplying linearly by 3 × 8 (0.36 ppm) ignores multiplicative biomagnification.",
       },
     ],
   },

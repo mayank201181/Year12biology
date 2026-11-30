@@ -907,6 +907,284 @@ export const mcqPapers: Paper[] = [
           "Link identical niches + uniform resources to Gause's classic ecological principle.",
         ],
       },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "How do **continuous ventilation** and **dense pulmonary capillary blood flow** cooperate to maintain rapid gas exchange across mammalian alveoli?",
+        options: [
+          "Together they constantly renew alveolar air and sweep away oxygenated blood, sustaining steep O₂ and CO₂ concentration gradients",
+          "Together they thicken the type I pneumocyte barrier so dissolved gases diffuse more slowly into red blood cells",
+          "Together they evaporate all moisture from the alveolar surface so dry oxygen gas crosses phospholipid bilayers directly",
+          "Together they actively pump oxygen and carbon dioxide across epithelial membranes using ATP-driven transport pumps",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the four physical variables of Fick's diffusion principles for gas-exchange organs.",
+          "Think about what would happen to the concentration gradient across an alveolus if blood stopped flowing or breathing paused.",
+        ],
+        explanation:
+          "Gas exchange across alveoli is strictly **passive diffusion**, whose rate depends on a **steep concentration gradient**. Continuous **ventilation** brings fresh {{O_2}}-rich, low-{{CO_2}} air into the alveoli, while dense capillary blood flow carries oxygenated blood away and delivers {{CO_2}}-rich venous blood — keeping gradients steep without spending ATP on active gas pumps.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "A resting spirometer recording shows a student completing **5 breaths in 20 seconds** with an average tidal volume of **{{0.48 dm^3}}**. What is the student's **pulmonary ventilation rate** in {{dm^3 min^(-1)}}?",
+        options: [
+          "2.4 dm³ min⁻¹",
+          "7.2 dm³ min⁻¹",
+          "9.6 dm³ min⁻¹",
+          "14.4 dm³ min⁻¹",
+        ],
+        answerIndex: 1,
+        hints: [
+          "First convert the breathing count in 20 seconds into breathing frequency per minute (60 s ÷ 20 s = 3).",
+          "Multiply the breathing frequency (breaths min⁻¹) by the tidal volume (0.48 dm³).",
+        ],
+        explanation:
+          "Breathing frequency per minute is {{f = 5 * (60 / 20) = 15}} breaths min⁻¹. Pulmonary ventilation rate {{V_E = V_T * f = 0.48 * 15 = 7.2}} {{dm^3 min^(-1)}}. Forgetting to convert 20 seconds to 1 minute yields the common slip {{5 * 0.48 = 2.4}} {{dm^3}}, while doubling instead of tripling yields 4.8 or 9.6.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "How does **forced expiration** (such as forcefully inflating a balloon) differ mechanically from **quiet resting expiration** in humans?",
+        options: [
+          "Forced expiration contracts the diaphragm and external intercostals, whereas quiet expiration contracts abdominal muscles",
+          "Forced expiration enlarges thoracic volume to lower alveolar pressure, whereas quiet expiration shrinks thoracic volume",
+          "Forced expiration actively contracts internal intercostals and abdominal muscles, whereas quiet expiration relies on passive elastic recoil",
+          "Forced expiration empties the residual volume completely, whereas quiet expiration leaves vital capacity inside the lungs",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check which muscles actively contract during quiet exhalation (none — it is passive!) versus during forceful exhalation.",
+          "Remember that residual volume can never be fully expelled even during maximal forced expiration.",
+        ],
+        explanation:
+          "During **quiet resting expiration**, the diaphragm and external intercostals simply relax and passive elastic recoil of the lungs and ribcage reduces thoracic volume. During **forced expiration**, the **internal intercostal muscles** pull the ribcage sharply down and in while **abdominal muscles** push viscera upward against the relaxed diaphragm to expel expiratory reserve air.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "Most terrestrial dicotyledonous leaves possess a thick **waxy cuticle** over their sunlit upper epidermis and locate the vast majority of their **stomata** on the shaded lower epidermis. What adaptive balance does this leaf architecture achieve?",
+        options: [
+          "It blocks all sunlight from reaching the palisade mesophyll while allowing rainwater to drain directly into xylem vessels",
+          "It traps carbon dioxide inside the waxy cuticle so guard cells never need to open during daylight hours",
+          "It prevents oxygen from leaving the spongy mesophyll so leaf cells switch exclusively to anaerobic fermentation",
+          "It limits uncontrolled water evaporation from the warm upper surface while permitting regulated CO₂ uptake from the cooler lower surface",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the constant physiological trade-off leaves face between absorbing CO₂ for photosynthesis and losing water vapour by transpiration.",
+          "Compare temperature and wind exposure on the top sunlit surface of a leaf versus its shaded underside.",
+        ],
+        explanation:
+          "A hydrophobic **waxy cuticle** waterproofs the sunlit upper epidermis against cuticular evaporation, while placing **stomata** predominantly on the cooler, shaded lower epidermis lets the leaf absorb **{{CO_2}}** for photosynthesis while minimizing excessive water loss through transpiration.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "transport-circulation-plants",
+        question:
+          "How are the structural features of mammalian **veins** specifically adapted to return low-pressure blood (~1–2 kPa) back toward the heart?",
+        options: [
+          "A wide lumen lowers flow resistance, thin walls allow compression by skeletal muscles, and pocket valves prevent backflow",
+          "A very narrow lumen raises hydrostatic pressure while thick elastic fibres recoil rhythmically after each heart contraction",
+          "A single-cell fenestrated endothelium permits rapid filtration while lacking any outer fibrous connective tissue layer",
+          "Thick rings of waterproof lignin reinforce the vessel walls so veins never collapse under high negative tension",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare lumen width, wall thickness, and presence of valves across arteries, capillaries, and veins.",
+          "Think about how blood travels upward from your legs back to your chest when venous pressure is very low.",
+        ],
+        explanation:
+          "Because blood enters **veins** at very low pressure (~1–2 kPa), their **wide lumen** reduces frictional resistance, their **thin smooth-muscle/elastic walls** let surrounding skeletal muscles squeeze blood forward, and **semilunar (pocket) valves** snap shut to prevent retrograde backflow. Narrow lumens with thick elastic walls are artery features.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "transport-circulation-plants",
+        question:
+          "Which pair of structural characteristics makes **capillaries** uniquely suited for rapid exchange of respiratory gases, glucose, and metabolic wastes with surrounding tissue cells?",
+        options: [
+          "A thick muscular tunica media to propel blood at high speed and one-way pocket valves to stop diffusion backwards",
+          "Impermeable suberized walls to stop water loss and wide central lumens allowing five red blood cells to travel abreast",
+          "A one-cell-thick endothelium minimizing diffusion distance and tiny fenestrations permitting fluid and small-solute passage",
+          "A double smooth-muscle coat preventing white blood cells from leaving and heavy elastic lamellae absorbing systolic surges",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall how thick a capillary wall is compared with an artery or vein wall.",
+          "Think about the microscopic pores (fenestrations) found in capillary endothelium and how wall thickness governs diffusion speed.",
+        ],
+        explanation:
+          "**Capillaries** have walls just **one endothelial cell thick** (plus a thin basement membrane) to minimize diffusion distance, a narrow ~7–8 μm lumen that slows erythrocytes in single file, and **fenestrations (pores)** that allow water and dissolved nutrients to move freely between blood and tissues.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "transport-circulation-plants",
+        question:
+          "During transpiration in a tall woody tree, what distinct physical roles do **cohesion** and **adhesion** play inside the **xylem vessels**?",
+        options: [
+          "Cohesion pumps water actively upward using root ATP, whereas adhesion opens leaf stomata during daylight",
+          "Cohesion links adjacent water molecules by hydrogen bonds into a continuous tension column, whereas adhesion binds water to hydrophilic xylem walls",
+          "Cohesion bonds water molecules tightly to waxy cuticles, whereas adhesion pulls sucrose downward from leaves to storage roots",
+          "Cohesion breaks hydrogen bonds to vaporize water inside roots, whereas adhesion pushes air bubbles down toward the soil",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember: 'co-' means together (water to water), while 'ad-' means clinging to a different surface (water to polar cell walls).",
+          "Recall that xylem transport is completely passive and relies on intermolecular hydrogen bonding.",
+        ],
+        explanation:
+          "Inside xylem vessels, **cohesion** (hydrogen bonds between neighbouring water molecules) prevents the water column from snapping under negative tension, while **adhesion** (hydrogen bonds between polar water molecules and hydrophilic cellulose/lignin xylem walls) helps support the vertical water column against gravity.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q28",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "transport-circulation-plants",
+        question:
+          "A leafy shoot is mounted in a bubble potometer whose glass capillary tube has an internal radius of **{{r = 0.50 mm}}**. Over **12 minutes** in a breezy room, the air bubble travels **48 mm**. Using {{pi = 3.14}}, what is the shoot's **rate of water uptake** in {{mm^3 min^(-1)}}?",
+        options: [
+          "0.79 mm³ min⁻¹",
+          "6.28 mm³ min⁻¹",
+          "12.56 mm³ min⁻¹",
+          "3.14 mm³ min⁻¹",
+        ],
+        answerIndex: 3,
+        hints: [
+          "First find the cross-sectional area of the circular capillary tube: A = πr² = 3.14 × (0.50)².",
+          "Multiply the cross-sectional area by the distance travelled (48 mm) to get total volume absorbed in mm³.",
+          "Divide the total volume by the elapsed time (12 minutes).",
+        ],
+        explanation:
+          "Capillary cross-sectional area {{A = 3.14 * 0.50^2 = 0.785}} {{mm^2}}. Total volume taken up in 12 min = {{0.785 * 48 = 37.68}} {{mm^3}}. Rate of water uptake = {{37.68 / 12 = 3.14}} {{mm^3 min^(-1)}}. Using {{r}} instead of {{r^2}} doubles the answer to 6.28 {{mm^3 min^(-1)}}, while using diameter (1.0 mm) as radius quadruples it to 12.56 {{mm^3 min^(-1)}}.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "Trees in **tropical rainforests** (hot 25–30 °C, >2000 mm annual rainfall) commonly exhibit **drip-tip leaves**, wide **shallow buttress roots**, and numerous **epiphytes** perched high on branches. How do these three features adapt plants to this biome?",
+        options: [
+          "Drip tips store liquid water during dry winters, buttress roots penetrate permafrost, and epiphytes parasitize xylem sap",
+          "Drip tips shed heavy rainwater to deter fungi and preserve gas exchange, buttress roots anchor trees in shallow wet soil, and epiphytes access upper-canopy light",
+          "Drip tips trap insulating snow layers, buttress roots excrete excess marine salt, and epiphytes open stomata only at night",
+          "Drip tips prevent fire damage, buttress roots drill 20 m deep for groundwater, and epiphytes photosynthesize on the dark forest floor",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Match each tropical rainforest challenge — torrential daily rain, thin nutrient-leached topsoil, and dense canopy shade — to the corresponding plant structure.",
+          "Note that epiphytes grow on high branches for physical support and sunlight rather than parasitizing host xylem.",
+        ],
+        explanation:
+          "In equatorial **tropical rainforests**, pointed **drip tips** drain heavy rain off leaves quickly (preventing fungal growth and blocked stomata), wide **shallow buttress roots** stabilize tall emergent trees in shallow wet topsoils where nutrients concentrate near the surface, and **epiphytes** perch high in the canopy to reach sunlight above the shaded forest floor.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "Which row accurately distinguishes the nutritional niches of **saprotrophs**, **holozoic heterotrophs**, and **mixotrophs**?",
+        options: [
+          "Saprotrophs secrete digestive enzymes externally onto dead matter; holozoic consumers ingest and digest food internally; mixotrophs combine photosynthesis with heterotrophy",
+          "Saprotrophs photosynthesize using sunlight; holozoic consumers absorb dissolved minerals only; mixotrophs digest dead wood externally with fungal hyphae",
+          "Saprotrophs ingest live prey into an internal gut; holozoic consumers secrete enzymes onto fallen logs; mixotrophs cannot use light energy at all",
+          "Saprotrophs require strict darkness without oxygen; holozoic consumers fix atmospheric carbon dioxide; mixotrophs feed exclusively on inorganic rocks",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Anchor each term to a classic organism: fungi/decomposer bacteria (saprotroph), mammals/animals (holozoic), and *Euglena* or pitcher plants (mixotroph).",
+          "Focus on whether digestion happens *outside* the body (external secretion) or *inside* a digestive tract.",
+        ],
+        explanation:
+          "**Saprotrophs** (fungi and decomposer bacteria) secrete digestive enzymes externally onto dead organic matter and absorb the soluble breakdown products; **holozoic heterotrophs** (animals) ingest food internally before enzymatic digestion; **mixotrophs** (such as *Euglena* or carnivorous plants) utilize both autotrophic photosynthesis and heterotrophic nutrition.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q31",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "Coastal mangrove **halophytes** grow directly in saline tidal water where dissolved NaCl concentrations would kill typical land plants. Aside from vertical pneumatophores for oxygen, which pair of physiological adaptations protects mangroves from toxic salt buildup?",
+        options: [
+          "Shedding all leaves before high tide and absorbing pure rainwater exclusively through woody bark",
+          "Replacing root cell membranes with permeable lignin tubes and converting sodium ions into starch granules",
+          "Excluding most salt at root membranes via selective ultrafiltration and actively excreting excess salt through leaf salt glands",
+          "Opening stomata permanently under midday sun to boil salt crystals out through transpiration pull",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think of the two defensive barriers mangroves use: blocking salt entry at the roots and removing any salt that still enters the shoot.",
+          "Recall the visible white salt crystals glistening on mangrove leaves (*Avicennia*) at midday.",
+        ],
+        explanation:
+          "Mangrove **halophytes** prevent cytosolic salt toxicity by filtering out most {{Na^+}} and {{Cl^-}} ions at root membranes via selective **ultrafiltration** and actively pumping excess absorbed salt out onto leaf surfaces through specialized **salt-excreting glands** (alongside vacuolar sequestration and high internal osmolarity).",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m2-q32",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "In single-species greenhouse plots, a salt-marsh rush grows across soil moisture levels from **20% to 80%**. When a taller sedge competitor is planted alongside it, the rush persists only from **56% to 80%** soil moisture. What **percentage** of the rush's **fundamental moisture niche** is **lost** due to interspecific competition?",
+        options: [
+          "24%",
+          "36%",
+          "40%",
+          "60%",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Calculate the full width of the fundamental moisture niche (80% − 20% = 60 percentage points).",
+          "Calculate the width of the realized niche (80% − 56% = 24 percentage points) and subtract it from 60 to find the range LOST.",
+          "Express the lost width as a percentage of the fundamental width: (lost ÷ fundamental) × 100.",
+        ],
+        explanation:
+          "Fundamental niche width = {{80 - 20 = 60}} percentage points; realized niche width = {{80 - 56 = 24}} percentage points. Range lost to competition = {{60 - 24 = 36}} percentage points. Percentage of fundamental niche lost = {{(36 / 60) * 100 = 60%}}. Computing {{(24 / 60) * 100 = 40%}} gives the percentage *retained* rather than lost.",
+      },
     ],
   },
 
@@ -2355,6 +2633,259 @@ export const mcqPapers: Paper[] = [
           "In a hot desert, what two routes cause the biggest water losses in a mammal (sweating/panting and urination)?",
           "Link kidney Loop of Henle length directly to urine concentration and water conservation.",
         ],
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "Human lungs contain no skeletal muscle of their own, yet air flows rapidly into the alveoli during **inspiration**. Which causal sequence accurately explains this airflow using **Boyle's law**?",
+        options: [
+          "Alveolar walls actively contract outward, raising alveolar air pressure above atmospheric pressure and sucking air inward",
+          "Internal intercostals contract to shrink the ribcage, lowering lung volume and forcing atmospheric oxygen down the trachea",
+          "Diaphragm and external intercostal contraction expands thoracic volume, dropping alveolar pressure below atmospheric pressure so air moves inward",
+          "Pulmonary surfactant hydrolyses ATP to push nitrogen outward while pulling oxygen inward against a pressure gradient",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall Boyle's law: at constant temperature, increasing the volume of a sealed cavity decreases the gas pressure inside it.",
+          "Trace the exact causal chain from muscle contraction → thoracic volume → alveolar pressure → passive airflow.",
+        ],
+        explanation:
+          "During inspiration, the **diaphragm** flattens downward and the **external intercostals** pull the ribcage up and out, **increasing thoracic volume**. By **Boyle's law**, alveolar pressure falls below atmospheric pressure, so outside air flows passively down the pressure gradient into the lungs. Lungs cannot actively contract or pull air by themselves.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "Spirometry testing of an Olympic rower yields a **vital capacity (VC)** of **{{5.10 dm^3}}**, a resting **tidal volume ({{V_T}})** of **{{0.55 dm^3}}**, and an **expiratory reserve volume (ERV)** of **{{1.35 dm^3}}**. What is the rower's **inspiratory reserve volume (IRV)**?",
+        options: [
+          "3.20 dm³",
+          "3.75 dm³",
+          "4.55 dm³",
+          "1.90 dm³",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the equation linking vital capacity to the three movable lung volumes: VC = V_T + IRV + ERV.",
+          "Rearrange to solve for IRV: IRV = VC − V_T − ERV.",
+        ],
+        explanation:
+          "Since {{VC = V_T + IRV + ERV}}, rearranging gives {{IRV = 5.10 - 0.55 - 1.35 = 3.20}} {{dm^3}}. Forgetting to subtract tidal volume yields 3.75 {{dm^3}}, while forgetting to subtract ERV yields 4.55 {{dm^3}}.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "Both mammalian **alveoli** and dicot **spongy mesophyll cells** keep their gas-exchange surfaces covered in a thin film of liquid water. Why is this moisture essential, and what special problem does it create inside mammalian alveoli?",
+        options: [
+          "Water actively converts CO₂ into glucose on the surface, which makes alveoli expand excessively during exhalation",
+          "Gases must dissolve in water before diffusing across cell membranes, but water's hydrogen-bonded surface tension would collapse alveoli without surfactant",
+          "Water blocks nitrogen diffusion completely, while dissolving alveolar capillaries unless mucus thickens the barrier",
+          "Dry gases cannot move through the trachea, and liquid water raises alveolar pressure so inspiration requires no muscles",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Consider why oxygen and carbon dioxide cannot cross plasma membranes effectively in a completely dry state.",
+          "Connect intermolecular hydrogen bonds in the alveolar water film to the role of type II pneumocytes and pulmonary surfactant.",
+        ],
+        explanation:
+          "Respiratory gases ({{O_2}} and {{CO_2}}) must **dissolve in an aqueous film** before diffusing across phospholipid bilayers. Inside microscopic alveoli, hydrogen bonding within that water film generates high **surface tension** that would pull alveolar walls closed during exhalation unless amphipathic **pulmonary surfactant** (from type II pneumocytes) disrupts those hydrogen bonds.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q24",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "gas-exchange-haemoglobin",
+        question:
+          "A potted herbaceous plant is transferred from a moist greenhouse into a hot, dry, windy room with rapidly drying soil. Which physiological sequence explains how the plant limits severe wilting?",
+        options: [
+          "Guard cells actively pump K⁺ inward, lowering internal solute concentration so water exits by osmosis and opens stomata wider",
+          "Abscisic acid breaks down cellulose microfibrils in guard-cell walls so stomata permanently fuse open",
+          "Guard cells synthesize extra waxy cuticle inside the pore while xylem vessels switch from tension to positive root pumping",
+          "Drought triggers abscisic acid release, causing K⁺ efflux from guard cells so water leaves by osmosis and flaccid guard cells close stomata",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall which plant hormone signals drought stress to stomatal guard cells.",
+          "Trace the ion movement (K⁺ efflux), osmotic water exit, loss of turgor (flaccidity), and resulting stomatal closure.",
+        ],
+        explanation:
+          "Under water stress, plants produce **abscisic acid (ABA)**, which triggers **{{K^+}} efflux** out of guard cells. Lowering the internal solute concentration causes water to exit guard cells by **osmosis**; as turgor drops, the guard cells become **flaccid** and collapse inward to **close the stomata**, curbing transpiration.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "transport-circulation-plants",
+        question:
+          "In mammalian **double circulation**, why is it functionally vital that the **pulmonary circuit** operates at a much **lower blood pressure** than the **systemic circuit**?",
+        options: [
+          "Lower pulmonary pressure protects delicate single-cell alveolar capillaries from fluid leakage while giving blood time to oxygenate fully",
+          "Lower pulmonary pressure forces blood to bypass capillaries completely so red blood cells travel straight from arteries into veins",
+          "Lower pulmonary pressure prevents oxygenated blood from entering the left atrium before systemic muscles finish exercising",
+          "Lower pulmonary pressure increases blood velocity tenfold across the lungs so carbon dioxide diffuses backward into plasma",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about what would happen to thin alveolar walls and tiny pulmonary capillaries if blood slammed into them at 16 kPa systemic pressure.",
+          "Connect lower pressure with preventing alveolar fluid buildup (oedema) and maintaining adequate transit time for gas exchange.",
+        ],
+        explanation:
+          "Separating the low-pressure **pulmonary circuit** (pumped by the thinner-walled right ventricle) from the high-pressure **systemic circuit** (pumped by the thick left ventricle) prevents high hydrostatic pressure from rupturing delicate alveolar capillaries or flooding alveoli with fluid (oedema), while allowing rapid high-pressure delivery to distant body tissues.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "transport-circulation-plants",
+        question:
+          "Which sequence accurately describes the events leading from **atherosclerosis** to a **myocardial infarction** (heart attack)?",
+        options: [
+          "Coronary vein valves fail → oxygen accumulates inside heart chambers → left ventricle myocardium thickens rapidly",
+          "Systemic capillaries dilate → blood glucose drops to zero → aortic elastic fibres stretch without recoiling",
+          "Cholesterol-rich plaque narrows a coronary artery → plaque ruptures triggering a thrombus → blockage starves myocardium of O₂ and glucose",
+          "Pulmonary arteries lose lignin reinforcement → alveoli collapse under tension → right atrium stops receiving deoxygenated blood",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Identify which specific arteries nourish the heart muscle (myocardium) itself.",
+          "Trace the progression: plaque deposition → plaque rupture → blood clot (thrombus) → ischaemia and myocardial cell death.",
+        ],
+        explanation:
+          "Heart muscle depends on **coronary arteries** branching from the aorta for {{O_2}} and glucose. Deposition of cholesterol-rich **atherosclerotic plaques** narrows the lumen; if a plaque ruptures, a **thrombus (blood clot)** forms and occludes the vessel, starving downstream cardiac muscle cells of {{O_2}} for aerobic respiration and causing a **myocardial infarction**.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "transport-circulation-plants",
+        question:
+          "Four identical leafy shoots are sealed into identical bubble potometers under different laboratory conditions. Which treatment will produce the **fastest** rate of water uptake?",
+        options: [
+          "Complete darkness inside a sealed transparent plastic bag sprayed with water mist",
+          "Bright light in a warm room with an electric fan blowing dry air across the leaves",
+          "Dim light in a cold room with 95% relative humidity and still air",
+          "Bright light in a cool room with petroleum jelly smeared over both leaf surfaces",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall how light intensity, temperature, wind speed, and humidity each shift transpiration rate.",
+          "Identify the combination that opens stomata fully AND maintains the steepest leaf-to-air water-vapour concentration gradient.",
+        ],
+        explanation:
+          "**Bright light** stimulates stomatal opening, **warm temperature** raises evaporation kinetic energy, and **moving dry air (fan)** sweeps away the humid boundary layer around the leaf — maximizing the water-vapour concentration gradient and driving the fastest transpiration pull and water uptake. High humidity, darkness, or petroleum jelly blocking stomata all sharply cut transpiration.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "transport-circulation-plants",
+        question:
+          "Which set of structural features adapts mature **xylem vessels** to transport large volumes of water upward under strong negative pressure (tension)?",
+        options: [
+          "Living cytoplasm packed with mitochondria, intact perforated end plates, and companion cells loading sucrose with ATP",
+          "Thin elastic smooth-muscle coats, fenestrated living endothelial cells, and one-way pocket valves",
+          "Thick fleshy photosynthetic parenchyma cells with active potassium pumps and open surface stomata",
+          "Dead hollow tubes lacking cytoplasm and end walls, reinforced by impermeable lignin rings/spirals with lateral pits",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think about why mature xylem vessels must be empty pipes without cytoplasm or end cross-walls.",
+          "Remember what waterproof polymer reinforces xylem walls so they resist collapsing inward under negative tension.",
+        ],
+        explanation:
+          "Mature **xylem vessels** are **dead, hollow continuous tubes** devoid of cytoplasm and end cross-walls (minimizing flow resistance), strengthened by waterproof **lignin** rings or spirals to resist inward collapse under negative tension, and perforated by **pits** permitting lateral water flow around blockages.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "Two terrestrial regions share a similar warm mean annual temperature of **26 °C**, yet Region X receives **2800 mm** of rainfall per year whereas Region Y receives only **150 mm** per year. According to the **Whittaker biome model**, which biomes occur in Regions X and Y?",
+        options: [
+          "Region X = tropical rainforest; Region Y = hot desert",
+          "Region X = taiga (boreal forest); Region Y = arctic tundra",
+          "Region X = temperate deciduous forest; Region Y = taiga (boreal forest)",
+          "Region X = hot desert; Region Y = tropical rainforest",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Locate 26 °C on the warm right side of the Whittaker biome chart (temperature vs annual precipitation).",
+          "Distinguish the very wet (>2000 mm yr⁻¹) tropical biome from the arid (<250 mm yr⁻¹) tropical biome.",
+        ],
+        explanation:
+          "Global **biomes** are classified primarily by **mean annual temperature** and **mean annual precipitation**. At ~26 °C, very high rainfall (>2000 mm yr⁻¹) sustains a **tropical rainforest** (Region X), whereas extreme aridity (<250 mm yr⁻¹) produces a **hot desert** (Region Y). Taiga and tundra occur at much colder temperatures.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "How does the dentition of a generalized **omnivore** (such as modern humans and early hominins) differ from that of specialized **herbivores** and obligate **carnivores**?",
+        options: [
+          "Omnivores completely lack incisors and canines, possessing only flat wide molars behind a wide diastema gap",
+          "Omnivores possess giant curved slicing carnassial teeth and needle-like fangs with zero grinding molar surfaces",
+          "Omnivores combine sharp cutting incisors, modest canines, and rounded grinding molars suited to mixed plant and animal foods",
+          "Omnivores replace all mineralized enamel teeth with chitinous filtering plates to strain planktonic algae",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the tooth types present in your own mouth (incisors, modest canines, premolars/molars) with those of a cow (diastema, flat ridged molars) and a lion (large canines, blade-like carnassials).",
+          "Link unspecialized mixed tooth shapes to a flexible omnivorous diet.",
+        ],
+        explanation:
+          "**Omnivores** (including hominins) eat diverse plant and animal foods and therefore retain generalized dentition: chisel-like **incisors** for biting, modest **canines** for tearing, and rounded **bunodont molars** for crushing and grinding — contrasting with specialized herbivore diastemas/ridged molars and carnivore long canines/shearing carnassials.",
+      },
+      {
+        id: "b3-b4-form-organisms-ecosystems-m5-q31",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "adaptation-biomes-niches",
+        question:
+          "In Joseph Connell's classic intertidal barnacle experiments, transplanting *Semibalanus balanoides* upward onto the dry upper shore caused it to dry out and die, whereas clearing *Semibalanus* from the lower shore allowed *Chthamalus stellatus* to colonize down to low tide. What contrasting ecological factors set these two distribution boundaries?",
+        options: [
+          "Both the upper limit of *Semibalanus* and the lower limit of *Chthamalus* are caused solely by abiotic desiccation stress",
+          "The upper limit of *Semibalanus* is set by an abiotic tolerance limit (desiccation), whereas the lower limit of *Chthamalus* is set by biotic interspecific competition",
+          "The upper limit of *Semibalanus* is set by competition from *Chthamalus*, whereas the lower limit of *Chthamalus* is set by toxic seawater salinity",
+          "Both boundaries are controlled by mutualistic zooxanthellae requiring shallow sunlight across the entire tidal zone",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask why *Semibalanus* died on the upper shore even without another species crowding it out.",
+          "Ask why *Chthamalus* thrived on the lower shore immediately after its competitor was removed.",
+        ],
+        explanation:
+          "*Semibalanus* cannot survive air exposure and heat on the upper shore — an **abiotic tolerance limit** (desiccation). Conversely, *Chthamalus* tolerates lower-shore abiotic conditions easily (its broad **fundamental niche**), yet faster-growing *Semibalanus* crowds it out via **biotic interspecific competition**, squeezing *Chthamalus* into a narrower upper-shore **realized niche**.",
       },
     ],
   },

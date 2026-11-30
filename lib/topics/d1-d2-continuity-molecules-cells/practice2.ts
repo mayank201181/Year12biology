@@ -386,6 +386,49 @@ export const morePapers: Paper[] = [
         commonError:
           "Stating that helicase breaks covalent phosphodiester bonds or claiming that somatic mutations in adult organs are inherited by offspring for natural selection.",
       },
+      {
+        id: "d1-d2-continuity-molecules-cells-p3-q11",
+        kind: "written",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Trace Meselson–Stahl ¹⁵N/¹⁴N density bands across Generation 1 and Generation 2",
+        marks: 4,
+        question:
+          "Explain how the Meselson–Stahl nitrogen-isotope centrifugation experiment supported the semi-conservative model of DNA copying while ruling out both the conservative and dispersive models. [4]",
+        hints: [
+          "Describe the starting heavy (¹⁵N) culture shifted to light (¹⁴N) medium.",
+          "Contrast the single intermediate band after Generation 1 (falsifying conservative) with the 50% intermediate : 50% light bands after Generation 2 (falsifying dispersive).",
+        ],
+        modelAnswer:
+          "Meselson and Stahl grew E. coli for many generations in heavy nitrogen (¹⁵N) medium so every parental DNA strand was dense, then transferred the bacteria to light nitrogen (¹⁴N) medium and separated extracted DNA by density-gradient centrifugation. After one generation in ¹⁴N, 100% of the DNA formed a single intermediate hybrid band (¹⁵N/¹⁴N), which immediately falsified the conservative model (which predicted two separate bands: 50% heavy and 50% light). After two generations in ¹⁴N, centrifugation revealed two equal bands — 50% intermediate hybrid (¹⁵N/¹⁴N) and 50% purely light (¹⁴N/¹⁴N). This Generation 2 split falsified the dispersive model (which predicted only one lighter uniform band) and confirmed that each original strand acts intact as a template paired with a newly built strand.",
+        markScheme: [
+          {
+            point: "Bacteria grown first in heavy ¹⁵N medium are shifted into light ¹⁴N medium and separated by density-gradient centrifugation.",
+            keywords: ["15n", "14n", "density-gradient"],
+          },
+          {
+            point: "Generation 1 yields a single intermediate hybrid band (100% ¹⁵N/¹⁴N), ruling out the conservative model (which predicted separate heavy and light bands).",
+            keywords: ["intermediate", "hybrid", "falsified the conservative"],
+          },
+          {
+            point: "Generation 2 yields two equal bands: 50% intermediate hybrid (¹⁵N/¹⁴N) and 50% light (¹⁴N/¹⁴N).",
+            keywords: ["50%", "two equal bands", "purely light"],
+          },
+          {
+            point: "Generation 2 pattern rules out the dispersive model (which predicted a single uniform band), confirming each parental strand serves as a template for one new strand.",
+            keywords: ["falsified the dispersive", "template", "newly built strand"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No accurate account of the Meselson–Stahl experiment." },
+          { band: "1–2", marks: [1, 2], descriptor: "Describes ¹⁵N to ¹⁴N transfer or Generation 1 band without clearly falsifying both alternative models." },
+          { band: "3–4", marks: [3, 4], descriptor: "Accurately traces ¹⁵N→¹⁴N shift, Gen 1 single hybrid band (ruling out conservative), and Gen 2 50:50 hybrid:light bands (ruling out dispersive)." },
+        ],
+        commonError:
+          "Claiming that Generation 1 alone disproves the dispersive model — both semi-conservative and dispersive models predict a single intermediate band after Generation 1; Generation 2 is required to distinguish them.",
+      },
     ],
   },
 

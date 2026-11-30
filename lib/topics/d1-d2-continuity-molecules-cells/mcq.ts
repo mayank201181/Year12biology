@@ -486,6 +486,197 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Damaged or obsolete eukaryotic polypeptides are covalently tagged with ubiquitin chains and fed into a proteasome, which breaks peptide bonds to recycle reusable amino acids. Students frequently confuse spliceosomes (which splice pre-mRNA introns, not polypeptides) or DNA polymerase I proofreading (which acts on DNA nucleotides) with post-translational protein turnover.",
       },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Define semi-conservative replication and its role in genetic continuity",
+        question:
+          "What does it mean that eukaryotic and prokaryotic DNA replication is **semi-conservative**?",
+        options: [
+          "Each new double helix retains one original parental strand paired with one newly synthesized complementary strand",
+          "One daughter cell inherits the intact original double helix while the other inherits two entirely new strands",
+          "Only half of the cell's genes are copied during S phase while the remaining genes are transcribed from RNA",
+          "Every newly formed DNA strand is a patchwork alternating between old parental and newly built segments",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In semi-conservative replication, the parental helix unwinds and each single strand serves as a template for a complementary new strand, so every daughter double helix consists of one conserved parental strand and one newly synthesized strand. Keeping both old strands together describes the disproved conservative model, whereas patchwork strands describe the disproved dispersive model.",
+        hints: [
+          "Focus on what each of the two resulting DNA double helices contains after one round of replication.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Justify",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Link Taq DNA polymerase thermostability to 95 °C PCR denaturation",
+        question:
+          "Why does the Polymerase Chain Reaction (PCR) rely specifically on **Taq DNA polymerase** isolated from *Thermus aquaticus* rather than human DNA polymerase?",
+        options: [
+          "Taq polymerase uses uracil nucleotides instead of thymine to stabilize single-stranded DNA",
+          "Taq polymerase breaks hydrogen bonds between template strands so heating to 95 °C is unnecessary",
+          "Taq polymerase resists thermal denaturation at 95 °C and works efficiently at ~72 °C across repeated cycles",
+          "Taq polymerase separates amplified STR fragments by size without needing agarose gel electrophoresis",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because each PCR cycle heats the reaction mixture to ~95 °C to denature double-stranded DNA, human DNA polymerase with a ~37 °C optimum would permanently denature during cycle 1. Thermostable Taq polymerase from hot-spring bacteria withstands 95 °C and catalyses DNA extension rapidly around 72 °C without needing replenishment.",
+        hints: [
+          "Consider the extreme denaturation temperature of ~95 °C repeated in every cycle of PCR.",
+          "What happens to human enzymes exposed to 95 °C?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "PCR exponential amplification formula N = N₀ × 2ⁿ",
+        question:
+          "A cheek-swab DNA sample contains **6** intact copies of a target STR locus before PCR begins. Assuming 100% amplification efficiency, how many copies exist after **7** complete PCR cycles?",
+        options: [
+          "84 copies",
+          "768 copies",
+          "384 copies",
+          "192 copies",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Each PCR cycle doubles the number of target DNA copies according to N = N₀ × 2ⁿ. Substituting N₀ = 6 and n = 7 gives 6 × 2⁷ = 6 × 128 = 768 copies. Multiplying linearly (6 × 2 × 7 = 84) ignores exponential doubling, while using 2⁶ (64) yields 384.",
+        hints: [
+          "Use the exponential amplification equation N = N₀ × 2ⁿ.",
+          "Compute 2⁷ = 128 first, then multiply by the 6 initial copies.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Sense (coding) DNA matches mRNA with U replacing T",
+        question:
+          "A coding region on the **sense (coding) strand** of a DNA molecule has the base sequence `ATG-CCA-GTT-CGA`. What is the base sequence of the resulting **mRNA** transcript?",
+        options: [
+          "UAC-GGU-CAA-GCU",
+          "ATG-CCA-GTT-CGA",
+          "TAC-GGT-CAA-GCT",
+          "AUG-CCA-GUU-CGA",
+        ],
+        answerIndex: 3,
+        explanation:
+          "RNA polymerase transcribes the complementary antisense (template) DNA strand into mRNA. Consequently, the mRNA transcript carries the exact same base sequence as the sense (coding) DNA strand except that uracil (U) replaces thymine (T), giving AUG-CCA-GUU-CGA. Writing UAC-GGU-CAA-GCU mistakenly complements the sense strand instead of the antisense strand.",
+        hints: [
+          "Check carefully whether the question provides the sense (coding) strand or the antisense (template) strand.",
+          "Remember that mRNA matches the sense strand directly with U substituted for every T.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Outline",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Match tRNA anticodon-codon pairing and polypeptide bond formation",
+        question:
+          "During translation inside a ribosome, what is the specific role of **transfer RNA (tRNA)** molecules?",
+        options: [
+          "Unwinding double-stranded nuclear DNA so RNA polymerase can copy genes into mRNA",
+          "Providing structural pores in the nuclear envelope through which polypeptides exit the cell",
+          "Delivering specific amino acids to the ribosome and pairing complementary anticodons with mRNA codons",
+          "Replicating messenger RNA strands semi-conservatively so two identical mRNAs form per gene",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Each tRNA molecule carries a specific amino acid at its binding site and exposes a three-base anticodon loop that forms complementary hydrogen bonds with a matching mRNA codon inside the ribosome, positioning amino acids in exact order for peptide bond condensation.",
+        hints: [
+          "Think of tRNA as the molecular adaptor linking nucleotide triplets on mRNA to specific amino acids.",
+          "Which three-base region on tRNA recognizes an mRNA codon?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q26",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Count amino acids from coding mRNA length including terminal stop codon",
+        question:
+          "A continuous mRNA coding region is **273** nucleotides long, beginning with an `AUG` start codon and terminating with a `UAG` stop codon. How many amino acids will the translated polypeptide contain?",
+        options: [
+          "90 amino acids",
+          "91 amino acids",
+          "272 amino acids",
+          "89 amino acids",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Divide 273 nucleotides by 3 bases per codon to get 91 codons in total. Because the terminal UAG stop codon triggers polypeptide release without adding an amino acid, subtract 1 codon: 91 − 1 = 90 amino acids. Reporting 91 mistakenly counts the stop codon as an amino acid.",
+        hints: [
+          "First divide total coding nucleotides by 3 to determine the total number of triplet codons.",
+          "Does the UAG stop codon encode an amino acid?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "mutations-division-cancer",
+        strategy: "Classify silent substitution via degeneracy of the genetic code",
+        question:
+          "A random base substitution alters an mRNA codon from `GGA` to `GGU`. Consulting a genetic code table reveals that both `GGA` and `GGU` encode the amino acid **glycine**. How is this mutation classified?",
+        options: [
+          "Nonsense mutation causing early polypeptide truncation",
+          "Frameshift mutation altering every downstream amino acid",
+          "Missense mutation replacing one amino acid with another",
+          "Silent mutation leaving the primary amino-acid sequence unchanged",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because the genetic code is degenerate, multiple codons often specify the same amino acid. A base substitution that produces a synonymous codon encoding the exact same amino acid (glycine) leaves the polypeptide's primary sequence unaffected and is classified as a silent mutation.",
+        hints: [
+          "Compare the amino acid produced before and after the base substitution.",
+          "Recall the name for a substitution buffered by genetic-code degeneracy.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m1-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "mutations-division-cancer",
+        strategy: "Contrast heritability of somatic vs germ-line mutations",
+        question:
+          "Why can a random base mutation in an adult's **germ-line** cell contribute to evolution in a population, whereas a mutation in a **somatic** lung epithelial cell cannot?",
+        options: [
+          "Somatic cells never replicate DNA, whereas germ-line cells replicate DNA continuously",
+          "Germ-line mutations are packaged into gametes and inherited by offspring, whereas somatic mutations affect only the individual",
+          "Only germ-line mutations alter mRNA codons, whereas somatic mutations never change amino-acid sequences",
+          "Somatic mutations always kill the organism immediately before mitosis can copy the altered chromosome",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Germ-line mutations arise in gametes or gamete-forming cells and can therefore be passed across generations as new heritable alleles for natural selection. Somatic mutations occur in non-reproductive body cells and die with the individual rather than entering the offspring's genome.",
+        hints: [
+          "Which type of cell participates in fertilization to form the next generation's zygote?",
+          "Recall what makes an allele 'heritable' across generations.",
+        ],
+      },
     ],
   },
 
@@ -974,6 +1165,292 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Methyl-donor nutrients (folate and vitamin B₁₂) raise cytosine methylation at the *agouti* promoter during fetal development, compacting local chromatin and silencing *agouti* expression so genetically identical offspring develop brown coats and lower obesity risk. A common trap is assuming diet mutates the DNA base sequence or that methylation activates the gene.",
       },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "mutations-division-cancer",
+        strategy: "Sequence mitotic stages: Prophase, Metaphase, Anaphase, Telophase",
+        question:
+          "Which mitotic stage is specifically characterized by condensed chromosomes aligning individually along the cell's equator with spindle microtubules attached to their centromeres?",
+        options: [
+          "Prophase",
+          "Metaphase",
+          "Anaphase",
+          "Telophase",
+        ],
+        answerIndex: 1,
+        explanation:
+          "During metaphase of mitosis, spindle microtubules attach to centromeres and align individual replicated chromosomes singly across the central equatorial plate. Chromosomes condense in prophase, sister chromatids split apart in anaphase, and new nuclear envelopes reform in telophase.",
+        hints: [
+          "Use the anchor IPMAT: Middle = equator alignment.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q22",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mutations-division-cancer",
+        strategy: "Explain DNA condensation/supercoiling before mitotic movement",
+        question:
+          "Why must long chromatin fibres condense and supercoil tightly into compact chromosomes during Prophase of mitosis?",
+        options: [
+          "Compact chromosomes speed up RNA polymerase binding so transcription peaks during mitosis",
+          "Supercoiling enables semi-conservative DNA replication to occur rapidly during prophase",
+          "Tightly folded chromosomes allow crossing over between homologous pairs in every somatic cell",
+          "Compact chromosomes can be moved cleanly to opposite poles by spindle microtubules without tangling or breaking",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Uncondensed interphase chromatin threads are metres long if laid end to end and would snap or tangle if dragged across a dividing cell. Supercoiling around histones packages each replicated chromosome into a short, sturdy unit that spindle fibres can segregate cleanly without DNA breakage.",
+        hints: [
+          "Imagine trying to separate 46 tangled bowls of thread versus 46 neat spools.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "mutations-division-cancer",
+        strategy: "Identify final mitotic stage (Telophase) vs cytoplasmic division",
+        question:
+          "Which pair of nuclear events occurs specifically during **Telophase** of mitosis?",
+        options: [
+          "Nuclear envelopes reassemble around the two separated chromosome sets and chromosomes uncoil into chromatin",
+          "Centromeres divide simultaneously and spindle microtubules shorten to drag sister chromatids apart",
+          "Homologous chromosomes pair up into bivalents and swap non-sister DNA segments at chiasmata",
+          "Semi-conservative DNA replication duplicates every chromosome and organelle numbers double",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Telophase reverses prophase: once chromosomes arrive at opposite poles, new nuclear envelopes form around each set and condensed chromosomes decondense back into diffuse chromatin so transcription can resume. Centromere splitting occurs in anaphase, and DNA replication occurs earlier in S phase.",
+        hints: [
+          "Think of telophase as the mirror image of prophase at the two poles.",
+          "Distinguish what happens once chromatids have already reached the poles from what pulls them there.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "mutations-division-cancer",
+        strategy: "Match interphase sub-phases G₁, S, and G₂ with cellular functions",
+        question:
+          "Which cellular processes take place during the **G₁** and **G₂** phases of interphase rather than during mitosis itself?",
+        options: [
+          "Homologous chromosome pairing, chiasmata formation, and haploid gamete release",
+          "Centromere division, cleavage furrow pinching, and separation of sister chromatids",
+          "Cell growth, protein synthesis, organelle duplication, and metabolic preparation for division",
+          "Disintegration of the nuclear envelope and attachment of spindle fibres to centromeres",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Interphase (G₁, S, G₂) is an intensely active metabolic period during which cells increase in volume, transcribe genes, synthesize proteins, duplicate mitochondria/chloroplasts, and replicate DNA (S phase) in preparation for nuclear division.",
+        hints: [
+          "Remember that interphase is NOT a 'resting phase'—cells carry out growth and biosynthesis before dividing.",
+          "Eliminate events belonging specifically to nuclear division (mitosis or meiosis).",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "mutations-division-cancer",
+        strategy: "Contrast chromosome number and genetic identity after mitosis vs meiosis",
+        question:
+          "A diploid organism has {{2n = 14}} chromosomes. Which row accurately compares the products of **mitosis** versus **meiosis** starting from a single diploid cell?",
+        options: [
+          "Mitosis: 4 genetically distinct haploid cells (n = 7); Meiosis: 2 genetically identical diploid cells (2n = 14)",
+          "Mitosis: 2 genetically distinct haploid cells (n = 7); Meiosis: 4 genetically identical diploid cells (2n = 14)",
+          "Mitosis: 4 genetically identical diploid cells (2n = 14); Meiosis: 2 genetically distinct haploid cells (n = 7)",
+          "Mitosis: 2 genetically identical diploid cells (2n = 14); Meiosis: 4 genetically distinct haploid cells (n = 7)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Mitosis involves one division preserving ploidy, yielding 2 genetically identical diploid daughter cells (2n = 14). Meiosis involves two sequential divisions (reduction division), yielding 4 genetically unique haploid gametes (n = 7).",
+        hints: [
+          "Check both the number of daughter cells (2 vs 4) and their ploidy (2n = 14 vs n = 7).",
+          "Recall which division produces identical somatic clones versus varied haploid gametes.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "mutations-division-cancer",
+        strategy: "Exponential mitotic growth N = N₀ × 2ᵏ",
+        question:
+          "Starting from a single fertilized diploid zygote (**1 cell**), how many genetically identical embryonic cells exist after **6** synchronous rounds of mitosis with no cell death?",
+        options: [
+          "12 cells",
+          "64 cells",
+          "32 cells",
+          "128 cells",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Each round of mitosis doubles the cell count according to N = N₀ × 2ᵏ. Starting from 1 cell after 6 divisions gives 1 × 2⁶ = 64 cells. Multiplying 6 × 2 = 12 confuses exponential doubling with linear addition, while 2⁵ gives 32.",
+        hints: [
+          "Use N = N₀ × 2ᵏ where k is the number of mitotic divisions.",
+          "Double repeatedly six times: 1 → 2 → 4 → 8 → 16 → 32 → 64.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "mutations-division-cancer",
+        strategy: "Contrast Anaphase I (homologues split) vs Anaphase II (sister chromatids split)",
+        question:
+          "How does chromosome separation during **Anaphase II** of meiosis differ from separation during **Anaphase I**?",
+        options: [
+          "Anaphase II pulls homologous pairs apart intact, whereas Anaphase I splits centromeres",
+          "Anaphase II doubles chromosome number back to diploid, whereas Anaphase I creates tetraploid cells",
+          "Anaphase II divides centromeres to pull sister chromatids apart, whereas Anaphase I separates homologous chromosomes",
+          "Anaphase II conducts crossing over at chiasmata, whereas Anaphase I builds the nuclear envelope",
+        ],
+        answerIndex: 2,
+        explanation:
+          "In Anaphase I, homologous chromosomes separate to opposite poles while centromeres remain intact (reducing 2n → n). In Anaphase II, centromeres divide and sister chromatids separate to opposite poles inside each haploid cell, much like mitotic anaphase.",
+        hints: [
+          "Ask in which meiotic division centromeres actually split apart.",
+          "Remember that Meiosis I separates homologous pairs while Meiosis II separates sister chromatids.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mutations-division-cancer",
+        strategy: "Explain why reduction division prevents doubling of chromosome number at fertilization",
+        question:
+          "Why is reduction division during **meiosis** indispensable for sexually reproducing diploid eukaryotes?",
+        options: [
+          "It halves chromosome number from 2n to n in gametes so fertilization restores the constant diploid 2n number",
+          "It eliminates all recessive mutations from gametes so offspring never inherit genetic diseases",
+          "It repairs damaged body tissues rapidly by producing genetically identical diploid skin cells",
+          "It doubles chromosome number from 2n to 4n so embryos inherit twice as many genes as each parent",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Because sexual reproduction fuses two gametes at fertilization, diploid organisms would double their chromosome count every generation (2n → 4n → 8n) without reduction division. Meiosis halves chromosome number to haploid (n) so fusing egg (n) and sperm (n) consistently restores diploidy (2n).",
+        hints: [
+          "What would happen to the chromosome count across generations if diploid (2n) gametes fused?",
+          "Link haploid (n) gametes directly to restoring 2n upon fertilization.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "mutations-division-cancer",
+        strategy: "Random orientation combinations = 2ⁿ using haploid number n",
+        question:
+          "A diploid mammal has {{2n = 18}} chromosomes in its somatic cells. Ignoring crossing over, how many distinct maternal–paternal chromosome combinations can **random orientation** in Metaphase I produce in a single gamete?",
+        options: [
+          "512",
+          "36",
+          "262,144",
+          "18",
+        ],
+        answerIndex: 0,
+        explanation:
+          "First find the haploid number of homologous pairs: n = 18 / 2 = 9. Each pair orients independently in 2 ways along the Metaphase I equator, producing 2ⁿ = 2⁹ = 512 possible combinations per gamete. Using 2n (2¹⁸ = 262,144) instead of n is a classic IB exam error.",
+        hints: [
+          "Find the haploid number n (number of homologous pairs) by dividing 2n = 18 by 2.",
+          "Calculate 2ⁿ using n = 9, NOT 2n = 18.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mutations-division-cancer",
+        strategy: "Explain why crossing over must occur between non-sister chromatids",
+        question:
+          "During Prophase I of meiosis, why does **crossing over** generate novel combinations of alleles only when segments are exchanged between **non-sister** chromatids rather than sister chromatids?",
+        options: [
+          "Sister chromatids lack centromeres and cannot form physical chiasmata during synapsis",
+          "Non-sister chromatids are made of RNA while sister chromatids are made strictly of DNA",
+          "Sister chromatids are identical copies, whereas non-sister chromatids carry different maternal and paternal alleles",
+          "Crossing over between sister chromatids permanently deletes both homologous chromosomes from the gamete",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Because sister chromatids are exact copies formed by DNA replication of one chromosome, swapping identical segments between them produces no new allele combinations. Exchanging segments at chiasmata between non-sister chromatids of homologous maternal and paternal chromosomes creates recombinant chromosomes carrying novel allele combinations.",
+        hints: [
+          "Compare the allele sequence of two sister chromatids versus one maternal and one paternal chromatid.",
+          "Does swapping identical DNA pieces change any allele combination?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q31",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "mutations-division-cancer",
+        strategy: "Count chromosomes by centromeres and chromatids after S-phase replication",
+        question:
+          "A diploid somatic cell with {{2n = 24}} chromosomes completes S phase of interphase and enters Prophase of mitosis. How many **chromosomes** and how many **sister chromatids** are present in this cell at Prophase?",
+        options: [
+          "48 chromosomes and 48 sister chromatids",
+          "24 chromosomes and 48 sister chromatids",
+          "12 chromosomes and 24 sister chromatids",
+          "24 chromosomes and 24 sister chromatids",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Count chromosomes by counting centromeres: after S-phase DNA replication, each of the 24 chromosomes consists of two identical sister chromatids joined at one centromere, giving 24 chromosomes and 48 sister chromatids at Prophase. Chromosome count doubles temporarily to 48 only when centromeres split in Anaphase.",
+        hints: [
+          "Remember the rule: 1 centromere = 1 chromosome, even after DNA replication.",
+          "After S phase, each replicated chromosome contains 2 sister chromatids.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m2-q32",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "mutations-division-cancer",
+        strategy: "Trace non-disjunction gamete counts (n + 1 and n − 1)",
+        question:
+          "In a human primary spermatocyte ({{2n = 46}}), a single pair of homologous chromosomes fails to separate during **Anaphase I** (**non-disjunction**), while Meiosis II proceeds normally. What chromosome numbers appear in the resulting four sperm cells?",
+        options: [
+          "Two sperm with 23 chromosomes, one with 24, and one with 22",
+          "All four sperm cells contain 24 chromosomes each",
+          "All four sperm cells contain 23 normal chromosomes because Meiosis II corrects the error",
+          "Two sperm with 24 chromosomes (n + 1) and two sperm with 22 chromosomes (n − 1)",
+        ],
+        answerIndex: 3,
+        explanation:
+          "When homologous chromosomes fail to separate in Meiosis I, one secondary spermatocyte receives both homologues (24 replicated chromosomes) and the other receives neither (22 replicated chromosomes). Normal separation of sister chromatids in Meiosis II therefore yields two n + 1 (24) sperm and two n − 1 (22) sperm.",
+        hints: [
+          "Trace the chromosome count in the two daughter cells immediately after Meiosis I fails on one homologous pair.",
+          "Follow each of those two cells through a normal Meiosis II division.",
+        ],
+      },
     ],
   },
 
@@ -1461,6 +1938,268 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Steroid hormones such as oestradiol and testosterone cross the phospholipid bilayer and bind specific intracellular receptors; the hormone–receptor complex enters the nucleus and binds DNA regulatory sequences directly as a ligand-activated transcription factor to alter mRNA synthesis. A common trap is confusing steroid transcriptional control with direct covalent acetylation of DNA bases (acetyl tags attach to histone lysines, not cytosines).",
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "water-potential-osmosis",
+        strategy: "Identify role of aquaporin channel proteins in rapid osmosis",
+        question:
+          "Which membrane proteins accelerate passive osmotic movement of water molecules across the hydrophobic core of a plasma membrane?",
+        options: [
+          "Sodium–potassium pumps hydrolysing ATP",
+          "RNA polymerase transcription complexes",
+          "Aquaporin transmembrane water channels",
+          "Histone octamer packaging proteins",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Aquaporins are specialized integral membrane channel proteins whose polar pores allow water molecules to diffuse rapidly across the phospholipid bilayer by osmosis without hydrolysing ATP. Na⁺/K⁺ pumps move ions actively rather than water.",
+        hints: [
+          "Think of the Latin root 'aqua-' (water) combined with 'pore'.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q22",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Define",
+        guideRef: "water-potential-osmosis",
+        strategy: "Define osmolarity vs tonicity accurately",
+        question:
+          "What does the **osmolarity** of an aqueous bathing solution measure?",
+        options: [
+          "The total concentration of osmotically active dissolved solute particles per unit volume of solution",
+          "The thickness of the cellulose cell wall surrounding a plant parenchyma cell in micrometres",
+          "The rate at which ATP is hydrolysed to actively pump water out of an animal cell",
+          "The temperature at which water molecules stop crossing a partially permeable membrane",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Osmolarity quantifies the total concentration of osmotically active solute particles dissolved in one litre of solution (mol dm⁻³ or osmol dm⁻³). Comparing a solution's osmolarity with the cell cytoplasm determines whether the solution is hypotonic, isotonic, or hypertonic.",
+        hints: [
+          "Connect the prefix 'osmo-' and suffix '-larity' (molarity) to dissolved solute particle concentration.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "water-potential-osmosis",
+        strategy: "Predict red blood cell fate in hypertonic vs hypotonic saline",
+        question:
+          "If a hospital error accidentally infuses **concentrated hypertonic saline** (`5.0% NaCl`) into a patient's bloodstream instead of standard isotonic saline (`0.9% NaCl`), what osmotic change occurs to red blood cells?",
+        options: [
+          "Net water enters the erythrocytes by osmosis, causing them to swell and burst by haemolysis",
+          "Net water leaves the erythrocytes by osmosis, causing them to shrink and shrivel by crenation",
+          "No net water movement occurs because haemoglobin blocks water diffusion across red blood cell membranes",
+          "Red blood cells build thick cellulose walls to become turgid and withstand the extra salt",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A 5.0% NaCl solution has a much higher solute concentration (hypertonic) than blood cell cytoplasm (~0.9% NaCl). Water therefore moves out of red blood cells by osmosis, causing them to shrink and develop scalloped edges (**crenation**). Swelling and lysis occur in hypotonic fluids, and animal cells lack cellulose walls.",
+        hints: [
+          "Compare the solute concentration of 5.0% NaCl against normal cytoplasm (~0.9% NaCl).",
+          "Determine the direction of net water flow and recall the term for shrivelled animal cells.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "water-potential-osmosis",
+        strategy: "Identify physical appearance of plasmolysed plant cell in hypertonic bath",
+        question:
+          "When crisp red-onion epidermal tissue is mounted in a concentrated **hypertonic** sucrose solution under a light microscope, what structural change is visible within minutes?",
+        options: [
+          "The cellulose cell wall dissolves completely while the central vacuole doubles in diameter",
+          "The cell swells violently until the plasma membrane and cell wall rupture together",
+          "Water enters the vacuole rapidly, pressing the cytoplasm even more tightly against the cell wall",
+          "The central vacuole shrinks and the plasma membrane pulls away from the rigid cellulose cell wall",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In a hypertonic sucrose bath, net water leaves the plant cell's cytoplasm and central vacuole by osmosis. As internal volume drops, the protoplast (cytoplasm + plasma membrane) shrinks and detaches inward from the rigid cellulose cell wall — a state called **plasmolysis**.",
+        hints: [
+          "Which direction does water move when external solute concentration exceeds vacuolar solute concentration?",
+          "Does the rigid cellulose cell wall shrink along with the shrinking vacuole?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-potential-osmosis",
+        strategy: "Compute %Δm = ((m_f − m_i) / m_i) × 100%",
+        question:
+          "A carrot tissue cylinder has an initial blotted mass of **4.00 g**. After soaking for 45 minutes in `0.5 mol dm⁻³` sucrose solution, its final blotted mass is **3.48 g**. What is its percentage change in mass?",
+        options: [
+          "−13.0%",
+          "−14.9%",
+          "+13.0%",
+          "−0.52%",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Mass change = final mass − initial mass = 3.48 − 4.00 = −0.52 g. Percentage change = (−0.52 ÷ 4.00) × 100% = −13.0%. Dividing by the final mass (3.48 g) instead of the initial mass produces the common exam trap −14.9%, while dropping the negative sign flips mass loss into mass gain.",
+        hints: [
+          "Subtract initial mass from final mass first: 3.48 − 4.00 = −0.52 g.",
+          "Always divide mass change by the INITIAL mass (4.00 g), then multiply by 100%.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-potential-osmosis",
+        strategy: "Explain blotting and identical cylinder dimensions in osmosis labs",
+        question:
+          "In a potato-strip osmolarity experiment, why must students gently blot each cylinder dry with paper towel before weighing and cut all cylinders to the same diameter using a cork borer?",
+        options: [
+          "Blotting removes dissolved sucrose from inside the vacuole, and uniform diameter stops plasmolysis",
+          "Paper towel adds water evenly to every cylinder so none of the strips lose mass in sucrose",
+          "Blotting removes surface liquid that biases mass, and uniform diameter standardizes surface-area-to-volume ratio",
+          "Cutting identical diameters ensures every potato cell contains zero dissolved solutes at the start",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Clinging external solution droplets would artificially inflate measured final mass, so gentle blotting removes surface moisture without squeezing out internal sap. Standardizing cylinder diameter controls the surface-area-to-volume ratio so all strips exchange water across comparable relative surface areas during the fixed immersion time.",
+        hints: [
+          "Think about controlled variables in a potato-core osmosis investigation.",
+          "What would unblotted droplets on the outside of a strip do to your balance reading?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "water-potential-osmosis",
+        strategy: "Dynamic equilibrium in an isotonic solution means equal opposing fluxes",
+        question:
+          "A potato cylinder immersed in `0.34 mol dm⁻³` sucrose shows a `0.0%` change in mass after one hour. Which statement best describes water movement across its cell membranes at this concentration?",
+        options: [
+          "Water molecules stop crossing the plasma membrane completely in both directions",
+          "Water molecules continue crossing into and out of cells at equal rates, giving zero net movement",
+          "Active transport pumps water inward at the exact speed sucrose diffuses into the vacuole",
+          "The cellulose cell wall seals all aquaporins closed as soon as sucrose touches the outside",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In an isotonic solution (`%Δm = 0%`), cells are in dynamic equilibrium: water molecules still diffuse passively across the membrane in both directions continuously, but inward and outward rates are equal so **net** water movement is zero.",
+        hints: [
+          "Do water molecules ever stop moving thermally at room temperature?",
+          "Distinguish 'no movement at all' from 'no NET movement'.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "water-potential-osmosis",
+        strategy: "Compute positive %Δm and classify bathing solution tonicity",
+        question:
+          "A turnip cylinder starts at **2.50 g** and reaches **2.85 g** after soaking in a dilute glucose solution. What is its percentage change in mass and the tonicity of the glucose solution?",
+        options: [
+          "−14.0%; hypertonic",
+          "+12.3%; hypotonic",
+          "+14.0%; hypertonic",
+          "+14.0%; hypotonic",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Mass gain = 2.85 − 2.50 = +0.35 g. Percentage change = (+0.35 ÷ 2.50) × 100% = +14.0%. Because the cells gained water by osmosis, the external glucose solution had a lower solute concentration than the turnip cytoplasm and was therefore **hypotonic**. Dividing by 2.85 g wrongly gives +12.3%.",
+        hints: [
+          "Calculate ((2.85 − 2.50) ÷ 2.50) × 100%.",
+          "If tissue gains water by osmosis, was the bathing solution hypotonic or hypertonic?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "water-potential-osmosis",
+        strategy: "Explain why plant wilting occurs in dry soil or high-salt fertilizer runoff",
+        question:
+          "Why does over-applying concentrated soluble mineral fertilizer directly around a potted herbaceous plant cause its leaves and stem to wilt rapidly?",
+        options: [
+          "High soil solute concentration makes soil water hypertonic to root cells, drawing water out and causing loss of turgor",
+          "Concentrated mineral ions enter stomata directly and digest cellulose microfibrils inside leaf cell walls",
+          "Extra fertilizer forces excess water into root cells by osmosis until every root hair bursts by lysis",
+          "Soil minerals turn aquaporin channels off permanently so leaves immediately stop respiring",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Herbaceous plants rely on internal turgor pressure inside water-filled vacuoles for upright structural support. Excess dissolved fertilizer raises soil osmolarity above root cytoplasm (making soil water hypertonic), reversing osmosis so water leaves root cells and tissues become flaccid and wilt.",
+        hints: [
+          "Compare the solute concentration of heavily fertilized soil water with root-hair cell cytoplasm.",
+          "What maintains upright crispness in non-woody plant stems and leaves?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mutations-division-cancer",
+        strategy: "Connect somatic mitosis vs meiotic gamete formation across an organism's life cycle",
+        question:
+          "Which biological processes depend specifically on **mitosis** rather than meiosis in a multicellular flowering plant?",
+        options: [
+          "Forming haploid pollen grains and generating recombinant allele combinations in ovules",
+          "Halving chromosome number before fertilization and creating random orientation of bivalents",
+          "Growing root tips, repairing damaged leaf epidermis, and cloning offspring via vegetative runners",
+          "Separating homologous chromosome pairs in Anaphase I to produce four distinct haploid spores",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Mitosis produces genetically identical diploid cells essential for embryonic growth, meristem elongation, tissue repair, and asexual vegetative propagation (such as strawberry runners). Producing haploid gametes/spores and generating genetic variation via crossing over or random orientation are functions of meiosis.",
+        hints: [
+          "Ask whether each process requires genetically identical diploid clones or genetically varied haploid cells.",
+          "Eliminate every option involving haploid gametes, pollen/spores, or homologous-pair separation.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m3-q31",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Meselson–Stahl hybrid duplex fraction f = 2 / 2ⁿ = 1 / 2^(n−1)",
+        question:
+          "In a Meselson–Stahl experiment, *E. coli* containing purely heavy (`¹⁵N/¹⁵N`) DNA are transferred to light (`¹⁴N`) medium and allowed to undergo **4** consecutive rounds of semi-conservative replication. What percentage of the resulting DNA double helices will be intermediate hybrid (`¹⁵N/¹⁴N`) molecules?",
+        options: [
+          "25.0%",
+          "12.5%",
+          "6.25%",
+          "50.0%",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Starting from 1 heavy duplex (2 original ¹⁵N single strands), 4 rounds of replication produce 2⁴ = 16 double helices in total. Because the 2 original ¹⁵N strands remain intact and pair with new ¹⁴N strands, exactly 2 out of 16 duplexes are hybrid (¹⁵N/¹⁴N): (2 / 16) × 100% = 12.5% (while 87.5% are purely light ¹⁴N/¹⁴N).",
+        hints: [
+          "Calculate total DNA double helices formed from 1 parent molecule after 4 rounds: 2⁴ = 16.",
+          "Remember that the 2 original ¹⁵N single strands never break apart, so exactly 2 hybrid molecules persist in every generation.",
+        ],
       },
     ],
   },
@@ -1951,6 +2690,220 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "DNA polymerase III possesses intrinsic 3'→5' exonuclease proofreading: upon detecting a distorted base pair, it steps backward one base, excises the mismatched nucleotide, and resumes 5'→3' polymerization with the correct dNTP. A classic HL trap is confusing 3'→5' proofreading excision with 3'→5' strand synthesis—polymerization itself NEVER runs 3'→5'.",
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Match DNA replication enzymes to hydrogen bonds vs phosphodiester bonds",
+        question:
+          "During semi-conservative DNA replication, which pair correctly matches each core enzyme to the exact chemical bond it breaks or forms?",
+        options: [
+          "Helicase forms peptide bonds; DNA polymerase breaks hydrogen bonds between sugar groups",
+          "Helicase breaks covalent phosphodiester bonds; DNA polymerase forms hydrogen bonds between bases",
+          "RNA polymerase breaks hydrogen bonds; helicase forms phosphodiester bonds along the template",
+          "Helicase breaks hydrogen bonds between complementary bases; DNA polymerase forms covalent phosphodiester bonds",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Helicase unwinds the double helix by breaking weak hydrogen bonds linking complementary nitrogenous bases (A=T, C≡G). DNA polymerase then aligns incoming free deoxyribonucleotides and catalyses condensation reactions forming strong covalent phosphodiester bonds along the new sugar–phosphate backbone.",
+        hints: [
+          "Distinguish the weak bonds holding the two strands together (hydrogen bonds) from the strong backbone bonds (phosphodiester bonds).",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q22",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Identify why DNA fragments migrate toward the positive anode in gel electrophoresis",
+        question:
+          "When an electric field is applied across an agarose gel during DNA profiling, why do all DNA restriction fragments migrate toward the **positive electrode (anode)**?",
+        options: [
+          "Nitrogenous bases carry strong positive charges that are repelled by the anode",
+          "Phosphate groups along the DNA sugar–phosphate backbone give DNA molecules a net negative charge",
+          "Agarose pores actively hydrolyse ATP to push deoxyribose sugars toward the positive end",
+          "Gel electrophoresis pulls fragments solely by gravity after tilting the buffer tank downward",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Each nucleotide in DNA contains a negatively charged phosphate group along the outer backbone, giving DNA fragments a uniform net negative charge regardless of base sequence. Consequently, the electric field pulls all DNA fragments through the agarose matrix toward the positive anode, with shorter fragments migrating faster.",
+        hints: [
+          "Recall which of DNA's three nucleotide components (phosphate, deoxyribose, base) carries a negative charge at neutral pH.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Solve PCR equation N = N₀ × 2ⁿ backwards for initial copy number N₀",
+        question:
+          "After **6** complete cycles of PCR running at 100% efficiency, a reaction tube contains **512** copies of a target DNA sequence. How many intact target copies were present before cycle 1 began?",
+        options: [
+          "8 copies",
+          "16 copies",
+          "64 copies",
+          "4 copies",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Rearranging N = N₀ × 2ⁿ gives N₀ = N ÷ 2ⁿ. Because 2⁶ = 64, N₀ = 512 ÷ 64 = 8 initial copies. Confusing 2⁶ (64) with the answer itself or using 2⁵ (32 → 16 copies) are common slip-ups.",
+        hints: [
+          "First compute the amplification factor over 6 cycles: 2⁶ = 64.",
+          "Divide the final copy count (512) by 64 to recover the initial copy count.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Apply paternity DNA profiling rule: every non-maternal child band must match the biological father",
+        question:
+          "In a paternity test using STR gel electrophoresis, a child's DNA profile displays **six** bands: bands **A, C, and E** match bands in the mother's lane. Which profile identifies the child's biological father?",
+        options: [
+          "A male whose lane contains bands A, C, and E but none of bands B, D, or F",
+          "A male whose lane matches bands B and D but completely lacks band F",
+          "A male whose lane contains bands B, D, and F alongside additional uninherited bands",
+          "A male whose lane is 100% identical to the child's six bands with zero extra bands",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Every STR band in a child's profile must be inherited from either the mother or the biological father. Since bands A, C, and E come from the mother, the biological father MUST possess bands B, D, and F (while also carrying other uninherited alleles at those diploid loci). A man missing even one required paternal band (like F) is excluded.",
+        hints: [
+          "Identify which bands in the child are NOT accounted for by the mother (B, D, and F).",
+          "Does a biological father need to pass every single one of his own bands to the child, or only supply every remaining non-maternal band?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Transcribe antisense (template) DNA to complementary mRNA (A→U, T→A, C→G, G→C)",
+        question:
+          "RNA polymerase transcribes a gene's **antisense (template) DNA strand** with the base sequence `TAC-GGA-CTT-ATC`. What is the exact base sequence of the resulting **mRNA** molecule?",
+        options: [
+          "ATG-CCT-GAA-TAG",
+          "UAC-GGA-CUU-AUC",
+          "AUG-CCU-GAA-TAG",
+          "AUG-CCU-GAA-UAG",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Complementary RNA base pairing against the antisense DNA template follows T→A, A→U, C→G, and G→C: TAC→AUG, GGA→CCU, CTT→GAA, and ATC→UAG, yielding AUG-CCU-GAA-UAG. Any option containing thymine (T) cannot be mRNA, and UAC-GGA-CUU-AUC mistakenly copies the antisense strand directly.",
+        hints: [
+          "Pair each base on the antisense DNA template with its RNA complement (T→A, A→U, C→G, G→C).",
+          "Double-check that your mRNA sequence contains zero T bases (uracil replaces thymine in RNA).",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Pair mRNA codon with complementary tRNA anticodon using RNA bases (A↔U, C↔G)",
+        question:
+          "During translation, a ribosome positions the mRNA codon `GCA` (encoding alanine) inside its decoding site. Which **tRNA anticodon** forms complementary hydrogen bonds with this codon?",
+        options: [
+          "CGU",
+          "CGT",
+          "GCA",
+          "UGC",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Anticodon bases on tRNA pair complementarily with mRNA codon bases using RNA base-pairing rules (G↔C, C↔G, A↔U). Thus G pairs with C, C pairs with G, and A pairs with U, giving the anticodon CGU (CGT is invalid because RNA contains uracil rather than thymine).",
+        hints: [
+          "Apply RNA complementary base pairing (G↔C and A↔U) to the mRNA codon GCA.",
+          "Eliminate any choice containing thymine (T), since tRNA is an RNA molecule.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "dna-replication-protein-synthesis",
+        strategy: "Multiply (amino acids + 1 stop codon) × 3 bases per codon",
+        question:
+          "A small regulatory polypeptide consists of **52** amino acids. What is the minimum number of nucleotides in the continuous coding region of its mRNA, **including** one terminal stop codon?",
+        options: [
+          "156 nucleotides",
+          "159 nucleotides",
+          "153 nucleotides",
+          "53 nucleotides",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The 52 amino acids require 52 sense codons, plus 1 additional stop codon (UAA, UAG, or UGA) to terminate translation, giving 53 codons in total. Since each codon contains 3 nucleotides, minimum coding length = 53 × 3 = 159 nucleotides. Computing 52 × 3 = 156 forgets the stop codon.",
+        hints: [
+          "Remember to add 1 stop codon to the 52 amino-acid codons before converting codons to bases.",
+          "Multiply total codons (53) by 3 nucleotides per codon.",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mutations-division-cancer",
+        strategy: "Link sickle-cell Glu→Val substitution to haemoglobin polymerization",
+        question:
+          "In sickle-cell anaemia, why does replacing a single hydrophilic **glutamic acid (Glu)** residue with hydrophobic **valine (Val)** on the surface of β-globin deform red blood cells?",
+        options: [
+          "Valine introduces a premature stop codon that deletes half of the haemoglobin polypeptide chain",
+          "Hydrophobic valine dissolves the erythrocyte plasma membrane, releasing haemoglobin into blood plasma",
+          "Exposed hydrophobic valine patches cause deoxygenated haemoglobin molecules to stick together into rigid fibres",
+          "Valine binds iron irreversibly so haemoglobin can never release oxygen to respiring body tissues",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Substituting non-polar, hydrophobic valine for polar glutamic acid at position 6 creates a sticky hydrophobic patch on deoxygenated HbS molecules. These molecules polymerize into rigid fibrous rods that distort biconcave red blood cells into brittle sickle shapes capable of blocking narrow capillaries.",
+        hints: [
+          "Contrast the polarity of glutamic acid (hydrophilic) with valine (hydrophobic) on the exterior of a soluble blood protein.",
+          "How do hydrophobic patches on adjacent deoxygenated HbS molecules behave in aqueous cytoplasm?",
+        ],
+      },
+      {
+        id: "d1-d2-continuity-molecules-cells-m4-q29",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "mutations-division-cancer",
+        strategy: "Explain why 3-base deletion preserves reading frame while 1- or 2-base deletion causes frameshift",
+        question:
+          "Inside a 150-codon gene, **Mutation P** deletes **3 consecutive nucleotides** (an entire codon) near codon 10, whereas **Mutation Q** deletes **1 nucleotide** near codon 10. Why is Mutation P usually far less destructive to the finished protein than Mutation Q?",
+        options: [
+          "Removing 3 nucleotides triggers DNA polymerase to replace the lost codon with a synonymous triplet automatically",
+          "A 1-nucleotide deletion alters only codon 10, whereas a 3-nucleotide deletion shifts every downstream codon",
+          "Ribosomes skip over 1-nucleotide deletions without changing amino acids, whereas 3-nucleotide deletions halt translation",
+          "Removing 3 nucleotides omits one amino acid while keeping the downstream triplet reading frame intact, whereas removing 1 shifts every downstream codon",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Because the genetic code is read in non-overlapping triplets, deleting an exact multiple of 3 bases removes one amino acid but preserves the original reading frame for codons 11–150. Deleting 1 base causes a **frameshift** that alters almost every downstream codon and often introduces a premature stop codon.",
+        hints: [
+          "Remember that ribosomes read mRNA strictly three bases at a time without overlapping.",
+          "Compare how codons 11 through 150 are grouped after removing 3 bases versus removing 1 base.",
+        ],
       },
     ],
   },

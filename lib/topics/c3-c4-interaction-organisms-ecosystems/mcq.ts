@@ -486,6 +486,30 @@ export const mcqPapers: Paper[] = [
         explanation:
           "While the spinal relay neuron immediately excites the motor neuron to withdraw the limb in milliseconds, a separate collateral branch ascends spinal white-matter tracts to the brain so conscious pain is perceived moments later. A common trap is assuming motor neurons transmit pain backward or that conscious perception triggers the withdrawal.",
       },
+      {
+        id: "c3-c4-interaction-organisms-ecosystems-m1-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "transfers-energy-matter",
+        strategy: "Trace dissolved CO₂ → carbonic acid → H⁺ ions → depleted carbonate ions (CO₃²⁻)",
+        question:
+          "As rising atmospheric {{CO_2}} dissolves into surface oceans, why does ocean acidification impair skeletal growth in reef-building corals and shelled molluscs?",
+        options: [
+          "Dissolved CO₂ displaces all dissolved oxygen so coral polyps suffocate immediately",
+          "Carbonic acid releases excess H⁺ ions that lower pH and bind carbonate ions needed for CaCO₃ skeletons",
+          "Elevated CO₂ raises ocean pH sharply, preventing calcium ions from entering marine water",
+          "Dissolved CO₂ directly inhibits zooxanthellae photosynthesis by blocking sunlight penetration",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Write the reaction of CO₂ with water to form carbonic acid (H₂CO₃), which dissociates into H⁺ and HCO₃⁻.",
+          "Recall how extra H⁺ ions interact with free carbonate ions (CO₃²⁻) required to build calcium carbonate shells.",
+        ],
+        explanation:
+          "Atmospheric CO₂ dissolves in seawater to form carbonic acid (H₂CO₃), which dissociates into H⁺ and bicarbonate ions (HCO₃⁻). The excess H⁺ lowers ocean pH and combines with carbonate ions (H⁺ + CO₃²⁻ → HCO₃⁻), depleting the CO₃²⁻ pool that corals and molluscs need to precipitate calcium carbonate (CaCO₃) skeletons.",
+      },
     ],
   },
 
@@ -973,6 +997,30 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Pyramids of energy must be drawn as upright stepped horizontal bars whose widths are proportional to energy flow expressed in kJ m⁻² yr⁻¹. Two classic IB exam mistakes are writing plain kJ (or biomass units g m⁻²) and sketching smooth sloping triangles instead of stepped rectangular bars.",
+      },
+      {
+        id: "c3-c4-interaction-organisms-ecosystems-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "defense-against-disease",
+        strategy: "Match B-lymphocyte daughter cell specialization (secretion vs long-term memory)",
+        question:
+          "Following antigen-specific clonal expansion of activated B-lymphocytes during an infection, how do plasma cells differ structurally and functionally from memory B-cells?",
+        options: [
+          "Plasma cells contain abundant rough ER to secrete vast quantities of antibodies, whereas memory B-cells persist dormant for rapid secondary responses",
+          "Plasma cells phagocytose whole bacteria using lysosomes, whereas memory B-cells secrete clotting factors into blood plasma",
+          "Plasma cells persist unchanged for decades without secreting protein, whereas memory B-cells immediately die after one day",
+          "Plasma cells destroy virus-infected host cells directly by lysis, whereas memory B-cells produce antibiotics against viruses",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall which organelle builds secreted globular proteins such as immunoglobulins (antibodies).",
+          "Contrast immediate pathogen clearance during a primary infection with long-term immunological readiness.",
+        ],
+        explanation:
+          "Activated B-cells divide by mitosis and differentiate into short-lived plasma cells — packed with rough endoplasmic reticulum and Golgi apparatus to synthesize and export massive amounts of specific antibodies — and long-lived memory B-cells that patrol lymph nodes and blood for years to mount a swift secondary response upon re-exposure.",
       },
     ],
   },

@@ -461,6 +461,98 @@ export const mcqPapers: Paper[] = [
           "An outgroup anchors the base (root) of a cladogram to polarise ancestral versus derived traits.",
         ],
       },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m1-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Which trait measured across a large woodland population exhibits **continuous variation** shaped by multiple genes and environmental conditions?",
+        options: [
+          "Mature oak leaf length forming a smooth bell-shaped range from 6.0 cm to 15.5 cm",
+          "Human ABO blood group separating individuals into four discrete, non-overlapping classes",
+          "Garden pea seed coat texture falling cleanly into either smooth or wrinkled categories",
+          "Presence or absence of a single recessive enzyme deficiency controlled by one gene locus",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall that continuous variation shows an unbroken spectrum of measurements (typically a normal curve) rather than distinct categories.",
+          "Eliminate traits governed by one gene locus with discrete phenotypes.",
+        ],
+        explanation:
+          "**Continuous variation** displays an unbroken range of phenotypes (like mature leaf length, human height, or blood pressure) arising from **polygenic inheritance** combined with **environmental influence**. Human ABO blood groups and pea seed texture are classic examples of **discontinuous variation** governed by one or a few genes.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m1-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "A domestic horse ({{2n = 64}}) and a donkey ({{2n = 62}}) can interbreed to produce a vigorous mule with **63 chromosomes** in its somatic cells. Why are mules almost always **sterile**, supporting the classification of horses and donkeys as separate biological species?",
+        options: [
+          "Mule somatic cells cannot undergo mitosis because an odd chromosome count prevents DNA replication during interphase",
+          "Mule chromosomes cannot pair into matching homologous bivalents during meiosis I, preventing viable balanced gametes",
+          "Horses and donkeys use incompatible genetic codes, so mule cells fail to translate any structural proteins",
+          "Having 63 chromosomes makes mules haploid, so their reproductive organs never develop in adulthood",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Focus on what must happen to homologous chromosome pairs during prophase I of meiosis to make balanced gametes.",
+          "Notice that mules are healthy and grow by mitosis, so mitosis works normally — the bottleneck is meiosis.",
+        ],
+        explanation:
+          "A mule receives {{n = 32}} horse chromosomes and {{n = 31}} donkey chromosomes (63 total). Because 63 is odd and the horse and donkey chromosomes differ structurally, they cannot synapse into matching **homologous pairs during meiosis I**, preventing viable gamete formation. Under the **biological species concept**, inability to produce **fertile offspring** confirms horses and donkeys are separate species.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m1-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Why do evolutionary biologists emphasize that **populations evolve across generations**, whereas **individual organisms do not evolve during their lifetime**?",
+        options: [
+          "Individual organisms contain identical alleles across every species so no variation ever exists within one lifetime",
+          "Natural selection alters protein shapes directly in adult organs without ever changing reproductive success",
+          "Evolution is a shift in heritable allele frequencies from one generation to the next through differential survival and reproduction",
+          "Individuals cannot respond physiologically to environmental changes such as temperature shifts or physical training",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Distinguish temporary physiological acclimatization during one lifetime from heritable genetic change passed to offspring.",
+          "Recall the precise biological definition of evolution in terms of population allele frequencies.",
+        ],
+        explanation:
+          "**Evolution** is defined as the cumulative change in the **heritable characteristics (allele frequencies)** of a **population** over successive generations. An individual's inherited genome stays fixed across its life; natural selection changes the population's gene pool only when individuals carrying advantageous alleles leave more surviving offspring.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m1-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Students sample an unpolluted freshwater pond and record **3** dragonflies, **3** damselflies, **3** water boatmen, and **3** whirligig beetles ({{N = 12}}). Using {{D = (N(N - 1)) / (Σ n(n - 1))}}, what is **Simpson's reciprocal diversity index** {{D}}?",
+        options: [
+          "0.18",
+          "4.00",
+          "4.80",
+          "5.50",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Calculate the numerator N(N − 1) = 12 × 11 = 132.",
+          "Calculate n(n − 1) = 3 × 2 = 6 for each of the four species, sum them to get 24, and divide 132 by 24.",
+        ],
+        explanation:
+          "Numerator {{N(N - 1) = 12 * 11 = 132}}. For each of the 4 equally abundant species, {{n(n - 1) = 3 * 2 = 6}}, giving denominator {{Σ n(n - 1) = 4 * 6 = 24}}. Thus {{D = 132 / 24 = 5.50}}. Inverting the fraction produces the common error {{24 / 132 ≈ 0.18}}, which is impossible since {{D >= 1}}.",
+      },
     ],
   },
 
@@ -946,6 +1038,236 @@ export const mcqPapers: Paper[] = [
           "Recall the specific in-situ term for restoring self-regulating natural processes.",
         ],
       },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Apply",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Use the dichotomous key below to identify a marine invertebrate with a soft unsegmented body, no external shell, and eight muscular arms bearing suckers:\n\n1a. Hard external exoskeleton or shell present → go to 2\n1b. No external shell; soft body or spiny skin → go to 3\n2a. Jointed legs and segmented body → *Carcinus*\n2b. Hinged two-part shell, no jointed legs → *Mytilus*\n3a. Five-fold radial symmetry with spiny skin → *Asterias*\n3b. Bilateral symmetry with eight sucker-lined arms → *Octopus*",
+        options: [
+          "*Octopus*",
+          "*Mytilus*",
+          "*Asterias*",
+          "*Carcinus*",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Start at couplet 1: does the specimen have a hard external shell/exoskeleton (1a) or no external shell (1b)?",
+          "Follow 1b directly to couplet 3 and match the symmetry and limb traits.",
+        ],
+        explanation:
+          "At couplet 1, lacking an external shell leads via **1b** to couplet 3. At couplet 3, having eight sucker-lined arms instead of five-fold radial spiny skin leads via **3b** directly to ***Octopus***. *Mytilus* (bivalve mussel) and *Carcinus* (crab) both branch off at 1a.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "When geneticists compare the complete genomes of hundreds of unrelated people, they identify millions of **single nucleotide polymorphisms (SNPs)**. What is an SNP?",
+        options: [
+          "An entire extra chromosome added to a somatic cell following meiotic non-disjunction",
+          "A completely different gene locus found in one human population but totally absent in all others",
+          "A single-base DNA sequence difference at a specific genomic position among individuals of a species",
+          "A structural fusion joining two ancestral chromosomes end-to-end across separate genera",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Break down the exact wording of the term: 'single nucleotide' + 'polymorphism' (multiple forms).",
+          "Connect SNPs to intraspecific genetic diversity alongside different alleles at shared gene loci.",
+        ],
+        explanation:
+          "A **single nucleotide polymorphism (SNP)** is a variation in a **single DNA base pair** at a specific position in the genome across members of a species (for example, C in some individuals vs T in others). All members of a species share the same gene loci (genome unity), while differing alleles and SNPs create **genome diversity**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Domestic cats (*Felis catus*) have a diploid chromosome number of **{{2n = 38}}**. How many **homologous chromosome pairs** are present in a diploid cat liver cell, and how many **individual chromosomes** are present in a normal haploid cat ovum?",
+        options: [
+          "38 homologous pairs in a liver cell; 38 chromosomes in an ovum",
+          "19 homologous pairs in a liver cell; 19 chromosomes in an ovum",
+          "38 homologous pairs in a liver cell; 19 chromosomes in an ovum",
+          "19 homologous pairs in a liver cell; 38 chromosomes in an ovum",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember that 2n = 38 counts individual chromosomes in pairs: divide by 2 to find the number of pairs.",
+          "Meiosis halves the diploid chromosome count (2n → n) to form haploid gametes.",
+        ],
+        explanation:
+          "In a diploid somatic liver cell ({{2n = 38}}), the 38 individual chromosomes are organized into **{{38 / 2 = 19}} homologous pairs** (one maternal and one paternal chromosome per pair). A normal haploid ovum receives one chromosome from each pair, containing **{{n = 19}} individual chromosomes**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Aside from reproducing asexually by binary fission, what additional prokaryotic phenomenon undermines applying the **biological species concept** to bacteria?",
+        options: [
+          "Bacteria undergo diploid meiosis with crossing over between 23 linear nuclear chromosome pairs",
+          "Bacteria never accumulate any DNA mutations, so every bacterial strain has an identical genome",
+          "Bacteria form strictly sterile F₁ mules whenever two different colonies touch on an agar plate",
+          "Bacteria exchange DNA directly across distantly related lineages via horizontal gene transfer using plasmids",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall how bacteria can acquire antibiotic-resistance genes from completely unrelated bacterial species.",
+          "Think of the four textbook limitations of Ernst Mayr's biological species concept.",
+        ],
+        explanation:
+          "In addition to asexual reproduction (no sexual interbreeding), prokaryotes frequently transfer DNA laterally between distantly related lineages via **horizontal gene transfer (HGT)** (for example through conjugative plasmids), blurring neat reproductive boundaries required by the biological species concept.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "How do **molecular sequence data** (DNA, mRNA, and amino-acid sequences) across diverse eukaryotes provide compelling evidence for **evolution from common ancestors**?",
+        options: [
+          "All organisms share the universal genetic code and display nested sequence similarities matching anatomical descent",
+          "Every living species possesses the exact same total genome size and identical chromosome count regardless of anatomy",
+          "Unrelated species living in similar habitats always evolve identical silent DNA base sequences in non-coding genes",
+          "Proteins in every mammal contain completely different sets of 20 amino acids from those found in plants and fungi",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the first line of evidence for evolution listed in IB A4.1: universal genetic code + nested DNA/protein homology.",
+          "Eliminate claims that all species share equal genome sizes or different sets of amino acids.",
+        ],
+        explanation:
+          "Nearly all living organisms translate the same **universal genetic code** into the same 20 amino acids, and closely related taxa share progressively greater similarity in **DNA, mRNA, and amino-acid sequences** — a nested molecular pattern expected only under **descent with modification** from common ancestors.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "evolution-speciation",
+        question:
+          "Which comparison accurately distinguishes **divergent evolution** from **convergent evolution** using classic anatomical examples?",
+        options: [
+          "Divergent evolution produces analogous insect and bird wings; convergent evolution produces homologous human and whale limbs",
+          "Divergent evolution occurs only under artificial breeding; convergent evolution occurs only in oceanic islands",
+          "Divergent evolution modifies a shared ancestral plan (pentadactyl limbs); convergent evolution independently shapes similar traits in unrelated lineages (insect vs bird wings)",
+          "Divergent evolution eliminates genetic variation in a population; convergent evolution merges separate animal phyla into one species",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Pair 'divergent' with homologous structures branching outward from one common ancestor.",
+          "Pair 'convergent' with analogous structures shaped independently by similar environmental selection pressures.",
+        ],
+        explanation:
+          "**Divergent evolution** modifies a shared ancestral structure for diverse niches, yielding **homologous structures** (such as the tetrapod **pentadactyl limb** across humans, bats, horses, and whales). **Convergent evolution** acts on unrelated lineages facing similar physical pressures, independently producing **analogous structures** (such as insect chitin wings vs feathered bird wings).",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Rising sea levels permanently flood a coastal land bridge, isolating an island lizard population from the mainland population of the same species. Which sequence explains how **allopatric speciation** proceeds over thousands of generations?",
+        options: [
+          "Island lizards consciously alter their DNA to fit island insects → gene flow increases across the ocean → both groups remain one species",
+          "The sea barrier halts gene flow → independent mutations, genetic drift, and distinct natural selection diverge allele pools → reproductive isolation prevents fertile interbreeding",
+          "Predators remove all mutations on the mainland → island lizards double their chromosome sets → both populations merge back into a single gene pool",
+          "Salt water turns discontinuous traits into continuous traits → identical selection acts on both shores → hybrids become more fertile than parents",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Use the IB 4-step speciation chain: barrier stops gene flow → independent mutation/drift/selection → diverging allele frequencies → reproductive isolation.",
+          "Reject any statement claiming organisms consciously alter their own DNA.",
+        ],
+        explanation:
+          "**Allopatric speciation** begins when a physical barrier (such as an ocean strait) **stops gene flow**. Isolated subpopulations then accumulate different random **mutations**, experience **genetic drift**, and face **differential natural selection** until their gene pools diverge so far that they can no longer interbreed to produce fertile offspring.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Coral Reef 1 and Coral Reef 2 both support exactly **8 fish species** and 200 individual fish per transect. Reef 1 has 25 fish of each species, whereas Reef 2 has 186 fish of one hardy damselfish and 2 fish each of the other seven species. Why does Reef 1 have higher **species diversity**?",
+        options: [
+          "Reef 1 has much higher species richness because 8 is greater than the number of species in Reef 2",
+          "Reef 1 has a larger total sample size N, which automatically increases diversity regardless of proportions",
+          "Reef 1 contains zero genetic diversity, preventing competitive interactions among the eight fish species",
+          "Both reefs have equal species richness (8), but Reef 1 has far greater species evenness and ecological resilience",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the two components of species diversity: species richness (number of species) and species evenness (relative abundance balance).",
+          "Check whether species richness and total individual count N differ between Reef 1 and Reef 2.",
+        ],
+        explanation:
+          "**Species diversity** depends on both **species richness** (here identical at 8 species) and **species evenness**. Reef 1 distributes individuals evenly across all 8 species (yielding a much higher Simpson's {{D}} and stronger resilience if disease hits one species), whereas Reef 2 is heavily dominated by a single species.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "A meadow quadrat survey records **6** clover plants, **5** dandelions, **3** plantains, and **2** buttercups ({{N = 16}}). Using {{D = (N(N - 1)) / (Σ n(n - 1))}}, what is **Simpson's reciprocal diversity index** {{D}} to **2 decimal places**?",
+        options: [
+          "4.14",
+          "3.24",
+          "2.76",
+          "0.24",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Calculate the numerator N(N − 1) = 16 × 15 = 240.",
+          "Sum n(n − 1) across all four species: (6 × 5) + (5 × 4) + (3 × 2) + (2 × 1) = 30 + 20 + 6 + 2 = 58, then divide 240 by 58.",
+        ],
+        explanation:
+          "Numerator {{N(N - 1) = 16 * 15 = 240}}. Denominator {{Σ n(n - 1) = (6 * 5) + (5 * 4) + (3 * 2) + (2 * 1) = 30 + 20 + 6 + 2 = 58}}. Dividing gives {{D = 240 / 58 = 4.1379... ≈ 4.14}}. Inverting the formula yields 0.24, while forgetting to subtract 1 from {{n}} yields {{240 / 74 ≈ 3.24}}.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m2-q30",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Which pairing accurately matches two major anthropogenic drivers of biodiversity loss with their direct ecological mechanisms?",
+        options: [
+          "Pollution: building wildlife bridges over highways; Overexploitation: freezing crop seeds in underground vaults",
+          "Pollution: introducing native keystone herbivores; Overexploitation: banning commercial trawling inside marine reserves",
+          "Pollution: agricultural runoff triggering eutrophication and ocean acidification; Overexploitation: unsustainable fishing and illegal wildlife poaching",
+          "Pollution: natural volcanic ash falls 66 million years ago; Overexploitation: selective pollination by native forest bees",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall the five major anthropogenic drivers of the current biodiversity crisis: habitat loss, invasive species, pollution, overexploitation, and climate change.",
+          "Match chemical/plastic/nutrient contamination to pollution and excessive harvesting/poaching to overexploitation.",
+        ],
+        explanation:
+          "**Pollution** damages ecosystems through nutrient runoff (**eutrophication**), plastics, pesticides, oil spills, and **ocean acidification**, whereas **overexploitation** depletes populations faster than they can reproduce through **overfishing**, illegal poaching/wildlife trade, and unsustainable logging. Wildlife bridges and seed vaults are conservation solutions, not threats.",
+      },
     ],
   },
 
@@ -1413,6 +1735,260 @@ export const mcqPapers: Paper[] = [
           "In a monoculture, two randomly picked organisms are guaranteed (probability 1) to belong to the same species.",
         ],
       },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Four bear species carry the binomial names *Ursus arctos* (brown bear), *Ursus maritimus* (polar bear), *Ursus americanus* (American black bear), and *Ailuropoda melanoleuca* (giant panda). What can be validly deduced solely from these binomial names?",
+        options: [
+          "All four bears belong to the same biological species and interbreed freely across Asia and North America",
+          "The brown bear, polar bear, and American black bear share the same genus (*Ursus*) and are more closely related to one another than to the giant panda",
+          "The giant panda must possess more diploid chromosomes than the three *Ursus* species because its genus name is longer",
+          "The three *Ursus* species are identical clones sharing zero allelic or SNP variation across their genomes",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall that the first capitalised word in a binomial name identifies the genus.",
+          "Organisms sharing the same genus are more closely related than organisms placed in different genera.",
+        ],
+        explanation:
+          "Under Linnaeus's **binomial system**, sharing the genus name ***Ursus*** indicates that *U. arctos*, *U. maritimus*, and *U. americanus* are more closely related to each other than to *Ailuropoda melanoleuca* (placed in a separate genus). Having different species epithets confirms they are classified as distinct species, not identical clones.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q22",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "During human meiosis II in a single secondary oocyte, sister chromatids of **chromosome 21** fail to separate (**non-disjunction**). If the resulting {{n + 1}} ovum is fertilized by a normal haploid sperm cell, what is the karyotype of the resulting zygote?",
+        options: [
+          "46 chromosomes in total, because the sperm deletes its own copy of chromosome 21 upon fertilization",
+          "49 chromosomes in total (46 normal chromosomes plus three extra copies at pair 21)",
+          "45 chromosomes in total (monosomy 21) because non-disjunction always removes chromosomes from gametes",
+          "47 chromosomes in total, displaying three copies at pair 21 (trisomy 21 / Down syndrome)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Calculate the chromosome count in an n + 1 human gamete (23 + 1 = 24) and add a normal haploid sperm (n = 23).",
+          "Avoid the common exam mistake of adding 3 to 46 instead of replacing a normal pair of 2 with a triplet of 3.",
+        ],
+        explanation:
+          "Non-disjunction of chromosome 21 produces an {{n + 1 = 24}} ovum carrying two copies of chromosome 21. Fertilization by a normal {{n = 23}} sperm yields {{24 + 23 = 47}} chromosomes total: 21 normal autosome pairs (42), **three copies of chromosome 21** (**trisomy 21 / Down syndrome**), and two sex chromosomes (2). Counting 46 + 3 = 49 is a classic exam slip.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q23",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Two populations of flightless rails inhabit separate oceanic islands 900 km apart and never encounter one another in the wild. Why does this create a practical limitation for Ernst Mayr's **biological species concept**?",
+        options: [
+          "Natural interbreeding and offspring fertility cannot be directly observed between geographically isolated populations",
+          "Flightless birds reproduce solely by asexual binary fission and never produce haploid gametes",
+          "Island birds lack diploid homologous chromosomes, preventing karyogram comparison across islands",
+          "Binomial nomenclature forbids assigning genus names to organisms separated by ocean water",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the core criterion of the biological species concept: can organisms interbreed *in nature* to produce fertile offspring?",
+          "Consider what happens when two populations are completely separated physically and never meet naturally.",
+        ],
+        explanation:
+          "The **biological species concept** tests whether populations can interbreed **in nature** to yield fertile offspring. When two populations are strictly **geographically isolated** (allopatric), biologists cannot observe natural mating or offspring fertility directly and must infer species boundaries indirectly using morphology, ecology, and DNA sequences.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q24",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "A student writes the following couplet in a **dichotomous key** intended to identify preserved insect specimens in a museum drawer:\n\n`2a. Hunts actively at night → go to 3`\n`2b. Forages mainly during daylight → go to 4`\n\nWhy does this couplet violate good scientific key design?",
+        options: [
+          "Dichotomous keys must always offer three or four options per step rather than just two contrasting choices",
+          "Good dichotomous keys must rely exclusively on DNA sequencing rather than observable physical anatomy",
+          "Behavioural timing cannot be observed on dead preserved specimens; keys should use objective, measurable morphological traits",
+          "Couplet 2 should identify a species name directly instead of branching onward to couplets 3 and 4",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Imagine holding a pinned museum beetle in your hand — can you tell whether it hunted at night or during the day?",
+          "Recall the key rule for designing reliable dichotomous couplets: objective, unambiguous, observable anatomical traits.",
+        ],
+        explanation:
+          "A well-designed **dichotomous key** relies on **objective, unambiguous, measurable morphological traits** (such as leg count, wing venation, or antenna segments) that can be verified directly on any specimen. Activity timing or vague colour impressions cannot be checked on preserved specimens and vary with conditions.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Over several thousand years, farmers selectively bred wild teosinte grass (tiny hard cobs with ~10 kernels) into modern sweetcorn (huge cobs with >500 soft kernels). Why do biologists cite **selective breeding** as strong evidence for evolution?",
+        options: [
+          "It shows that farmers insert genes from completely different animal kingdoms directly into plant nuclei",
+          "It demonstrates that choosing parents with desirable heritable traits drives dramatic cumulative change across generations",
+          "It proves that plants alter their own genes intentionally whenever humans water and fertilize agricultural fields",
+          "It shows that discontinuous traits never mutate once a crop species has been domesticated by humans",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Connect human choice of breeding parents to the exact same hereditary mechanism operating in natural selection.",
+          "Notice that selective breeding acts on pre-existing heritable variation and random mutations over many generations.",
+        ],
+        explanation:
+          "**Selective breeding (artificial selection)** shows directly on human timescales that repeatedly selecting parents carrying specific **heritable traits** produces massive cumulative phenotypic divergence from wild ancestors — mirroring how **natural selection** reshapes populations over geological time.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q26",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "evolution-speciation",
+        question:
+          "A modern horse stands on a single elongated central toe encased in a hoof, whereas a human hand has five separate grasping fingers. Why are horse forelimbs and human arms still classified as **homologous structures**?",
+        options: [
+          "Both evolved independently from unrelated aquatic fins under identical running selection pressures",
+          "Both structures perform the exact same mechanical function of grasping branches and running at high speed",
+          "Both contain identical numbers of fused hoof bones and lack wrist carpals or forearm radius bones",
+          "Both retain the same underlying tetrapod pentadactyl bone plan inherited from a common ancestor and modified by divergent evolution",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check whether homology depends on having the same *function* or the same *underlying ancestral anatomical plan*.",
+          "Recall how horse limbs still retain the humerus, radius/ulna, carpals, and vestigial side splints alongside the enlarged third digit.",
+        ],
+        explanation:
+          "**Homologous structures** are defined by shared **ancestral anatomy** rather than identical function. Despite specializing for fast running versus grasping, horse forelimbs and human arms share the same ancestral **tetrapod pentadactyl bone layout** (humerus, radius/ulna, carpals, metacarpals, phalanges) reshaped by **divergent evolution**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q27",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "evolution-speciation",
+        question:
+          "Two populations of woodland frogs were separated for 800 000 years by an expanding arid desert. When climate shifts later restored a forested corridor allowing the two frog populations to meet again, occasional matings between them produced embryos that always died before hatching. What evolutionary conclusion follows?",
+        options: [
+          "Speciation failed because individuals from the two populations still attempted to mate upon reunion",
+          "Convergent evolution immediately merged both populations back into a single interbreeding species",
+          "Allopatric speciation is complete because reproductive isolation prevents the populations from producing fertile offspring",
+          "The desert barrier increased gene flow between the two populations while preventing any random mutations",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Apply Ernst Mayr's biological species concept to the outcome of mating: are viable, fertile offspring produced?",
+          "Notice that geographic isolation ended, yet genetic divergence remained irreversible.",
+        ],
+        explanation:
+          "Even after the physical desert barrier disappeared, accumulated genetic divergence left the two frog populations **reproductively isolated** (zero viable, fertile offspring). This confirms that **allopatric speciation** succeeded in splitting one ancestral species into two separate biological species.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q28",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "evolution-speciation",
+        question:
+          "A student writes: *'When the antibiotic was added, the bacteria mutated so they could survive the drug and evolve resistance.'* What fundamental evolutionary misconception appears in this statement?",
+        options: [
+          "Mutations arise randomly without foresight or need; the antibiotic selectively favoured pre-existing resistant variants rather than causing purposeful mutation",
+          "Bacteria cannot evolve resistance at all because prokaryotes lack DNA and undergo mitosis instead of binary fission",
+          "Antibiotics destroy all resistant mutants first so only non-mutated bacteria survive and pass on acquired resistance",
+          "Natural selection occurs only in large multicellular mammals and never alters allele frequencies in microbial populations",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the golden IB rule about mutation versus natural selection: do organisms mutate *because they need* an adaptation?",
+          "Identify which process is random (mutation) and which process is non-random filtering (natural selection).",
+        ],
+        explanation:
+          "Organisms never mutate purposefully because they 'need' to survive a threat. Random **mutations** generate heritable variation independently of need; adding an antibiotic acts as a **selection pressure** that kills susceptible cells while allowing rare **pre-existing resistant variants** to survive, divide, and dominate future generations.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Why do marine conservationists treat **in-situ marine protected areas (MPAs)** as the primary foundation for safeguarding threatened coral-reef fish, rather than relying solely on **ex-situ public aquaria**?",
+        options: [
+          "Public aquaria are legally unable to hold more than one individual fish of any marine species",
+          "MPAs preserve whole food webs, natural larval dispersal, large breeding gene pools, and ongoing evolutionary adaptation",
+          "Marine protected areas completely prevent ocean warming and global acidification from ever reaching protected reefs",
+          "Coral-reef fish automatically double their genetic diversity every week inside MPAs even without reproduction",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare the ecological scale and evolutionary interactions conserved inside a natural reef reserve versus inside glass aquarium tanks.",
+          "Remember that even MPAs remain vulnerable to climate change, so avoid absolute claims that MPAs stop global warming.",
+        ],
+        explanation:
+          "**In-situ marine protected areas (MPAs)** protect entire intact habitats, complex food webs, natural behaviours, large genetically diverse populations, and ongoing natural selection. **Ex-situ aquaria** hold tiny populations costly to maintain and serve best as emergency backups rather than replacements for wild reefs.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q30",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Before an invasive grass enters a coastal sand-dune quadrat ({{N = 20}}), four native plant species have counts **5, 5, 5, and 5**. Two years after invasion ({{N = 20}}), the invasive grass reaches **14** individuals while three surviving natives have **2, 2, and 2**. What are **Simpson's reciprocal diversity index ({{D}})** values before and after invasion to **2 decimal places**?",
+        options: [
+          "Before = 4.00; after = 1.43",
+          "Before = 4.75; after = 4.00",
+          "Before = 5.00; after = 2.50",
+          "Before = 4.75; after = 2.02",
+        ],
+        answerIndex: 3,
+        hints: [
+          "In both surveys, N = 20, so the numerator is N(N − 1) = 20 × 19 = 380.",
+          "Before invasion: Σ n(n − 1) = 4 × (5 × 4) = 80 → calculate 380 / 80.",
+          "After invasion: Σ n(n − 1) = (14 × 13) + 3 × (2 × 1) = 182 + 6 = 188 → calculate 380 / 188.",
+        ],
+        explanation:
+          "In both samples, {{N(N - 1) = 20 * 19 = 380}}. Before invasion: {{Σ n(n - 1) = 4 * (5 * 4) = 80}}, so {{D = 380 / 80 = 4.75}}. After invasion: {{Σ n(n - 1) = (14 * 13) + 3 * (2 * 1) = 182 + 6 = 188}}, so {{D = 380 / 188 = 2.021... ≈ 2.02}}. Dominance by the invasive grass sharply collapses species evenness and cuts {{D}} by more than half.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m3-q31",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Two rainforest amphibian species are both listed as **Critically Endangered** on the IUCN Red List. Species X is the sole surviving member of an ancient family with no close living relatives, whereas Species Y belongs to a large genus containing 25 closely related, abundant species. Under the **EDGE** framework, which species receives higher funding priority and why?",
+        options: [
+          "Species Y, because having 25 close relatives guarantees higher species richness inside a single reserve",
+          "Both receive strictly identical EDGE scores because IUCN Red List threat status is the sole criterion",
+          "Species X, because it combines equal extinction threat with far higher evolutionary distinctness, safeguarding unique evolutionary history",
+          "Neither qualifies for EDGE priority because the programme applies exclusively to large terrestrial mammals",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Spell out the acronym EDGE: Evolutionarily Distinct and Globally Endangered.",
+          "Ask which extinction would erase tens of millions of years of irreplaceable phylogenetic history.",
+        ],
+        explanation:
+          "The **EDGE** prioritization framework weights BOTH **Globally Endangered** status (equal here) AND **Evolutionary Distinctness**. Losing Species X would wipe out an entire isolated evolutionary branch with no close living relatives, whereas Species Y shares most of its evolutionary heritage with 25 surviving congeners — giving Species X far higher EDGE priority.",
+      },
     ],
   },
 
@@ -1878,6 +2454,188 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Look for rare, evolutionarily unique threatened species rather than domesticated animals or invasive pests.",
         ],
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Define",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Which statement accurately defines the **genome** of a living organism?",
+        options: [
+          "The entire set of genetic information, comprising all DNA base sequences, of the organism",
+          "The visible physical traits expressed only during the adult reproductive phase of the organism",
+          "The subset of proteins translated inside one specialized tissue such as skeletal muscle",
+          "A stained photograph arranging mitotic metaphase chromosomes strictly from largest to smallest",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Distinguish the complete hereditary DNA set (genome) from expressed proteins (proteome) or chromosome photographs (karyogram).",
+        ],
+        explanation:
+          "An organism's **genome** is its complete set of genetic information — all of its DNA base sequences (coding and non-coding). A stained chart of metaphase chromosomes is a **karyogram**, and the full set of expressed proteins is a **proteome**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Apply",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Use the dichotomous key below to identify a woodland tree bearing woody seed cones and slender needle-like leaves grouped in bundles:\n\n1a. Broad flat leaves present; seeds enclosed in fruits → go to 2\n1b. Needle-like or fan-shaped leaves; naked seeds not enclosed in fruits → go to 3\n2a. Palmately lobed leaves with winged paired seeds → *Acer*\n2b. Deeply lobed leaves with acorns in scaly cups → *Quercus*\n3a. Slender needle-like leaves in bundles; woody cones → *Pinus*\n3b. Fan-shaped leaves with forked veins; fleshy seed coat → *Ginkgo*",
+        options: [
+          "*Ginkgo*",
+          "*Pinus*",
+          "*Quercus*",
+          "*Acer*",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Start at couplet 1: needle-like leaves with woody seed cones match 1b rather than broad flat leaves.",
+          "Proceed to couplet 3 and match needle-like leaves in bundles with woody cones.",
+        ],
+        explanation:
+          "At couplet 1, needle-like leaves and woody cones follow **1b** to couplet 3. At couplet 3, slender needle-like leaves grouped in bundles with woody cones identify ***Pinus*** (3a), distinguishing it from fan-leaved *Ginkgo* (3b) and broad-leaved angiosperms *Acer* and *Quercus*.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "On a standard human clinical **karyogram**, how are the 46 metaphase chromosomes organized so cytogeneticists can quickly spot biological sex and aneuploidies?",
+        options: [
+          "Arranged randomly by DNA base-pair length without separating autosomes from sex chromosomes",
+          "Sorted strictly by which parent donated each chromosome, placing all maternal chromosomes on the left",
+          "Paired as 22 homologous autosome pairs ordered by decreasing size, centromere position, and G-banding, with XX or XY placed last",
+          "Grouped into four clusters according to whether each chromosome controls continuous or discontinuous traits",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall the three physical features used to match homologous chromosomes on a karyogram.",
+          "Check where the sex chromosomes (pair 23: XX or XY) are placed relative to the 22 autosome pairs.",
+        ],
+        explanation:
+          "A **karyogram** pairs stained metaphase chromosomes into homologous pairs numbered **1 to 22** (autosomes) in order of **decreasing size**, **centromere position**, and **G-banding pattern**, with the **sex chromosomes (XX or XY)** displayed separately as pair 23 — making trisomy 21 or sex-chromosome identity immediately visible.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q24",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Define",
+        guideRef: "evolution-speciation",
+        question:
+          "Which statement gives the most accurate biological definition of **evolution**?",
+        options: [
+          "The irreversible transformation of a caterpillar into an adult butterfly during one life cycle",
+          "The strengthening of a mammal's skeletal muscles through repeated physical exercise during adulthood",
+          "The deliberate modification of individual genes by organisms seeking better camouflage in a new habitat",
+          "The cumulative change in the heritable characteristics (allele frequencies) of a population over successive generations",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember two essential features: evolution involves *heritable* traits and occurs in *populations* across *generations*.",
+        ],
+        explanation:
+          "**Evolution** is the cumulative change in the **heritable characteristics** (allele frequencies) of a **population** over successive generations. Metamorphosis and muscle hypertrophy occur within a single individual's lifetime without altering inherited population allele frequencies.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Why does the gradual uplift of a high, impassable mountain range across the habitat of a continuous rodent species often trigger **allopatric speciation**?",
+        options: [
+          "It prevents migration and interbreeding between eastern and western subpopulations, halting gene flow so each gene pool diverges independently",
+          "It increases gene flow between both sides of the mountain so mutations spread twice as rapidly across the entire species",
+          "It causes identical mutations to arise simultaneously on both slopes so eastern and western rodents remain genetically uniform",
+          "It forces rodents to switch from sexual reproduction to asexual budding within a single generation",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Identify the key population-genetic process that keeps two parts of a species genetically unified (gene flow).",
+          "Trace what happens once a physical mountain barrier interrupts that process.",
+        ],
+        explanation:
+          "A physical barrier such as a mountain range, wide river, desert, or glacier blocks individuals from crossing and mating, **halting gene flow**. Once separated, independent random mutations, genetic drift, and distinct environmental selection pressures cause allele frequencies on each side to diverge until reproductive isolation is achieved (**allopatric speciation**).",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "During a coral-reef survey, divers count **10** damselfish, **6** butterflyfish, and **4** wrasse ({{N = 20}}). Using {{D = (N(N - 1)) / (Σ n(n - 1))}}, what is **Simpson's reciprocal diversity index** {{D}} to **2 decimal places**?",
+        options: [
+          "2.50",
+          "2.88",
+          "3.00",
+          "0.35",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compute the numerator N(N − 1) = 20 × 19 = 380.",
+          "Compute n(n − 1) for each species: (10 × 9) + (6 × 5) + (4 × 3) = 90 + 30 + 12 = 132, then divide 380 by 132.",
+        ],
+        explanation:
+          "Numerator {{N(N - 1) = 20 * 19 = 380}}. Denominator {{Σ n(n - 1) = (10 * 9) + (6 * 5) + (4 * 3) = 90 + 30 + 12 = 132}}. Dividing yields {{D = 380 / 132 = 2.8787... ≈ 2.88}}. Inverting the ratio produces the common mistake 0.35, while forgetting the {{− 1}} terms yields {{400 / 152 ≈ 2.63}}.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "conservation-biodiversity",
+        question:
+          "An intensive commercial timber plantation contains **500** pine trees of a single species and zero other tree species. What is the **Simpson's reciprocal diversity index ({{D}})** of its tree community, and what ecological vulnerability does this value signify?",
+        options: [
+          "D = 0, indicating complete absence of living biomass anywhere in the plantation",
+          "D = 500, indicating maximal resilience because total tree abundance N is very large",
+          "D = 1, the theoretical minimum value, indicating a monoculture highly vulnerable to specialist pests or disease",
+          "D = 250, indicating moderate species evenness across half of the planted area",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Substitute n = N = 500 for the single species into D = N(N − 1) / Σ n(n − 1).",
+          "Recall the minimum possible value of Simpson's reciprocal index and what a single-species stand risks if a specialist pathogen arrives.",
+        ],
+        explanation:
+          "With only one species present ({{n = N = 500}}), {{D = (500 * 499) / (500 * 499) = 1}} — the **minimum possible value** of Simpson's reciprocal diversity index. A value of 1 signifies a **monoculture** with zero interspecific diversity, leaving the entire stand vulnerable to collapse if a specialist pest or blight strikes.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m4-q28",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Why do modern conservation programmes combine **in-situ national parks** with **ex-situ botanical gardens and cryopreservation** rather than relying exclusively on one method?",
+        options: [
+          "National parks protect only aquatic animals, whereas botanical gardens can conserve only prokaryotic microbes",
+          "Ex-situ cryopreservation restores damaged forest soils directly, whereas national parks cannot support wild reproduction",
+          "Combining both methods guarantees that invasive alien species can spread freely between zoos and wild habitats",
+          "National parks sustain natural ecosystems, food webs, and evolution, while ex-situ facilities safeguard critically small populations and genetic backups",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Weigh the major strength of in-situ reserves (whole ecosystems & natural selection) against the emergency safety net of ex-situ banks.",
+          "Think about why critically endangered species with tiny wild populations benefit from both strategies working together.",
+        ],
+        explanation:
+          "No single conservation strategy addresses every threat: **in-situ reserves** preserve intact habitats, natural ecological interactions, and ongoing evolutionary adaptation, whereas **ex-situ botanical gardens, seed banks, and cryopreservation** provide a vital genetic insurance policy protecting critically tiny populations from imminent extinction while wild threats are resolved.",
       },
     ],
   },
@@ -2375,6 +3133,234 @@ export const mcqPapers: Paper[] = [
           "Also consider the genetic consequence of breeding from small captive founder groups.",
         ],
       },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "The giant parasitic corpse flower of Southeast Asian rainforests belongs to the genus *Rafflesia* and species epithet *arnoldii*. Which rule accurately describes how its **binomial name** must be formatted in print or handwriting?",
+        options: [
+          "Capitalised genus followed by lowercase species epithet, italicised in print or underlined when handwritten (*Rafflesia arnoldii*)",
+          "Both genus and species epithet capitalised together and left unitalicised in printed scientific journals (Rafflesia Arnoldii)",
+          "Lowercase species epithet placed first before a capitalised genus name, enclosed in double quotation marks (*arnoldii Rafflesia*)",
+          "Entirely lowercase genus and species epithet written as a single combined word without spaces (*rafflesiaarnoldii*)",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check three strict binomial formatting rules: capitalised genus, lowercase species epithet, and italics in print (or underlining by hand).",
+        ],
+        explanation:
+          "Linnaean **binomial nomenclature** requires the **Genus** name first with a capital initial, followed by the **species epithet** completely lowercase, and both words *italicised* in print (or underlined when handwritten): ***Rafflesia arnoldii***. Capitalising the species epithet or reversing the order breaks universal taxonomic rules.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "How does the genetic and environmental control of **human resting blood pressure** differ from that of **human ABO blood groups**?",
+        options: [
+          "Blood pressure is controlled by a single gene with zero environmental influence, whereas ABO blood group is polygenic and continuous",
+          "Blood pressure shows continuous variation controlled by many genes plus environment, whereas ABO blood group shows discontinuous variation controlled by one gene",
+          "Both traits show discontinuous variation with four non-overlapping phenotypic classes unaffected by diet or lifestyle",
+          "Both traits arise solely from environmental diet without any inherited alleles on homologous chromosomes",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Classify blood pressure (unbroken numerical scale influenced by genetics, diet, and exercise) versus ABO blood groups (four discrete types: A, B, AB, O).",
+          "Connect polygenic + environment to continuous variation and single/few genes to discontinuous variation.",
+        ],
+        explanation:
+          "Resting **blood pressure** (like height and leaf length) exhibits **continuous variation** controlled by **many genes (polygenic)** interacting with **environmental factors** (diet, stress, fitness). **ABO blood groups** exhibit **discontinuous variation** falling into discrete categories governed by a single gene locus with minimal environmental modification.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "A wild sheep species with diploid number **{{2n = 54}}** interbreeds with a closely related sheep species with diploid number **{{2n = 58}}** to produce a live F₁ hybrid lamb. How many **chromosomes** are present in a single somatic skin cell of this F₁ hybrid?",
+        options: [
+          "112",
+          "54",
+          "56",
+          "28",
+        ],
+        answerIndex: 2,
+        hints: [
+          "First find the haploid gamete chromosome count (n = 2n / 2) contributed by each parent.",
+          "Add the two haploid gamete counts together to obtain the somatic chromosome count of the F₁ zygote.",
+        ],
+        explanation:
+          "Meiosis halves each parent's diploid set: the first parent contributes a haploid gamete with {{n = 54 / 2 = 27}} chromosomes, and the second parent contributes {{n = 58 / 2 = 29}} chromosomes. Fertilization yields {{27 + 29 = 56}} chromosomes in every somatic cell of the F₁ hybrid. Summing {{54 + 58 = 112}} forgets meiotic halving.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Humans (*Homo sapiens*) have {{2n = 46}} chromosomes and a ~3.1 Gbp haploid genome, whereas the adder's-tongue fern (*Ophioglossum reticulatum*) has {{2n = 1260}} chromosomes and the canopy plant *Paris japonica* has a ~149 Gbp genome. What biological generalization do these data establish?",
+        options: [
+          "Plants always possess higher cognitive complexity than mammals because their cells contain far more DNA",
+          "Organism complexity scales linearly with diploid chromosome count across all eukaryotic kingdoms",
+          "Every mammal with 46 chromosomes must have an identical genome size of exactly 3.1 Gbp",
+          "Neither diploid chromosome number nor total genome size reliably correlates with organismal complexity",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare human anatomy and physiology with a fern or flowering canopy plant against their DNA totals.",
+          "Recall the key IB warning against equating larger chromosome numbers or genome sizes with being 'more advanced'.",
+        ],
+        explanation:
+          "Extreme outliers like the adder's-tongue fern ({{2n = 1260}}) and *Paris japonica* (~149 Gbp — nearly 50× larger than the human genome) demonstrate that **neither chromosome count nor total genome size predicts organismal complexity** (the C-value paradox), largely because genomes contain vast varying proportions of non-coding DNA.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q25",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "evolution-speciation",
+        question:
+          "According to Darwin and Wallace's mechanism of **natural selection**, which set of conditions drives adaptive evolution in a wild population?",
+        options: [
+          "Heritable variation exists, more offspring are born than can survive, and individuals with advantageous alleles leave more surviving offspring",
+          "All individuals are genetically identical clones, resources are unlimited, and every offspring survives equally to adulthood",
+          "Adult animals acquire new traits by willpower during drought and pass those non-genetic habits directly to gametes",
+          "Environmental stability halts all mutations while geographical barriers merge separate species into one uniform population",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the three essential pillars of Darwin–Wallace natural selection: heritable variation, overproduction/competition, and differential reproductive success.",
+        ],
+        explanation:
+          "Darwin and Wallace explained **natural selection** via three linked realities: populations contain **heritable variation**, produce **more offspring than resources can support**, and individuals carrying advantageous alleles experience higher survival and **reproductive success**, steadily increasing the frequency of those alleles across generations.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "evolution-speciation",
+        question:
+          "Insects fly using wings made of non-living chitinous cuticle lacking bones, birds fly using feathered forelimbs supported by fused hand bones, and bats fly using skin stretched across elongated digits. What evolutionary process explains powered flight appearing across all three groups?",
+        options: [
+          "Divergent evolution from a single winged insect ancestor shared by all vertebrates and arthropods",
+          "Convergent evolution, in which similar aerodynamic selection pressures independently shaped analogous flight structures",
+          "Selective breeding by early farmers choosing winged insects and mammals for identical agricultural uses",
+          "Allopatric speciation splitting a single winged bat population across the Congo River",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask whether insects, birds, and bats inherited wings from a shared winged ancestor or evolved powered flight independently.",
+          "Match independent evolution of similar functional traits under shared physical constraints to the correct evolutionary term.",
+        ],
+        explanation:
+          "Insects, birds, and bats share **no winged common ancestor**; their radically different structural materials (chitinous cuticle vs feathered arm vs skin membrane over elongated digits) prove that powered flight arose independently as **analogous structures** driven by **convergent evolution** under aerodynamic physics.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q27",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "evolution-speciation",
+        question:
+          "A tropical cyclone blows just twelve birds from a large mainland forest onto a remote uninhabited island with a similar climate and food supply. Even if selection pressures closely resemble the mainland, why can the island population's allele frequencies still diverge rapidly from the mainland?",
+        options: [
+          "Continuous migration back and forth across the ocean immediately creates new species on both land masses",
+          "The absence of predators on the island stops all DNA mutations from occurring during gamete formation",
+          "With gene flow halted, random sampling fluctuations (genetic drift) strongly shift allele frequencies in the tiny isolated founder population",
+          "Island birds inherit completely different amino acids because the genetic code is not universal on isolated islands",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice two key details: the founding island group is tiny (12 birds), and ocean water cuts off incoming gene flow.",
+          "Recall the random evolutionary force — alongside mutation and natural selection — that shifts allele frequencies powerfully in small isolated populations.",
+        ],
+        explanation:
+          "When a tiny founder group becomes geographically isolated (zero incoming **gene flow**), random chance in which alleles are carried by the founders and passed to offspring (**genetic drift**) causes rapid allele-frequency divergence alongside independent random mutations — accelerating **allopatric speciation** even in similar habitats.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Large tracts of **mixed dipterocarp tropical rainforest** across Southeast Asia have been cleared in recent decades for commercial plantations and timber extraction. Which primary driver of the anthropogenic biodiversity crisis does this IB case study illustrate?",
+        options: [
+          "Habitat destruction and fragmentation eliminating complex native ecosystems and endemic species",
+          "Natural asteroid impact cooling equatorial oceans and ending the Cretaceous geological era",
+          "Over-protection inside in-situ national parks preventing natural tree regeneration and pollination",
+          "Ex-situ seed banking removing all wild dipterocarp trees permanently from tropical soils",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the three IB documented anthropogenic loss examples: North Island giant moa, Caribbean monk seal, and Southeast Asian dipterocarp rainforests.",
+          "Link large-scale deforestation for agriculture and logging to the #1 global driver of terrestrial biodiversity loss.",
+        ],
+        explanation:
+          "Massive clearance of Southeast Asian **mixed dipterocarp rainforests** for agriculture, plantations, and logging exemplifies **habitat destruction and fragmentation** — the single largest human driver of modern terrestrial biodiversity loss.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q29",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Students sampling an unpolluted rocky shore count **8** periwinkles, **4** limpets, **4** top shells, and **4** dog whelks ({{N = 20}}). Using {{D = (N(N - 1)) / (Σ n(n - 1))}}, what is **Simpson's reciprocal diversity index** {{D}} to **2 decimal places**?",
+        options: [
+          "3.57",
+          "4.13",
+          "4.75",
+          "0.24",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compute the numerator N(N − 1) = 20 × 19 = 380.",
+          "Compute Σ n(n − 1) = (8 × 7) + 3 × (4 × 3) = 56 + 36 = 92, then divide 380 by 92.",
+        ],
+        explanation:
+          "Numerator {{N(N - 1) = 20 * 19 = 380}}. Denominator {{Σ n(n - 1) = (8 * 7) + (4 * 3) + (4 * 3) + (4 * 3) = 56 + 36 = 92}}. Dividing yields {{D = 380 / 92 = 4.1304... ≈ 4.13}}. Computing {{92 / 380 = 0.24}} inverts the fraction, while forgetting to subtract 1 gives {{400 / 112 ≈ 3.57}}.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m5-q30",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "After sampling five abundant tree species inside a mature undisturbed woodland quadrat, a student reports **Simpson's reciprocal diversity index** as **`D = 0.24`**. What mathematical mistake must the student have made?",
+        options: [
+          "They forgot to include abiotic rainfall measurements inside the numerator of Simpson's formula",
+          "They counted too many individual trees, because larger N always forces Simpson's D below 1",
+          "They summed all five species counts to find N instead of multiplying the five counts together",
+          "They inverted the fraction by dividing Σ n(n − 1) by N(N − 1), since reciprocal index D can never be less than 1",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the absolute lower sanity bound for Simpson's reciprocal diversity index D (even in a single-species monoculture).",
+          "Check what value you get if you compute 1 / 4.14 instead of 4.14.",
+        ],
+        explanation:
+          "**Simpson's reciprocal diversity index** {{D = (N(N - 1)) / (Σ n(n - 1))}} has an absolute minimum of **1** (for a monoculture) and increases toward or above the number of abundant species in diverse plots. Reporting {{D = 0.24}} (< 1) proves the student **inverted the fraction**, calculating the same-species probability {{(Σ n(n - 1)) / (N(N - 1))}} instead of its reciprocal.",
+      },
     ],
   },
 
@@ -2844,6 +3830,237 @@ export const mcqPapers: Paper[] = [
           "Picture what happens along the exposed boundary where cool, humid rainforest interior meets hot, open roads and farmland.",
           "Think of the specific in-situ limitation linked directly to a higher perimeter-to-area ratio.",
         ],
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Apply",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Use the dichotomous key below to identify an arthropod specimen displaying a segmented body, three pairs of jointed legs, and hardened front wing covers (elytra) shielding membranous hindwings:\n\n1a. More than 3 pairs of jointed legs → go to 2\n1b. Exactly 3 pairs of jointed legs → go to 3\n2a. 4 pairs of legs; body in two main regions → *Araneus*\n2b. Over 10 pairs of legs; elongated multi-segmented body → *Lithobius*\n3a. Front wings hardened into protective covers (elytra) → *Carabus*\n3b. All four wings membranous and covered in overlapping scales → *Papilio*",
+        options: [
+          "*Carabus*",
+          "*Papilio*",
+          "*Araneus*",
+          "*Lithobius*",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Begin at couplet 1: count the pairs of jointed legs on the specimen (3 pairs → 1b).",
+          "At couplet 3, match hardened front wing covers (elytra) to the correct beetle genus.",
+        ],
+        explanation:
+          "Having exactly 3 pairs of jointed legs leads via **1b** to couplet 3. At couplet 3, hardened front wing covers (elytra) shielding membranous hindwings identify the beetle genus ***Carabus*** (3a), whereas *Papilio* (3b) has scale-covered butterfly wings and *Araneus*/*Lithobius* have more than 3 pairs of legs.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q22",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Cytogeneticists compare two human prenatal karyograms: Fetus 1 is a **male with trisomy 21**, and Fetus 2 is a **chromosomally typical female**. Which row correctly states the total chromosomes, autosomes, and sex chromosomes of both fetuses?",
+        options: [
+          "Fetus 1: 49 total (47 autosomes + XY); Fetus 2: 46 total (44 autosomes + XX)",
+          "Fetus 1: 47 total (45 autosomes + XX); Fetus 2: 46 total (44 autosomes + XY)",
+          "Fetus 1: 47 total (45 autosomes + XY); Fetus 2: 46 total (44 autosomes + XX)",
+          "Fetus 1: 46 total (44 autosomes + XY); Fetus 2: 47 total (45 autosomes + XX)",
+        ],
+        answerIndex: 2,
+        hints: [
+          "A typical human diploid cell has 44 autosomes (22 pairs) plus 2 sex chromosomes (XX female or XY male) = 46 total.",
+          "Trisomy 21 adds ONE extra autosome (making 3 copies at pair 21 instead of 2), changing autosomes from 44 to 45 and total from 46 to 47.",
+        ],
+        explanation:
+          "A typical female (**Fetus 2**) has 22 pairs of autosomes (**44**) plus **XX** = **46 chromosomes**. A male with **trisomy 21** (**Fetus 1**) has one extra copy at autosome pair 21 (**45 autosomes**) plus **XY** = **47 chromosomes**. Reporting 49 chromosomes mistakenly adds 3 to 46 instead of replacing a pair of 2 with a triplet of 3.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q23",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "diversity-genomes-karyograms",
+        question:
+          "Several species of desert whiptail lizards consist exclusively of females that reproduce asexually by parthenogenesis (unfertilized eggs develop directly into genetic clones of the mother). Why does Ernst Mayr's **biological species concept** break down for these lizards?",
+        options: [
+          "Parthenogenetic lizards lack DNA genomes and therefore cannot carry binomial scientific names",
+          "Female-only lineages produce sterile F₁ mules every time they lay unfertilized eggs in desert burrows",
+          "Whiptail lizards transfer plasmids horizontally between unrelated vertebrate genera during mating",
+          "Because individuals never interbreed sexually, the criterion of interbreeding to produce fertile offspring cannot be tested",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Focus strictly on the operational definition of the biological species concept: interbreeding in nature to yield fertile offspring.",
+          "Notice that an exclusively asexual lineage never interbreeds at all, even within its own population.",
+        ],
+        explanation:
+          "Because parthenogenetic whiptail lizards (like bacteria and clonal fungi) reproduce **asexually without interbreeding**, biologists cannot test whether two populations interbreed to produce fertile offspring. Taxonomists therefore classify asexual lineages using morphological, ecological, and genomic similarity instead.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Whales swim using broad flippers, bats fly using delicate wings, and moles dig underground using shovel-like paws — yet every one of these limbs retains the exact same **pentadactyl bone sequence** (humerus → radius/ulna → carpals → metacarpals → phalanges). Why does this shared blueprint persist across such radically different lifestyles?",
+        options: [
+          "Identical mechanical forces in ocean water, air, and soil forced three unrelated lineages to build five-digit skeletons from scratch",
+          "Evolution modifies inherited ancestral developmental blueprints via divergent natural selection rather than engineering organs from scratch",
+          "All three mammals interbreed regularly across habitats, maintaining high gene flow that locks their forelimb bones identically",
+          "Selective breeding by humans restricted every terrestrial and marine mammal to exactly five skeletal forelimb digits",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about why natural selection remodels pre-existing ancestral structures instead of designing totally new skeletal plans.",
+          "Connect shared five-digit anatomy across different ecological niches to homologous descent and divergent evolution.",
+        ],
+        explanation:
+          "Natural selection can only reshape **existing heritable developmental plans** inherited from ancestors. Whales, bats, and moles all inherited the ancestral **tetrapod pentadactyl forelimb** from a common ancestor and modified relative bone proportions for swimming, flying, and burrowing through **divergent evolution**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "evolution-speciation",
+        question:
+          "Cacti native to arid North American deserts and succulent *Euphorbia* plants native to arid southern African deserts belong to completely separate plant families, yet both possess leafless water-storing green stems covered in protective spines. How did this striking resemblance arise?",
+        options: [
+          "Divergent evolution from one recent spiny ancestor that migrated across the Atlantic Ocean",
+          "Horizontal gene transfer carrying cactus spine plasmids across marine plankton into African soil",
+          "Artificial cross-breeding between American cacti and African *Euphorbia* in early botanical gardens",
+          "Convergent evolution, as similar hot arid selection pressures independently favoured analogous water-conserving stems and spines",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Note that American cacti and African *Euphorbia* belong to unrelated plant families on separate continents.",
+          "Match similar adaptations evolving independently under identical arid environmental pressures to convergent evolution.",
+        ],
+        explanation:
+          "Facing identical arid desert selection pressures (water scarcity and herbivory) on separate continents, unrelated cactus and *Euphorbia* lineages independently evolved **analogous** water-storing stems and protective spines via **convergent evolution**.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q26",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "evolution-speciation",
+        question:
+          "A river briefly divides a forest deer population into eastern and western herds for 150 years — long enough for slight coat-shade frequency differences to appear, but **not** long enough for reproductive isolation to evolve. A drought then dries up the river permanently so deer cross freely again. What is the most likely long-term genetic outcome?",
+        options: [
+          "Instant allopatric speciation occurs immediately because the two herds experienced 150 years of separation",
+          "Both herds go extinct rapidly because reunited populations lose all ability to undergo meiosis",
+          "Renewed migration restores gene flow between the herds, homogenizing allele frequencies back into one single species",
+          "Convergent evolution turns the eastern herd into carnivores while the western herd remains herbivores",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask what happens to slight allele-frequency differences when previously separated subpopulations freely interbreed again.",
+          "Recall that restoring gene flow reverses partial divergence unless reproductive isolation is already established.",
+        ],
+        explanation:
+          "Because **reproductive isolation** had not yet evolved before the physical barrier vanished, free interbreeding immediately restores **gene flow** between the eastern and western herds, mixing their alleles back into a single shared gene pool and halting speciation.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Why is a wild cheetah population with very low **genetic diversity** at much higher risk of extinction than a genetically diverse predator population of the exact same size?",
+        options: [
+          "Having few distinct alleles reduces the chance that any individuals carry resistance variants when a novel pathogen or climate shift arrives",
+          "Low genetic diversity increases species richness so rapidly that cheetahs run out of prey within one season",
+          "Genetically uniform mammals cannot perform mitosis properly and fail to grow beyond juvenile size",
+          "Low genetic diversity automatically prevents natural selection from acting on any other species in the savanna",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about the evolutionary role of genetic diversity (variety of alleles and genotypes) when an ecosystem faces a new disease or rapid environmental change.",
+          "Connect low allelic variation to an inability to survive a novel pathogen outbreak or abrupt environmental shift.",
+        ],
+        explanation:
+          "**Genetic diversity** (a rich variety of alleles and genotypes within a species) supplies the raw heritable variation required for populations to adapt to environmental change. When genetic diversity is severely depleted, a single novel viral pathogen or rapid habitat shift can wipe out nearly every individual because few or no resistant alleles exist.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q28",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Before wetland **rewilding** begins, ornithologists count **15** waterbirds ({{N = 15}}) across 3 species with counts **12, 2, and 1**. Five years after restoring native marsh vegetation, they count **15** waterbirds ({{N = 15}}) across 5 species with counts **3, 3, 3, 3, and 3**. What are **Simpson's reciprocal diversity index ({{D}})** values before and after rewilding to **2 decimal places**?",
+        options: [
+          "Before = 1.57; after = 5.00",
+          "Before = 1.57; after = 7.00",
+          "Before = 0.64; after = 7.00",
+          "Before = 2.10; after = 5.00",
+        ],
+        answerIndex: 1,
+        hints: [
+          "In both surveys N = 15, so the numerator is N(N − 1) = 15 × 14 = 210.",
+          "Before rewilding: Σ n(n − 1) = (12 × 11) + (2 × 1) + (1 × 0) = 132 + 2 + 0 = 134 → compute 210 / 134.",
+          "After rewilding: Σ n(n − 1) = 5 × (3 × 2) = 30 → compute 210 / 30.",
+        ],
+        explanation:
+          "In both samples, {{N(N - 1) = 15 * 14 = 210}}. Before rewilding: {{Σ n(n - 1) = (12 * 11) + (2 * 1) + (1 * 0) = 134}}, giving {{D = 210 / 134 = 1.567... ≈ 1.57}}. After rewilding: {{Σ n(n - 1) = 5 * (3 * 2) = 30}}, giving {{D = 210 / 30 = 7.00}}. Higher richness (3 → 5) and perfect evenness dramatically boost {{D}}.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q29",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Evaluate",
+        guideRef: "conservation-biodiversity",
+        question:
+          "Why does rapid anthropogenic **climate change** pose a severe threat to biodiversity **even inside well-funded, strictly patrolled in-situ national parks**?",
+        options: [
+          "Park rangers forbid native plants from photosynthesizing once national park boundaries are fenced",
+          "Climate change increases species evenness inside parks so rapidly that predators cannot locate prey",
+          "Park borders cannot block rising temperatures or shifting rainfall, and surrounding human land use can trap species unable to migrate to cooler habitats",
+          "Global warming exclusively affects ex-situ frozen seed vaults and leaves wild protected forests untouched",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about the limitations column of the IB in-situ conservation table: can park fences stop warming temperatures or rainfall shifts?",
+          "Consider what happens when a species' optimal temperature zone shifts uphill or poleward beyond the edge of an isolated park.",
+        ],
+        explanation:
+          "A key limitation of **in-situ national parks** is vulnerability to **climate change**: reserve boundaries cannot keep out rising temperatures, drought, or heatwaves, and if parks are surrounded by cities, highways, or farmland, threatened species cannot migrate across the landscape to track shifting climate envelopes — highlighting the need for habitat corridors and emissions cuts.",
+      },
+      {
+        id: "a3-a4-unity-organisms-ecosystems-m6-q30",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Analyse",
+        guideRef: "conservation-biodiversity",
+        question:
+          "A Critically Endangered tropical rainforest tree sits alone on an ancient evolutionary branch with no close living relatives, and its large, moisture-rich **recalcitrant seeds** die immediately if dried and frozen at −18 °C. Which conservation strategy is biologically essential for saving this species?",
+        options: [
+          "Relying exclusively on frozen ex-situ vaults such as Svalbard because all flowering plant seeds survive freezing indefinitely",
+          "Allowing its native rainforest to be cleared while storing dried leaf pressings in natural history museums",
+          "Assigning it low conservation priority under EDGE criteria because it has no close living relatives to boost richness",
+          "Assigning top EDGE priority and protecting intact in-situ rainforest reserves alongside living ex-situ botanical garden collections",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Combine two IB concepts: EDGE prioritization (Critically Endangered + evolutionarily isolated) and recalcitrant tropical seeds.",
+          "Why does seed death upon drying/freezing rule out relying solely on standard frozen seed banks?",
+        ],
+        explanation:
+          "Because the tree is both **Evolutionarily Distinct** and **Globally Endangered**, it warrants top **EDGE** priority. However, because its **recalcitrant tropical seeds** cannot survive drying and freezing in standard seed vaults like Svalbard, safeguarding intact **in-situ rainforest reserves** (supplemented by living botanical garden collections) is irreplaceable.",
       },
     ],
   },
