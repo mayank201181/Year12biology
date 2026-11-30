@@ -360,7 +360,7 @@ export const morePapers: Paper[] = [
         guideRef: "neural-signaling",
         marks: 5,
         question:
-          "A cholinergic neuromuscular synapse is tested in vitro under two separate conditions: (a) removing all extracellular **{{Ca^{2+}}} ions**, and (b) adding an inhibitor of **acetylcholinesterase (AChE)**. Predict and explain the postsynaptic outcome in each condition, and explain why synaptic transmission is strictly **unidirectional**. [5 marks]",
+          "A cholinergic neuromuscular synapse is tested in vitro under two separate conditions: (a) removing all extracellular **{{Ca^(2+)}} ions**, and (b) adding an inhibitor of **acetylcholinesterase (AChE)**. Predict and explain the postsynaptic outcome in each condition, and explain why synaptic transmission is strictly **unidirectional**. [5 marks]",
         hints: [
           "For (a), trace what happens after the impulse reaches the presynaptic knob when no Ca²⁺ can enter through voltage-gated Ca²⁺ channels.",
           "For (b), trace what happens to acetylcholine in the cleft and postsynaptic ligand-gated Na⁺ channels when AChE cannot hydrolyse ACh into acetate and choline.",

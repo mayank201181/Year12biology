@@ -606,15 +606,15 @@ export const morePapers: Paper[] = [
         question:
           "Outline **three** independent lines of geological, isotopic, or molecular evidence used to estimate when early life and **LUCA** lived on Earth, and clarify why **LUCA** was not the very first protocell.",
         hints: [
-          "Include fossilized microbial mats (~3.4–3.7 Ga), biological carbon-isotope fractionation (~3.7–4.1 Ga), and mutation-rate molecular clocks (~3.8–4.2 Ga).",
+          "Include fossilized microbial mats (~3.5 Ga), biological carbon-isotope fractionation (~3.7–4.1 Ga), and mutation-rate molecular clocks (~3.8–4.2 Ga).",
           "Clarify what the word 'Last' in Last Universal Common Ancestor implies about earlier extinct lineages.",
         ],
         modelAnswer:
-          "First, layered fossilized microbial mats called stromatolites built by ancient prokaryotes provide physical fossil evidence dating back ~3.4–3.7 billion years ago (Ga). Second, living carbon-fixing enzymes preferentially incorporate lighter ¹²C over heavier ¹³C, leaving ¹²C-enriched graphite inclusions in ancient sedimentary and zircon-hosted rocks by ~3.7–4.1 Ga. Third, molecular clocks tracking neutral mutation accumulation across conserved ribosomal RNA and core genes place LUCA around ~3.8–4.2 Ga. Crucially, LUCA was already a sophisticated cellular organism with DNA, ribosomes, ATP, and membranes — representing the most recent shared ancestor of surviving domains after rival earlier protocell lineages went extinct.",
+          "First, layered fossilized microbial mats called stromatolites built by ancient prokaryotes provide physical fossil evidence dating back ~3.5 billion years ago (Ga). Second, living carbon-fixing enzymes preferentially incorporate lighter ¹²C over heavier ¹³C, leaving ¹²C-enriched graphite inclusions in ancient sedimentary and zircon-hosted rocks by ~3.7–4.1 Ga. Third, molecular clocks tracking neutral mutation accumulation across conserved ribosomal RNA and core genes place LUCA around ~3.8–4.2 Ga. Crucially, LUCA was already a sophisticated cellular organism with DNA, ribosomes, ATP, and membranes — representing the most recent shared ancestor of surviving domains after rival earlier protocell lineages went extinct.",
         markScheme: [
           {
-            point: "Fossilized stromatolites (layered prokaryotic microbial mats) date early cellular communities back to ~3.4–3.7 Ga.",
-            keywords: ["stromatolites", "3.4", "3.7"],
+            point: "Fossilized stromatolites (layered prokaryotic microbial mats) date early cellular communities back to ~3.5 Ga.",
+            keywords: ["stromatolites", "3.5"],
           },
           {
             point: "Enrichment of lighter ¹²C over ¹³C in ancient graphite (~3.7–4.1 Ga) reflects preferential biological carbon fixation.",
@@ -701,7 +701,7 @@ export const morePapers: Paper[] = [
           "Explain vertical copying via bacterial binary fission when fresh uninfected hosts are scarce, followed by stress-induced repressor breakdown and excision.",
         ],
         modelAnswer:
-          "Following injection of viral dsDNA, phage integrase inserts the viral genome into the *E. coli* chromosome to form a dormant prophage. A phage repressor protein actively silences lytic genes so the host bacterium survives instead of bursting immediately. As the bacterium thrives and divides by binary fission, the prophage is copied vertically into every daughter cell, multiplying viral genomes safely when free uninfected host bacteria are scarce. Whenever the host experiences severe stress such as UV DNA damage or nutrient depletion, the repressor degrades, causing the prophage to excise from the host chromosome and enter lytic biosynthesis and lysis to escape a dying cell.",
+          "Following injection of viral dsDNA, phage integrase inserts the viral genome into the *E. coli* chromosome to form a dormant prophage. A phage repressor protein actively silences lytic genes so the host bacterium survives instead of bursting immediately. As the bacterium thrives and divides by binary fission, the prophage is copied vertically into every daughter cell, multiplying viral genomes safely when free uninfected host bacteria are scarce. Whenever the host experiences severe stress such as UV or chemical DNA damage, the repressor degrades, causing the prophage to excise from the host chromosome and enter lytic biosynthesis and lysis to escape a dying cell.",
         markScheme: [
           {
             point: "Phage integrase inserts viral dsDNA into the host bacterial chromosome as a dormant prophage.",
@@ -716,7 +716,7 @@ export const morePapers: Paper[] = [
             keywords: ["binary fission", "vertically", "scarce"],
           },
           {
-            point: "Host stress (e.g. UV damage or nutrient depletion) breaks down the repressor, inducing prophage excision into lytic replication.",
+            point: "Host stress (e.g. UV or chemical DNA damage) breaks down the repressor, inducing prophage excision into lytic replication.",
             keywords: ["stress", "excise", "degrades"],
           },
         ],

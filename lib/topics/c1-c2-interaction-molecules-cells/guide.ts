@@ -832,22 +832,22 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
     videos: [
       {
         title: "IB Biology C1.1 Enzymes & Inhibition Kinetics (FA 2025)",
-        channel: "Cheryl Hickman / Sirius Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C1.1+enzymes+inhibition+kinetics+2025",
       },
       {
         title: "IB Biology C1.2 & C1.3 Cellular Respiration & Photosynthesis HL",
-        channel: "OSC / Alex Lee",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C1.2+C1.3+cell+respiration+photosynthesis+chemiosmosis",
       },
       {
         title: "IB Biology C2.1 Chemical Signaling HL: GPCRs & Steroid Receptors",
-        channel: "IB Biology Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C2.1+chemical+signaling+GPCR+epinephrine+oestradiol+HL",
       },
       {
         title: "IB Biology C2.2 Neural Signaling: Action Potentials & Synapses",
-        channel: "Amoeba Sisters / Sirius Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C2.2+neural+signaling+action+potential+cholinergic+synapse",
       },
     ],

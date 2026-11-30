@@ -43,24 +43,16 @@ const MOTILE_SPECIES = [
   "shore crabs",
 ] as const;
 
-const SESSILE_SPECIES = [
-  "dandelions",
-  "white clover plants",
-  "acorn barnacles",
-  "rocky-shore limpets",
-  "glasswort shoots",
-  "heather clumps",
-  "marram grass tufts",
-  "wood sorrel plants",
-] as const;
-
-const HABITATS = [
-  "meadow",
-  "pasture",
-  "salt marsh",
-  "rocky shore plot",
-  "woodland clearing",
-  "coastal dune grid",
+// Each sessile species is paired with a habitat where it actually lives.
+const QUADRAT_SITES = [
+  { plant: "dandelions", habitat: "meadow" },
+  { plant: "white clover plants", habitat: "pasture" },
+  { plant: "acorn barnacles", habitat: "rocky shore plot" },
+  { plant: "rocky-shore limpets", habitat: "rocky shore plot" },
+  { plant: "glasswort shoots", habitat: "salt marsh" },
+  { plant: "heather clumps", habitat: "heathland plot" },
+  { plant: "marram grass tufts", habitat: "coastal dune grid" },
+  { plant: "wood sorrel plants", habitat: "woodland clearing" },
 ] as const;
 
 const SPECIES_PAIRS: ReadonlyArray<readonly [string, string]> = [
@@ -402,10 +394,11 @@ export const drills: Drill[] = [
           };
         }
 
-        const plant = rng.pick(SESSILE_SPECIES);
-        const habitat = rng.pick(HABITATS);
+        const site = rng.pick(QUADRAT_SITES);
+        const plant = site.plant;
+        const habitat = site.habitat;
         const len = rng.int(10, 35);
-        const wid = rng.int(8, 25);
+        const wid = rng.int(4, 12) * 2; // even width, so a mean ending in .5 still gives a whole-number total
         const area = len * wid;
         const mean = roundTo(rng.int(6, 24) * 0.5, 1);
         const total = roundTo(mean * area, 0);
@@ -422,8 +415,9 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         if (rng.bool(0.5)) {
-          const plant = rng.pick(SESSILE_SPECIES);
-          const habitat = rng.pick(HABITATS);
+          const site = rng.pick(QUADRAT_SITES);
+          const plant = site.plant;
+          const habitat = site.habitat;
           const len = rng.int(4, 14) * 5; // 20..70 m
           const wid = rng.int(3, 10) * 5; // 15..50 m
           const area = len * wid;
@@ -455,8 +449,9 @@ export const drills: Drill[] = [
         const len = rng.int(4, 12) * 5;
         const wid = rng.int(3, 8) * 5;
         const area = len * wid;
-        const plant = rng.pick(SESSILE_SPECIES);
-        const habitat = rng.pick(HABITATS);
+        const site = rng.pick(QUADRAT_SITES);
+        const plant = site.plant;
+        const habitat = site.habitat;
         if (rng.bool(0.5)) {
           const mean = roundTo(rng.int(6, 20) * 0.5, 1);
           const sumCount = roundTo(mean * qCount, 0);

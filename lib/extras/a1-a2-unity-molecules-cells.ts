@@ -4,11 +4,11 @@ export const extras: TopicExtras = {
   hook:
     "How can a 100-metre giant redwood haul tonnes of water into the sky without a single mechanical pump, why do two tiny metres of DNA fold neatly inside a 6 μm human nucleus, and how did an ancient engulfed bacterium end up powering every heartbeat you take? Welcome to Theme A (1–2) — where polar water molecules, universal nucleic acids, nanoscale electron beams, deep-sea vents, and hijacking viruses expose both the astonishing unity and wild diversity of life.",
   didYouKnow: [
-    "Every diploid human cell holds roughly **2 metres** of linear DNA (~{{6 * 10^9}} base pairs) coiled around ~30 million **nucleosome** beads inside a nucleus only ~{{6}} μm wide! Stretched end-to-end, all the DNA in your ~{{3 * 10^{13}}} nucleated cells would span more than **100 round trips** between Earth and the Sun.",
+    "Every diploid human cell holds roughly **2 metres** of linear DNA (~{{6 * 10^9}} base pairs) coiled around ~30 million **nucleosome** beads inside a nucleus only ~{{6}} μm wide! Stretched end-to-end, all the DNA in your ~{{3 * 10^(12)}} nucleated cells (most of your ~{{3 * 10^(13)}} cells are red blood cells with no nucleus) would span about **20 round trips** between Earth and the Sun.",
     "Because water's **thermal conductivity** is ~25 times higher than air's, an unprotected human loses heat fast enough in 4 °C seawater to develop hypothermia in under 30 minutes — yet Arctic **ringed seals** (*Pusa hispida*) swim comfortably for hours insulated by blubber up to 5 cm thick.",
     "The catalytic core of every ribosome in every living species — the peptidyl transferase site that forges every peptide bond in your body — is made entirely of **ribosomal RNA (rRNA)**, not protein! You carry a 4-billion-year-old **RNA World ribozyme** inside every cell.",
     "The giant marine green alga ***Acetabularia*** (mermaid's wineglass) grows up to **10 cm tall** with a root-like rhizoid, stalk, and umbrella cap — yet the entire organism is **one single eukaryotic cell** controlled by a single nucleus in its base!",
-    "When **HIV** replicates inside an untreated host, error-prone reverse transcriptase generates roughly {{10^9}}–{{10^{10}}} virions per day — meaning every possible single-point mutation across HIV's 9700-nucleotide genome arises multiple times *every single day* inside one patient.",
+    "When **HIV** replicates inside an untreated host, error-prone reverse transcriptase generates roughly {{10^9}}–{{10^(10)}} virions per day — meaning every possible single-point mutation across HIV's 9700-nucleotide genome arises multiple times *every single day* inside one patient.",
     "In 2003, biologists discovered **Mimivirus**, a giant DNA virus measuring **750 nm** across — larger than some parasitic bacteria and visible under a high-power light microscope — reigniting the debate over the **regressive origin** of giant viruses!",
   ],
   activities: [
@@ -27,7 +27,7 @@ export const extras: TopicExtras = {
         "Run 3 trials for each liquid and calculate the mean drop count and percentage drop reduction caused by surfactant disruption.",
       ],
       maths:
-        "Measure the coin radius {{r}} in cm, calculate surface area {{A = pi r^2}}, and express cohesion capacity as **drops per cm²**. Compare the ratio {{N_{water} / N_{soap}}} — plain water typically holds **2–3× more drops** before collapsing!",
+        "Measure the coin radius {{r}} in cm, calculate surface area {{A = pi r^2}}, and express cohesion capacity as **drops per cm²**. Compare the ratio {{N_(water) / N_(soap)}} — plain water typically holds **2–3× more drops** before collapsing!",
     },
     {
       title: "Kitchen Strawberry DNA Extraction (Membranes, Charge & Precipitation)",

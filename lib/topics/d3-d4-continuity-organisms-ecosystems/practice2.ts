@@ -304,7 +304,7 @@ export const morePapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-p3-q09",
         kind: "written",
-        level: "SL",
+        level: "HL",
         commandTerm: "Compare and contrast",
         difficulty: "core",
         guideRef: "stability-climate-change",

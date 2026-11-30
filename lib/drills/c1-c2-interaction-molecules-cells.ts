@@ -3,6 +3,14 @@ import { clean, num, roundTo } from "./helpers.ts";
 
 const ENZYMES = ["catalase", "salivary amylase", "pepsin", "trypsin", "lactase", "lipase"] as const;
 const PIGMENTS = ["chlorophyll a", "chlorophyll b", "xanthophyll", "β-carotene", "phaeophytin"] as const;
+// Typical Rf ranges (in hundredths) so each pigment keeps its real order on the chromatogram.
+const PIGMENT_RF: Record<(typeof PIGMENTS)[number], readonly [number, number]> = {
+  "β-carotene": [90, 98],
+  phaeophytin: [75, 85],
+  xanthophyll: [65, 74],
+  "chlorophyll a": [55, 64],
+  "chlorophyll b": [40, 50],
+};
 const SEEDS = ["germinating peas", "germinating barley seeds", "mung-bean seedlings", "woodlice"] as const;
 
 export const drills: Drill[] = [
@@ -208,11 +216,11 @@ export const drills: Drill[] = [
         if (mode === 0) {
           // Chromatography Rf
           const solvent = rng.pick([5.0, 8.0, 10.0, 12.0, 12.5, 16.0] as const);
-          const rfHundredths = rng.int(22, 94);
+          const pigment = rng.pick(PIGMENTS);
+          const rfHundredths = rng.int(PIGMENT_RF[pigment][0], PIGMENT_RF[pigment][1]);
           const rf = roundTo(rfHundredths / 100, 2);
           const pigDist = roundTo(solvent * rf, 2);
           const realRf = roundTo(pigDist / solvent, 2);
-          const pigment = rng.pick(PIGMENTS);
           const invTrap = roundTo(solvent / pigDist, 2);
           return {
             prompt: `On a leaf chromatogram, ${pigment} travels ${num(pigDist)} cm from the origin line while the solvent front travels ${num(solvent)} cm. Calculate the {{R_f}} value of ${pigment} to 2 decimal places.`,
@@ -353,9 +361,9 @@ export const drills: Drill[] = [
         const dist = rng.int(15, 50);
         const time = rng.pick([10, 15, 20, 25] as const);
         const mass = rng.pick([2.0, 4.0, 5.0] as const);
-        const vol = Math.PI * r * r * dist;
+        const vol = 3.142 * r * r * dist;
         const rate = roundTo(vol / (time * mass), 2);
-        const diaTrap = roundTo((Math.PI * dia * dia * dist) / (time * mass), 2);
+        const diaTrap = roundTo((3.142 * dia * dia * dist) / (time * mass), 2);
         return {
           prompt: `A respirometer with ${num(mass)} g of germinating seeds and KOH uses a capillary tube of internal diameter ${num(dia)} mm. Over ${time} min, the droplet advances ${dist} mm. Using {{pi = 3.142}}, calculate O₂ uptake in {{mm^3 g^(-1) min^(-1)}} to 2 decimal places (number only).`,
           answer: { type: "number", value: rate, tolerance: 0.02, display: `${num(rate)}` },

@@ -394,9 +394,9 @@ export const drills: Drill[] = [
       }
       // Reverse solve Σn(n-1)
       const revCases: Array<[number, number]> = [
-        [15, 3], [15, 3.5], [15, 5], [16, 4], [16, 5], [16, 6], [20, 4], [20, 5],
-        [21, 3], [21, 4], [21, 5], [21, 6], [24, 3], [24, 4], [25, 3], [25, 4],
-        [25, 5], [25, 6], [28, 3], [28, 4], [30, 3], [30, 5], [30, 6], [36, 4], [36, 5], [36, 6],
+        [15, 3], [15, 3.5], [15, 5], [16, 4], [16, 5], [16, 6], [20, 2.5], [20, 5],
+        [21, 3], [21, 3.5], [21, 5], [21, 6], [24, 3], [24, 4], [25, 3], [25, 4],
+        [25, 5], [25, 6], [28, 3], [28, 3.5], [30, 3], [30, 5], [30, 2.5], [36, 3.5], [36, 5], [36, 6],
       ];
       const [N, D] = rng.pick(revCases);
       const numer = N * (N - 1);
@@ -680,7 +680,7 @@ export const drills: Drill[] = [
 
       // Tier 3: Per-lineage rate molecular clock (watch factor of 2!)
       if (rng.bool(0.6)) {
-        const rL = rng.pick([0.1, 1, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.75, 0.8]);
+        const rL = rng.pick([0.1, 1.5, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.75, 0.8]);
         const rPair = clean(2 * rL);
         const step = rPair === 0.3 || rPair === 0.6 || rPair === 1.2 || rPair === 0.2 || rPair === 0.4 || rPair === 0.8 || rPair === 1.6 ? 5 : 2;
         const t = step * rng.int(3, 14);
@@ -701,7 +701,7 @@ export const drills: Drill[] = [
 
       // Solve for per-lineage rate from % divergence, L, and fossil age
       const rL = rng.pick([0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.75, 0.8, 1.0]);
-      const t = rng.pick([20, 25, 40, 50]);
+      const t = rng.pick(rL === 0.25 || rL === 0.75 ? [20, 40] : [20, 25, 40, 50]);
       const d = clean(2 * rL * t);
       const L = rng.pick([1000, 2000]);
       const pctDiff = clean((d / L) * 100);

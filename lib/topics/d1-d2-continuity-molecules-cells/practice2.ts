@@ -299,7 +299,7 @@ export const morePapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-p3-q09",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Analyse",
         guideRef: "mutations-division-cancer",
         strategy: "Root-tip mitotic index calculation & meristem physiology",

@@ -507,7 +507,7 @@ export const practice: TopicPractice = {
             "Compare thermal conductivity and insulating adaptations (blubber vs feathers).",
           ],
           modelAnswer:
-            "Water has much higher density and buoyancy than air, supporting the heavy body of the ringed seal effortlessly during diving, whereas air provides minimal buoyancy so the loon relies on large wings for lift in flight, while its dense, relatively solid bones reduce buoyancy when diving. However, water has far greater viscosity than air, generating high drag that both animals overcome with streamlined bodies and flippers or webbed feet. Finally, water has roughly 25 times greater thermal conductivity than air, accelerating heat loss; seals counter this with thick insulating blubber while loons trap warm air inside oil-waterproofed feathers.",
+            "Water has much higher density and buoyancy than air, supporting the heavy body of the ringed seal effortlessly during diving, whereas air provides minimal buoyancy so the loon relies entirely on its wings for lift in flight, while its dense, relatively solid bones reduce buoyancy when diving. However, water has far greater viscosity than air, generating high drag that both animals overcome with streamlined bodies and flippers or webbed feet. Finally, water has roughly 25 times greater thermal conductivity than air, accelerating heat loss; seals counter this with thick insulating blubber while loons trap warm air inside oil-waterproofed feathers.",
           markScheme: [
             {
               point: "Higher buoyancy in water supports body weight (seal), whereas low buoyancy in air requires wings generating lift (loon), whose dense bones aid diving.",
@@ -1153,26 +1153,26 @@ export const practice: TopicPractice = {
             "Compare and contrast the **lytic** and **lysogenic** cycles of **bacteriophage lambda (λ)** infecting *Escherichia coli*.",
           hints: [
             "State a shared opening step (attachment via tail fibres and injection of viral dsDNA).",
-            "Contrast host chromosome fate (degraded vs integrated prophage).",
+            "Contrast what happens to the phage DNA (replicated at once vs integrated as a prophage).",
             "Contrast host survival/release (rapid lysis vs dormant copying via binary fission) and stress induction.",
           ],
           modelAnswer:
-            "Both pathways begin when phage tail fibres bind E. coli surface receptors and inject linear dsDNA into the cytoplasm while leaving the protein capsid outside. In the lytic cycle, host DNA is degraded, host enzymes replicate phage DNA and host ribosomes synthesize phage capsid proteins, and lysozyme bursts (lyses) the bacterium to release new virions. In contrast, during the lysogenic cycle phage DNA integrates into the host chromosome as a dormant prophage silenced by a repressor protein, allowing the bacterium to survive and copy the prophage during binary fission. Environmental stress such as UV radiation can induce prophage excision, switching the virus into the lytic pathway.",
+            "Both pathways begin when phage tail fibres bind E. coli surface receptors and inject linear dsDNA into the cytoplasm while leaving the protein capsid outside. In the lytic cycle, the host's machinery is hijacked: host enzymes replicate phage DNA and host ribosomes synthesize phage capsid proteins, and lysozyme bursts (lyses) the bacterium to release new virions. In contrast, during the lysogenic cycle phage DNA integrates into the host chromosome as a dormant prophage silenced by a repressor protein, allowing the bacterium to survive and copy the prophage during binary fission. Environmental stress such as UV radiation can induce prophage excision, switching the virus into the lytic pathway.",
           markScheme: [
             {
               point: "Similarity: both begin with tail-fibre attachment and injection of phage dsDNA into the bacterium.",
               keywords: ["inject", "tail"],
             },
             {
-              point: "Lytic cycle degrades host DNA, synthesizes/assembles virions, and bursts (lyses) the host cell.",
-              keywords: ["lysis", "lyses", "bursts", "degraded"],
+              point: "Lytic cycle hijacks host machinery to synthesize/assemble virions, then bursts (lyses) the host cell.",
+              keywords: ["lysis", "lyses", "bursts", "hijack"],
             },
             {
               point: "Lysogenic cycle integrates viral DNA as a dormant prophage copied vertically during host binary fission.",
               keywords: ["prophage", "binary fission"],
             },
             {
-              point: "Host stress (e.g. UV damage/starvation) triggers prophage excision/induction into the lytic pathway.",
+              point: "Host stress (e.g. UV or chemical DNA damage) triggers prophage excision/induction into the lytic pathway.",
               keywords: ["excision", "stress", "repressor"],
             },
           ],
@@ -1249,7 +1249,7 @@ export const practice: TopicPractice = {
             "Explain alkaline hydrothermal vent advantages: H₂/CO₂, catalytic Fe–S minerals, UV shelter, and natural transmembrane H⁺ gradients across mineral pores.",
           ],
           modelAnswer:
-            "The Last Universal Common Ancestor (LUCA) was the most recent shared cellular ancestor of Bacteria, Archaea, and Eukarya — not the very first protocell, since earlier rival lineages left no surviving descendants. Strong molecular evidence for LUCA includes the universal genetic code shared across all domains, universal reliance on ATP for energy transfer, identical homochirality (L-amino acids and D-sugars), and roughly 355 conserved core genes shared by deeply branching bacteria and archaea. Chronological and geological evidence dates early microbial life and LUCA to approximately 3.8–4.2 billion years ago through fossilized stromatolites (3.4–3.7 Ga), preferential biological enrichment of lighter ¹²C isotopes in ancient graphite (~3.7–4.1 Ga), and molecular clock phylogenies of conserved rRNA genes. Phylogenetic reconstruction indicates LUCA was an anaerobic, heat-loving chemoautotroph utilizing H₂, CO₂, and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents match these traits remarkably well: warm alkaline vent fluid (pH ~10) meeting mildly acidic early seawater (pH ~5–6) created natural proton (H⁺) gradients across thin porous mineral walls — mimicking modern chemiosmosis without light. Meanwhile, Fe–S mineral surfaces catalysed abiotic carbon fixation while overlying deep ocean water shielded fragile protocells from lethal prebiotic UV radiation.",
+            "The Last Universal Common Ancestor (LUCA) was the most recent shared cellular ancestor of Bacteria, Archaea, and Eukarya — not the very first protocell, since earlier rival lineages left no surviving descendants. Strong molecular evidence for LUCA includes the universal genetic code shared across all domains, universal reliance on ATP for energy transfer, identical homochirality (L-amino acids and D-sugars), and roughly 355 conserved core genes shared by deeply branching bacteria and archaea. Chronological and geological evidence dates early microbial life and LUCA to approximately 3.8–4.2 billion years ago through fossilized stromatolites (~3.5 Ga), preferential biological enrichment of lighter ¹²C isotopes in ancient graphite (~3.7–4.1 Ga), and molecular clock phylogenies of conserved rRNA genes. Phylogenetic reconstruction indicates LUCA was an anaerobic, heat-loving chemoautotroph utilizing H₂, CO₂, and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents match these traits remarkably well: warm alkaline vent fluid (pH ~10) meeting mildly acidic early seawater (pH ~5–6) created natural proton (H⁺) gradients across thin porous mineral walls — mimicking modern chemiosmosis without light. Meanwhile, Fe–S mineral surfaces catalysed abiotic carbon fixation while overlying deep ocean water shielded fragile protocells from lethal prebiotic UV radiation.",
           markScheme: [
             {
               point: "Distinguishes LUCA as the last shared ancestor of all surviving life (not the very first protocell).",
@@ -1264,7 +1264,7 @@ export const practice: TopicPractice = {
               keywords: ["atp", "355", "l-amino"],
             },
             {
-              point: "Fossilized stromatolites (~3.4–3.7 Ga) provide morphological geological evidence of ancient prokaryotes.",
+              point: "Fossilized stromatolites (~3.5 Ga) provide morphological geological evidence of ancient prokaryotes.",
               keywords: ["stromatolite"],
             },
             {

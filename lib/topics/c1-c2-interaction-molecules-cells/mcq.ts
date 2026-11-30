@@ -1819,7 +1819,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Predict",
         guideRef: "neural-signaling",
         question:
-          "A physiologist bathes a cholinergic synapse in an experimental solution containing zero extracellular {{Ca^{2+}}} ions (while keeping {{Na^+}} and {{K^+}} normal) and triggers an action potential down the presynaptic axon. What is observed?",
+          "A physiologist bathes a cholinergic synapse in an experimental solution containing zero extracellular {{Ca^(2+)}} ions (while keeping {{Na^+}} and {{K^+}} normal) and triggers an action potential down the presynaptic axon. What is observed?",
         options: [
           "The presynaptic axon fails to conduct any action potential past the first node of Ranvier",
           "Synaptic vesicles fuse spontaneously and cause continuous tetanic postsynaptic firing",

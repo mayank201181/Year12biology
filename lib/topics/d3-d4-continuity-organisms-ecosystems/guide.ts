@@ -633,14 +633,14 @@ export const guide: TopicGuide = {
         "Ecosystem stability requires solar energy input, nutrient cycling by saprotrophs, and biodiversity/functional redundancy; removing a **keystone species** triggers a trophic cascade.",
         "Eutrophication kills aquatic animals indirectly via **aerobic bacterial decomposition** raising BOD and depleting dissolved O₂ — not because algae directly poison all fish.",
         "**Bioaccumulation** happens within one organism over time; **biomagnification** increases toxin concentration up trophic levels.",
-        "Primary succession starts on bare rock (no soil; slow); secondary succession starts on intact soil/seed bank (fast); grazing/burning creates an **arrested climax**.",
+        "**[HL]** Primary succession starts on bare rock (no soil; slow); secondary succession starts on intact soil/seed bank (fast); grazing/burning creates an **arrested climax**.",
         "Greenhouse gases absorb **long-wave infrared** re-emitted by Earth (not incoming short-wave sunlight); ice-albedo loss and permafrost CH₄ release are **positive feedback loops**.",
       ],
       whyItWorks:
         "Both biomagnification and ecological tipping points stem from **non-linear amplification**. In food webs, losing 90% of carbon as CO₂ at each trophic step while retaining 100% of persistent lipophilic toxins multiplies concentration ~10× per step; in climate systems, positive feedbacks amplify small temperature forcings until threshold shifts occur.",
       strategies: [
         "Always distinguish **bioaccumulation** (within 1 organism's lifetime) from **biomagnification** (across trophic levels) — IB Paper 2 frequently awards separate marks for both.",
-        "In **phenological mismatch** answers, explicitly state the **two different cues**: temperature (shifting plants/insects earlier) vs **photoperiod / day length** (unchanged by climate warming, keeping migration timing fixed).",
+        "**[HL]** In **phenological mismatch** answers, explicitly state the **two different cues**: temperature (shifting plants/insects earlier) vs **photoperiod / day length** (unchanged by climate warming, keeping migration timing fixed).",
         "In **coral acidification** answers, connect CO₂ → carbonic acid → more H⁺ (lower pH) → fewer carbonate ions (`CO₃²⁻`) → reduced CaCO₃ skeleton deposition.",
       ],
       thinkDeeper:
@@ -737,7 +737,7 @@ export const guide: TopicGuide = {
       {
         front: "Why does climate warming cause phenological mismatch between migratory birds and caterpillars?",
         back: "Plant budburst and caterpillar peaks are cued by **temperature** (shifting earlier), whereas bird migration is cued by **photoperiod** (unchanged), so chicks hatch after peak food.",
-        level: "SL",
+        level: "HL",
       },
     ],
     mustKnow: [
@@ -750,7 +750,7 @@ export const guide: TopicGuide = {
       "**[HL]** Hardy–Weinberg: {{p + q = 1}} and {{p^2 + 2pq + q^2 = 1}}; ALWAYS start from recessive phenotype proportion `q²`, take `sqrt(q²)` for `q`, then compute `p = 1 − q` and `2pq`.",
       "Eutrophication kills fish via **saprotrophic bacterial decomposition** raising BOD and depleting dissolved O₂.",
       "**Bioaccumulation** occurs within an individual; **biomagnification** multiplies persistent lipophilic toxins (DDT, methylmercury) across trophic levels.",
-      "Primary succession starts on bare rock (no soil); secondary succession starts on intact soil and seed bank; grazing/fire maintains an **arrested climax**.",
+      "**[HL]** Primary succession starts on bare rock (no soil); secondary succession starts on intact soil and seed bank; grazing/fire maintains an **arrested climax**.",
       "Greenhouse gases trap **long-wave infrared** re-emitted by Earth; ice-albedo loss and permafrost CH₄ release are **positive feedback loops**.",
       "Ocean CO₂ absorption lowers pH and depletes carbonate ions (`CO₃²⁻`) needed for coral calcification, while warming causes **coral bleaching** (expulsion of zooxanthellae).",
     ],

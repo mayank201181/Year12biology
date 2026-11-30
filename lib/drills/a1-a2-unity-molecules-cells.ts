@@ -73,9 +73,9 @@ const microscopyScaleDrill: Drill = {
       const mode = rng.int(1, 3);
       if (mode === 1) {
         // mm -> um conversion
-        const um = rng.int(8, 250);
-        const mm = clean(um / 1000);
         const spec = rng.pick(MICRO_SPECIMENS_UM);
+        const um = rng.int(spec.minUm, spec.maxUm);
+        const mm = clean(um / 1000);
         return {
           prompt: `Under a microscope, ${spec.name} has an actual length of **${num(mm)} mm**. Convert this length into **micrometres (μm)**.`,
           answer: { type: "number", value: um, display: `${num(um)} μm` },
@@ -94,9 +94,9 @@ const microscopyScaleDrill: Drill = {
       if (mode === 2) {
         // um -> nm or nm -> um
         if (rng.bool()) {
-          const nm = rng.int(20, 480);
-          const um = clean(nm / 1000);
           const spec = rng.pick(NANO_SPECIMENS_NM);
+          const nm = rng.int(spec.minNm, spec.maxNm);
+          const um = clean(nm / 1000);
           return {
             prompt: `${spec.name.charAt(0).toUpperCase() + spec.name.slice(1)} measures **${num(nm)} nm** across. Express this diameter in **micrometres (μm)**.`,
             answer: { type: "number", value: um, tolerance: 0.0005, display: `${num(um)} μm` },
@@ -112,10 +112,10 @@ const microscopyScaleDrill: Drill = {
             ],
           };
         }
-        const tenths = rng.int(2, 45);
+        const spec = rng.pick(MICRO_SPECIMENS_UM.slice(0, 5));
+        const tenths = rng.int(spec.minUm * 10, spec.maxUm * 10);
         const um = clean(tenths / 10);
         const nm = clean(um * 1000);
-        const spec = rng.pick(MICRO_SPECIMENS_UM.slice(0, 5));
         return {
           prompt: `An electron micrograph shows ${spec.name} measuring **${num(um)} μm** wide. Convert this width into **nanometres (nm)**.`,
           answer: { type: "number", value: nm, display: `${num(nm)} nm` },
@@ -132,10 +132,10 @@ const microscopyScaleDrill: Drill = {
         };
       }
       // Direct M = I / A with clean integer answer
-      const actualUm = rng.int(2, 50);
+      const spec = rng.pick(MICRO_SPECIMENS_UM);
+      const actualUm = rng.int(spec.minUm, spec.maxUm);
       const mult = rng.pick([100, 200, 400, 500, 1000, 2000, 5000]);
       const imgMm = clean((actualUm * mult) / 1000);
-      const spec = rng.pick(MICRO_SPECIMENS_UM);
       return {
         prompt: `In a micrograph, ${spec.name} has an actual diameter of **${num(actualUm)} μm** and its printed image measures **${num(imgMm)} mm**. Calculate the magnification (number only).`,
         answer: { type: "number", value: mult, display: `${num(mult)}` },
@@ -226,11 +226,19 @@ const microscopyScaleDrill: Drill = {
     // Tier 3: Two-step scale bar -> actual specimen size OR size ratio across two magnifications
     if (rng.bool()) {
       const barMm = rng.pick([10, 15, 20, 25, 30, 40]);
-      const barNm = rng.pick([100, 200, 400, 500, 600]);
-      const multRatio = rng.pick([0.4, 0.5, 0.6, 0.8, 1.2, 1.5, 1.8, 2.0, 2.4, 2.5]);
+      // Only (specimen, scale bar, ratio) combinations whose actual size fits the specimen's real range.
+      const combos: { spec: (typeof NANO_SPECIMENS_NM)[number]; barNm: number; multRatio: number }[] = [];
+      for (const s of NANO_SPECIMENS_NM) {
+        for (const b of [100, 200, 400, 500, 600]) {
+          for (const r of [0.4, 0.5, 0.6, 0.8, 1.2, 1.5, 1.8, 2.0, 2.4, 2.5]) {
+            const a = clean(b * r);
+            if (a >= s.minNm && a <= s.maxNm) combos.push({ spec: s, barNm: b, multRatio: r });
+          }
+        }
+      }
+      const { spec, barNm, multRatio } = rng.pick(combos);
       const specMm = clean(barMm * multRatio);
       const actualNm = clean(barNm * multRatio);
-      const spec = rng.pick(NANO_SPECIMENS_NM);
       return {
         prompt: `On an electron micrograph of ${spec.name}, a scale bar labelled **${num(barNm)} nm** measures **${num(barMm)} mm** long. The specimen itself measures **${num(specMm)} mm** across. Calculate the **actual diameter** of the specimen in **nanometres (nm)**.`,
         answer: { type: "number", value: actualNm, tolerance: 0.5, display: `${num(actualNm)} nm` },
@@ -603,7 +611,13 @@ const originsRnaLucaDrill: Drill = {
       const geneLen = rng.pick([500, 1000, 1500, 2000, 2500]);
       const pctDiff = rng.pick([4, 6, 8, 10, 12, 16, 20]);
       const diffs = clean((geneLen * pctDiff) / 100);
-      const rate = rng.pick([20, 25, 40, 50, 80, 100]);
+      // Keep the answer between 0.5 and 4.2 Ga (younger than Earth) and exact to 2 d.p.
+      const rate = rng.pick(
+        [20, 25, 40, 50, 80, 100, 125, 160, 200, 250, 400].filter((r) => {
+          const a = diffs / r;
+          return a >= 0.5 && a <= 4.2 && Math.abs(roundTo(a, 2) * r - diffs) < 1e-9;
+        }),
+      );
       const ageGa = roundTo(diffs / rate, 2);
       const gene = rng.pick(["16S rRNA", "elongation factor Tu", "tRNA synthetase", "cytochrome"]);
       return {

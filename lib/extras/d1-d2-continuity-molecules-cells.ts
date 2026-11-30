@@ -65,7 +65,7 @@ export const extras: TopicExtras = {
         "Tilt the glass and slowly pour ice-cold alcohol down the side so it forms a clear top layer. Watch pale white DNA strands precipitate at the interface within 2 minutes!",
       ],
       maths:
-        "Strawberries are octoploid ({{8n = 56}} chromosomes per cell), yielding 4× more DNA per nucleus than diploid cells. If you amplified just 1 extracted gene copy by PCR for 30 cycles, you would generate {{2^30 = 1073741824}} (over 1 billion) copies!",
+        "Strawberries are octoploid ({{8n = 56}} chromosomes per cell), giving 4× as many chromosome sets per nucleus as a diploid cell. If you amplified just 1 extracted gene copy by PCR for 30 cycles, you would generate {{2^30 = 1073741824}} (over 1 billion) copies!",
     },
   ],
 

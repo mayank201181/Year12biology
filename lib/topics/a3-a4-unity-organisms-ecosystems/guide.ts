@@ -1014,27 +1014,27 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
     videos: [
       {
         title: "IB Biology A3.1 Diversity of Organisms (FA2025)",
-        channel: "Sirius Revision / Alex Lee",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A3.1+diversity+of+organisms+karyograms+genomes",
       },
       {
         title: "IB Biology A3.2 Classification & Cladistics HL (FA2025)",
-        channel: "Cheryl Hickman / IB Biology",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A3.2+classification+cladistics+molecular+clocks",
       },
       {
         title: "IB Biology A4.1 Evolution, Speciation & Polyploidy",
-        channel: "Bozeman Science / IB Biology",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A4.1+evolution+speciation+polyploidy+adaptive+radiation",
       },
       {
         title: "IB Biology A4.2 Conservation & Simpson's Reciprocal Diversity Index",
-        channel: "Amoeba Sisters / IB Biology",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A4.2+conservation+biodiversity+Simpsons+diversity+index",
       },
       {
         title: "Human Chromosome 2 Fusion Explained",
-        channel: "Stated Clearly",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=human+chromosome+2+fusion+evidence+telomeres+centromere",
       },
     ],

@@ -902,22 +902,22 @@ export const guide: TopicGuide = {
     videos: [
       {
         title: "IB Biology FA2025 B1.1–B1.2 Carbohydrates, Lipids & Proteins",
-        channel: "Cheryl Hickman / IB Biology Search",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+2025+B1.1+B1.2+carbohydrates+lipids+proteins",
       },
       {
         title: "IB Biology FA2025 B2.1 Membranes & Membrane Transport (SL & HL)",
-        channel: "Alex Lee / IB Biology Search",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+2025+B2.1+membranes+transport+fluid+mosaic",
       },
       {
         title: "IB Biology FA2025 B2.2 Organelles & Compartmentalization",
-        channel: "Amoeba Sisters / IB Biology Search",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+2025+B2.2+organelles+compartmentalization+clathrin",
       },
       {
         title: "IB Biology FA2025 B2.3 Cell Specialization & SA:V Ratio",
-        channel: "Bozeman Science / IB Biology Search",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+2025+B2.3+cell+specialization+surface+area+volume+ratio",
       },
     ],

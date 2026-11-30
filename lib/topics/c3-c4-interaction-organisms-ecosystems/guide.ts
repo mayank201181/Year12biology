@@ -842,22 +842,22 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
     videos: [
       {
         title: "IB Biology C3.1 Integration of Body Systems & Plant Tropisms",
-        channel: "Cheryl Hickman / Sirius Revision (YouTube Search)",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C3.1+integration+of+body+systems+auxin+phototropism",
       },
       {
         title: "IB Biology C3.2 Defense Against Disease — Clotting, Clonal Selection & AMR",
-        channel: "Bioninja / Alex Lee (YouTube Search)",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C3.2+defense+against+disease+adaptive+immunity+clotting",
       },
       {
         title: "IB Biology C4.1 Lincoln Index, Quadrat Sampling & Chi-Squared Association",
-        channel: "OSC / Sirius Revision (YouTube Search)",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C4.1+Lincoln+index+chi+squared+association+populations",
       },
       {
         title: "IB Biology C4.2 Energy Pyramids, Productivity & the Carbon Cycle",
-        channel: "Bozeman Science / IB Biology (YouTube Search)",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+C4.2+transfers+of+energy+and+matter+Keeling+curve",
       },
     ],

@@ -504,7 +504,7 @@ export const practice: TopicPractice = {
         {
           id: "d3-d4-continuity-organisms-ecosystems-p1-q09",
           kind: "short",
-          level: "SL",
+          level: "HL",
           commandTerm: "State",
           difficulty: "warmup",
           guideRef: "stability-climate-change",
@@ -717,7 +717,7 @@ export const practice: TopicPractice = {
         {
           id: "d3-d4-continuity-organisms-ecosystems-p1-q15",
           kind: "written",
-          level: "SL",
+          level: "HL",
           commandTerm: "Discuss",
           difficulty: "challenge",
           guideRef: "stability-climate-change",

@@ -505,7 +505,7 @@ All cellular life — Bacteria, Archaea, and Eukarya — descends from the **Las
           problem:
             "(a) Calculate the total number of distinct sequences possible for a prebiotic RNA oligonucleotide **10 nucleotides** long. (b) Two deeply branching prokaryotic clades differ at **60** neutral nucleotide sites in a conserved gene. Assuming a combined divergence rate of **15** substitutions per billion years (Ga) between the two lineages, estimate how long ago their last common ancestor lived.",
           steps: [
-            "(a) Each of the 10 positions can hold any of **4** RNA bases (A, U, C, or G), so the total number of possible sequences is {{4^{10}}}.",
+            "(a) Each of the 10 positions can hold any of **4** RNA bases (A, U, C, or G), so the total number of possible sequences is {{4^(10)}}.",
             "Compute {{4^{10} = 2^{20} = 1048576}} distinct RNA sequences — showing that even a tiny 10-base oligomer explores over a million structural variants!",
             "(b) Divide the observed neutral differences by the combined divergence rate: {{t = 60 / 15 = 4.0}} Ga (4.0 billion years ago).",
           ],
@@ -911,22 +911,22 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
     videos: [
       {
         title: "IB Biology A1.1 Water Properties & A1.2 Nucleic Acids (FA2025)",
-        channel: "Cheryl Hickman / Sirius Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A1.1+Water+A1.2+Nucleic+Acids+2025",
       },
       {
         title: "IB Biology A2.2 Cell Structure, Microscopy & Magnification Calculations",
-        channel: "Alex Lee / Revision Village",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A2.2+Cell+Structure+Microscopy+Magnification",
       },
       {
         title: "IB Biology A2.1 Origins of Cells, Miller–Urey, RNA World & LUCA (HL)",
-        channel: "Bioninja / Sirius Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A2.1+Origins+of+Cells+RNA+World+LUCA+HL",
       },
       {
         title: "IB Biology A2.3 Viruses: Lytic, Lysogenic Cycles, HIV & Rapid Evolution (HL)",
-        channel: "Amoeba Sisters / IB Biology HL",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+A2.3+Viruses+Lytic+Lysogenic+HIV+HL",
       },
     ],
@@ -951,7 +951,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       },
       {
         name: "DNA hydrogen-bond count",
-        formula: "{{H = 2N_{AT} + 3N_{GC}}}",
+        formula: "{{H = 2N_(AT) + 3N_(GC)}}",
         note: "Each A–T base pair contributes 2 H-bonds; each G–C base pair contributes 3 H-bonds.",
         level: "SL",
       },
@@ -975,7 +975,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       },
       {
         name: "Nucleosome packaging repeat [HL]",
-        formula: "{{L_{repeat} = 147 + L_{linker}}}",
+        formula: "{{L_(repeat) = 147 + L_(linker)}}",
         note: "146–147 bp wrapped ~1.65 turns around an 8-histone octamer + H1 linker histone + ~20–80 bp linker DNA.",
         level: "HL",
       },

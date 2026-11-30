@@ -153,7 +153,7 @@ export const guide: TopicGuide = {
         "  - **Anaphase:** Centromeres divide; spindle microtubules shorten, pulling **sister chromatids** (now individual chromosomes) to opposite poles.",
         "  - **Telophase:** Nuclear envelopes reform around each chromosome set; chromosomes uncoil back into chromatin.",
         "- **Cytokinesis** divides the cytoplasm: **animal cells** pinch inward using an actin–myosin **cleavage furrow**; **plant cells** fuse Golgi vesicles along the equator to construct a **cell plate** (new cellulose wall). *(Note: cytokinesis can also be **unequal**, as in mammalian oogenesis producing polar bodies or yeast budding.)*",
-        "- **Mitotic Index:** Measures proliferative activity in tissue samples (e.g., root tips or tumour biopsies): {{MI = (\"cells in mitosis (P + M + A + T)\") / (\"total cells observed\")}}, often expressed as a percentage by multiplying by 100.",
+        "- **[HL] Mitotic Index:** Measures proliferative activity in tissue samples (e.g., root tips or tumour biopsies): {{MI = (\"cells in mitosis (P + M + A + T)\") / (\"total cells observed\")}}, often expressed as a percentage by multiplying by 100.",
         "",
         "### Meiosis & Genetic Variation (D2.1)",
         "**Meiosis** is a two-stage **reduction division** producing **four genetically distinct haploid (n) gametes** from one diploid (2n) cell:",
@@ -173,7 +173,7 @@ export const guide: TopicGuide = {
         "Left: Crossing over between non-sister chromatids at chiasmata creates recombinant chromosomes during Prophase I. Right: Sequential peaks of Cyclins D, E, A, and B activate CDKs to drive G₁/S and G₂/M checkpoints [HL].",
       workedExamples: [
         {
-          title: "Calculating Mitotic Index from an Onion Root Tip Squash",
+          title: "[HL] Calculating Mitotic Index from an Onion Root Tip Squash",
           problem:
             "A student counts **150** onion root-tip cells under a light microscope: 126 in interphase, 11 in prophase, 5 in metaphase, 4 in anaphase, and 4 in telophase. Calculate the **mitotic index** (a) as a decimal and (b) as a percentage.",
           steps: [
@@ -221,7 +221,7 @@ export const guide: TopicGuide = {
         "Meiosis solves two problems simultaneously: first, halving the chromosome number from {{2n}} to {{n}} stops chromosome number from doubling every time two gametes fuse at fertilization; second, crossing over plus {{2^n}} random orientations shuffles parental alleles into vast genetic diversity for natural selection to act upon.",
       strategies: [
         "Count **centromeres** to count chromosomes! One replicated chromosome in Metaphase has 1 centromere and **2 chromatids**; the instant centromeres split in Anaphase, each chromatid counts as an independent chromosome.",
-        "In **Mitotic Index** questions, NEVER include interphase cells in the numerator — include ONLY prophase + metaphase + anaphase + telophase — and DO include all cells (including interphase) in the denominator.",
+        "[HL] In **Mitotic Index** questions, NEVER include interphase cells in the numerator — include ONLY prophase + metaphase + anaphase + telophase — and DO include all cells (including interphase) in the denominator.",
         "Distinguish **Anaphase I** (homologous chromosomes separate, sister chromatids remain joined) from **Anaphase II / Mitotic Anaphase** (centromeres divide, sister chromatids separate).",
       ],
       thinkDeeper:
@@ -521,7 +521,7 @@ Although every diploid somatic cell inherits the **exact same genome** from the 
       "RNA polymerase transcribes the **antisense (template)** strand into **mRNA** (U instead of T); ribosomes translate mRNA codons (5'→3') via complementary **tRNA anticodons** until a **stop codon** (`UAA`, `UAG`, `UGA`).",
       "**Substitutions** cause silent, missense (sickle cell: `GAG→GUG`, Glu→Val), or nonsense mutations; non-multiple-of-3 **indels** cause **frameshifts**; only **germ-line** mutations are heritable.",
       "**Mitosis** yields 2 genetically identical 2n cells (separating sister chromatids); **Meiosis** yields 4 genetically distinct n gametes (separating homologous chromosomes in Meiosis I, sister chromatids in Meiosis II).",
-      "**Mitotic index** = dividing cells (P+M+A+T) ÷ total cells observed — high values indicate actively dividing meristems or tumours.",
+      "[HL] **Mitotic index** = dividing cells (P+M+A+T) ÷ total cells observed — high values indicate actively dividing meristems or tumours.",
       "[HL] **Cyclin–CDK** thresholds drive cell-cycle checkpoints; mutations in **proto-oncogenes** and **tumour suppressor genes** can lead to malignant **metastasis**.",
       "[HL] **Epigenetics** modifies gene expression without altering the DNA base sequence: **DNA methylation silences** (heterochromatin), while **histone acetylation activates** (euchromatin).",
       "**Osmosis** moves water passively from **higher (less negative) Ψ** (lower solute) to **lower (more negative) Ψ** (higher solute); animal cells lyse/crenate while plant cells become turgid/plasmolysed.",
@@ -630,22 +630,22 @@ Although every diploid somatic cell inherits the **exact same genome** from the 
     videos: [
       {
         title: "IB Biology D1.1 DNA Replication & Meselson–Stahl (SL & HL)",
-        channel: "Alex Lee / IB Biology Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+D1.1+DNA+replication+HL+Okazaki+Meselson+Stahl",
       },
       {
         title: "IB Biology D1.2–D1.3 Transcription, Translation & Mutations",
-        channel: "Cheryl Hickman / IB Biology",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+D1.2+protein+synthesis+D1.3+mutations+CRISPR",
       },
       {
         title: "IB Biology D2.1–D2.2 Cell Division, Cyclins & Epigenetics (HL)",
-        channel: "Bioninja / Sirius Revision",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+D2.1+mitosis+meiosis+D2.2+epigenetics+HL",
       },
       {
         title: "IB Biology D2.3 Water Potential (Ψ = Ψs + Ψp) & Osmosis Calculations",
-        channel: "Bozeman Science / IB Biology",
+        channel: "YouTube Search · IB Biology FA2025",
         url: "https://www.youtube.com/results?search_query=IB+Biology+D2.3+water+potential+osmosis+plasmolysis",
       },
     ],
@@ -672,7 +672,7 @@ Although every diploid somatic cell inherits the **exact same genome** from the 
         name: "Mitotic Index",
         formula: "{{MI = N_mitosis / N_total}}",
         note: "N_mitosis = cells in P + M + A + T (exclude interphase); multiply by 100 for percentage.",
-        level: "SL",
+        level: "HL",
       },
       {
         name: "Meiotic Random Orientation Combinations",

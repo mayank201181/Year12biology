@@ -597,7 +597,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q05",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Evaluate",
         difficulty: "core",
         guideRef: "natural-selection-hardy-weinberg",
@@ -701,7 +701,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q09",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Compare and contrast",
         difficulty: "core",
         guideRef: "stability-climate-change",
@@ -724,7 +724,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q10",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         difficulty: "core",
         guideRef: "stability-climate-change",
@@ -816,7 +816,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q14",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         difficulty: "core",
         guideRef: "stability-climate-change",
@@ -1806,7 +1806,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m4-q16",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         difficulty: "core",
         guideRef: "stability-climate-change",
@@ -1829,7 +1829,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m4-q17",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         difficulty: "core",
         guideRef: "stability-climate-change",

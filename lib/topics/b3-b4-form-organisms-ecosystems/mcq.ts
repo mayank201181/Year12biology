@@ -2076,7 +2076,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Even in healthy capillary beds, osmotic reabsorption at the venular end recovers only ~90% of filtered tissue fluid. The remaining ~10% plus any leaked interstitial proteins must drain into blind-ended lymphatic capillaries and return to the vena cava via the thoracic duct; blocking lymphatics traps that excess fluid in the tissues (lymphoedema). Students often wrongly assume venular osmosis reabsorbs 100% of tissue fluid when plasma albumin is normal.",
+          "Even in healthy capillary beds, osmotic reabsorption at the venular end recovers only ~90% of filtered tissue fluid. The remaining ~10% plus any leaked interstitial proteins must drain into blind-ended lymphatic capillaries and return to the blood at the subclavian veins, mainly via the thoracic duct; blocking lymphatics traps that excess fluid in the tissues (lymphoedema). Students often wrongly assume venular osmosis reabsorbs 100% of tissue fluid when plasma albumin is normal.",
         hints: [
           "What percentage of filtered tissue fluid returns directly into venular capillaries versus draining via lymphatics?",
           "Remember that even with normal plasma albumin, a small fraction of ultrafiltrate relies on lymphatic clearance.",

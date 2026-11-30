@@ -1455,7 +1455,7 @@ export const mcqPapers: Paper[] = [
         question:
           "The **black-throated loon** (*Gavia arctica*) flies rapidly through air and dives deeply through cold lakes. Which pairing accurately links its structural adaptations to the physical properties of **air** and **water**?",
         options: [
-          "Large wings for lift in low-buoyancy air; dense, relatively solid bones, streamlined torso and rear webbed feet for diving in high-viscosity water",
+          "Wings give all lift in low-buoyancy air; dense, relatively solid bones, streamlined torso and rear webbed feet for diving in high-viscosity water",
           "Dense heavy blubber for low-viscosity air; broad flat feathers to reduce buoyancy in low-density water",
           "Thick skeletal marrow for high-buoyancy air; rough scaly skin to increase drag in low-viscosity water",
           "Hollow air-filled bones for high thermal conductivity in air; tiny wings to maximize upward buoyancy in air",
@@ -1466,7 +1466,7 @@ export const mcqPapers: Paper[] = [
           "Recall how the loon solves flight lift in air versus drag and rapid heat loss underwater.",
         ],
         explanation:
-          "Because air offers negligible **buoyancy**, the black-throated loon relies on large wings for aerodynamic lift, while its dense, relatively solid (less air-filled) bones reduce buoyancy for diving; underwater, high **viscosity** creates substantial drag overcome by a streamlined body and posteriorly placed webbed feet (with oil-waterproofed feathers curbing heat loss). Confusing water as having lower viscosity than air is a classic reversal error.",
+          "Because air offers negligible **buoyancy**, the black-throated loon relies on its wings for all aerodynamic lift, while its dense, relatively solid (less air-filled) bones reduce buoyancy for diving; underwater, high **viscosity** creates substantial drag overcome by a streamlined body and posteriorly placed webbed feet (with oil-waterproofed feathers curbing heat loss). Confusing water as having lower viscosity than air is a classic reversal error.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m4-q04",
@@ -2396,7 +2396,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "origins-of-cells-hl",
         question:
-          "Geologists identify **stromatolites** in ancient sedimentary formations dated to approximately **3.4–3.7 billion years ago (Ga)**. What are stromatolites, and what do they demonstrate?",
+          "Geologists identify **stromatolites** in ancient sedimentary formations dated to approximately **3.5 billion years ago (Ga)**. What are stromatolites, and what do they demonstrate?",
         options: [
           "Fossilized eukaryotic animal shells proving multicellular life evolved before prokaryotes",
           "Crystallized viral capsids preserved inside volcanic lava tubes on prebiotic continents",
@@ -2406,10 +2406,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Connect stromatolites to prokaryotic biofilms trapping mineral sediment layer by layer.",
-          "Check the deep-time timeline: eukaryotes appeared ~1.5–2.0 Ga, far later than 3.4–3.7 Ga.",
+          "Check the deep-time timeline: eukaryotes appeared ~1.5–2.0 Ga, far later than ~3.5 Ga.",
         ],
         explanation:
-          "**Stromatolites** (~3.4–3.7 Ga) are **layered fossilized microbial mats** constructed by ancient prokaryotic communities, giving direct morphological fossil evidence of early cellular life. Attributing stromatolites to eukaryotic animals or viruses misses their prokaryotic microbial origin and deep-time chronology.",
+          "**Stromatolites** (~3.5 Ga) are **layered fossilized microbial mats** constructed by ancient prokaryotic communities, giving direct morphological fossil evidence of early cellular life. Attributing stromatolites to eukaryotic animals or viruses misses their prokaryotic microbial origin and deep-time chronology.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m6-q05",
@@ -2419,7 +2419,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "origins-of-cells-hl",
         question:
-          "At deep-sea **alkaline hydrothermal vents ('white smokers')**, warm alkaline vent fluid (pH ≈ 9–11) emerges into mildly acidic early seawater (pH ≈ 5–6) across thin porous iron–sulfur walls. Why is this pH interface considered energetically crucial for early protocells?",
+          "At deep-sea **alkaline hydrothermal vents (e.g. Lost City)**, warm alkaline vent fluid (pH ≈ 9–11) emerges into mildly acidic early seawater (pH ≈ 5–6) across thin porous iron–sulfur walls. Why is this pH interface considered energetically crucial for early protocells?",
         options: [
           "The high alkalinity directly sterilized competing microbes while producing stratospheric ozone",
           "Neutralizing acid with base released visible sunlight required for oxygenic photosynthesis",
@@ -2516,10 +2516,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Recall what protein keeps the dormant prophage silent during lysogeny.",
-          "What happens to that regulatory protein when the host bacterium suffers severe stress such as UV damage or starvation?",
+          "What happens to that regulatory protein when the host bacterium suffers severe stress such as UV DNA damage?",
         ],
         explanation:
-          "During lysogeny, a phage **repressor protein** silences lytic genes. Host stress (such as UV DNA damage or nutrient depletion) causes the **repressor to break down**, so the prophage **excises** from the bacterial chromosome and enters the **lytic cycle** to escape a dying host. Mistaking this regulated switch for direct mechanical rupture by UV light misses the repressor-induction mechanism.",
+          "During lysogeny, a phage **repressor protein** silences lytic genes. Host stress (such as UV or chemical DNA damage) causes the **repressor to break down**, so the prophage **excises** from the bacterial chromosome and enters the **lytic cycle** to escape a dying host. Mistaking this regulated switch for direct mechanical rupture by UV light misses the repressor-induction mechanism.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m6-q10",
@@ -2688,7 +2688,7 @@ export const mcqPapers: Paper[] = [
           "Subtract the 147 bp core wrapped DNA from L_repeat to isolate the linker DNA length.",
         ],
         explanation:
-          "The repeating length per nucleosome is {{L_{repeat} = 3800 / 20 = 190}} bp. Using {{L_{repeat} = 147 + L_{linker}}}, the linker DNA between adjacent beads is {{190 - 147 = 43}} bp. Selecting 190 bp stops at the total repeat length without subtracting the 147 bp wrapped around the histone octamer.",
+          "The repeating length per nucleosome is {{L_{repeat} = 3800 / 20 = 190}} bp. Using {{L_(repeat) = 147 + L_(linker)}}, the linker DNA between adjacent beads is {{190 - 147 = 43}} bp. Selecting 190 bp stops at the total repeat length without subtracting the 147 bp wrapped around the histone octamer.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m6-q18",
