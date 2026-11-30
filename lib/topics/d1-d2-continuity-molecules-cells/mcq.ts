@@ -882,7 +882,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m2-q17",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Distinguish",
         guideRef: "mutations-division-cancer",
         strategy: "Benign vs malignant tumour pathology",

@@ -371,7 +371,7 @@ export const guide: TopicGuide = {
         "- **Antibiotic resistance (e.g. MRSA):** A random mutation (or horizontal plasmid transfer) confers resistance *before* antibiotic exposure. Antibiotics kill susceptible bacteria, releasing resistant cells from competition so resistant alleles rapidly dominate.\n" +
         "- **Galápagos finches (*Geospiza fortis* on Daphne Major):** During the 1977 drought, small soft seeds disappeared; birds with slightly deeper, stronger beaks cracked large hard *Tribulus* seeds, survived, and passed deeper-beak alleles to the next generation.\n" +
         "- **Peppered moths (*Biston betularia*):** Soot-darkened tree trunks in industrial Britain shifted bird predation onto light-coloured moths, raising the frequency of the melanic allele; Clean Air legislation later reversed the trend.\n\n" +
-        "### 2. Sexual Selection & Artificial Selection (SL)\n" +
+        "### 2. Sexual Selection (SL) & Artificial Selection [HL]\n" +
         "- **Sexual selection** favours traits that increase mating success even when they reduce survival (trade-off): **intrasexual competition** (e.g., male stag antlers fighting rivals) and **intersexual mate choice** (e.g., peahens choosing elaborate peacock trains as honest indicators of health).\n" +
         "- **[HL] Artificial selection (selective breeding):** Humans intentionally choose breeding parents with desirable traits over generations (e.g., *Brassica oleracea* bred into broccoli, kale, cabbage, and Brussels sprouts; dairy cattle; high-yield rice). Selection is rapid, but narrowing the breeding pool reduces genetic diversity and elevates **inbreeding depression**.\n\n" +
         "### 3. [HL] Modes of Natural Selection\n" +
