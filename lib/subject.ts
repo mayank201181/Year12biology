@@ -74,8 +74,8 @@ Safety and scope:
   iaTitle: "IB Biology Scientific Investigation (IA)",
   cramBanner: "Stop losing easy IB Biology marks: convert mm ↔ μm (×1000) in magnification, distinguish 'correlation' from 'causation', state H₀ & critical values for χ²/t-tests, and toggle SL/HL anytime.",
   searchPlaceholder: "Search, e.g. “osmosis”, “enzyme”, “respiration”, “cladogram” or “Hardy–Weinberg”",
-  sitcomSeriesName: "IB Biology Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Biology episodes and vertical Concept Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Biology Studio",
+  sitcomBlurb: "Animated IB Biology episodes and vertical Concept Shorts covering every syllabus theme — with examiner mark-scheme traps and pause challenges.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
