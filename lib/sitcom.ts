@@ -140,6 +140,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "YNFWzaO6FNo"
+  },
+  {
+    "num": 9,
+    "topicId": "ep1-ia-investigation",
+    "topicShort": "Year 13 · Internal Assessment (Scientific Investigation)",
+    "title": "Control Freak Lab",
+    "logline": "Dad urges Vani to write a five-thousand-word Biology IA on garden snails and blame human error for weird data — so Atom and the Examiner break down the FA2025 Scientific Investigation's four equal criteria, strict three-thousand-word cap, animal ethics policy, t-test significance language, and directional biological evaluation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/uzOpNLcmELk/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 502,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "uzOpNLcmELk",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 10,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1A & 1B Technique",
+    "title": "Error Bar Detective",
+    "logline": "Dad confiscates Vani's calculator for Paper One and claims overlapping error bars prove big differences — so Atom and the Examiner reveal FA2025 Paper 1A and 1B pacing, magnification conversions, SD error-bar interpretation, percentage change traps, and correlation versus causation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/Rzl88DW1ZWE/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 490,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "Rzl88DW1ZWE",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 11,
+    "topicId": "ep3-paper2-technique",
+    "topicShort": "Year 13 · Paper 2 Command Terms",
+    "title": "Compare, Outline, Explain",
+    "logline": "Dad prints outdated Paper Three option notes and tells Vani to answer Compare and contrast with two separate mini-essays — so Atom and the Examiner master Paper Two's forty-four percent weighting, eighty-mark HL structure, exact command-term mark schemes, and Section B bullet planning.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/Sn4Ru22giX0/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 488,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "Sn4Ru22giX0",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "Peak Metabolism",
+    "logline": "Six weeks before May exams, Dad designs an all-nighter highlighting marathon and expects a Biology data booklet — so Atom and the Examiner map the six-week DP2 cross-theme plan, diagram-from-memory drills, biological maths toolkit, five-minute reading protocol, and peak exam-day pacing.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/Tgnngo8CNcs/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 476,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "Tgnngo8CNcs",
+    "yearLabel": "Year 13"
   }
 ];
 
