@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Under Pressure",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.532,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.371,
+     "cap": "IB Bio Lab B1, Singapore. IB DP Biology 2025 opens **Theme B (3–4): Organisms & Ecosystems**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 10.651,
+     "end": 19.525,
+     "cap": "**Nina:** Rate my sheet, Dr Ho! Lungs suck air in, arteries always carry oxygen, actin shrinks in muscle, and a niche is just a habitat!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 19.805,
+     "end": 25.139,
+     "cap": "**Dr Ho:** Zero out of four, Nina — every line triggers an IB examiner trap.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 25.419,
+     "end": 33.867,
+     "cap": "**ATP:** Lungs have no skeletal muscle — **Boyle's law** pressure drops pull air in! And sarcomeres contract as **actin slides** past **myosin**!",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 34.147,
+     "end": 42.659,
+     "cap": "**Codon:** Arteries carry blood **away** from the heart — the **pulmonary artery** is deoxygenated! High CO₂ shifts Hb **right** to unload **more** O₂!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 42.939,
+     "end": 50.277,
+     "cap": "**Niche:** Redwoods pull xylem columns past **110 m** under tension, phloem flows **bidirectionally**, and a **niche** is a complete functional role!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 50.557,
+     "end": 53.715,
+     "cap": "**Nina:** Pause rolling while I rescue my mock revision sheet!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 53.995,
+     "end": 56.832,
+     "cap": "**CELL DIVISION** — Episode 4: Under Pressure.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "title": "B3.1 Gas exchange, ventilation & Bohr",
+   "short": "B3.1 Gas exchange",
+   "card": true,
+   "start": 58.532,
+   "end": 181.312,
+   "lines": [
+    {
+     "id": "fick",
+     "start": 60.332,
+     "end": 77.377,
+     "cap": "**Dr Ho:** Past a few millimetres, SA:V plummets. By **Fick's principles**, alveoli pack **~70 m²**: thin **type I pneumocytes** (~0.5 µm), moist **type II surfactant** (preventing collapse and IRDS), plus ventilation and capillaries.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "vent",
+     "start": 77.657,
+     "end": 94.148,
+     "cap": "**ATP:** Lungs lack muscle — antagonistic muscles use **Boyle's law** (volume ↑ ⇒ pressure ↓). **Inspiration** contracts the **diaphragm** and **external intercostals** (ribs up and out). Quiet expiration is passive recoil; **forced expiration** contracts **internal intercostals** and **abdominals**!",
+     "who": "atp"
+    },
+    {
+     "id": "spiro",
+     "start": 94.428,
+     "end": 111.921,
+     "cap": "**Nina:** **Spirometers** measure **tidal volume** (~0.5 dm³) and **vital capacity** (VT + IRV + ERV), never **residual volume** (~1.2 dm³). **6** breaths in **30 s** = **12 min⁻¹** × **0.50** = **6.0 dm³ min⁻¹**; **VC = 0.50 + 2.80 + 1.10 = 4.40 dm³**!",
+     "who": "nina"
+    },
+    {
+     "id": "leaf",
+     "start": 112.201,
+     "end": 128.223,
+     "cap": "**Niche:** Leaves pull CO₂ from **0.04%** air via **waxy cuticle**, **palisade**, and airy **spongy mesophyll**. Daylight proton pumps drive **K⁺** into **guard cells**, bowing thickened inner walls open; drought **ABA** drives K⁺ out to close stomata!",
+     "who": "niche"
+    },
+    {
+     "id": "hb",
+     "start": 128.503,
+     "end": 145.612,
+     "cap": "**Codon:** **[HL]** Plasma dissolves barely **3 cm³ O₂ dm⁻³** (we need **~250 cm³ min⁻¹**), so RBCs pack **270 million** **HbA** tetramers (α₂β₂, 4 Fe²⁺ haems, **65×** capacity). **Cooperative binding** creates a **sigmoidal** curve: ~97% at **13 kPa**, unloading steeply at **2–6 kPa**!",
+     "who": "codon"
+    },
+    {
+     "id": "bohr",
+     "start": 145.892,
+     "end": 164.601,
+     "cap": "**Dr Ho:** **[HL]** Tissue CO₂ forms **H⁺ + HCO₃⁻** via **carbonic anhydrase**. H⁺ binds histidine, shifting Hb **right** (higher P₅₀, **lower affinity**) — the **Bohr shift**! From **98%** at **4.0 kPa**, pH 7.4 unloads **24%** (to 74%), while pH 7.2 unloads **46%** (to 52%) — **+22 points** extra O₂!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "fetal",
+     "start": 164.881,
+     "end": 180.412,
+     "cap": "**Codon:** **[HL]** **Fetal Hb (HbF, α₂γ₂)** shifts **left** of HbA — higher affinity pulls O₂ across the placenta at **3–4 kPa**. Monomeric **myoglobin** (1 haem) is **hyperbolic** far left, an emergency muscle O₂ store!",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "circ",
+   "title": "B3.2 Circulation, heart & tissue fluid",
+   "short": "B3.2 Circulation",
+   "card": true,
+   "start": 181.312,
+   "end": 282.308,
+   "lines": [
+    {
+     "id": "vessels",
+     "start": 183.112,
+     "end": 200.307,
+     "cap": "**Dr Ho:** **Arteries** carry blood **away** from the heart (narrow lumen, thick elastic-muscular walls recoiling at **16 kPa**). **Capillaries** (7–8 µm, one-cell **fenestrated**) exchange solutes. **Veins** return blood **toward** the heart (wide lumen, **1–2 kPa**, **pocket valves**). The **pulmonary artery** is deoxygenated!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "double",
+     "start": 200.587,
+     "end": 215.264,
+     "cap": "**ATP:** Fish use **single circulation** (gill capillaries drop pressure). Mammals use **double circulation**: a four-chambered heart with a complete **septum** separates a low-pressure **pulmonary loop** (preventing alveolar oedema) from a thick left-ventricle **systemic loop**!",
+     "who": "atp"
+    },
+    {
+     "id": "coronary",
+     "start": 215.544,
+     "end": 229.283,
+     "cap": "**Nina:** **Coronary arteries** off the aorta feed myocardium. Cholesterol **atherosclerotic plaques** narrow the lumen; rupture forms a **thrombus** clot causing **myocardial infarction** — treated with wire-mesh **stents** or bypass grafts!",
+     "who": "nina"
+    },
+    {
+     "id": "wiggers",
+     "start": 229.563,
+     "end": 246.907,
+     "cap": "**Dr Ho:** **[HL]** One **cardiac cycle** (~0.8 s, 75 bpm) runs passively on pressure crossovers: **atrial systole**; **ventricular systole** slams **AV valves shut (S1 'lub')** then opens **semilunars**; **diastole** snaps **semilunars shut (S2 'dub' + dicrotic notch)** before passive filling!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "cardiacmath",
+     "start": 247.187,
+     "end": 262.717,
+     "cap": "**ATP:** **[HL]** Wiggers math: cycle **0.75 s** → **HR = 60 ÷ 0.75 = 80 bpm**. Stroke volume **72 cm³** → **CO = 80 × 72 = 5,760 cm³ min⁻¹** ÷ 1,000 = **5.76 dm³ min⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "tissue",
+     "start": 262.997,
+     "end": 281.408,
+     "cap": "**Codon:** **[HL]** At the **arteriolar end**, **hydrostatic (4.3 kPa)** beats **oncotic (3.3 kPa** from albumin), filtering fluid out. At the **venular end**, hydrostatic drops (**1.6 < 3.3 kPa**), so **90%** returns by osmosis and **10%** drains via **lymphatics** and the thoracic duct. Low albumin causes **oedema**!",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "plants",
+   "title": "B3.2 Xylem tension & phloem flow",
+   "short": "B3.2 Plant transport",
+   "card": true,
+   "start": 282.308,
+   "end": 377.651,
+   "lines": [
+    {
+     "id": "xylem",
+     "start": 284.108,
+     "end": 297.292,
+     "cap": "**Niche:** Redwoods lift water past **110 m**, beating Earth's **10.3 m** vacuum limit! **Xylem vessels** are **dead, hollow** continuous pipes without end walls, reinforced by **lignin** rings resisting inward collapse under tension, with lateral **pits**.",
+     "who": "niche"
+    },
+    {
+     "id": "cohtens",
+     "start": 297.572,
+     "end": 311.673,
+     "cap": "**ATP:** **Cohesion–tension** is **passive and unidirectional** (roots → leaves). Leaf evaporation creates curved-meniscus **negative pressure (tension)**; H-bonds supply **cohesion** (unbroken column) and **adhesion** to hydrophilic cellulose and lignin walls!",
+     "who": "atp"
+    },
+    {
+     "id": "potometer",
+     "start": 311.953,
+     "end": 328.956,
+     "cap": "**Nina:** A **potometer** measures **water uptake** (>95% transpires). Light, heat, and wind raise rate; humidity lowers it! **r = 0.50 mm** → **A = 0.785 mm²**; **40 mm** in **10 min** → **V = 31.4 mm³** → **3.14 mm³ min⁻¹**!",
+     "who": "nina"
+    },
+    {
+     "id": "phloem",
+     "start": 329.236,
+     "end": 345.599,
+     "cap": "**Dr Ho:** **[HL]** **Phloem** uses living **sieve tube elements** (perforated **sieve plates**, no nucleus) sustained via **plasmodesmata** by mitochondria-rich **companion cells**. They ship non-reducing **sucrose** (>0.5 mol dm⁻³) — inert in transit, unlike reactive glucose!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "munch",
+     "start": 345.879,
+     "end": 362.327,
+     "cap": "**ATP:** **[HL]** **Münch pressure-flow**: at a **source** (leaf or spring tuber), companion cells burn **ATP** to load **sucrose**, drawing xylem water by osmosis for **high hydrostatic pressure**. Unloading at a **sink** (shoot, fruit, root) into respiration or **starch** lets water exit — **bidirectional** flow!",
+     "who": "atp"
+    },
+    {
+     "id": "aphid",
+     "start": 362.607,
+     "end": 376.751,
+     "cap": "**Niche:** **[HL]** Laser-severed **aphid stylets** exude pure sap under positive pressure! Four contrasts: xylem is **dead, negative tension, unidirectional, passive**; phloem is **living, positive pressure, bidirectional, ATP-loaded**!",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "muscle",
+   "title": "B3.3 Sarcomeres & sliding filaments [HL]",
+   "short": "B3.3 Muscles [HL]",
+   "card": true,
+   "start": 377.651,
+   "end": 490.02,
+   "lines": [
+    {
+     "id": "fibre",
+     "start": 379.451,
+     "end": 396.837,
+     "cap": "**Dr Ho:** **[HL]** Multinucleated **muscle fibres** pack a **sarcolemma** with **T-tubules**, Ca²⁺-storing **sarcoplasmic reticulum**, and Z-line **sarcomeres**: thin **actin** (**tropomyosin + troponin**), thick **myosin** on the **M-line** (**ATPase** heads), plus elastic **titin** springs!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "bands",
+     "start": 397.117,
+     "end": 408.957,
+     "cap": "**ATP:** **[HL]** Muscles shorten **40%**, yet neither filament shrinks — actin **slides** inward! The **A-band** (myosin length) **stays constant**, while **I-band**, **H-zone**, and **Z–Z length** all shrink equally: **ΔL = ΔI = ΔH**!",
+     "who": "atp"
+    },
+    {
+     "id": "sarcmath",
+     "start": 409.237,
+     "end": 426.176,
+     "cap": "**Nina:** **[HL]** Math: a **2.60 µm** sarcomere (**A = 1.60 µm**, **H = 0.70 µm**) shortens to **2.10 µm** (ΔL = **0.50 µm**). New **A-band = 1.60 µm**, **H-zone = 0.20 µm**, combined **I-band = 2.10 − 1.60 = 0.50 µm**!",
+     "who": "nina"
+    },
+    {
+     "id": "cycle1",
+     "start": 426.456,
+     "end": 441.581,
+     "cap": "**Codon:** **[HL]** Steps 1–4: T-tubule impulses release SR **Ca²⁺**, binding **troponin** (never tropomyosin!) to move **tropomyosin** off actin. Cocked myosin (**ADP + Pi**) forms **cross-bridges**, releasing Pi and ADP for the **~45° power stroke** toward the M-line!",
+     "who": "codon"
+    },
+    {
+     "id": "cycle2",
+     "start": 441.861,
+     "end": 457.328,
+     "cap": "**ATP:** **[HL]** Steps 5–7: binding **fresh ATP** detaches myosin (no ATP after death → **rigor mortis**!). Myosin **ATPase** hydrolyses ATP to **re-cock** the head. **Ca²⁺-ATPase** pumps relax the fibre — **botulinum toxin** blocks ACh, causing flaccid paralysis!",
+     "who": "atp"
+    },
+    {
+     "id": "joints",
+     "start": 457.608,
+     "end": 474.739,
+     "cap": "**Dr Ho:** **[HL]** Muscles only **pull**, never push — acting in **antagonistic pairs** (biceps flexor vs triceps extensor at the elbow hinge; hip ball-and-socket). **Synovial joints** unite **hyaline cartilage**, **synovial fluid**, bone-to-bone **ligaments**, and muscle-to-bone **tendons**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "loco",
+     "start": 475.019,
+     "end": 489.12,
+     "cap": "**Niche:** **[HL]** Form matches medium: swimmers evolve **streamlined** bodies, flippers, and swim bladders or blubber; land animals use endoskeletal levers; **sessile** plants, corals, and barnacles save energy and disperse via seeds, spores, or planktonic larvae!",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "title": "B4.1–B4.2 Adaptations, biomes & niches",
+   "short": "B4.1–B4.2 Ecology",
+   "card": true,
+   "start": 490.02,
+   "end": 607.573,
+   "lines": [
+    {
+     "id": "tolerance",
+     "start": 491.82,
+     "end": 508.737,
+     "cap": "**Niche:** Species have an abiotic **range of tolerance** (optimal, stress, intolerance) mapped with **belt transects**. **Coral reefs** need shallow clear seas (**20–28 °C**, **32–42‰**, **pH 8.1–8.4**) for photosynthetic **zooxanthellae** and **CaCO₃** skeletons!",
+     "who": "niche"
+    },
+    {
+     "id": "xerohalo",
+     "start": 509.017,
+     "end": 527.705,
+     "cap": "**Dr Ho:** **Xerophytes** (marram grass, cacti) use rolled leaves, sunken stomata, **trichomes**, thick cuticles, spines, and night **CAM**. **Halophytes** — like Singapore's Sungei Buloh mangroves — use root **ultrafiltration**, **salt glands**, organic osmolytes, and vertical **pneumatophores**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "biomes",
+     "start": 527.985,
+     "end": 544.497,
+     "cap": "**Niche:** **Whittaker charts** map **temperature** vs **precipitation** across six biomes: **tropical rainforest** (drip tips, buttress roots), **hot desert**, **temperate deciduous**, **taiga**, **tundra** (permafrost), and **grassland/savanna**. Matching biomes drive **convergent evolution** — cacti vs African Euphorbia!",
+     "who": "niche"
+    },
+    {
+     "id": "metabolic",
+     "start": 544.777,
+     "end": 560.372,
+     "cap": "**Codon:** A **niche** is a complete functional role! Oxygen niches: **obligate aerobes**, **obligate anaerobes** (Clostridium), and **facultative anaerobes** (yeast, E. coli). Nutrition: **photoautotrophs**, **holozoic** animals, **saprotrophs** (external enzymes), and **mixotrophs** (Euglena, nitrogen-trapping pitcher plants)!",
+     "who": "codon"
+    },
+    {
+     "id": "dentition",
+     "start": 560.652,
+     "end": 577.057,
+     "cap": "**Nina:** Fossil **dentition** reveals diet: **herbivores** have ridged molars and a **diastema**; **carnivores** have canines and shearing **carnassials**; **omnivores** have generalized teeth. Plants deploy spines and toxic **secondary metabolites** (alkaloids, tannins), countered by detox enzymes!",
+     "who": "nina"
+    },
+    {
+     "id": "connell",
+     "start": 577.337,
+     "end": 593.785,
+     "cap": "**Dr Ho:** In Connell's barnacles, **abiotic desiccation** limits **Semibalanus** high up, while **competition** squeezes **Chthamalus** from its broad **fundamental niche** into a narrow **realized niche**! By **Gause's competitive exclusion** (Paramecium), identical niches need **resource partitioning** to coexist!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "nichemath",
+     "start": 594.065,
+     "end": 606.673,
+     "cap": "**Niche:** Math: species A spans **5‰–45‰** salinity alone (**fundamental = 40‰**), but **29‰–45‰** with competitor B (**realized = 16‰**). Lost = **24‰** → **(24 ÷ 40) × 100 = 60%** lost!",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 607.573,
+   "end": 694.729,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 609.373,
+     "end": 615.496,
+     "cap": "**Dr Ho:** Four IB memory hooks and six Theme B (3–4) examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 615.776,
+     "end": 630.389,
+     "cap": "**Nina:** **EXternal** pulls ribs EXternally; **INternal** pulls IN! **CADET faces RIGHT** for Bohr! **LUB = Lower AV**, **DUB = Departing Semilunar**! **A = Always same; I & H = Inwardly halving**!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 630.669,
+     "end": 639.8,
+     "cap": "**ATP:** Trap 1 (SL): saying lungs 'suck air in', omitting **external** vs **internal** intercostals, or skipping **cm³ → dm³** (÷ 1,000) and per-minute scaling!",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 640.08,
+     "end": 650.363,
+     "cap": "**Niche:** Trap 2 (SL): swapping **type I** (diffusion) and **type II** (surfactant) pneumocytes, saying arteries always carry O₂, or forgetting potometers measure **water uptake**!",
+     "who": "niche"
+    },
+    {
+     "id": "t3",
+     "start": 650.643,
+     "end": 661.416,
+     "cap": "**Codon:** Trap 3 (HL): thinking a rightward **Bohr shift** raises affinity (right = **lower affinity = more O₂ unloaded**!), or saying heart valves open actively instead of **passively**!",
+     "who": "codon"
+    },
+    {
+     "id": "t4",
+     "start": 661.696,
+     "end": 672.299,
+     "cap": "**Dr Ho:** Trap 4 (HL): calling xylem active or phloem dead and downward-only — xylem is **dead, passive tension**; phloem is **living, ATP-loaded, bidirectional pressure**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t5",
+     "start": 672.579,
+     "end": 685.144,
+     "cap": "**ATP:** Trap 5 (HL): writing actin/myosin shrink (**A-band stays constant**), Ca²⁺ binds tropomyosin (it binds **troponin**!), or forgetting ATP **detaches** and **re-cocks** myosin!",
+     "who": "atp"
+    },
+    {
+     "id": "t6",
+     "start": 685.424,
+     "end": 693.829,
+     "cap": "**Nina:** Trap 6 (SL): equating **niche** with physical **habitat**, or assuming overlapping niches always cause extinction while forgetting **resource partitioning**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 694.729,
+   "end": 833.007,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 696.529,
+     "end": 703.569,
+     "cap": "**Nina:** Five rapid IB Theme B (3–4) questions! Call out each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 703.849,
+     "end": 712.767,
+     "cap": "**ATP:** Question 1 (SL): A student takes **14 breaths min⁻¹** with tidal volume **0.45 dm³**. Calculate pulmonary ventilation rate in **dm³ min⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 717.047,
+     "end": 722.359,
+     "cap": "**ATP:** **VE = 0.45 × 14 = 6.3 dm³ min⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 722.639,
+     "end": 731.812,
+     "cap": "**Codon:** Question 2 (HL): Sprinting raises blood CO₂ and lowers pH. Which way does adult Hb shift, and how does that affect O₂ unloading?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 736.092,
+     "end": 741.212,
+     "cap": "**Codon:** **Bohr shift RIGHT** — lower O₂ affinity unloads **more O₂** to respiring muscles at the same pO₂!",
+     "who": "codon"
+    },
+    {
+     "id": "q3",
+     "start": 741.492,
+     "end": 752.351,
+     "cap": "**Dr Ho:** Question 3 (HL): Heart rate is **150 beats min⁻¹** and stroke volume is **120 cm³**. Calculate cardiac output in **dm³ min⁻¹**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a3",
+     "start": 756.631,
+     "end": 764.439,
+     "cap": "**Nina:** **CO = 150 × 120 = 18,000 cm³ min⁻¹** ÷ 1,000 = **18 dm³ min⁻¹**!",
+     "who": "nina"
+    },
+    {
+     "id": "q4",
+     "start": 764.719,
+     "end": 776.345,
+     "cap": "**ATP:** Question 4 (HL): A relaxed **2.50 µm** sarcomere (**A = 1.60 µm**, **H = 0.60 µm**) contracts by **0.40 µm**. Find the new **A-band** and **H-zone**!",
+     "who": "atp"
+    },
+    {
+     "id": "a4",
+     "start": 780.625,
+     "end": 786.129,
+     "cap": "**Dr Ho:** **A-band stays 1.60 µm** (constant); **H-zone = 0.60 − 0.40 = 0.20 µm**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "q5",
+     "start": 786.409,
+     "end": 797.161,
+     "cap": "**Niche:** Question 5 (SL): Barnacle X spans **0.5 m–3.5 m** alone, but **2.3 m–3.5 m** with competitor Y. What % of its fundamental niche width is realized?",
+     "who": "niche"
+    },
+    {
+     "id": "a5",
+     "start": 801.441,
+     "end": 808.353,
+     "cap": "**Niche:** Fundamental = **3.0 m**; realized = **1.2 m** → **(1.2 ÷ 3.0) × 100 = 40%**!",
+     "who": "niche"
+    },
+    {
+     "id": "outro",
+     "start": 808.633,
+     "end": 817.017,
+     "cap": "**Dr Ho:** Strong IB physiology and ecology. Open **Practise** for drills, flashcards, and AI-marked Paper 2 exam questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 817.297,
+     "end": 824.529,
+     "cap": "**ATP:** Five out of five, Nina! Boyle's law locked, Bohr shifted right, A-band constant, and niches partitioned — exam-ready!",
+     "who": "atp"
+    },
+    {
+     "id": "sting2",
+     "start": 824.809,
+     "end": 831.807,
+     "cap": "**Nina:** Wait — I almost wrote that redwoods use tiny vacuum pumps in their xylem! Erasing fast — see you in Theme C!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 833.007
+}

@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Branching Out",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.081,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.52,
+     "cap": "IB Bio Lab B1, Singapore. IB DP Biology 2025 moves to **Theme A (3–4): Organisms & Ecosystems**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 10.8,
+     "end": 24.261,
+     "cap": "**Nina:** Rate my poster, Dr Ho! **Homo Sapiens** has the biggest genome, Bacteria and Archaea are sisters, insect and bat wings are homologous, and **Simpson's D = 0.23**!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 24.541,
+     "end": 29.789,
+     "cap": "**Dr Ho:** Zero out of four, Nina — every claim hits an IB examiner trap.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 30.069,
+     "end": 40.779,
+     "cap": "**ATP:** An adder's-tongue fern has **1,260 chromosomes**, horse (**64**) plus donkey (**62**) makes a sterile **63-chromosome mule**, and **Homo sapiens** is lowercase!",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 41.059,
+     "end": 49.464,
+     "cap": "**Codon:** rRNA puts **Archaea** sister to **Eukarya**, insect wings are **analogous**, and human chromosome 2 fused from two ape chromosomes!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 49.744,
+     "end": 56.4,
+     "cap": "**Niche:** And **Simpson's reciprocal index D** never drops below **1** — **0.23** means you flipped the fraction!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 56.68,
+     "end": 60.243,
+     "cap": "**Nina:** Cut rolling — help me peel this poster off before Period 2!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 60.523,
+     "end": 63.381,
+     "cap": "**CELL DIVISION** — Episode 2: Branching Out.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "diversity",
+   "title": "A3.1 Species, karyograms & barcodes",
+   "short": "A3.1 Diversity",
+   "card": true,
+   "start": 65.081,
+   "end": 183.768,
+   "lines": [
+    {
+     "id": "var",
+     "start": 66.881,
+     "end": 79.767,
+     "cap": "**Dr Ho:** **Continuous variation** forms a bell curve from **polygenic** genes plus environment, like height. **Discontinuous variation** yields discrete groups from few genes, like **ABO blood groups**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "species",
+     "start": 80.047,
+     "end": 95.108,
+     "cap": "**ATP:** Ernst Mayr's **biological species concept** requires interbreeding for **fertile offspring**. Horse (**2n = 64**) plus donkey (**62**) yields a **63-chromosome mule** — odd chromosomes fail meiosis I, causing sterility!",
+     "who": "atp"
+    },
+    {
+     "id": "limits",
+     "start": 95.388,
+     "end": 105.649,
+     "cap": "**Niche:** Four limits break it: **asexual** bacteria, prokaryotic **horizontal gene transfer**, **extinct fossils**, plus **hybrids** (oaks, grolar bears) and isolated populations.",
+     "who": "niche"
+    },
+    {
+     "id": "binom",
+     "start": 105.929,
+     "end": 119.22,
+     "cap": "**Nina:** Linnaeus's **binomial** writes **Genus species** (**Pan troglodytes**, **Pan paniscus**). A **dichotomous key** uses paired couplets: jointed legs, 3 pairs, scaleless wings → **Apis mellifera**!",
+     "who": "nina"
+    },
+    {
+     "id": "genome",
+     "start": 119.5,
+     "end": 137.441,
+     "cap": "**Codon:** A **genome** is all an organism's DNA: shared loci give **unity**; **alleles** and **SNPs** give **diversity**. Size never tracks complexity: human **46** (**3.1 Gbp**), chimp **48**, fern **Ophioglossum 1,260**, **Paris japonica 149 Gbp**!",
+     "who": "codon"
+    },
+    {
+     "id": "karyo",
+     "start": 137.721,
+     "end": 153.785,
+     "cap": "**Dr Ho:** A **karyogram** sorts stained **metaphase** chromosomes by size, centromere, and **G-bands**. Scan: 21 pairs + **3 copies at 21** + **XX** = **47**, female **trisomy 21 (Down syndrome)** from **non-disjunction**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "barcode",
+     "start": 154.065,
+     "end": 168.807,
+     "cap": "**Niche:** **[HL]** **DNA barcoding** sequences one marker — animal **COI** or plant **rbcL/matK** — to spot **cryptic species**. **eDNA** sequences shed mucus from 2 L of seawater to detect sharks non-invasively!",
+     "who": "niche"
+    },
+    {
+     "id": "fusion",
+     "start": 169.087,
+     "end": 182.868,
+     "cap": "**Codon:** **[HL]** Apes have **2n = 48**, humans **46**, because ape **2A and 2B** fused into **human chromosome 2**! Proofs: matching **G-bands**, internal **TTAGGG telomeres** at **2q13**, and an **inactive centromere**!",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "cladistics",
+   "title": "A3.2 Cladistics, domains & clocks [HL]",
+   "short": "A3.2 Cladistics [HL]",
+   "card": true,
+   "start": 183.768,
+   "end": 298.825,
+   "lines": [
+    {
+     "id": "clade",
+     "start": 185.568,
+     "end": 203.381,
+     "cap": "**Dr Ho:** **[HL]** Linnaeus's ranks (**Dear King Philip Came Over For Good Soup**) allow **polyphyletic** lookalikes or **paraphyletic** cuts (Reptilia minus birds). **Cladistics** builds **monophyletic clades**: one ancestor plus **ALL** descendants (**one-snip test**) via **synapomorphies**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "domains",
+     "start": 203.661,
+     "end": 219.832,
+     "cap": "**Codon:** **[HL]** Woese's **16S/18S rRNA** split **three domains**: **Bacteria** (**70S**, **peptidoglycan**, **ester** lipids), **Archaea** (no peptidoglycan, **ether** branched lipids, histones), **Eukarya** (nucleus, **80S**). **Archaea is sister to Eukarya**!",
+     "who": "codon"
+    },
+    {
+     "id": "tree",
+     "start": 220.112,
+     "end": 235.195,
+     "cap": "**Niche:** **[HL]** On a rooted **cladogram**, each **node** is a speciation **MRCA** (**k** taxa → **k − 1** nodes: 5 vertebrates, 4 nodes). **Shark** is **outgroup**, **Lizard & Bird** are **sisters**, **parsimony** picks fewest changes, and node rotation changes nothing.",
+     "who": "niche"
+    },
+    {
+     "id": "primate",
+     "start": 235.475,
+     "end": 250.301,
+     "cap": "**Nina:** **[HL]** In a 500 bp primate matrix, **Human–Chimp** differ by **6 bp** (**sisters**); **Gorilla** by **10**; **Orangutan** by **18–19** (**outgroup**). Gorilla + Orangutan excludes Human & Chimp — **paraphyletic**, NOT a clade!",
+     "who": "nina"
+    },
+    {
+     "id": "clock",
+     "start": 250.581,
+     "end": 268.203,
+     "cap": "**ATP:** **[HL]** **Molecular clocks** track neutral substitutions calibrated by **dated fossils**. Species A & B split **40 Ma** ago with **20 bp** differences → pairwise **r = 0.50/Ma**. Species C & D (**14 bp**) diverged **14 ÷ 0.50 = 28 Ma** ago!",
+     "who": "atp"
+    },
+    {
+     "id": "clocktrap",
+     "start": 268.483,
+     "end": 282.328,
+     "cap": "**Dr Ho:** **[HL]** Watch the **factor-of-2 trap**! Pairwise rate uses **t = d ÷ r**, but a **per-lineage rate (r_L)** mutates BOTH branches, so **t = d ÷ (2 r_L)**. Rates vary by gene and selection.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "figwort",
+     "start": 282.608,
+     "end": 297.925,
+     "cap": "**Codon:** **[HL]** For 200 years, **foxgloves** and **snapdragons** sat in **figworts (Scrophulariaceae)**. Chloroplast DNA (**rbcL, ndhF, rps2**) exposed those bee-pollinated flowers as **analogous**, moving **>80%** of genera into **Plantaginaceae**!",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "evolution",
+   "title": "A4.1 Evolution, homology & speciation",
+   "short": "A4.1 Evolution",
+   "card": true,
+   "start": 298.825,
+   "end": 428.008,
+   "lines": [
+    {
+     "id": "evol",
+     "start": 300.625,
+     "end": 317.927,
+     "cap": "**Dr Ho:** **Evolution** is heritable change in a **population's allele frequencies** via Darwin and Wallace's **natural selection** — individuals NEVER evolve! **Selective breeding** shaped wild mustard (**Brassica oleracea**) into broccoli, cabbage, kale, and cauliflower, and wolves into dogs.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "homolog",
+     "start": 318.207,
+     "end": 333.823,
+     "cap": "**ATP:** **Homologous structures** inherit one bone plan via **divergent evolution** — the tetrapod **pentadactyl limb** (humerus, radius/ulna, carpals, metacarpals, five phalanges) grasping (**human**), flying (**bat**), swimming (**whale**), and running (**horse**)!",
+     "who": "atp"
+    },
+    {
+     "id": "analog",
+     "start": 334.103,
+     "end": 347.649,
+     "cap": "**Niche:** **Analogous structures** evolve independently under similar selection (**convergent evolution**): streamlined **sharks, ichthyosaurs, and dolphins**, or chitin **insect wings** vs vertebrate wings — bird and bat forelimbs are homologous as limbs, not wings.",
+     "who": "niche"
+    },
+    {
+     "id": "allo",
+     "start": 347.929,
+     "end": 366.937,
+     "cap": "**Dr Ho:** Four steps of **allopatric speciation**: the **Congo River** (~1–2 Ma ago) (1) **halted gene flow**; (2) independent **mutations, drift, and selection** acted on each bank; (3) **allele frequencies diverged**; (4) **reproductive isolation** split chimpanzees (**Pan troglodytes**) and bonobos (**Pan paniscus**)!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "symp",
+     "start": 367.217,
+     "end": 382.193,
+     "cap": "**Niche:** **[HL]** **Sympatric speciation** acts in the **same habitat**: **temporal isolation** (Lord Howe Island soil pH shifted **Howea** palm flowering by **~6 weeks**) or **behavioural isolation** (Hawaiian **Drosophila** dances, African cichlids).",
+     "who": "niche"
+    },
+    {
+     "id": "rad",
+     "start": 382.473,
+     "end": 396.041,
+     "cap": "**Nina:** **[HL]** **Adaptive radiation** diversifies one ancestor into vacant niches — **Darwin's finches** on the Galápagos radiated into **>14 species** with heavy seed-crushing and slender probing beaks!",
+     "who": "nina"
+    },
+    {
+     "id": "poly",
+     "start": 396.321,
+     "end": 410.785,
+     "cap": "**Codon:** **[HL]** Plant **polyploidy** doubles chromosome sets via **non-disjunction**! Cross grass P (**2n = 14**) with Q (**16**): sterile F₁ has **15 unpaired**. Spontaneous **allopolyploidy** doubles it to **4n = 30** (**15 pairs**) — instantly fertile!",
+     "who": "codon"
+    },
+    {
+     "id": "polyback",
+     "start": 411.065,
+     "end": 427.108,
+     "cap": "**ATP:** **[HL]** Backcross **4n = 30** (**n = 15**) with P (**n = 7**): **22 chromosomes** — **sterile**, locking sympatric isolation! Examples: **bread wheat (Triticum aestivum, 6n = 42)**, **Allium**, **Persicaria** — plants self-pollinate; mammals fail X/Y balance!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "biodiversity",
+   "title": "A4.2 Biodiversity & Simpson's index",
+   "short": "A4.2 Simpson's D",
+   "card": true,
+   "start": 428.008,
+   "end": 522.412,
+   "lines": [
+    {
+     "id": "levels",
+     "start": 429.808,
+     "end": 442.139,
+     "cap": "**Niche:** **Biodiversity** has three levels: **ecosystem diversity** (mangroves, reefs, dipterocarp forests), **species diversity** (**richness** plus **evenness**), and **genetic diversity** giving resilience.",
+     "who": "niche"
+    },
+    {
+     "id": "crisis",
+     "start": 442.419,
+     "end": 461.149,
+     "cap": "**Dr Ho:** Over **540 Ma**, life rose despite five mass extinctions (**66 Ma** asteroid). Today IPBES and IUCN report extinctions **100–1,000×** background — claiming the **North Island giant moa**, **Caribbean monk seal**, and Asian **dipterocarp forests**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hippo",
+     "start": 461.429,
+     "end": 476.448,
+     "cap": "**Nina:** Five drivers — **HIPPO + Climate**: **Habitat destruction** (#1), **Invasive species** (Guam brown tree snake, cane toad), **Pollution**, **Population growth**, **Overexploitation**, plus **Climate change** bleaching reefs!",
+     "who": "nina"
+    },
+    {
+     "id": "plotab",
+     "start": 476.728,
+     "end": 489.571,
+     "cap": "**ATP:** Compare two **100-tree, 5-species** plots! **Plot A** has **20 each**; **Plot B** has **80 of one invasive** and **5 each** of four others. Blight wipes 80% of Plot B while Plot A keeps 80% — richness misses evenness!",
+     "who": "atp"
+    },
+    {
+     "id": "formula",
+     "start": 489.851,
+     "end": 506.448,
+     "cap": "**Dr Ho:** **Simpson's reciprocal index**: **D = N(N − 1) ÷ Σ n(n − 1)**, minimum **1** (monoculture); higher **D** = higher diversity! Plot A scores **9,900 ÷ 1,900 = 5.21**; Plot B drops to **9,900 ÷ 6,400 = 1.55**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "tidepool",
+     "start": 506.728,
+     "end": 521.512,
+     "cap": "**Nina:** Tide-pool table: **12** limpets (**132**), **10** barnacles (**90**), **8** periwinkles (**56**), **10** anemones (**90**). **N = 40** → **1,560 ÷ 368 = 4.24**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "conservation",
+   "title": "A4.2 Conservation & EDGE priority",
+   "short": "A4.2 Conservation",
+   "card": true,
+   "start": 522.412,
+   "end": 586.517,
+   "lines": [
+    {
+     "id": "insitu",
+     "start": 524.212,
+     "end": 540.361,
+     "cap": "**Niche:** **In-situ conservation** protects natural habitats — parks, MPAs, **rewilding**, and Singapore's **Bukit Timah** (163 ha, more tree species than North America!) linked via **Eco-Link@BKE**. Keeps food webs intact, though poaching and climate threaten.",
+     "who": "niche"
+    },
+    {
+     "id": "exsitu",
+     "start": 540.641,
+     "end": 557.452,
+     "cap": "**ATP:** **Ex-situ conservation** acts outside habitats: zoos, studbooks, cryopreservation, and **Svalbard Seed Vault** (**>1.2 million** samples at **−18 °C**). Saves tiny populations, but risks inbreeding and fails **recalcitrant tropical seeds** like dipterocarps!",
+     "who": "atp"
+    },
+    {
+     "id": "edge",
+     "start": 557.732,
+     "end": 571.577,
+     "cap": "**Codon:** **EDGE** prioritises species both **Evolutionarily Distinct** (isolated branch) AND **Globally Endangered** — Singapore's **Sunda pangolin (Manis javanica)** in **Pholidota**, plus **Chinese giant salamander**, **pygmy hippo**, and **kakapo**!",
+     "who": "codon"
+    },
+    {
+     "id": "blend",
+     "start": 571.857,
+     "end": 585.617,
+     "cap": "**Dr Ho:** In IB evaluations, blend both: keep **in-situ reserves** primary for ecosystems and gene flow, back them with **ex-situ vaults and studbooks**, and guide budgets via **EDGE** and **genetic diversity**!",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 586.517,
+   "end": 659.124,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 588.317,
+     "end": 594.355,
+     "cap": "**Dr Ho:** Four Theme A (3–4) memory hooks and six IB examiner traps — lock them in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 594.635,
+     "end": 606.027,
+     "cap": "**Nina:** **Dear King Philip Came Over For Good Soup**; **Bacteria = Ester + Peptidoglycan** vs **Archaea = Ether**; **HIPPO + Climate**; and **EDGE = Unique Branch + High Risk**!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 606.307,
+     "end": 613.987,
+     "cap": "**ATP:** Trap 1 (SL): write **Homo sapiens** lowercase, and count trisomy 21 as **47**, never 49!",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 614.267,
+     "end": 623.141,
+     "cap": "**Codon:** Trap 2 (SL): big genomes never mean 'more evolved' — quote **Ophioglossum** (**1,260**) and **Paris japonica** (**149 Gbp**)!",
+     "who": "codon"
+    },
+    {
+     "id": "t3",
+     "start": 623.421,
+     "end": 630.76,
+     "cap": "**Niche:** Trap 3 (HL): clades MUST include **ALL** descendants! Never judge by adjacent tips: trace to the **highest shared node**.",
+     "who": "niche"
+    },
+    {
+     "id": "t4",
+     "start": 631.04,
+     "end": 639.509,
+     "cap": "**Dr Ho:** Trap 4 (HL): double any **per-lineage clock rate** (**t = d ÷ 2 r_L**), and pair **Archaea with Eukarya**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t5",
+     "start": 639.789,
+     "end": 648.28,
+     "cap": "**ATP:** Trap 5 (SL): split **homologous** (divergent) from **analogous** (convergent), and state **halts gene flow** → **reproductive isolation**!",
+     "who": "atp"
+    },
+    {
+     "id": "t6",
+     "start": 648.56,
+     "end": 658.224,
+     "cap": "**Nina:** Trap 6 (SL): never invert **Simpson's D** below 1, never drop **− 1**, and include **evenness, genetic, and ecosystem diversity**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 659.124,
+   "end": 788.911,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 660.924,
+     "end": 666.812,
+     "cap": "**Nina:** Five rapid Theme A (3–4) questions! Call out each answer before the ring closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 667.092,
+     "end": 674.985,
+     "cap": "**ATP:** Question 1 (SL): Dogs have diploid **2n = 78**. How many chromosomes are in one haploid sperm?",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 679.265,
+     "end": 684.727,
+     "cap": "**ATP:** Meiosis halves **2n**: **78 ÷ 2 = 39 chromosomes**!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 685.007,
+     "end": 693.476,
+     "cap": "**Codon:** Question 2 (HL): A bifurcating rooted cladogram has **7 species**. How many internal nodes, and which domain is sister to **Eukarya**?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 697.756,
+     "end": 702.684,
+     "cap": "**Codon:** **k − 1 = 6 internal nodes**, and **Archaea** is sister to **Eukarya**!",
+     "who": "codon"
+    },
+    {
+     "id": "q3",
+     "start": 702.964,
+     "end": 715.167,
+     "cap": "**Dr Ho:** Question 3 (HL): At **0.50 pairwise substitutions per Ma**, Species E and F differ by **32 nucleotides**. When did they diverge?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a3",
+     "start": 719.447,
+     "end": 725.185,
+     "cap": "**Nina:** **t = 32 ÷ 0.50 = 64 million years ago**!",
+     "who": "nina"
+    },
+    {
+     "id": "q4",
+     "start": 725.465,
+     "end": 736.175,
+     "cap": "**Dr Ho:** Question 4 (HL): Plant X (**2n = 10**) crosses with Y (**2n = 18**). After allopolyploid doubling, how many chromosomes are in a fertile cell?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a4",
+     "start": 740.455,
+     "end": 746.577,
+     "cap": "**Codon:** Gametes **5 + 9 = 14** in the sterile F₁; doubling gives **28 chromosomes**!",
+     "who": "codon"
+    },
+    {
+     "id": "q5",
+     "start": 746.857,
+     "end": 755.071,
+     "cap": "**Niche:** Question 5 (SL): A stream quadrat holds **6** mayflies, **4** caddisflies, and **2** stoneflies. Calculate **Simpson's D**!",
+     "who": "niche"
+    },
+    {
+     "id": "a5",
+     "start": 759.351,
+     "end": 769.079,
+     "cap": "**Niche:** **N = 12** → **132**; **Σ n(n−1) = 30 + 12 + 2 = 44**; **D = 132 ÷ 44 = 3**!",
+     "who": "niche"
+    },
+    {
+     "id": "outro",
+     "start": 769.359,
+     "end": 775.311,
+     "cap": "**Dr Ho:** Sharp work. Open **Practise** for drills, flashcards, and AI-marked Paper 2 questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 775.591,
+     "end": 781.799,
+     "cap": "**Niche:** Five out of five, Nina! Lowercase **Homo sapiens**, **Archaea** beside **Eukarya**, and **D ≥ 1**!",
+     "who": "niche"
+    },
+    {
+     "id": "sting2",
+     "start": 782.079,
+     "end": 787.711,
+     "cap": "**Nina:** Almost called a fern more evolved than Dr Ho — printing my fixed poster before Theme B!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 788.911
+}

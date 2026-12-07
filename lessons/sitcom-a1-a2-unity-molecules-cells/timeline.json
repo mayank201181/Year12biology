@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Polar Opposites",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.383,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.773,
+     "cap": "IB Bio Lab B1, Singapore. IB DP Biology 2025 opens with **Theme A (1–2): Molecules & Cells**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 10.053,
+     "end": 24.539,
+     "cap": "**Nina:** Rate my sheet, Dr Ho! H-bonds hold O to H inside water, extra lenses let light microscopes see 25 nm ribosomes, and antibiotics burst flu capsids. Easy 7?",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 24.819,
+     "end": 31.581,
+     "cap": "**Dr Ho:** Three IB examiner traps in ten seconds, Nina — SL and HL marks gone on sight.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 31.861,
+     "end": 39.819,
+     "cap": "**ATP:** Inside one H₂O are **polar covalent** bonds! **Hydrogen bonds** form **between** neighbouring polar water molecules.",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 40.099,
+     "end": 49.379,
+     "cap": "**Codon:** DNA runs **antiparallel** (**5' → 3'** vs **3' ← 5'**), zipped by **2 H-bonds** in **A=T** and **3** in **C≡G**!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 49.659,
+     "end": 57.317,
+     "cap": "**Niche:** Light caps **resolution** near **200 nm**, **LUCA** wasn't the first cell, and viruses lack walls or 70S ribosomes!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 57.597,
+     "end": 61.352,
+     "cap": "**Nina:** Pause rolling — can I erase that before my IA check-in?",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 61.632,
+     "end": 64.683,
+     "cap": "**CELL DIVISION** — Episode 1: Polar Opposites.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "A1.1 Water as the medium of life",
+   "short": "A1.1 Water",
+   "card": true,
+   "start": 66.383,
+   "end": 162.091,
+   "lines": [
+    {
+     "id": "methane",
+     "start": 68.183,
+     "end": 82.497,
+     "cap": "**Dr Ho:** **Water** (**18 g mol⁻¹**) vs **methane** (**16 g mol⁻¹**): methane boils at **−161.5 °C**, yet water stays liquid **0–100 °C** and climbs **100 m** redwoods!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "polar",
+     "start": 82.777,
+     "end": 97.519,
+     "cap": "**ATP:** Electronegative oxygen bends H₂O (**104.5°**), creating a **polar dipole** (**δ−** on O, **δ+** on H). **Hydrogen bonds** link neighbours; non-polar CH₄ has none!",
+     "who": "atp"
+    },
+    {
+     "id": "cohadh",
+     "start": 97.799,
+     "end": 110.577,
+     "cap": "**Niche:** **Cohesion** (water-to-water H-bonds) pulls unbroken **xylem** columns and gives **surface tension** for water striders. **Adhesion** to polar surfaces drives **capillary action** in soil and cellulose walls!",
+     "who": "niche"
+    },
+    {
+     "id": "solvent",
+     "start": 110.857,
+     "end": 123.636,
+     "cap": "**ATP:** Polar water builds **hydration shells** around ions (**Na⁺, Cl⁻**) and polar solutes (glucose, amino acids, urea) in **blood plasma** and **phloem sap**. Non-polar **lipids** travel in **lipoproteins**.",
+     "who": "atp"
+    },
+    {
+     "id": "thermal",
+     "start": 123.916,
+     "end": 136.865,
+     "cap": "**Dr Ho:** H-bonds give high **specific heat capacity** (**4.18 J g⁻¹ °C⁻¹**), stabilizing enzyme temperatures, plus high **thermal conductivity** — **~25×** faster heat loss than air.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "case",
+     "start": 137.145,
+     "end": 149.113,
+     "cap": "**Niche:** **Ringed seal** vs **black-throated loon**: water (**~1,000 kg m⁻³**) gives **buoyancy** (loons fly in air, dive with dense solid bones); **viscosity** needs streamlined flippers; fast heat loss needs **blubber** and oiled feathers.",
+     "who": "niche"
+    },
+    {
+     "id": "goldilocks",
+     "start": 149.393,
+     "end": 161.191,
+     "cap": "**Dr Ho:** **[HL]** Hot early Earth (~4.5 Ga) gained oceans from water-rich **asteroids**, retained by **gravity**. Astrobiologists hunt exoplanets in the **Goldilocks habitable zone** for **liquid water**.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "nucleic",
+   "title": "A1.2 Nucleic acids & DNA proof",
+   "short": "A1.2 Nucleic acids",
+   "card": true,
+   "start": 162.091,
+   "end": 267.783,
+   "lines": [
+    {
+     "id": "monomer",
+     "start": 163.891,
+     "end": 175.837,
+     "cap": "**Codon:** **Nucleotides** link a negative **5' phosphate**, **pentose sugar**, and **1' base**. Condensation builds covalent **phosphodiester bonds** joining 3'-OH to 5'-phosphate.",
+     "who": "codon"
+    },
+    {
+     "id": "dnarna",
+     "start": 176.117,
+     "end": 191.883,
+     "cap": "**Nina:** DNA vs RNA: stable **deoxyribose** (H on C2') vs reactive **ribose** (OH); **A, T, C, G** vs **A, U, C, G**; double helix vs single-stranded **mRNA, tRNA, rRNA**, and **ribozymes**!",
+     "who": "nina"
+    },
+    {
+     "id": "pairing",
+     "start": 192.163,
+     "end": 203.768,
+     "cap": "**Codon:** Two-ring **purines** (A, G — **PURE As Gold**) pair with one-ring **pyrimidines** (C, U, T — **CUT the PY**), keeping width **~2.0 nm**. **A=T** has **2 H-bonds**; **C≡G** has **3**. **4ⁿ** sequences and a **universal code** prove **common ancestry**.",
+     "who": "codon"
+    },
+    {
+     "id": "anti",
+     "start": 204.048,
+     "end": 219.451,
+     "cap": "**Dr Ho:** **[HL]** Antiparallel DNA forces **5' → 3'** synthesis. Given **5'-ATGCAAGT-3'**, align **3'-TACGTTCA-5'**, then reverse to **5'-ACTTGCAT-3'**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "chargaff",
+     "start": 219.731,
+     "end": 239.293,
+     "cap": "**Nina:** **[HL]** **Chargaff** (**%A=%T, %C=%G**) falsified the **tetranucleotide** model! In **400 bp** (**800 nt**) with **22% A**: **22% T**, **28% G & C** → **224 G–C** + **176 A–T** pairs = **352 + 672 = 1,024 H-bonds**!",
+     "who": "nina"
+    },
+    {
+     "id": "hershey",
+     "start": 239.573,
+     "end": 254.059,
+     "cap": "**Dr Ho:** **[HL]** **Hershey & Chase (1952)** tagged phage T2 coats with **³⁵S** and DNA with **³²P**: after blending, **³⁵S** stayed in the **supernatant** while **³²P** entered the **pellet** — proving **DNA is hereditary**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "nucleo",
+     "start": 254.339,
+     "end": 266.883,
+     "cap": "**Codon:** **[HL]** Eukaryotic DNA wraps **146–147 bp** (**~1.65 turns**) around a positive **8-histone octamer** + **H1 linker** — **nucleosomes** packing chromosomes and regulating transcription. Prokaryotes have **naked DNA**.",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "A2.2 Cells, microscopy & endosymbiosis",
+   "short": "A2.2 Cell structure",
+   "card": true,
+   "start": 267.783,
+   "end": 379.576,
+   "lines": [
+    {
+     "id": "theory",
+     "start": 269.583,
+     "end": 286.585,
+     "cap": "**Dr Ho:** All cells share **membrane, cytoplasm, DNA, and ribosomes** — yet **atypical eukaryotes** challenge stereotypes: multinucleated **striated muscle fibres**, **aseptate hyphae**, and giant **Acetabularia** (5–10 cm, one nucleus)!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "micro",
+     "start": 286.865,
+     "end": 302.545,
+     "cap": "**Niche:** **Resolution** separates close points. Light caps **LM** at **~200 nm** (living, colour). Shorter electron wavelengths give **TEM ~0.1–1 nm** (2D internal), **SEM ~3–10 nm** (3D surface), **freeze-fracture**, **cryo-EM** (−180 °C), and **immunofluorescence**!",
+     "who": "niche"
+    },
+    {
+     "id": "magmath",
+     "start": 302.825,
+     "end": 319.593,
+     "cap": "**ATP:** **M = I ÷ A** in matched units (**1 mm = 1,000 µm**)! A **0.5 µm** scale bar is **25 mm** (**25,000 µm**) → **M = ×50,000**. A **60 mm** mitochondrion → **60,000 ÷ 50,000 = 1.2 µm**!",
+     "who": "atp"
+    },
+    {
+     "id": "prok",
+     "start": 319.873,
+     "end": 333.057,
+     "cap": "**Nina:** **Prokaryotes** (**0.5–5 µm**) have **naked circular DNA** in a **nucleoid**, **70S ribosomes**, **peptidoglycan** wall, **plasmids**, pili, capsule, flagella — dividing by **binary fission**, never mitosis!",
+     "who": "nina"
+    },
+    {
+     "id": "euk",
+     "start": 333.337,
+     "end": 349.359,
+     "cap": "**Dr Ho:** **Eukaryotes** (**10–100 µm**) compartmentalize acidic **lysosomes**, double nucleus, **rER + 80S**, Golgi, cristae. **Animals**: no wall, **glycogen**; **plants**: **cellulose**, chloroplasts, vacuole, **starch**; **fungi**: **chitin**, **glycogen**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "endo",
+     "start": 349.639,
+     "end": 366.108,
+     "cap": "**ATP:** **[HL]** **Endosymbiosis** (~1.5–2.0 Ga): a host engulfed an aerobic bacterium (**mitochondrion**) and cyanobacterium (**chloroplast**). Proofs (**MAD-70B** + homology): **2 membranes**, **binary fission**, **circular naked DNA**, **70S ribosomes**, **1–10 µm**, rRNA homology!",
+     "who": "atp"
+    },
+    {
+     "id": "multi",
+     "start": 366.388,
+     "end": 378.676,
+     "cap": "**Niche:** **[HL]** Somatic cells share one genome yet **differentiate** via **differential gene expression**. **Multicellularity** evolved multiple times, bringing larger size, **division of labour**, and longer lifespan.",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "origins",
+   "title": "A2.1 Origins of cells & LUCA [HL]",
+   "short": "A2.1 Origins [HL]",
+   "card": true,
+   "start": 379.576,
+   "end": 490.047,
+   "lines": [
+    {
+     "id": "prebiotic",
+     "start": 381.376,
+     "end": 398.251,
+     "cap": "**Dr Ho:** **[HL]** At **4.0–4.5 Ga**, Earth had **no free O₂** or **ozone**, hit by UV, lightning, and volcanoes. **Pasteur's swan-neck flasks (1859)** proved cells come only from cells today: **O₂** oxidizes polymers and microbes eat monomers.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "miller",
+     "start": 398.531,
+     "end": 413.421,
+     "cap": "**ATP:** **[HL]** **Miller & Urey (1953)** sparked steam, **CH₄, NH₃, and H₂**, condensing **amino acids** in a week! NOS: early air held more **CO₂ and N₂**, yet revised volcanic tests and meteorites still yield monomers — not polymers.",
+     "who": "atp"
+    },
+    {
+     "id": "proto",
+     "start": 413.701,
+     "end": 426.139,
+     "cap": "**Niche:** **[HL]** Four abiogenesis steps: abiotic monomers, **polymerization** on hot clay, **amphipathic** fatty acids forming **bilayer vesicles (protocells)** enclosing internal chemistry, and self-replicating heredity.",
+     "who": "niche"
+    },
+    {
+     "id": "rnaworld",
+     "start": 426.419,
+     "end": 441.331,
+     "cap": "**Codon:** **[HL]** Solving the DNA–protein paradox, **RNA World** shows RNA BOTH **stores sequence** AND catalyses reactions as **ribozymes** (like rRNA in ribosomes)! Later, stable **DNA** took storage and **proteins** took catalysis.",
+     "who": "codon"
+    },
+    {
+     "id": "luca",
+     "start": 441.611,
+     "end": 456.672,
+     "cap": "**Dr Ho:** **[HL]** Surviving Bacteria, Archaea, and Eukarya descend from **LUCA** — **Last Universal Common Ancestor** (NOT the first protocell; rivals went extinct). Evidence: **universal genetic code**, **ATP**, L-amino acids / D-sugars, glycolysis, and **~355 core genes**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "vents",
+     "start": 456.952,
+     "end": 470.925,
+     "cap": "**ATP:** **[HL]** LUCA was an anaerobic, thermophilic **chemoautotroph** at deep-sea **alkaline hydrothermal vents** like **Lost City** — where **pH ~9–11** vent fluid meeting **pH ~5–6** ocean built **natural H⁺ gradients** across Fe–S pores!",
+     "who": "atp"
+    },
+    {
+     "id": "dating",
+     "start": 471.205,
+     "end": 489.147,
+     "cap": "**Nina:** **[HL]** Dating: **stromatolites** (**~3.5 Ga**), **¹²C** enrichment (**~3.7–4.1 Ga**), **molecular clocks** putting **LUCA** at **~3.8–4.2 Ga**. Math: 10-base RNA = **4¹⁰ = 1,048,576** sequences; **60 ÷ 15 = 4.0 Ga**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "viruses",
+   "title": "A2.3 Viruses & rapid evolution [HL]",
+   "short": "A2.3 Viruses [HL]",
+   "card": true,
+   "start": 490.047,
+   "end": 598.96,
+   "lines": [
+    {
+     "id": "noncell",
+     "start": 491.847,
+     "end": 508.572,
+     "cap": "**Dr Ho:** **[HL]** **Viruses** (**20–300 nm**) are **non-cellular obligate intracellular parasites**: **DNA or RNA** (never both) inside a **capsid** of **capsomeres**. Lacking walls, 70S ribosomes, and metabolism, **antibiotics fail**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "cases",
+     "start": 508.852,
+     "end": 523.636,
+     "cap": "**Codon:** **[HL]** Three IB viruses: **Phage λ** (non-enveloped **dsDNA**, head & tail → E. coli); **SARS-CoV-2** (enveloped **+ssRNA**, **spike S** → **ACE2**); **HIV** (enveloped **2× +ssRNA**, **gp120** → CD4⁺ **T-cells**, **reverse transcriptase** & **integrase**).",
+     "who": "codon"
+    },
+    {
+     "id": "lytic",
+     "start": 523.916,
+     "end": 536.609,
+     "cap": "**ATP:** **[HL]** In **phage λ's lytic cycle**, dsDNA injects, host 70S ribosomes build virions, and **lysozyme** bursts the wall! **3** cycles × burst **100** = **1 × 100³ = 1,000,000** virions!",
+     "who": "atp"
+    },
+    {
+     "id": "lyso",
+     "start": 536.889,
+     "end": 549.604,
+     "cap": "**Niche:** **[HL]** In the **lysogenic cycle**, integrase inserts phage DNA as a dormant **prophage**, silenced by a **repressor protein** and copied via **binary fission**. Host **stress** (UV/DNA damage) breaks the repressor, **excising** the prophage into lysis!",
+     "who": "niche"
+    },
+    {
+     "id": "origins",
+     "start": 549.884,
+     "end": 566.204,
+     "cap": "**Dr Ho:** **[HL]** **No universal viral gene exists**. Radical diversity supports **multiple convergent origins**: **progressive** (escaped transposons), **regressive** (reduced parasites like Mimivirus), and **virus-first** (pre-cellular replicators).",
+     "who": "dr_ho"
+    },
+    {
+     "id": "evolve",
+     "start": 566.484,
+     "end": 582.185,
+     "cap": "**Nina:** **[HL]** **RNA viruses** mutate **100–10,000×** faster because **RdRp** and **reverse transcriptase** lack **3' → 5' proofreading**! **30,000 × 1.0×10⁻⁴ = 3.0 mutations** per copy!",
+     "who": "nina"
+    },
+    {
+     "id": "fluhiv",
+     "start": 582.465,
+     "end": 598.06,
+     "cap": "**Codon:** **[HL]** **Influenza** point mutations in **HA/NA** cause **antigenic drift**, while reassorting **8 RNA segments** causes **antigenic shift**. For **HIV**, rapid **gp120** escape requires **three-drug HAART**, slashing resistance from **10⁻⁵** toward **10⁻¹⁵**!",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 598.96,
+   "end": 688.484,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 600.76,
+     "end": 605.304,
+     "cap": "**Dr Ho:** Four IB memory hooks and six examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 605.584,
+     "end": 618.427,
+     "cap": "**Nina:** **PURE As Gold** (A, G = 2 rings) & **CUT the PY** (C, U, T = 1 ring). **I = A × M**. **³²P → Pellet**, **³⁵S → Supernatant**. And **MAD-70B** for endosymbiosis!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 618.707,
+     "end": 629.459,
+     "cap": "**ATP:** Trap 1 (SL): calling O–H bonds inside one H₂O hydrogen bonds! Inside = **polar covalent**; between H₂O = **hydrogen bonds**.",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 629.739,
+     "end": 640.405,
+     "cap": "**Niche:** Trap 2 (SL): skipping **1 mm = 1,000 µm** in **M = I ÷ A**, or saying 'higher magnification' instead of **higher resolution** from shorter electron wavelength.",
+     "who": "niche"
+    },
+    {
+     "id": "t3",
+     "start": 640.685,
+     "end": 651.565,
+     "cap": "**Codon:** Trap 3 (SL/HL): confusing **%G** with **%G–C pairs** (20% G → **40% G–C pairs**!), or forgetting to reverse **3' → 5'** into **5' → 3'**!",
+     "who": "codon"
+    },
+    {
+     "id": "t4",
+     "start": 651.845,
+     "end": 665.008,
+     "cap": "**Dr Ho:** Trap 4 (SL/HL): saying prokaryotes do mitosis (it's **binary fission**!), or citing mitochondrial DNA without specifying **circular naked DNA**, **70S ribosomes**, and **double membranes**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t5",
+     "start": 665.288,
+     "end": 674.867,
+     "cap": "**ATP:** Trap 5 (HL): calling **LUCA** the very first cell, or omitting BOTH RNA World roles: **information template** AND **catalytic ribozymes**.",
+     "who": "atp"
+    },
+    {
+     "id": "t6",
+     "start": 675.147,
+     "end": 687.584,
+     "cap": "**Nina:** Trap 6 (HL): confusing **antigenic drift** (point mutations) with **antigenic shift** (8-segment reassortment) — or calling HIV's **reverse transcriptase** 'RNA polymerase'!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 688.484,
+   "end": 828.02,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 690.284,
+     "end": 697.047,
+     "cap": "**Nina:** Five rapid IB Theme A (1–2) questions! Call out each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 697.327,
+     "end": 703.449,
+     "cap": "**ATP:** Question 1 (SL): Why does water have a far higher boiling point and specific heat capacity than methane of nearly identical mass?",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 707.729,
+     "end": 715.921,
+     "cap": "**ATP:** Bent **polar** water forms **intermolecular hydrogen bonds** needing large thermal energy to break; non-polar methane has none!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 716.201,
+     "end": 725.78,
+     "cap": "**Codon:** Question 2 (SL/HL): A dsDNA molecule has **500 base pairs** (**1,000 nt**) with **18% cytosine**. How many **adenine** nucleotides are present?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 730.06,
+     "end": 739.895,
+     "cap": "**Nina:** **%G = %C = 18%**, leaving **64%** for A + T → **%A = 32%**. **0.32 × 1,000 = 320 adenine nucleotides**!",
+     "who": "nina"
+    },
+    {
+     "id": "q3",
+     "start": 740.175,
+     "end": 749.753,
+     "cap": "**Dr Ho:** Question 3 (SL): A light micrograph at **×400** shows an onion cell **32 mm** long. Find its actual length in µm!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a3",
+     "start": 754.033,
+     "end": 761.841,
+     "cap": "**Dr Ho:** **32 mm = 32,000 µm**, then **A = I ÷ M = 32,000 ÷ 400 = 80 µm**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "q4",
+     "start": 762.121,
+     "end": 768.863,
+     "cap": "**Niche:** Question 4 (HL): In Hershey–Chase (1952), which isotope entered the E. coli **pellet**, and what did it prove?",
+     "who": "niche"
+    },
+    {
+     "id": "a4",
+     "start": 773.143,
+     "end": 780.695,
+     "cap": "**Niche:** **³²P** (DNA phosphorus) entered the **pellet** while **³⁵S** stayed in the supernatant — proving **DNA is the genetic material**!",
+     "who": "niche"
+    },
+    {
+     "id": "q5",
+     "start": 780.975,
+     "end": 788.484,
+     "cap": "**Dr Ho:** Question 5 (HL): Why does HIV evolve so fast, and why prescribe **three-drug HAART** instead of one drug?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a5",
+     "start": 792.764,
+     "end": 802.727,
+     "cap": "**Codon:** **Reverse transcriptase** lacks **3' → 5' proofreading**; **three-drug HAART** hits three viral enzymes simultaneously, slashing resistance toward **10⁻¹⁵**!",
+     "who": "codon"
+    },
+    {
+     "id": "outro",
+     "start": 803.007,
+     "end": 810.537,
+     "cap": "**Dr Ho:** Sharp IB reasoning. Open **Practise** for drills, flashcards, and AI-marked Paper 2 exam questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 810.817,
+     "end": 819.543,
+     "cap": "**ATP:** Five out of five, Nina! Polar bonds separated, 5' to 3' flipped, zero mm-to-µm slips — examiner-proof!",
+     "who": "atp"
+    },
+    {
+     "id": "sting2",
+     "start": 819.823,
+     "end": 826.82,
+     "cap": "**Nina:** Wait — I almost wrote that LUCA took antibiotics for phage lambda! Erasing fast — see you in Theme A3!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 828.02
+}

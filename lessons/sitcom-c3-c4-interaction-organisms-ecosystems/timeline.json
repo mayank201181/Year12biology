@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Chain Reaction",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.687,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.179,
+     "cap": "IB Bio Lab B1, Singapore. IB DP Biology 2025 launches **Theme C (3–4): Organisms & Ecosystems**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 10.459,
+     "end": 22.491,
+     "cap": "**Nina:** Grade my sheet, Dr Ho! Low O₂ speeds breathing, auxin hugs sunlight, vaccines inject antibodies, antibiotics mutate bacteria, and decomposers recycle energy!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 22.771,
+     "end": 27.805,
+     "cap": "**Dr Ho:** Zero out of four, Nina — every line hits an IB Paper 2 trap.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 28.085,
+     "end": 35.893,
+     "cap": "**ATP:** Rising **CO₂** drops blood pH to speed breathing — and **energy** flows **one way**, losing **~90%** as heat!",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 36.173,
+     "end": 43.811,
+     "cap": "**Codon:** Vaccines deliver harmless **antigens** for **memory B-cells**; antibiotics select **pre-existing** resistant bacteria — never viruses!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 44.091,
+     "end": 51.131,
+     "cap": "**Niche:** Auxin builds on the **shaded** side, lost marks **overestimate** Lincoln N, and decomposers recycle **matter**, never energy.",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 51.411,
+     "end": 55.72,
+     "cap": "**Nina:** Keep rolling — let's rescue my Theme C (3–4) sheet before mocks!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 56.0,
+     "end": 58.987,
+     "cap": "**CELL DIVISION** — Episode 6: Chain Reaction.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "nerves",
+   "title": "C3.1 Reflexes, medulla & hormones",
+   "short": "C3.1 Coordination",
+   "card": true,
+   "start": 60.687,
+   "end": 164.093,
+   "lines": [
+    {
+     "id": "systems",
+     "start": 62.487,
+     "end": 79.276,
+     "cap": "**Dr Ho:** The **nervous system** fires millisecond electrical impulses for local short effects; the **endocrine system** sends blood hormones to complementary receptors for slower widespread effects. **CNS** = brain and spinal cord; **PNS** = **sensory (afferent)** and **motor (efferent)**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "reflex",
+     "start": 79.556,
+     "end": 94.66,
+     "cap": "**ATP:** Touch a boiling kettle and a **spinal reflex arc** fires in **~30 ms**, bypassing the cortex! **Nociceptors** → **sensory** (**dorsal root**) → **relay** (**grey matter**) → **motor** (**ventral root**) → **effector**! **SAME DAVE!**",
+     "who": "atp"
+    },
+    {
+     "id": "medulla",
+     "start": 94.94,
+     "end": 114.204,
+     "cap": "**Nina:** The **cerebellum** coordinates balance; the **medulla oblongata** sets heart and breathing rates. Exercise CO₂ drops blood **pH**, sensed by **chemoreceptors** (not low O₂!); **baroreceptors** track pressure. **Sympathetic** noradrenaline speeds the **SA node**; **vagus** acetylcholine slows it!",
+     "who": "nina"
+    },
+    {
+     "id": "cardiac",
+     "start": 114.484,
+     "end": 129.268,
+     "cap": "**ATP:** **CO = HR × SV**: rest is **60 × 75 = 4,500 cm³ min⁻¹** (**4.5 dm³ min⁻¹**). Sprinting: **160 × 115 = 18,400** ÷ 1,000 = **18.4 dm³ min⁻¹** — over four-fold higher!",
+     "who": "atp"
+    },
+    {
+     "id": "hormones",
+     "start": 129.548,
+     "end": 145.335,
+     "cap": "**Codon:** The **hypothalamus** regulates the **anterior pituitary** (TSH, FSH, LH) via portal blood and sends axons to the **posterior** (ADH, oxytocin). In darkness, the **SCN** triggers **pineal melatonin** for **circadian** sleep; blue night light suppresses it, causing **jet lag**.",
+     "who": "codon"
+    },
+    {
+     "id": "adrenaline",
+     "start": 145.615,
+     "end": 163.193,
+     "cap": "**Dr Ho:** Under threat or sprinting, sympathetic nerves trigger **adrenal medulla epinephrine (adrenaline)**: raising heart rate and stroke volume, dilating bronchioles and muscle arterioles, constricting gut arterioles, and driving hepatic **glycogenolysis** to raise blood glucose.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "tropisms",
+   "title": "C3.1 Plant tropisms & feedback [SL/HL]",
+   "short": "C3.1 Tropisms",
+   "card": true,
+   "start": 164.093,
+   "end": 242.964,
+   "lines": [
+    {
+     "id": "auxin",
+     "start": 165.893,
+     "end": 182.896,
+     "cap": "**Niche:** Shoots bend toward light by **differential cell elongation**. Tip **phototropins** detect blue light; **auxin (IAA)** builds on the **shaded side**, stretching shaded cells faster (**positive phototropism**). In **roots**, high auxin **inhibits** lower-side elongation (**positive gravitropism**).",
+     "who": "niche"
+    },
+    {
+     "id": "pin3",
+     "start": 183.176,
+     "end": 195.016,
+     "cap": "**Codon:** **[HL]** Unilateral blue light relocalizes **PIN3 auxin efflux carriers** onto shaded-side shoot cell membranes, actively pumping IAA laterally to build a steep shaded-side gradient.",
+     "who": "codon"
+    },
+    {
+     "id": "acidgrowth",
+     "start": 195.296,
+     "end": 212.277,
+     "cap": "**ATP:** **[HL]** **Acid-growth**: inside shaded cells, auxin activates **H⁺-ATPase proton pumps**, dropping wall pH to **4.5–5.0**. Acid activates **expansins** to break cellulose H-bonds, so osmotic **turgor pressure** permanently stretches the loosened wall!",
+     "who": "atp"
+    },
+    {
+     "id": "mica",
+     "start": 212.557,
+     "end": 226.744,
+     "cap": "**Nina:** **[HL]** Coleoptile test: shine light from the left and insert impermeable **mica** into the shaded right side below the tip. PIN3 pumps IAA right, but mica blocks downward flow — so the shoot **fails to bend**!",
+     "who": "nina"
+    },
+    {
+     "id": "ethylene",
+     "start": 227.024,
+     "end": 242.064,
+     "cap": "**Dr Ho:** **[HL]** In climacteric fruits (bananas, apples, tomatoes), gaseous **ethylene (C₂H₄)** turns on **pectinase** (softening), **amylase** (sugars), and chlorophyll loss, AND stimulates more ethylene: a **positive feedback loop**.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "immunity",
+   "title": "C3.2 Clotting, immunity, vaccines & AMR",
+   "short": "C3.2 Immunity",
+   "card": true,
+   "start": 242.964,
+   "end": 360.837,
+   "lines": [
+    {
+     "id": "barriers",
+     "start": 244.764,
+     "end": 263.409,
+     "cap": "**Dr Ho:** **Primary barriers** block pathogens: intact **skin** (keratinized epidermis, acidic sebum, microbiome) and **mucous membranes** (sticky mucus, ciliated airways, tear/saliva **lysozyme** digesting bacterial walls, stomach **HCl** at **pH ~2**).",
+     "who": "dr_ho"
+    },
+    {
+     "id": "clotting",
+     "start": 263.689,
+     "end": 279.497,
+     "cap": "**ATP:** **Blood clotting** — **Please Call Professor To Fix Fractures**! **Platelets** release **clotting factors** (+ **Ca²⁺**), converting inactive **prothrombin** into active **thrombin**, which turns **soluble fibrinogen** into an **insoluble fibrin** mesh! Over a coronary plaque, this causes **coronary thrombosis**.",
+     "who": "atp"
+    },
+    {
+     "id": "innate",
+     "start": 279.777,
+     "end": 294.668,
+     "cap": "**Niche:** **Innate immunity** is fast, non-specific, with no memory. **Phagocytes** (neutrophils, macrophages) engulf pathogens into a **phagosome** and digest them with **lysosomes**; macrophages display fragments on **MHC** as **APCs**.",
+     "who": "niche"
+    },
+    {
+     "id": "adaptive",
+     "start": 294.948,
+     "end": 311.46,
+     "cap": "**Codon:** **Adaptive immunity** is antigen-specific with **memory**! An APC activates a matching **helper T-cell (T_H)**, whose **cytokines** drive matching **B-cell clonal expansion** into **plasma cells** secreting **antibodies** (agglutinating, neutralizing, opsonizing) plus **memory B-cells**.",
+     "who": "codon"
+    },
+    {
+     "id": "secondary",
+     "start": 311.74,
+     "end": 329.041,
+     "cap": "**Nina:** Secondary beats primary by **F-H-L**! First exposure has a **5–10 day** lag; memory cells give a **Faster** (**1–2 day**), **Higher**, **Longer** response! **Vaccines** deliver harmless **antigens** (or mRNA) — never pre-made antibodies!",
+     "who": "nina"
+    },
+    {
+     "id": "herd",
+     "start": 329.321,
+     "end": 342.164,
+     "cap": "**Dr Ho:** **Herd immunity** uses **p_c = 1 − 1/R₀**. **Measles** (**R₀ = 16**): **15/16 = 93.8%** immune; **flu** (**R₀ = 1.6**): **37.5%** — so small MMR drops spark measles outbreaks!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hivamr",
+     "start": 342.444,
+     "end": 359.937,
+     "cap": "**Codon:** **HIV** destroys **CD4⁺ helper T-cells** → **AIDS**. **Antibiotics** target bacterial walls or 70S ribosomes — never **viruses**! **AMR** evolves by **natural selection** of **pre-existing** mutants or plasmids; **zoonoses** (rabies, Ebola, SARS-CoV-2) jump from animals.",
+     "who": "codon"
+    }
+   ]
+  },
+  {
+   "id": "ecology",
+   "title": "C4.1 Sampling, chi-squared & communities",
+   "short": "C4.1 Populations",
+   "card": true,
+   "start": 360.837,
+   "end": 460.916,
+   "lines": [
+    {
+     "id": "sampling",
+     "start": 362.637,
+     "end": 377.592,
+     "cap": "**Niche:** Use **random quadrats** for sessile organisms: **mean × (total ÷ quadrat)**. For motile animals, **Lincoln index**: **N = (M × n) / m**. Mark **75** woodlice, catch **80** with **15** marked → **400**; lost marks shrink **m**, **overestimating** N.",
+     "who": "niche"
+    },
+    {
+     "id": "sigmoid",
+     "start": 377.872,
+     "end": 391.568,
+     "cap": "**ATP:** **Sigmoid growth** follows **E-T-P**: **Exponential**, **Transitional**, and **Plateau** at **carrying capacity (K)** (**b + i ≈ d + e**). **Density-dependent** competition and disease set K; **density-independent** fires and floods strike anytime!",
+     "who": "atp"
+    },
+    {
+     "id": "chisquare",
+     "start": 391.848,
+     "end": 408.36,
+     "cap": "**Dr Ho:** A **2 × 2 chi-squared test** checks association: **H₀** independent, **H₁** associated. **E = (row × col) / total**; **χ² = Σ((O − E)² / E)**. With **df = 1**, the **p = 0.05** critical value is **3.841**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "chimatch",
+     "start": 408.64,
+     "end": 427.669,
+     "cap": "**Nina:** Rocky shore (**100** quadrats, barnacles & dogwhelks): observed **45, 15, 15, 25**; expected **36, 24, 24, 16**. Terms sum to **14.0625 > 3.841** → **reject H₀**! Both (**45 > 36**) = **positive association** (not proof of mutualism!).",
+     "who": "nina"
+    },
+    {
+     "id": "mutual",
+     "start": 427.949,
+     "end": 442.669,
+     "cap": "**Niche:** **Intraspecific** competition beats **interspecific** (partitioning or exclusion), plus **allelopathy** (Penicillium, walnut). Three IB **mutualisms (+/+)**: **legume nodules + Rhizobium**, **mycorrhizae + orchids/trees**, and **corals + zooxanthellae**.",
+     "who": "niche"
+    },
+    {
+     "id": "cycles",
+     "start": 442.949,
+     "end": 460.016,
+     "cap": "**Dr Ho:** In **hare–lynx cycles**, **predator peaks lag prey**. **Top-down** sea otters curb urchins to save kelp; **bottom-up** nitrates drive algal blooms. **Invasives** (cane toads, lionfish) have no predators; Singapore's NEA deploys **Wolbachia** mosquitoes.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "C4.2 Energy pyramids, NPP & carbon",
+   "short": "C4.2 Energy & C",
+   "card": true,
+   "start": 460.916,
+   "end": 562.104,
+   "lines": [
+    {
+     "id": "systems",
+     "start": 462.716,
+     "end": 480.06,
+     "cap": "**ATP:** Ecosystems are **open for energy** (one-way, lost as heat) and **closed for matter** (recycled!). **Photoautotrophs** use light; vent **chemoautotrophs** oxidize H₂S. **Heterotrophs**: consumers, internal **detritivores**, and extracellular **saprotrophs**. Food-web arrows point **prey → predator**!",
+     "who": "atp"
+    },
+    {
+     "id": "pyramid",
+     "start": 480.34,
+     "end": 495.529,
+     "cap": "**Niche:** Only **~10%** transfers per level — **~90%** escapes as **respiratory heat**, uneaten parts, and faeces. **Pyramids of energy** use **kJ m⁻² yr⁻¹**, **stepped horizontal bars** (no triangles), always upright (**10,000 → 1,000 → 100 → 10**).",
+     "who": "niche"
+    },
+    {
+     "id": "npp",
+     "start": 495.809,
+     "end": 510.679,
+     "cap": "**Nina:** **NPP = GPP − R**! Grasses fix **24,000** and respire **14,400** → **NPP = 9,600 kJ m⁻² yr⁻¹**! Herbivores build **1,152** → **(1,152 ÷ 9,600) × 100 = 12%**!",
+     "who": "nina"
+    },
+    {
+     "id": "carbon",
+     "start": 510.959,
+     "end": 529.391,
+     "cap": "**Dr Ho:** Carbon spans four pools. **Sinks** lock net carbon (forests, oceans, **CaCO₃** shells, acidic anaerobic **peat bogs** inhibiting saprotrophs); **sources** emit it (fossil fuels, drained peat). **Ocean acidification** H⁺ consumes **CO₃²⁻**, starving coral skeletons.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "fluxmath",
+     "start": 529.671,
+     "end": 545.287,
+     "cap": "**ATP:** Boreal forest absorbs **8.4** minus plant (**4.6**) + soil (**3.1**) = **+0.7 t C ha⁻¹ yr⁻¹** (**sink**)! Permafrost thaw doubles soil respiration to **6.2** (total **10.8**) → **−2.4**, flipping to a **net source**!",
+     "who": "atp"
+    },
+    {
+     "id": "keeling",
+     "start": 545.567,
+     "end": 561.204,
+     "cap": "**Niche:** Mauna Loa's **Keeling curve** (since **1958**) shows a **~5–7 ppm sawtooth** from **Northern Hemisphere** forests (**May–Sep** photosynthesis dips CO₂; **Oct–Apr** respiration lifts it), climbing past **420 ppm**.",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.104,
+   "end": 655.681,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 563.904,
+     "end": 569.728,
+     "cap": "**Dr Ho:** Four IB memory hooks and six Theme C (3–4) examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 570.008,
+     "end": 584.216,
+     "cap": "**Nina:** **SAME DAVE** for spinal roots! **Please Call Professor To Fix Fractures** for clotting! **F-H-L** (Faster, Higher, Longer) for secondary immunity! **E-T-P** (Exponential, Transitional, Plateau) for sigmoid growth!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 584.496,
+     "end": 594.757,
+     "cap": "**ATP:** Trap 1 (SL): blaming low O₂ for breathing, or sunlit auxin — **CO₂/pH** drives the medulla, and **auxin builds on the shaded side**!",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 595.037,
+     "end": 602.739,
+     "cap": "**Codon:** Trap 2 (SL): omitting **thrombin**, **soluble** fibrinogen, or **insoluble** fibrin — or mixing **antigen**, **antibody**, and **antibiotic**.",
+     "who": "codon"
+    },
+    {
+     "id": "t3",
+     "start": 603.019,
+     "end": 615.285,
+     "cap": "**Dr Ho:** Trap 3 (SL): saying antibiotics cause mutations or cure viruses — resistance arises **randomly before** exposure, and viruses lack walls and 70S ribosomes.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t4",
+     "start": 615.565,
+     "end": 631.075,
+     "cap": "**Niche:** Trap 4 (SL): saying lost marks underestimate N, **df = 3**, or χ² proves mutualism — smaller **m overestimates N**, **df = 1** (crit **3.841**), and χ² tests **association**.",
+     "who": "niche"
+    },
+    {
+     "id": "t5",
+     "start": 631.355,
+     "end": 641.168,
+     "cap": "**ATP:** Trap 5 (SL): pointing food-web arrows backwards, smooth triangle pyramids, or writing plain kJ instead of **kJ m⁻² yr⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "t6",
+     "start": 641.448,
+     "end": 654.781,
+     "cap": "**Nina:** Trap 6 (SL): saying decomposers recycle energy or Earth's orbit drives the Keeling sawtooth — **matter cycles**, **energy flows one way**, and **Northern Hemisphere** seasons drive CO₂!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 655.681,
+   "end": 800.444,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 657.481,
+     "end": 664.372,
+     "cap": "**Nina:** Five rapid IB Theme C (3–4) questions! Call out each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 664.652,
+     "end": 675.617,
+     "cap": "**ATP:** Question 1 (SL): Cycling gives **HR = 140 beats min⁻¹** and **SV = 105 cm³**. Calculate cardiac output in **dm³ min⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 679.897,
+     "end": 689.369,
+     "cap": "**ATP:** **CO = 140 × 105 = 14,700 cm³ min⁻¹** ÷ 1,000 = **14.7 dm³ min⁻¹**!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 689.649,
+     "end": 696.497,
+     "cap": "**Codon:** Question 2 (SL): A pathogen has **R₀ = 5**. What minimum percentage must be immune for **herd immunity**?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 700.777,
+     "end": 705.428,
+     "cap": "**Codon:** **p_c = 1 − 1/5 = 0.80** → **80%** immune!",
+     "who": "codon"
+    },
+    {
+     "id": "q3",
+     "start": 705.708,
+     "end": 713.857,
+     "cap": "**Niche:** Question 3 (SL): Mark **60** water beetles; recapture **80** with **12** marked. Estimate population size using the Lincoln index.",
+     "who": "niche"
+    },
+    {
+     "id": "a3",
+     "start": 718.137,
+     "end": 724.281,
+     "cap": "**Nina:** **N = (60 × 80) ÷ 12 = 4,800 ÷ 12 = 400** water beetles!",
+     "who": "nina"
+    },
+    {
+     "id": "q4",
+     "start": 724.561,
+     "end": 739.943,
+     "cap": "**Dr Ho:** Question 4 (SL): In a **2 × 2** χ² test, state **df**, the **p = 0.05** critical value, and the verdict if **χ² = 14.06** with **O > E** for Both!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a4",
+     "start": 744.223,
+     "end": 755.935,
+     "cap": "**Dr Ho:** **df = 1**, critical value **3.841**; **14.06 > 3.841** → **reject H₀**, significant **positive association**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "q5",
+     "start": 756.215,
+     "end": 765.964,
+     "cap": "**ATP:** Question 5 (SL): Coral-reef algae have **NPP = 8,500**; fish build **1,020 kJ m⁻² yr⁻¹**. Find trophic transfer efficiency!",
+     "who": "atp"
+    },
+    {
+     "id": "a5",
+     "start": 770.244,
+     "end": 775.833,
+     "cap": "**Niche:** **(1,020 ÷ 8,500) × 100 = 12%** energy transfer efficiency.",
+     "who": "niche"
+    },
+    {
+     "id": "outro",
+     "start": 776.113,
+     "end": 784.561,
+     "cap": "**Dr Ho:** Sharp IB integration and ecology. Open **Practise** for drills, flashcards, and AI-marked Paper 2 exam questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 784.841,
+     "end": 792.031,
+     "cap": "**Niche:** Five out of five, Nina! Reflexes wired, memory B-cells primed, Lincoln unbiased, and energy flowing strictly one way.",
+     "who": "niche"
+    },
+    {
+     "id": "sting2",
+     "start": 792.311,
+     "end": 799.244,
+     "cap": "**Nina:** Wait — I almost packed antibiotics to treat my banana's ethylene ripening! Erasing fast — see you in Theme D!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 800.444
+}

@@ -1,0 +1,573 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Copy, Paste, Mutate",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.263,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.936,
+     "cap": "IB Bio Lab B1, Singapore. Episode 7: **Theme D (1–2): Continuity — Molecules & Cells**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 7.216,
+     "end": 21.339,
+     "cap": "**Nina:** Grade my sheet, Dr Ho! Lagging DNA grows 3'→5', stop codons add an amino acid, and blood cells plasmolyse as water flows −500 to −200 kPa!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 21.619,
+     "end": 26.632,
+     "cap": "**Dr Ho:** Zero out of three, Nina — SL and HL marks gone in one breath.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "codon1",
+     "start": 26.912,
+     "end": 34.784,
+     "cap": "**Codon:** DNA polymerase ONLY extends **3'-OH** (**5'→3'**), and stop codons (**UAA, UAG, UGA**) add ZERO amino acids!",
+     "who": "codon"
+    },
+    {
+     "id": "atp1",
+     "start": 35.064,
+     "end": 46.307,
+     "cap": "**ATP:** Wall-less animal cells **crenate** or **lyse** — and since **−200 > −500**, water flows from **−200 to −500 kPa**!",
+     "who": "atp"
+    },
+    {
+     "id": "niche1",
+     "start": 46.587,
+     "end": 51.792,
+     "cap": "**Niche:** Plus **CRISPR–Cas9**, **Meiosis I** crossing over, **cyclins**, and **epigenetic** switches!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 52.072,
+     "end": 55.613,
+     "cap": "**Nina:** Keep rolling — fix this before Paper 2 mutates my grade!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 55.893,
+     "end": 59.563,
+     "cap": "**CELL DIVISION** — Episode 7: Copy, Paste, Mutate.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "replication",
+   "title": "D1.1 DNA replication & PCR",
+   "short": "D1.1 DNA & PCR",
+   "card": true,
+   "start": 61.263,
+   "end": 159.613,
+   "lines": [
+    {
+     "id": "meselson",
+     "start": 63.063,
+     "end": 82.86,
+     "cap": "**Dr Ho:** **Semi-conservative** replication keeps one old strand per helix. **Meselson–Stahl** (**¹⁵N → ¹⁴N**): Gen 1 gave **100% hybrid** (ruling out conservative); Gen 2 gave **50% hybrid + 50% light** (ruling out dispersive)!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "fork",
+     "start": 83.14,
+     "end": 98.18,
+     "cap": "**Codon:** **Helicase** breaks **H-bonds**; **dNTPs** pair; **DNA polymerase** builds **phosphodiester bonds**. **[HL]** Strictly **5'→3'** (**3'-OH**): the **leading strand** grows continuously while the **lagging strand** builds **Okazaki fragments** away!",
+     "who": "codon"
+    },
+    {
+     "id": "enzymes",
+     "start": 98.46,
+     "end": 115.569,
+     "cap": "**Nina:** **[HL]** **He-Pri-3-1-Lig**: **helicase** (+ **gyrase**), **RNA primase**, **Pol III** (**3'→5' proofreading**), **Pol I** (replaces primers), **DNA ligase** (seals nicks). Cleaving **pyrophosphate** powers extension!",
+     "who": "nina"
+    },
+    {
+     "id": "pcr",
+     "start": 115.849,
+     "end": 129.972,
+     "cap": "**ATP:** **PCR** cycles: **Denaturation (~95 °C)** breaks H-bonds; **Annealing (~50–65 °C)** binds primers; **Extension (~72 °C)** uses heat-stable **Taq polymerase** (Thermus aquaticus) **5'→3'**!",
+     "who": "atp"
+    },
+    {
+     "id": "pcrmath",
+     "start": 130.252,
+     "end": 144.396,
+     "cap": "**Dr Ho:** **N = N₀ × 2ⁿ**: from **4** swab copies, **8** PCR cycles yield **4 × 2⁸ = 4 × 256 = 1,024 copies**! And Meselson–Stahl's hybrid fraction is **2 ÷ 2ⁿ = 1 ÷ 2ⁿ⁻¹**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "gel",
+     "start": 144.676,
+     "end": 158.713,
+     "cap": "**Niche:** **Gel electrophoresis** pulls negative DNA phosphates toward the **positive anode** (shorter = faster). Variable **STRs** match forensics and paternity: every child band matches mother or biological father.",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "D1.2 Transcription & translation",
+   "short": "D1.2 Proteins",
+   "card": true,
+   "start": 159.613,
+   "end": 263.919,
+   "lines": [
+    {
+     "id": "matrix",
+     "start": 161.413,
+     "end": 175.899,
+     "cap": "**Dr Ho:** Separate all three! **Replication** copies DNA in the nucleus; **transcription** uses **RNA polymerase** to build **mRNA** (**U** for **T**); **translation** uses **ribosomes** and **tRNA** to build a **polypeptide**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "strands",
+     "start": 176.179,
+     "end": 187.421,
+     "cap": "**Codon:** RNA polymerase reads **3'→5' antisense (template)** DNA into **5'→3' mRNA** (**A→U, T→A, C→G, G→C**). The **5'→3' sense (coding)** strand matches mRNA with **T** for **U**!",
+     "who": "codon"
+    },
+    {
+     "id": "worked",
+     "start": 187.701,
+     "end": 206.475,
+     "cap": "**Nina:** Antisense **3'-TAC-CTC-GGA-TTT-ATT-5'** → mRNA **5'-AUG-GAG-CCU-AAA-UAA-3'** → sense **5'-ATG-GAG-CCT-AAA-TAA-3'**. **UAA** is **STOP** (release factor) → **5 − 1 = 4 amino acids** (**Met–Glu–Pro–Lys**)!",
+     "who": "nina"
+    },
+    {
+     "id": "ribosome",
+     "start": 206.755,
+     "end": 223.651,
+     "cap": "**ATP:** Ribosomes read mRNA **5'→3'** (**AUG** start → **UAA/UAG/UGA** stop). **tRNA anticodons** (charged by **tRNA-activating enzymes [HL]**) pair in **A, P, E sites** while catalytic rRNA forms peptide bonds!",
+     "who": "atp"
+    },
+    {
+     "id": "code",
+     "start": 223.931,
+     "end": 233.424,
+     "cap": "**Niche:** The **genetic code** is **triplet**, **universal** (bacteria make human insulin), **degenerate** (**61** sense codons for **20** amino acids), and **non-overlapping**!",
+     "who": "niche"
+    },
+    {
+     "id": "splicing",
+     "start": 233.704,
+     "end": 247.805,
+     "cap": "**Codon:** **[HL]** RNA polymerase binds a **promoter**. Pre-mRNA gets a **5' cap** and **poly-A tail**; **spliceosomes** cut **introns** and join **exons**. **Alternative splicing**: ~20,000 genes → **>100,000** proteins!",
+     "who": "codon"
+    },
+    {
+     "id": "post",
+     "start": 248.085,
+     "end": 263.019,
+     "cap": "**Dr Ho:** **[HL]** Many ribosomes on one mRNA form a **polysome**. **Preproinsulin → proinsulin → active insulin** (cleavage + disulfide bridges); **ubiquitin** tags worn proteins for **proteasome** recycling.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "mutations",
+   "title": "D1.3 Mutations & CRISPR editing",
+   "short": "D1.3 Mutations",
+   "card": true,
+   "start": 263.919,
+   "end": 343.219,
+   "lines": [
+    {
+     "id": "mutagens",
+     "start": 265.719,
+     "end": 277.025,
+     "cap": "**Dr Ho:** **Mutations** are random, permanent DNA changes — from replication slips or **mutagens**: ionizing X-rays and gamma rays, **UV** thymine dimers, **tobacco tar**, and **benzene**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "subs",
+     "start": 277.305,
+     "end": 286.543,
+     "cap": "**Codon:** **Base substitutions**: **silent** (same amino acid, **CCU → CCC**, Pro), **missense** (different amino acid), or **nonsense** (premature **STOP**, truncating the chain).",
+     "who": "codon"
+    },
+    {
+     "id": "sickle",
+     "start": 286.823,
+     "end": 303.911,
+     "cap": "**Nina:** **Sickle-cell anaemia**: HBB sense **GAG → GTG** (mRNA **GAG → GUG**) swaps hydrophilic **Glu** for hydrophobic **Val** at position 6 — rigid haemoglobin fibres sickle red cells!",
+     "who": "nina"
+    },
+    {
+     "id": "indel",
+     "start": 304.191,
+     "end": 315.561,
+     "cap": "**ATP:** Unlike silent **CCU → CCC**, deleting ONE base in codon 2 of a 100-codon gene is an **indel** causing a **frameshift** — scrambling all **98 downstream codons**!",
+     "who": "atp"
+    },
+    {
+     "id": "somatic",
+     "start": 315.841,
+     "end": 325.825,
+     "cap": "**Niche:** **Somatic mutations** in body cells are non-heritable (tumour risk). **Germ-line mutations** in gametes ARE **heritable**, supplying new alleles for natural selection.",
+     "who": "niche"
+    },
+    {
+     "id": "crispr",
+     "start": 326.105,
+     "end": 342.319,
+     "cap": "**Dr Ho:** **[HL]** **CRISPR–Cas9** pairs **guide RNA** beside a **PAM** motif so **Cas9** cuts both strands for **gene knockouts** or therapy (**Casgevy** fetal HbF)! **Conserved** histones, rRNA & HOX resist change.",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "division",
+   "title": "D2.1 Mitosis, meiosis & cancer",
+   "short": "D2.1 Cell division",
+   "card": true,
+   "start": 343.219,
+   "end": 443.663,
+   "lines": [
+    {
+     "id": "mitosis",
+     "start": 345.019,
+     "end": 359.653,
+     "cap": "**Dr Ho:** **Interphase** (**G₁, S, G₂**) replicates DNA in **S phase** (never Prophase!). **Mitosis (IPMAT-C)** forms **2 identical 2n nuclei**: **Prophase, Metaphase, Anaphase** (splits **sister chromatids**), **Telophase**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "cyto",
+     "start": 359.933,
+     "end": 373.395,
+     "cap": "**Nina:** **Cytokinesis**: **animal cells** pinch an actin–myosin **cleavage furrow**; **plant cells** fuse **Golgi** vesicles into a **cell plate**. Unequal cytokinesis makes oogenesis polar bodies and yeast buds!",
+     "who": "nina"
+    },
+    {
+     "id": "mi",
+     "start": 373.675,
+     "end": 388.757,
+     "cap": "**ATP:** **[HL]** **Mitotic Index** = **(P + M + A + T) ÷ total cells** (exclude interphase on top!). In **150** root-tip cells (**11 P, 5 M, 4 A, 4 T**), **24 ÷ 150 = 0.16 = 16%**!",
+     "who": "atp"
+    },
+    {
+     "id": "meiosis1",
+     "start": 389.037,
+     "end": 402.904,
+     "cap": "**Niche:** **Meiosis** yields **4 distinct haploid (n) gametes**: **Prophase I** **crossing over** between **non-sister chromatids** at **chiasmata**; **Metaphase I** **2ⁿ random orientations** (**2²³ ≈ 8.4M**); **Anaphase I** splits **homologues**!",
+     "who": "niche"
+    },
+    {
+     "id": "meiosis2",
+     "start": 403.184,
+     "end": 416.944,
+     "cap": "**Codon:** **Meiosis II** separates **sister chromatids**. For **2n = 16**: G₂ has **32** chromatids, mitosis **16**, meiosis **8**, and **2⁸ = 256** combos! **Non-disjunction** causes **trisomy 21 (Down syndrome)**.",
+     "who": "codon"
+    },
+    {
+     "id": "cyclins",
+     "start": 417.224,
+     "end": 428.723,
+     "cap": "**ATP:** **[HL]** **Cyclins (D, E, A, B)** rise and fall in waves, activating **CDKs** to phosphorylate targets and drive the **G₁/S**, **G₂/M**, and **M** checkpoints!",
+     "who": "atp"
+    },
+    {
+     "id": "cancer",
+     "start": 429.003,
+     "end": 442.763,
+     "cap": "**Dr Ho:** **[HL]** Mutated **proto-oncogenes** become overactive **oncogenes**; lost **tumour suppressors** (**TP53/p53**) cut the brakes. **Malignant** tumours spread via blood or lymph (**metastasis**).",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "epigenetics",
+   "title": "D2.2 Epigenetics & gene control [HL]",
+   "short": "D2.2 Epigenetics",
+   "card": true,
+   "start": 443.663,
+   "end": 533.416,
+   "lines": [
+    {
+     "id": "diff",
+     "start": 445.463,
+     "end": 457.281,
+     "cap": "**Nina:** **[HL]** Pancreatic β-cells make **insulin** and rods make **rhodopsin** from **100% identical 3.2 billion bp DNA**! **Differential gene expression** sets each **transcriptome** and **proteome**.",
+     "who": "nina"
+    },
+    {
+     "id": "tfs",
+     "start": 457.561,
+     "end": 471.407,
+     "cap": "**Codon:** **[HL]** **Transcription factors** bind **promoters** to recruit RNA polymerase; **activators** on **enhancers** loop DNA; **repressors** bind **silencers**; **steroid receptors** (oestradiol) act directly as TFs!",
+     "who": "codon"
+    },
+    {
+     "id": "chromatin",
+     "start": 471.687,
+     "end": 488.327,
+     "cap": "**Dr Ho:** **[HL]** **Epigenetics** alters expression **without changing DNA sequence**! **DNA methylation (−CH₃)** packs **heterochromatin** (**Methyl = Mute**); **histone acetylation (−COCH₃)** neutralizes lysines into **euchromatin** (**Acetyl = Access**)!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hdac",
+     "start": 488.607,
+     "end": 501.748,
+     "cap": "**ATP:** **[HL]** **CDKN2A** is silenced with **0 mutations** (85% methylated). An **HDAC inhibitor** blocks deacetylation, keeping histones **hyperacetylated** into **euchromatin** to restore transcription!",
+     "who": "atp"
+    },
+    {
+     "id": "imprint",
+     "start": 502.028,
+     "end": 517.644,
+     "cap": "**Niche:** **[HL]** Methyltransferases copy tags across mitosis; embryos **reprogramme** most tags for **totipotency**, except **genomic imprinting**: **male lion × female tiger = liger**, **male tiger × female lion = tigon**!",
+     "who": "niche"
+    },
+    {
+     "id": "twins",
+     "start": 517.924,
+     "end": 532.516,
+     "cap": "**Nina:** **[HL]** **Agouti mice** (folate), **Dutch Hunger Winter** (**IGF2**), and stress drive **MZ twin drift**: of **40** CpG sites, **Twin A** (**8÷40 = 20%**) expresses **more mRNA** than **Twin B** (**26÷40 = 65%**)!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "waterpot",
+   "title": "D2.3 Osmolarity & water potential",
+   "short": "D2.3 Water pot.",
+   "card": true,
+   "start": 533.416,
+   "end": 625.431,
+   "lines": [
+    {
+     "id": "osmosis",
+     "start": 535.216,
+     "end": 546.437,
+     "cap": "**ATP:** **Osmosis** is passive net water movement across a partially permeable membrane from **lower solute (higher Ψ)** to **higher solute (lower Ψ)** through **aquaporins** (**osmolarity** in **mol dm⁻³**).",
+     "who": "atp"
+    },
+    {
+     "id": "tonicity",
+     "start": 546.717,
+     "end": 561.843,
+     "cap": "**Nina:** Memory hook: **HYPO = HIPPO**! **Hypotonic**: animal **lysis**, plant **turgid**. **Isotonic**: **zero NET flow** (plant **incipient plasmolysis**). **Hypertonic**: animal **crenation**, plant **plasmolysis**!",
+     "who": "nina"
+    },
+    {
+     "id": "medical",
+     "start": 562.123,
+     "end": 574.944,
+     "cap": "**Dr Ho:** Hospital **0.9% NaCl IV saline** (~0.30 osmol dm⁻³) and transplant baths must be **isotonic**. In potato trials, the **x-intercept (%Δm = 0%)** gives **isotonic osmolarity**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "massmath",
+     "start": 575.224,
+     "end": 591.075,
+     "cap": "**Nina:** A potato drops from **4.00 g** to **3.64 g** in 0.6 mol dm⁻³ sucrose. Divide by **initial mass**: **(3.64 − 4.00) ÷ 4.00 × 100 = −9.0%** → **hypertonic** sucrose!",
+     "who": "nina"
+    },
+    {
+     "id": "psieq",
+     "start": 591.355,
+     "end": 607.76,
+     "cap": "**Dr Ho:** **[HL]** **Ψ = Ψs + Ψp** (**pure water = 0 kPa**, **1 MPa = 1,000 kPa**). **Ψs ≤ 0**; **Ψp = 0** at **incipient plasmolysis** (**Ψ = Ψs**); turgid **Ψp > 0** (**Ψp = −Ψs** at full turgor); xylem **Ψp < 0**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "flow",
+     "start": 608.04,
+     "end": 624.531,
+     "cap": "**ATP:** **[HL]** **Cell A** (**−720 + 320 = −400 kPa**) beside **Cell B** (**−680 + 130 = −550 kPa**): since **−400 > −550**, water flows **Cell A → Cell B**! **Halophytes** pump solutes below **−2.5 MPa**.",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 625.431,
+   "end": 700.917,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 627.231,
+     "end": 631.455,
+     "cap": "**Dr Ho:** Four key memory hooks and six exam traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 631.735,
+     "end": 640.673,
+     "cap": "**Nina:** **He-Pri-3-1-Lig**! **IPMAT-C**! **Acetyl = Access**, **Methyl = Mute**! And **HYPO = HIPPO** — cells swell!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 640.953,
+     "end": 651.471,
+     "cap": "**Codon:** Trap 1 (SL/HL): building lagging DNA 3'→5' or leaving **T** in mRNA! Always build **5'→3'**, check **sense vs antisense**, and swap **T → U**!",
+     "who": "codon"
+    },
+    {
+     "id": "t2",
+     "start": 651.751,
+     "end": 659.111,
+     "cap": "**ATP:** Trap 2 (SL): counting **stop codons** (**UAA, UAG, UGA**) as amino acids! Release factors add zero — subtract 1!",
+     "who": "atp"
+    },
+    {
+     "id": "t3",
+     "start": 659.391,
+     "end": 667.177,
+     "cap": "**Dr Ho:** Trap 3 (SL/HL): putting DNA replication in Prophase (it's **S phase**!) or interphase in the **mitotic index** numerator (**P+M+A+T ÷ total**)!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t4",
+     "start": 667.457,
+     "end": 676.588,
+     "cap": "**Niche:** Trap 4 (SL): crossing over swaps **non-sister chromatids**! Specify **homologues** in Anaphase I vs **sister chromatids** in Mitosis and Anaphase II.",
+     "who": "niche"
+    },
+    {
+     "id": "t5",
+     "start": 676.868,
+     "end": 687.599,
+     "cap": "**Codon:** Trap 5 (HL): calling **methylation** a mutation! Epigenetics NEVER alters the **DNA base sequence** — DNA methylation silences, histone acetylation activates.",
+     "who": "codon"
+    },
+    {
+     "id": "t6",
+     "start": 687.879,
+     "end": 700.017,
+     "cap": "**Nina:** Trap 6 (SL/HL): calling animal cells plasmolysed (**crenated / lysed**!), dropping the **minus** on **Ψ**, dividing **%Δm** by final mass, or forgetting **zero NET flow**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 700.917,
+   "end": 829.125,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 702.717,
+     "end": 708.136,
+     "cap": "**Nina:** Five rapid Theme D (1–2) questions! Say each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 708.416,
+     "end": 717.099,
+     "cap": "**Codon:** Question 1 (SL): Antisense DNA reads **3'-TAC-GGA-CCA-TTC-5'**. Write the **5'→3' mRNA** sequence!",
+     "who": "codon"
+    },
+    {
+     "id": "a1",
+     "start": 721.379,
+     "end": 726.371,
+     "cap": "**Codon:** Pair with **U** for **T**: **5'-AUG-CCU-GGU-AAG-3'**!",
+     "who": "codon"
+    },
+    {
+     "id": "q2",
+     "start": 726.651,
+     "end": 732.88,
+     "cap": "**Dr Ho:** Question 2 (SL): Starting with **5** target DNA copies, how many after **6** PCR cycles?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a2",
+     "start": 737.16,
+     "end": 742.707,
+     "cap": "**Nina:** **N = 5 × 2⁶ = 5 × 64 = 320 DNA copies**!",
+     "who": "nina"
+    },
+    {
+     "id": "q3",
+     "start": 742.987,
+     "end": 753.056,
+     "cap": "**ATP:** Question 3 (HL): In **180** biopsy cells, **12** are prophase, **6** metaphase, **5** anaphase, **4** telophase. Find **mitotic index (%)**!",
+     "who": "atp"
+    },
+    {
+     "id": "a3",
+     "start": 757.336,
+     "end": 762.691,
+     "cap": "**ATP:** **12 + 6 + 5 + 4 = 27** dividing → **(27 ÷ 180) × 100 = 15%**!",
+     "who": "atp"
+    },
+    {
+     "id": "q4",
+     "start": 762.971,
+     "end": 770.885,
+     "cap": "**Niche:** Question 4 (HL): **34** of **50** promoter CpG sites are methylated. Find **%** methylated and its effect on transcription!",
+     "who": "niche"
+    },
+    {
+     "id": "a4",
+     "start": 775.165,
+     "end": 782.525,
+     "cap": "**Niche:** **(34 ÷ 50) × 100 = 68%** — DNA methylation packs **heterochromatin** and **silences** transcription!",
+     "who": "niche"
+    },
+    {
+     "id": "q5",
+     "start": 782.805,
+     "end": 794.624,
+     "cap": "**Dr Ho:** Question 5 (HL): A cell has **Ψs = −850 kPa** and **Ψp = +300 kPa**. Find **Ψ**, and net flow in a **−400 kPa** bath!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a5",
+     "start": 798.904,
+     "end": 807.139,
+     "cap": "**Nina:** **Ψ = −850 + 300 = −550 kPa**! Since **−400 > −550**, net water flows **INTO** the cell!",
+     "who": "nina"
+    },
+    {
+     "id": "outro",
+     "start": 807.419,
+     "end": 813.968,
+     "cap": "**Dr Ho:** Exam-ready mastery. Open **Practise** for drills, flashcards, and AI-marked Paper 2 questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 814.248,
+     "end": 821.416,
+     "cap": "**Codon:** Five out of five, Nina! Strictly 5'→3', zero T's in mRNA, and every negative sign intact!",
+     "who": "codon"
+    },
+    {
+     "id": "sting2",
+     "start": 821.696,
+     "end": 827.925,
+     "cap": "**Nina:** And I didn't mix up transcription and translation once — okay, once in my head! See you in Theme D3!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 829.125
+}

@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Chain Reaction",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.233,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.219,
+     "cap": "IB Bio Lab B1, Singapore. IB DP Biology 2025 fires up **Theme C (1–2): Molecules & Cells**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 9.499,
+     "end": 20.357,
+     "cap": "**Nina:** Rate my sheet, Dr Ho! Boiling kills enzymes, high substrate beats all inhibitors, plants only respire at night, and stronger stimuli make taller spikes!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 20.637,
+     "end": 25.992,
+     "cap": "**Dr Ho:** Zero for four, Nina — every claim drops SL and HL marks on sight.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 26.272,
+     "end": 36.789,
+     "cap": "**ATP:** Enzymes are non-living proteins that lower **activation energy (Eₐ)** — heat **denatures** them, cold only slows collisions. And **ATP** fuels life non-stop!",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 37.069,
+     "end": 46.52,
+     "cap": "**Codon:** **[HL]** High substrate beats **competitive** inhibitors only! Polar **epinephrine** triggers membrane **cAMP**, while **steroids** switch on nuclear genes!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 46.8,
+     "end": 57.147,
+     "cap": "**Niche:** Plants respire **24 hours a day**, the **Calvin cycle** needs light-made **ATP** and **NADPH**, and axons fire **all-or-nothing +30 mV** spikes!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 57.427,
+     "end": 61.203,
+     "cap": "**Nina:** Pause rolling — hand me the red pen before my Paper 2 exam!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 61.483,
+     "end": 64.533,
+     "cap": "**CELL DIVISION** — Episode 5: Chain Reaction.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "enzymes",
+   "title": "C1.1 Enzymes & inhibition kinetics",
+   "short": "C1.1 Enzymes",
+   "card": true,
+   "start": 66.233,
+   "end": 183.765,
+   "lines": [
+    {
+     "id": "metab",
+     "start": 68.033,
+     "end": 82.839,
+     "cap": "**Dr Ho:** **Metabolism** spans all enzyme-catalysed cell chemistry. **Anabolism** builds macromolecules via condensation using **ATP**; **catabolism** breaks molecules via hydrolysis or oxidation, releasing energy.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "ea",
+     "start": 83.119,
+     "end": 97.284,
+     "cap": "**ATP:** Sucrose at **37 °C** stalls without **sucrase**. Under **induced fit**, the globular **active site** flexes around substrate, stabilising the **transition state** to lower **Eₐ** — without altering **ΔG**!",
+     "who": "atp"
+    },
+    {
+     "id": "factors",
+     "start": 97.564,
+     "end": 118.065,
+     "cap": "**Nina:** Heat at **80 °C** breaks tertiary H-bonds, **denaturing** the active site — not peptide bonds! **pH** shifts R-group charge (**pepsin 2, amylase 7, trypsin 8**); high **[S]** saturates at **Vmax**; **immobilized lactase** in **calcium alginate** makes lactose-free milk!",
+     "who": "nina"
+    },
+    {
+     "id": "ratemath",
+     "start": 118.345,
+     "end": 137.204,
+     "cap": "**Dr Ho:** Catalase math: **36.0 cm³** O₂ in **45 s** (**0.75 min**) gives **48.0 cm³ min⁻¹**. Inhibited **12.6 cm³** gives **16.8 cm³ min⁻¹** → **((48.0 − 16.8) ÷ 48.0) × 100 = 65%** inhibition!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "pathways",
+     "start": 137.484,
+     "end": 151.692,
+     "cap": "**Niche:** **[HL]** **Intracellular** enzymes act inside cells (glycolysis, Krebs, catalase); **extracellular** enzymes secrete by exocytosis. Pathways run **linear** (glucose → pyruvate) or **cyclic** (Krebs, Calvin).",
+     "who": "niche"
+    },
+    {
+     "id": "inhibit",
+     "start": 151.972,
+     "end": 167.225,
+     "cap": "**Codon:** **[HL]** **Competitive** inhibitors block the **active site** (**statins** on **HMG-CoA reductase**): high **[S]** restores **Vmax**, raising **Km**. **Non-competitive** inhibitors bind an **allosteric site**, lowering **Vmax** — **Comp-Same-Top, NonComp-Drop**!",
+     "who": "codon"
+    },
+    {
+     "id": "feedback",
+     "start": 167.505,
+     "end": 182.865,
+     "cap": "**ATP:** **[HL]** In **end-product inhibition**, **isoleucine** allosterically inhibits **threonine deaminase** (Enzyme 1). **Penicillin** covalently locks bacterial **transpeptidase**, lysing peptidoglycan walls while sparing human cells!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "respiration",
+   "title": "C1.2 Cell respiration & chemiosmosis",
+   "short": "C1.2 Respiration",
+   "card": true,
+   "start": 183.765,
+   "end": 304.455,
+   "lines": [
+    {
+     "id": "atp",
+     "start": 185.565,
+     "end": 199.859,
+     "cap": "**ATP:** Burning glucose releases **2870 kJ** at once! Cells instead pack energy into water-soluble **ATP** (**~30.5 kJ mol⁻¹**): **ATP + H₂O → ADP + Pᵢ** powers pumps, anabolism, and myosin!",
+     "who": "atp"
+    },
+    {
+     "id": "aeroanaero",
+     "start": 200.139,
+     "end": 222.091,
+     "cap": "**Nina:** **Aerobic** (**C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O**) yields **~32–36 ATP**. **Anaerobic** yields **2 net ATP** in cytosol, restoring **NAD⁺**: **2 lactate (0 CO₂)** in mammals, **2 ethanol + 2 CO₂** in yeast!",
+     "who": "nina"
+    },
+    {
+     "id": "respiro",
+     "start": 222.371,
+     "end": 233.805,
+     "cap": "**Niche:** In a **respirometer**, **KOH** or soda lime absorbs respired **CO₂**, so meniscus drop measures **O₂ uptake** (**V = πr²d**), controlled by a **glass-bead thermobarometer**!",
+     "who": "niche"
+    },
+    {
+     "id": "glylink",
+     "start": 234.085,
+     "end": 253.328,
+     "cap": "**Dr Ho:** **[HL]** **Glycolysis** (cytosol) spends **2 ATP**, yielding **2 pyruvate (3C)**, **2 net ATP**, and **2 NADH**. **Link reaction** (matrix) yields **2 acetyl-CoA (2C), 2 CO₂, 2 NADH** per glucose!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "krebs",
+     "start": 253.608,
+     "end": 271.571,
+     "cap": "**Codon:** **[HL]** **Krebs cycle** (matrix): **acetyl-CoA (2C)** joins **oxaloacetate (4C)** → **citrate (6C)**. Per turn: **2 CO₂, 3 NADH, 1 FADH₂, 1 ATP** — **double per glucose** to **4 CO₂, 6 NADH, 2 FADH₂, 2 ATP**!",
+     "who": "codon"
+    },
+    {
+     "id": "chemi",
+     "start": 271.851,
+     "end": 290.091,
+     "cap": "**ATP:** **[HL]** On inner **cristae**, **NADH** and **FADH₂** drive the **ETC**, pumping **H⁺** into the **intermembrane space** (**Mito-IMS**). Protons spin **ATP synthase** (**chemiosmosis**), while **O₂** accepts terminal electrons (**½ O₂ + 2e⁻ + 2H⁺ → H₂O**); without O₂, aerobic stages halt!",
+     "who": "atp"
+    },
+    {
+     "id": "lipids",
+     "start": 290.371,
+     "end": 303.555,
+     "cap": "**Dr Ho:** **[HL]** Fatty acids undergo **β-oxidation** into 2C **acetyl-CoA**, yielding **~2× more energy per gram** than carbs — strictly **aerobic**. And remember: **plants respire 24 hours a day**!",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "photosynthesis",
+   "title": "C1.3 Photosynthesis & Calvin cycle",
+   "short": "C1.3 Photosynthesis",
+   "card": true,
+   "start": 304.455,
+   "end": 408.459,
+   "lines": [
+    {
+     "id": "spectra",
+     "start": 306.255,
+     "end": 319.524,
+     "cap": "**Niche:** **Chlorophyll a and b** absorb **blue (430–450 nm)** and **red (650–680 nm)** while reflecting **green (550 nm)**. **Carotenoids** broaden blue-green capture, matching the **absorption** and **action spectra**!",
+     "who": "niche"
+    },
+    {
+     "id": "chroma",
+     "start": 319.804,
+     "end": 338.471,
+     "cap": "**Nina:** Chromatography **R_f = d_pigment ÷ d_solvent** (unitless, **0 < R_f < 1**). Solvent front **8.0 cm**: **chlorophyll b** at **3.6 cm** → **0.45**; non-polar **β-carotene** at **7.6 cm** → **0.95**!",
+     "who": "nina"
+    },
+    {
+     "id": "limits",
+     "start": 338.751,
+     "end": 353.172,
+     "cap": "**Dr Ho:** **Light**, **CO₂**, and **temperature** limit rate only along the rising slope — once a curve **plateaus**, a **different factor** limits! Open-air **FACE** rings raise forest CO₂ to **~550 ppm**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "lightdep",
+     "start": 353.452,
+     "end": 371.436,
+     "cap": "**ATP:** **[HL]** In **thylakoids**, **PSII** excites electrons while **photolysis** splits water (**2 H₂O → 4 H⁺ + 4 e⁻ + O₂**). Electrons pump **H⁺** into the **thylakoid lumen** (**Chloro-Lumen**) for **ATP synthase**; **PSI** makes **NADPH**, or cycles for extra **ATP**!",
+     "who": "atp"
+    },
+    {
+     "id": "calvin",
+     "start": 371.716,
+     "end": 389.615,
+     "cap": "**Codon:** **[HL]** **Calvin cycle** (**stroma**): **RuBisCO** fixes **3 CO₂** onto **3 RuBP (5C)** → **6 GP (3C)**. **6 ATP + 6 NADPH** reduce them to **6 TP**: **1 TP** exits, while **5 TP + 3 ATP** regenerate **3 RuBP** — stalling fast in darkness!",
+     "who": "codon"
+    },
+    {
+     "id": "calvmath",
+     "start": 389.895,
+     "end": 407.559,
+     "cap": "**Dr Ho:** **[HL]** Calvin budget: **1 net TP** costs **9 ATP + 6 NADPH**; **1 glucose** (2 TP, 6 CO₂) costs **18 ATP + 12 NADPH**; so **2 glucose** consume **36 ATP** and **24 NADPH**!",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "signaling",
+   "title": "C2.1 Chemical signaling [HL]",
+   "short": "C2.1 Signaling [HL]",
+   "card": true,
+   "start": 408.459,
+   "end": 514.041,
+   "lines": [
+    {
+     "id": "quorum",
+     "start": 410.259,
+     "end": 425.832,
+     "cap": "**Niche:** **[HL]** Signaling needs specific **ligand–receptor** binding. In **quorum sensing**, **Vibrio fischeri** inside the **Hawaiian bobtail squid** secretes **autoinducer**; above threshold density, it activates **luciferase bioluminescence** synchronously!",
+     "who": "niche"
+    },
+    {
+     "id": "polarity",
+     "start": 426.112,
+     "end": 444.523,
+     "cap": "**Dr Ho:** **[HL]** Solubility picks the receptor! The hydrophobic bilayer blocks **hydrophilic** ligands (**epinephrine, insulin, ACh**), forcing **transmembrane receptors**, while **hydrophobic steroids** (**oestradiol, progesterone, testosterone**) enter **intracellular receptors**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "gpcr",
+     "start": 444.803,
+     "end": 462.189,
+     "cap": "**ATP:** **[HL]** Polar **epinephrine** binds a 7-TM **GPCR** → activates **G-protein** (GDP → GTP) → **adenylyl cyclase** turns **ATP → cAMP** (second messenger) → **PKA phosphorylation cascade** activates **glycogen phosphorylase** in **seconds**!",
+     "who": "atp"
+    },
+    {
+     "id": "ampmath",
+     "start": 462.469,
+     "end": 481.456,
+     "cap": "**Nina:** **[HL]** Amplification math: 1 epinephrine → **10 G-proteins** × **100 cAMP** × **50 enzymes = 50,000**; so **3 epinephrine** activate **150,000** enzymes! Direct **cAMP** even bypasses an adenylyl cyclase block!",
+     "who": "nina"
+    },
+    {
+     "id": "ionrtk",
+     "start": 481.736,
+     "end": 497.117,
+     "cap": "**Codon:** **[HL]** Two more membrane types: **ligand-gated ion channels** (**nicotinic ACh**: 2 ACh open a **Na⁺** pore in milliseconds) and **receptor tyrosine kinases** (**insulin** triggers **autophosphorylation**, fusing **GLUT4** vesicles by exocytosis)!",
+     "who": "codon"
+    },
+    {
+     "id": "steroid",
+     "start": 497.397,
+     "end": 513.141,
+     "cap": "**Dr Ho:** **[HL]** Non-polar **oestradiol** forms an intracellular **hormone–receptor complex** that binds DNA **hormone-response elements** as a **transcription factor** — making new proteins over **hours**, slower yet longer-lasting!",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "neural",
+   "title": "C2.2 Action potentials & synapses",
+   "short": "C2.2 Neural",
+   "card": true,
+   "start": 514.041,
+   "end": 640.661,
+   "lines": [
+    {
+     "id": "resting",
+     "start": 515.841,
+     "end": 531.777,
+     "cap": "**Dr Ho:** At rest (**−70 mV**, inside negative), three factors act: the **Na⁺/K⁺ pump** moves **3 Na⁺ out** and **2 K⁺ in** per ATP, open **K⁺ leak channels** let K⁺ diffuse out, and negative proteins stay trapped!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "ap",
+     "start": 532.057,
+     "end": 549.977,
+     "cap": "**ATP:** Reaching **threshold (−55 mV [HL])** opens **voltage-gated Na⁺ channels**: **Na⁺ floods IN** to **+30 mV** (**depolarization**). Then **voltage-gated K⁺ channels** open: **K⁺ rushes OUT** (**repolarization**), dipping to **~−80 mV** during the **refractory period**!",
+     "who": "atp"
+    },
+    {
+     "id": "saltatory",
+     "start": 550.257,
+     "end": 568.284,
+     "cap": "**Niche:** **Myelin** forces impulses to jump between **nodes of Ranvier** (**saltatory conduction**): **50–120 m s⁻¹** vs **0.5–2 m s⁻¹**! Along **1.2 m**: **1.2 ÷ 80 = 15 ms** vs **1.2 ÷ 1.5 = 800 ms** — over **53× faster**!",
+     "who": "niche"
+    },
+    {
+     "id": "synapse",
+     "start": 568.564,
+     "end": 586.996,
+     "cap": "**Codon:** At a **cholinergic synapse**, the impulse opens presynaptic **voltage-gated Ca²⁺ channels** → **Ca²⁺ influx** triggers **ACh** vesicle **exocytosis** → ACh crosses the cleft and opens postsynaptic **ligand-gated Na⁺ channels** → **Na⁺ enters** (ACh stays outside)!",
+     "who": "codon"
+    },
+    {
+     "id": "ache",
+     "start": 587.276,
+     "end": 603.724,
+     "cap": "**Nina:** **Acetylcholinesterase (AChE)** splits ACh into **acetate + choline**, closing channels while choline is reabsorbed. **Neonicotinoid** pesticides bind insect receptors irreversibly and resist AChE! Synapses fire **one-way** only.",
+     "who": "nina"
+    },
+    {
+     "id": "summation",
+     "start": 604.004,
+     "end": 625.743,
+     "cap": "**Dr Ho:** **[HL]** Spikes are **all-or-nothing (+30 mV)** — stronger stimuli raise **frequency**. Neurons integrate **EPSPs** (Na⁺ in) and **IPSPs** (GABA: Cl⁻ in or K⁺ out) by **spatial** and **temporal summation**: **−70 + 9 + 9 − 6 = −58 mV** → **no spike**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "pain",
+     "start": 626.023,
+     "end": 639.761,
+     "cap": "**Niche:** **[HL]** **Nociceptors** detect tissue damage; **local anaesthetics** (**lidocaine**) block **voltage-gated Na⁺ channels**, halting pain. And **consciousness** is an **emergent property** of billions of interacting neurons!",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 640.661,
+   "end": 731.956,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 642.461,
+     "end": 647.496,
+     "cap": "**Dr Ho:** Four IB memory hooks and six Theme C (1–2) examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 647.776,
+     "end": 662.56,
+     "cap": "**Nina:** **Comp-Same-Top, NonComp-Drop**! **Mito-IMS, Chloro-Lumen**! **Salty Banana** (**Na⁺ IN**, **K⁺ OUT**)! And **AP → Ca²⁺ → Fuse → Diff → Bind → Na⁺ → AChE**!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 662.84,
+     "end": 675.811,
+     "cap": "**ATP:** Trap 1 (SL): saying enzymes 'give energy' or are 'killed'! Enzymes **lower Eₐ** (ΔG unchanged), heat **denatures** tertiary bonds, cold only slows collisions.",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 676.091,
+     "end": 686.821,
+     "cap": "**Codon:** Trap 2 (HL): forgetting to **double** link-reaction and Krebs yields **per glucose** — or mixing up **Mito-IMS** vs **Chloro-Lumen** proton sites!",
+     "who": "codon"
+    },
+    {
+     "id": "t3",
+     "start": 687.101,
+     "end": 695.421,
+     "cap": "**Niche:** Trap 3 (SL): adding **units** to **R_f** (dimensionless!), or calling the **x-axis factor** limiting after a photosynthesis curve **plateaus**!",
+     "who": "niche"
+    },
+    {
+     "id": "t4",
+     "start": 695.701,
+     "end": 707.093,
+     "cap": "**Dr Ho:** Trap 4 (HL): claiming **steroids** act faster than GPCRs! Steroids change **transcription** over **hours**, while **epinephrine's cAMP** acts in **seconds**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t5",
+     "start": 707.373,
+     "end": 720.451,
+     "cap": "**ATP:** Trap 5 (SL): crediting the **Na⁺/K⁺ pump** for repolarization, omitting **Ca²⁺ influx**, or saying **ACh enters** — repolarization is **K⁺ efflux**, and **Na⁺** enters!",
+     "who": "atp"
+    },
+    {
+     "id": "t6",
+     "start": 720.731,
+     "end": 731.056,
+     "cap": "**Nina:** Trap 6 (SL/HL): confusing **spatial** vs **temporal** summation — or forgetting to convert **seconds to minutes** or **milliseconds**!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 731.956,
+   "end": 878.212,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 733.756,
+     "end": 739.111,
+     "cap": "**Nina:** Five rapid IB Theme C (1–2) questions! Call out each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 739.391,
+     "end": 749.311,
+     "cap": "**ATP:** Question 1 (SL/HL): Catalase releases **30.0 cm³** O₂ in **30 s** alone, and **18.0 cm³** in **30 s** with an inhibitor. Calculate **percentage inhibition**!",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 753.591,
+     "end": 759.692,
+     "cap": "**ATP:** Uninhibited = **60 cm³ min⁻¹**; inhibited = **36 cm³ min⁻¹**. **((60 − 36) ÷ 60) × 100 = 40% inhibition**!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 759.972,
+     "end": 768.036,
+     "cap": "**Codon:** Question 2 (HL): Where do **H⁺ ions** accumulate in **mitochondria** vs **chloroplasts**, and what is each **terminal electron acceptor**?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 772.316,
+     "end": 782.748,
+     "cap": "**Nina:** Mitochondria: **intermembrane space** with **O₂** (H₂O). Chloroplasts: **thylakoid lumen** with **NADP⁺** (**NADPH**)!",
+     "who": "nina"
+    },
+    {
+     "id": "q3",
+     "start": 783.028,
+     "end": 788.852,
+     "cap": "**Niche:** Question 3 (HL): Why does **epinephrine** act in **seconds** while **oestradiol** acts over **hours**?",
+     "who": "niche"
+    },
+    {
+     "id": "a3",
+     "start": 793.132,
+     "end": 805.889,
+     "cap": "**Niche:** Polar epinephrine binds a membrane **GPCR** → fast **cAMP** cascade on existing enzymes; non-polar oestradiol acts as a nuclear **transcription factor** making new proteins!",
+     "who": "niche"
+    },
+    {
+     "id": "q4",
+     "start": 806.169,
+     "end": 816.943,
+     "cap": "**Dr Ho:** Question 4 (SL): An impulse travels along a **0.90 m** myelinated axon at **60 m s⁻¹**. Find conduction time in **milliseconds**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a4",
+     "start": 821.223,
+     "end": 831.207,
+     "cap": "**Dr Ho:** **t = d ÷ v = 0.90 ÷ 60 = 0.015 s**, times **1,000** equals **15 ms**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "q5",
+     "start": 831.487,
+     "end": 838.783,
+     "cap": "**Dr Ho:** Question 5 (HL): How does **lidocaine** block pain, and how do neurons encode a **stronger stimulus** once threshold is crossed?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a5",
+     "start": 843.063,
+     "end": 853.623,
+     "cap": "**Codon:** Lidocaine blocks **voltage-gated Na⁺ channels**, preventing depolarization; stronger stimuli raise action potential **frequency**, never height above **+30 mV**!",
+     "who": "codon"
+    },
+    {
+     "id": "outro",
+     "start": 853.903,
+     "end": 861.305,
+     "cap": "**Dr Ho:** Sharp IB reasoning. Open **Practise** for drills, flashcards, and AI-marked Paper 2 exam questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 861.585,
+     "end": 868.519,
+     "cap": "**ATP:** Five out of five, Nina! Activation energy lowered, protons pocketed, spikes all-or-nothing — examiner-proof!",
+     "who": "atp"
+    },
+    {
+     "id": "sting2",
+     "start": 868.799,
+     "end": 877.012,
+     "cap": "**Nina:** Wait — I almost wrote that penicillin enters the synaptic cleft to hydrolyse glucose! Erasing fast — see you in Theme C3!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 878.212
+}

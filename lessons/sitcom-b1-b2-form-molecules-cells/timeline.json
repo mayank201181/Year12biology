@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Shape Shifters",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.281,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.704,
+     "cap": "IB Bio Lab B1, Singapore. In **Theme B (1–2): Molecules & Cells**, form dictates function.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 7.954,
+     "end": 21.799,
+     "cap": "**Nina:** Rate my poster, Dr Ho! Starch and cellulose use different sugars, boiling snaps peptide bonds, cholesterol always stiffens membranes, and bigger cells get bigger SA:V. Grade 7?",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 22.049,
+     "end": 26.423,
+     "cap": "**Dr Ho:** Zero out of four, Nina — four IB traps in ten seconds.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 26.673,
+     "end": 38.982,
+     "cap": "**ATP:** Both starch and cellulose are **C₆H₁₂O₆** glucose! Flip C1 **−OH** from **α** to **β** and rice turns to redwood — and facilitated diffusion spends **zero ATP**!",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 39.232,
+     "end": 47.851,
+     "cap": "**Codon:** **Denaturation** breaks weak **3D bonds** — covalent **peptide bonds stay intact**! And nuclear envelopes separate transcription and **splicing** from translation!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 48.101,
+     "end": 56.57,
+     "cap": "**Niche:** **Cholesterol** buffers BOTH hot and cold fluidity — and volume (**L³**) outpaces area (**6L²**), so **SA:V = 6/L** drops!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 56.82,
+     "end": 59.487,
+     "cap": "**Nina:** Pass the red marker — fixing this before the mock!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 59.737,
+     "end": 62.681,
+     "cap": "**CELL DIVISION** — Episode 3: Shape Shifters.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "carbs",
+   "title": "B1.1 Carbohydrates & lipids",
+   "short": "B1.1 Carbs & lipids",
+   "card": true,
+   "start": 64.281,
+   "end": 166.407,
+   "lines": [
+    {
+     "id": "carbon",
+     "start": 66.081,
+     "end": 80.715,
+     "cap": "**Dr Ho:** **Carbon tetravalency** forms **4 covalent bonds** — chains, branches, rings. **Condensation** (anabolic) releases **1 H₂O** per bond (**n − 1** per chain); **hydrolysis** (catabolic) adds **H₂O** to split polymers.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "glucose",
+     "start": 80.965,
+     "end": 94.448,
+     "cap": "**ATP:** Polar monosaccharides **(CH₂O)ₙ**: pentose **ribose** (C₅H₁₀O₅, RNA/ATP) and hexose **glucose** (C₆H₁₂O₆). Remember **ABBA**: on C1, **α-glucose** points **−OH Below**; **β-glucose** points **−OH Above**!",
+     "who": "atp"
+    },
+    {
+     "id": "polysacc",
+     "start": 94.698,
+     "end": 112.533,
+     "cap": "**Niche:** **α-glucose** builds compact energy stores: unbranched **amylose** (α-1,4), branched **amylopectin** (α-1,4/1,6), and highly branched **glycogen** (liver/muscle). **β-glucose** flips alternating rings **180°** into straight H-bonded **cellulose** microfibrils! Exterior **glycoproteins** handle ABO recognition.",
+     "who": "niche"
+    },
+    {
+     "id": "triglyc",
+     "start": 112.783,
+     "end": 128.74,
+     "cap": "**Dr Ho:** Hydrophobic **triglycerides** condense **1 glycerol + 3 fatty acids** into **3 ester bonds + 3 H₂O**. **Saturated** chains pack tightly into solids; kinked **cis-unsaturated** bonds lower melting point; **trans-isomers** stay straighter.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "energy",
+     "start": 128.99,
+     "end": 148.361,
+     "cap": "**Nina:** Lipids pack **~38 kJ g⁻¹** vs **~17 kJ g⁻¹** for carbs (**~2.2×**, anhydrous, insulating). **12.0 g** bird lipid = **456 kJ**, needing **456 ÷ 17 = 26.8 g** carbs! **BMI = m ÷ h²**: **68.6 ÷ 1.75² = 22.4 kg m⁻²**!",
+     "who": "nina"
+    },
+    {
+     "id": "phospho",
+     "start": 148.611,
+     "end": 165.507,
+     "cap": "**ATP:** **Phospholipids** (glycerol + 2 fatty acids + phosphate) are **amphipathic**, so the **hydrophobic effect** self-assembles bilayers in water. Four-ring hydrophobic **steroids** (cholesterol, oestradiol, testosterone) diffuse straight across to intracellular receptors!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "proteins",
+   "title": "B1.2 Amino acids & protein folding",
+   "short": "B1.2 Proteins",
+   "card": true,
+   "start": 166.407,
+   "end": 268.874,
+   "lines": [
+    {
+     "id": "amino",
+     "start": 168.207,
+     "end": 184.804,
+     "cap": "**Codon:** All **20 amino acids** share an α-carbon with **−NH₂**, **−COOH**, **−H**, and a variable **R-group**. Condensation forms covalent **peptide bonds (−CO−NH−) + H₂O**. Diet supplies **essential** amino acids; length n yields **20ⁿ** sequences, and expressed proteins form the **proteome**.",
+     "who": "codon"
+    },
+    {
+     "id": "insulin",
+     "start": 185.054,
+     "end": 204.851,
+     "cap": "**Nina:** Mature **insulin** has Chain A (**21** aa → **20** bonds) and Chain B (**30** aa → **29** bonds), joined by disulfide bridges (not peptide bonds!). Total = **49 peptide bonds + 49 H₂O** (**n − c**). An 85-glucose amylose releases **84 H₂O**!",
+     "who": "nina"
+    },
+    {
+     "id": "denat",
+     "start": 205.101,
+     "end": 219.352,
+     "cap": "**Dr Ho:** **Denaturation** happens when extreme **heat** or **pH** breaks weak 3D bonds (H-bonds, ionic, hydrophobic), destroying shape and function **without breaking covalent peptide bonds** — primary sequence stays intact.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "levels12",
+     "start": 219.602,
+     "end": 233.853,
+     "cap": "**Codon:** **[HL]** **Primary (1°)** is the DNA-encoded sequence joined by **peptide bonds**. **Secondary (2°)** folds locally into **α-helices** or **β-pleated sheets** stabilized strictly by **backbone C=O···H–N hydrogen bonds** — zero R-groups!",
+     "who": "codon"
+    },
+    {
+     "id": "levels34",
+     "start": 234.103,
+     "end": 251.361,
+     "cap": "**ATP:** **[HL]** **Tertiary (3°)** folds one chain via **R-group bonds**: H-bonds, ionic, cysteine **disulfide bridges**, and inward **hydrophobic clustering**. **Quaternary (4°)** joins **2+ subunits** — **haemoglobin** (2 α + 2 β + 4 Fe²⁺ haem) or **collagen**'s triple helix!",
+     "who": "atp"
+    },
+    {
+     "id": "globfib",
+     "start": 251.611,
+     "end": 267.974,
+     "cap": "**Niche:** **[HL]** **Globular** proteins (insulin, haemoglobin, enzymes) are rounded with outer hydrophilic R-groups → **water-soluble**, metabolic/transport, pH-sensitive. **Fibrous** proteins (collagen's Gly–X–Y triple rope, keratin) are elongated, non-polar outside → **insoluble**, high tensile strength!",
+     "who": "niche"
+    }
+   ]
+  },
+  {
+   "id": "membranes",
+   "title": "B2.1 Fluid mosaic & transport",
+   "short": "B2.1 Membranes",
+   "card": true,
+   "start": 268.874,
+   "end": 378.915,
+   "lines": [
+    {
+     "id": "mosaic",
+     "start": 270.674,
+     "end": 287.293,
+     "cap": "**Dr Ho:** The **Singer–Nicolson fluid mosaic model** pairs a flexible 2D phospholipid bilayer (**fluid**) with embedded proteins (**mosaic**): transmembrane **integral** channels/pumps, surface **peripheral** proteins, and exterior **glycoproteins and glycolipids** for cell recognition.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "passive",
+     "start": 287.543,
+     "end": 304.055,
+     "cap": "**Niche:** Passive transport moves **down** gradients with **zero ATP**: **simple diffusion** passes O₂, CO₂, and steroids directly (linear); **facilitated diffusion** uses channels/carriers (GLUT, K⁺, Cl⁻ — plateaus at V_max); **osmosis** accelerates via **aquaporins**!",
+     "who": "niche"
+    },
+    {
+     "id": "active",
+     "start": 304.305,
+     "end": 320.518,
+     "cap": "**ATP:** **Active transport** spends **ATP** pumping solutes **uphill**. Proof: cells absorb Solute X from **2.0** to **14.0 mmol dm⁻³** until **cyanide** halts ATP and uptake drops to zero! Fluidity also powers ATP-driven **endocytosis** and **exocytosis**.",
+     "who": "atp"
+    },
+    {
+     "id": "fluidity",
+     "start": 320.768,
+     "end": 341.291,
+     "cap": "**Nina:** **[HL]** **Cis-unsaturated** kinks **increase fluidity** — Antarctic icefish at **−1.8 °C** pack omega-3 cis-tails so membranes don't freeze — while **saturated** tails pack tight. Animal **cholesterol** buffers both ways: restricts movement when hot, blocks crystallization when cold!",
+     "who": "nina"
+    },
+    {
+     "id": "gates",
+     "start": 341.541,
+     "end": 360.442,
+     "cap": "**Dr Ho:** **[HL]** **Voltage-gated** Na⁺ and K⁺ channels fire action potentials; **ligand-gated** nicotinic acetylcholine receptors open on neurotransmitter binding. **Cell Adhesion Molecules (CAMs)** like cadherins and integrins anchor tissues — losing CAMs promotes metastasis.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "nakpump",
+     "start": 360.692,
+     "end": 378.015,
+     "cap": "**ATP:** **[HL]** **3-2-1 NOKIA**: per **1 ATP**, **Na⁺/K⁺-ATPase** pumps **3 Na⁺ OUT** and **2 K⁺ IN**! **40 ATP** exports **120 Na⁺**, imports **80 K⁺**, net **+40** charge out! That Na⁺ gradient powers **SGLT1** (**secondary active**) — why WHO **Oral Rehydration Therapy** pairs NaCl and glucose!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "organelles",
+   "title": "B2.2 Organelles & compartments",
+   "short": "B2.2 Organelles",
+   "card": true,
+   "start": 378.915,
+   "end": 479.191,
+   "lines": [
+    {
+     "id": "nmc",
+     "start": 380.715,
+     "end": 402.325,
+     "cap": "**Dr Ho:** Only **NMC** have **double membranes**: **Nucleus** (pores control mRNA), **Mitochondrion** (**cristae** for ETC/ATP synthase, tiny space for H⁺ gradients, circular DNA/70S), and **Chloroplast** (**grana/thylakoids**, RuBisCO **stroma**). ER, Golgi, lysosomes have single membranes; **ribosomes** have **none**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "secretory",
+     "start": 402.575,
+     "end": 423.375,
+     "cap": "**Niche:** **Free 80S ribosomes** make cytosolic proteins; **rER-bound 80S** make secreted, membrane, or lysosomal proteins. **sER** makes lipids/steroids and stores Ca²⁺. **Golgi** modifies cis → trans. Pancreatic acinar cells pack **rER**, **Golgi**, **vesicles**, and **mitochondria** for enzyme exocytosis!",
+     "who": "niche"
+    },
+    {
+     "id": "lyso",
+     "start": 423.625,
+     "end": 442.1,
+     "cap": "**ATP:** **Lysosomes** isolate acid hydrolases at **pH ~5** from **pH 7.2** cytosol for digestion and autophagy. **[HL]** **pH 5.0 vs 7.0** is a **2.0-unit** drop = **10² = 100× higher [H⁺]**, pumped by ATP **V-type H⁺ pumps**! Compartmentalization concentrates enzymes and isolates gradients.",
+     "who": "atp"
+    },
+    {
+     "id": "splicing",
+     "start": 442.35,
+     "end": 460.462,
+     "cap": "**Codon:** **[HL]** Prokaryotes couple transcription and translation at once. In eukaryotes, the **nuclear envelope** separates **transcription** (nucleus) from **translation** (cytoplasm), enabling **intron removal**, **alternative exon splicing**, 5' capping, and poly-A tailing — yielding multiple isoforms from one gene!",
+     "who": "codon"
+    },
+    {
+     "id": "clathrin",
+     "start": 460.712,
+     "end": 478.291,
+     "cap": "**Nina:** **[HL]** In receptor-mediated endocytosis — like clearing **LDL cholesterol** — cytosolic **clathrin** triskelions build a curved lattice pulling a **coated pit** into a **clathrin-coated vesicle**, then uncoat and recycle so the bare vesicle fuses with an endosome!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "specialization",
+   "title": "B2.3 Stem cells, SA:V & tissues",
+   "short": "B2.3 Specialization",
+   "card": true,
+   "start": 479.191,
+   "end": 589.21,
+   "lines": [
+    {
+     "id": "sav",
+     "start": 480.991,
+     "end": 512.195,
+     "cap": "**Dr Ho:** Demand scales with **volume (L³)**; exchange scales with **area (6L²)**. Cube **SA:V = 6/L**: from 1 to 10 µm, SA grows **100×** but V **1,000×**, slashing SA:V **10×** (6.0 → 0.6 µm⁻¹), while diffusion time scales as **d²**! Sphere **3/r**: a **1.0 µm** bacterium (**3.0**) beats a **50.0 µm** ovum (**0.06**) by **50×**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "shapes",
+     "start": 512.445,
+     "end": 529.939,
+     "cap": "**Nina:** Four SA:V adaptations: **flattening** (Type I pneumocytes, ~0.1–0.2 µm), **biconcave discs** (anucleate mammalian RBCs packed with haemoglobin), **microvilli** (gut enterocytes and kidney tubules), and **elongation/branching** (root hairs, neurons, phloem)!",
+     "who": "nina"
+    },
+    {
+     "id": "stems",
+     "start": 530.189,
+     "end": 548.919,
+     "cap": "**Niche:** Differentiation switches selective gene subsets on. **Totipotent** (zygote / 8-cell morula) forms body PLUS placenta; **pluripotent** (blastocyst ICM / iPSCs) forms any body tissue, NOT placenta; **multipotent** adult **niches** (**bone marrow**, **hair follicles**) renew limited lineages.",
+     "who": "niche"
+    },
+    {
+     "id": "pneumo",
+     "start": 549.169,
+     "end": 568.668,
+     "cap": "**Dr Ho:** In alveoli, **Type I pneumocytes** (~0.15 µm squamous sheets) cover **~95%** of area for fast gas diffusion. Cuboidal **Type II pneumocytes** do **two jobs**: secrete amphipathic **pulmonary surfactant** to slash surface tension and prevent collapse (premature **NRDS**!), plus divide to repair Type I cells!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "musclegamete",
+     "start": 568.918,
+     "end": 588.31,
+     "cap": "**ATP:** **Skeletal muscle** = cylindrical **multinucleated** syncytia packed with myofibrils and mitochondria; **cardiac muscle** = **branched**, uninucleate cells joined by **intercalated discs**. **Sperm** pair a haploid head, **acrosome**, mitochondrial midpiece, and **flagellum**; yolk-rich **ova** release **cortical granules** to harden the **zona pellucida** and block polyspermy!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 589.21,
+   "end": 677.649,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 591.01,
+     "end": 595.213,
+     "cap": "**Dr Ho:** Four Theme B hooks and six examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 595.463,
+     "end": 610.204,
+     "cap": "**Nina:** **ABBA** (Alpha Below, Beta Above). **3-2-1 NOKIA** (3 Na⁺ Out, 2 K⁺ In, 1 ATP [HL]). **NMC** (double-membrane Nucleus, Mitochondria, Chloroplasts). **Type I = thin sheet · Type II = Two jobs**!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 610.454,
+     "end": 621.633,
+     "cap": "**ATP:** Trap 1 (SL): counting n waters instead of **n − 1** (or **n − c**), or saying a triglyceride releases 1 water instead of **3 H₂O** for **3 ester bonds**!",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 621.883,
+     "end": 631.525,
+     "cap": "**Codon:** Trap 2 (SL/HL): saying **denaturation** snaps peptide bonds (weak 3D bonds break!), or blaming **2°** H-bonds on R-groups instead of the **peptide backbone**!",
+     "who": "codon"
+    },
+    {
+     "id": "t3",
+     "start": 631.775,
+     "end": 641.887,
+     "cap": "**Niche:** Trap 3 (SL/HL): calling **facilitated diffusion** active (zero ATP!), or saying **cholesterol** only stiffens instead of buffering **both high and low T**!",
+     "who": "niche"
+    },
+    {
+     "id": "t4",
+     "start": 642.137,
+     "end": 653.807,
+     "cap": "**ATP:** Trap 4 (HL): flipping **Na⁺/K⁺-ATPase** (**3 Na⁺ OUT, 2 K⁺ IN** per ATP!), or confusing kinked **cis** with straighter **trans** fatty acids!",
+     "who": "atp"
+    },
+    {
+     "id": "t5",
+     "start": 654.057,
+     "end": 663.209,
+     "cap": "**Dr Ho:** Trap 5 (SL): listing organelle structures without **functional advantages**, or forgetting to square height in metres in **BMI = m ÷ h²**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t6",
+     "start": 663.459,
+     "end": 676.749,
+     "cap": "**Nina:** Trap 6 (SL): saying bigger cells have bigger **SA:V** (**6/L** drops!), or claiming **pluripotent** stem cells form a placenta (only **totipotent** cells do!).",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 677.649,
+   "end": 829.51,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 679.449,
+     "end": 684.207,
+     "cap": "**Nina:** Five rapid Theme B questions! Call out each answer before the timer closes.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 684.457,
+     "end": 695.806,
+     "cap": "**ATP:** Question 1 (SL): Insulin has Chain A (**21** aa) and Chain B (**30** aa) joined by disulfide bridges. How many **peptide bonds** and **H₂O** formed?",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 700.056,
+     "end": 708.227,
+     "cap": "**ATP:** **20 + 29 = 49 peptide bonds** and **49 H₂O** released (**n − c = 51 − 2**; disulfide bridges aren't peptide bonds)!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 708.477,
+     "end": 717.351,
+     "cap": "**Codon:** Question 2 (SL): Starch and cellulose are both **C₆H₁₂O₆** glucose. What flip makes starch digestible and cellulose rigid?",
+     "who": "codon"
+    },
+    {
+     "id": "a2",
+     "start": 721.601,
+     "end": 731.991,
+     "cap": "**Nina:** **C1 −OH (ABBA)**! **α-glucose** (−OH below) forms helical starch; **β-glucose** (−OH above) flips alternating rings **180°** into straight H-bonded cellulose!",
+     "who": "nina"
+    },
+    {
+     "id": "q3",
+     "start": 732.241,
+     "end": 744.379,
+     "cap": "**Niche:** Question 3 (HL): Na⁺/K⁺-ATPase hydrolyses **15 ATP**. How many **Na⁺** exit, how many **K⁺** enter, and what net positive charge leaves?",
+     "who": "niche"
+    },
+    {
+     "id": "a3",
+     "start": 748.629,
+     "end": 755.797,
+     "cap": "**Niche:** **3-2-1 NOKIA**: **45 Na⁺ OUT**, **30 K⁺ IN**, and **net +15 positive charges** exported!",
+     "who": "niche"
+    },
+    {
+     "id": "q4",
+     "start": 756.047,
+     "end": 767.589,
+     "cap": "**Dr Ho:** Question 4 (HL): A lysosome sits at **pH 5.0** inside **pH 7.0** cytosol. How many times higher is its **[H⁺]**, and what maintains it?",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a4",
+     "start": 771.839,
+     "end": 781.844,
+     "cap": "**Dr Ho:** A **2.0-unit** pH drop = **10² = 100× higher [H⁺]**, maintained by ATP-driven **V-type H⁺ proton pumps**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "q5",
+     "start": 782.094,
+     "end": 791.374,
+     "cap": "**Nina:** Question 5 (SL): Find **SA:V** (in µm⁻¹) of a **12 µm** cube cell, and name the alveolar cell secreting surfactant!",
+     "who": "nina"
+    },
+    {
+     "id": "a5",
+     "start": 795.624,
+     "end": 804.968,
+     "cap": "**ATP:** **SA:V = 6 ÷ 12 = 0.5 µm⁻¹** — and **Type II pneumocytes** secrete **pulmonary surfactant** to lower surface tension!",
+     "who": "atp"
+    },
+    {
+     "id": "outro",
+     "start": 805.218,
+     "end": 812.557,
+     "cap": "**Dr Ho:** Sharp IB precision. Open **Practise** for drills, flashcards, and AI-marked Paper 2 exam questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 812.807,
+     "end": 821.041,
+     "cap": "**ATP:** Five out of five, Nina! ABBA locked in, 3-2-1 NOKIA nailed, zero denaturation peptide-bond myths — examiner-proof!",
+     "who": "atp"
+    },
+    {
+     "id": "sting2",
+     "start": 821.291,
+     "end": 828.31,
+     "cap": "**Nina:** Wait — I almost drew cholesterol inside a plant cellulose cell wall! Erasing fast — see you in Theme B3!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 829.51
+}

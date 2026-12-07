@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Tipping Point",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.28,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.432,
+     "cap": "IB Bio Lab B1, Singapore. Our IB Biology 2025 finale tackles **Theme D (3–4): Organisms & Ecosystems**.",
+     "who": "narr"
+    },
+    {
+     "id": "nina1",
+     "start": 9.692,
+     "end": 24.284,
+     "cap": "**Nina:** Rate my sheet, Dr Ho! High ADH makes dilute urine, 9% recessive means q = 0.09, antibiotics mutate bacteria immune, and algae choke fish while GHGs trap UV!",
+     "who": "nina"
+    },
+    {
+     "id": "ho1",
+     "start": 24.544,
+     "end": 29.515,
+     "cap": "**Dr Ho:** Zero out of four, Nina — every line hits an IB Paper 2 trap.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "atp1",
+     "start": 29.775,
+     "end": 37.54,
+     "cap": "**ATP:** **ADH** is anti-diuretic! It inserts **aquaporins** in the **collecting duct**, reabsorbing water for **concentrated urine**.",
+     "who": "atp"
+    },
+    {
+     "id": "codon1",
+     "start": 37.8,
+     "end": 45.459,
+     "cap": "**Codon:** Nine per cent recessive is **q² = 0.09**, so **q = 0.30** — never 0.09! And keep **X** and **Y** in sex-linked crosses!",
+     "who": "codon"
+    },
+    {
+     "id": "niche1",
+     "start": 45.719,
+     "end": 54.721,
+     "cap": "**Niche:** Mutations pre-date antibiotics; **aerobic saprotrophs** drain O₂ in eutrophication; and GHGs trap **long-wave infrared**, not UV!",
+     "who": "niche"
+    },
+    {
+     "id": "nina2",
+     "start": 54.981,
+     "end": 59.653,
+     "cap": "**Nina:** Pause rolling — pass the giant eraser before my final IB mock!",
+     "who": "nina"
+    },
+    {
+     "id": "title",
+     "start": 59.913,
+     "end": 62.58,
+     "cap": "**CELL DIVISION** — Episode 8: Tipping Point.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "repro",
+   "title": "D3.1 Reproduction & menstrual hormones",
+   "short": "D3.1 Reproduction",
+   "card": true,
+   "start": 64.28,
+   "end": 159.377,
+   "lines": [
+    {
+     "id": "asexsex",
+     "start": 66.08,
+     "end": 80.075,
+     "cap": "**Dr Ho:** **Asexual reproduction** (mitosis, binary fission) clones one parent fast but risks wipeout. **Sexual reproduction** merges haploid gametes from **meiosis** (crossing over + random orientation) for variation.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "menstrual",
+     "start": 80.335,
+     "end": 93.988,
+     "cap": "**ATP:** Across **28 days**, **FSH** grows a follicle making **oestrogen** to thicken endometrium. Moderate oestrogen inhibits FSH and LH, until a Day 12–13 peak flips to **positive feedback** → **LH surge** and **Day 14 ovulation**!",
+     "who": "atp"
+    },
+    {
+     "id": "day21",
+     "start": 94.248,
+     "end": 108.371,
+     "cap": "**Nina:** LH turns the ruptured follicle into the **corpus luteum**, secreting **progesterone** (high Day 21) to maintain endometrium and inhibit FSH/LH. Without fertilisation, it degenerates → **menstruation**; pills lock negative feedback on!",
+     "who": "nina"
+    },
+    {
+     "id": "ivf",
+     "start": 108.631,
+     "end": 120.449,
+     "cap": "**Dr Ho:** In **IVF**, **GnRH** halts the natural cycle; injected **FSH** drives **superovulation**; **hCG/LH** matures eggs for dish fertilisation; and embryos transfer with **progesterone**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "plants",
+     "start": 120.709,
+     "end": 131.696,
+     "cap": "**Niche:** **Pollination** (anther to stigma) precedes **fertilisation** (pollen tube to ovule → **seed**, ovary → **fruit**). Germination needs **water, oxygen, warmth**: water triggers **gibberellin** → **amylase** digesting starch!",
+     "who": "niche"
+    },
+    {
+     "id": "gametes",
+     "start": 131.956,
+     "end": 143.22,
+     "cap": "**Codon:** **[HL]** **Spermatogenesis** yields **4 equal sperm** (**Sertoli** nourish; **Leydig** make testosterone). **Oogenesis** starts before birth using **unequal cytokinesis** for **1 large ovum** plus polar bodies.",
+     "who": "codon"
+    },
+    {
+     "id": "fertbirth",
+     "start": 143.48,
+     "end": 158.477,
+     "cap": "**ATP:** **[HL]** The **acrosome reaction** digests the **zona pellucida**; the **cortical reaction** hardens it against **polyspermy**. **hCG** sustains the corpus luteum until the **placenta** takes over; cervical stretch drives **oxytocin** positive feedback!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "homeo",
+   "title": "D3.3 Homeostasis & kidney nephron",
+   "short": "D3.3 Homeostasis",
+   "card": true,
+   "start": 159.377,
+   "end": 258.656,
+   "lines": [
+    {
+     "id": "feedback",
+     "start": 161.177,
+     "end": 173.273,
+     "cap": "**Dr Ho:** **Homeostasis** holds variables near a setpoint via **negative feedback**: receptors detect deviation and **antagonistic effectors** reverse it. Negative means **reversing**, never 'bad'!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "glucose",
+     "start": 173.533,
+     "end": 186.995,
+     "cap": "**ATP:** In pancreatic **islets**, high glucose triggers **β cells** to release **insulin** → **GLUT4** uptake and **glycogenesis**. Low glucose triggers **α cells** to release **glucagon** → liver **glycogenolysis** and **gluconeogenesis**!",
+     "who": "atp"
+    },
+    {
+     "id": "diabetes",
+     "start": 187.255,
+     "end": 201.335,
+     "cap": "**Nina:** **Type 1 diabetes** is autoimmune **β-cell** destruction (no insulin; injections; excess glucose causes sweet **polyuria**). **Type 2** is target-cell **insulin resistance**, managed by diet, exercise, and medication.",
+     "who": "nina"
+    },
+    {
+     "id": "thermo",
+     "start": 201.595,
+     "end": 213.861,
+     "cap": "**Niche:** Skin and **hypothalamus** thermoreceptors guard **37 °C**. Too hot → **vasodilation** and **sweating**. Too cold → **vasoconstriction**, **shivering**, **thyroxin**, brown adipose heat, and hair erectors!",
+     "who": "niche"
+    },
+    {
+     "id": "nephron",
+     "start": 214.121,
+     "end": 229.929,
+     "cap": "**Dr Ho:** **[HL]** Wider **afferent** vs narrower **efferent** arterioles drive **ultrafiltration** across the negative **basement membrane** (like Singapore's NEWater!) and **podocyte** slits, retaining proteins. **PCT** microvilli reabsorb **100% glucose and amino acids**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "henle",
+     "start": 230.189,
+     "end": 244.653,
+     "cap": "**ATP:** **[HL]** The **Loop of Henle** builds a salty medulla (**300 → 1,200 mOsm kg⁻¹**): water exits the **descending limb**; the **ascending limb** pumps **Na⁺/Cl⁻** out. Dehydration triggers **posterior pituitary ADH**, inserting **aquaporins** in the **collecting duct**!",
+     "who": "atp"
+    },
+    {
+     "id": "adhmath",
+     "start": 244.913,
+     "end": 257.756,
+     "cap": "**Nina:** **[HL]** Filtrate = **120 cm³ min⁻¹**. Hydrated (**99.0%** reabsorbed) leaves **1.0%** → **1.2 cm³ min⁻¹**. High **ADH** (**99.6%** reabsorbed) leaves **0.4%** → **0.48 cm³ min⁻¹** (**60%** less urine)!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "genetics",
+   "title": "D3.2 Inheritance, pedigrees & χ²",
+   "short": "D3.2 Inheritance",
+   "card": true,
+   "start": 258.656,
+   "end": 363.016,
+   "lines": [
+    {
+     "id": "mendel",
+     "start": 260.456,
+     "end": 271.507,
+     "cap": "**Codon:** Gene variants at a **locus** are **alleles** (homozygous or heterozygous). **Aa × Aa** gives **1 : 2 : 1** genotypic and **3 : 1** phenotypic ratios; a **test cross** (A_ × aa) yielding **1 : 1** reveals a heterozygote!",
+     "who": "codon"
+    },
+    {
+     "id": "abo",
+     "start": 271.767,
+     "end": 286.017,
+     "cap": "**Nina:** **ABO blood groups** show **multiple alleles** (**Iᴬ, Iᴮ, i**) and **codominance** (**IᴬIᴮ** expresses both A and B). Crossing **Iᴬi × Iᴮi** yields **1 AB : 1 A : 1 B : 1 O** (**25%** each)!",
+     "who": "nina"
+    },
+    {
+     "id": "sexlink",
+     "start": 286.277,
+     "end": 297.904,
+     "cap": "**Dr Ho:** **X-linked recessive** **haemophilia** (**Xᴴ / Xʰ**) leaves males (**XY**) **hemizygous** (**XʰY**). Always write X and Y! Affected fathers pass **Xʰ** to **100%** of daughters (0% sons); affected mothers pass **Xʰ** to **100%** of sons!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "pedigree",
+     "start": 298.164,
+     "end": 311.668,
+     "cap": "**Codon:** Pedigree trio clues! Two **unaffected** parents with an **affected** child proves **recessive**; two affected with an unaffected child proves **dominant**. Affected daughter **III-2** with unaffected dad **II-2** rules out X-linked → **autosomal recessive**!",
+     "who": "codon"
+    },
+    {
+     "id": "polygenic",
+     "start": 311.928,
+     "end": 322.424,
+     "cap": "**Niche:** Single genes give **discontinuous variation**. **Polygenic inheritance** — multiple **additive** genes (skin pigmentation, height, wheat kernel) — plus **environment** forms a bell-shaped **continuous variation** curve!",
+     "who": "niche"
+    },
+    {
+     "id": "linked",
+     "start": 322.684,
+     "end": 335.676,
+     "cap": "**Codon:** **[HL]** Unlinked dihybrid crosses yield **9 : 3 : 3 : 1** (test cross **1 : 1 : 1 : 1**). **Autosomally linked** loci (**AB / ab**) stay together unless **prophase I crossing over** at a **chiasma** creates rarer **recombinants**!",
+     "who": "codon"
+    },
+    {
+     "id": "chimodel",
+     "start": 335.936,
+     "end": 353.365,
+     "cap": "**Dr Ho:** **[HL]** In 400 Drosophila (**GgLl × ggll**): observed **168, 172, 32, 28** vs **E = 100** give **χ² = 196.16**! At **df = n − 1 = 3** (crit **7.815**), **196.16 > 7.815** → **reject H₀** — never write 'proves linkage'!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "rfmath",
+     "start": 353.625,
+     "end": 362.116,
+     "cap": "**Nina:** **[HL]** Rarest classes are recombinants: **32 + 28 = 60** of **400** → **RF = 15%**! Farther loci raise RF, capped at **50%**.",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "evolve",
+   "title": "D4.1 Natural selection & Hardy–Weinberg",
+   "short": "D4.1 Evolution",
+   "card": true,
+   "start": 363.016,
+   "end": 460.524,
+   "lines": [
+    {
+     "id": "natselec",
+     "start": 364.816,
+     "end": 378.085,
+     "cap": "**Niche:** **Natural selection** shifts **allele frequencies**: pre-existing **random variation**, overproduction, **selection pressures**, **differential survival and reproduction**, and rising alleles. Ban **need**, **try**, and **immune** for bacteria!",
+     "who": "niche"
+    },
+    {
+     "id": "cases",
+     "start": 378.345,
+     "end": 393.151,
+     "cap": "**Dr Ho:** Classic cases: **MRSA** resists via **pre-existing** mutation; **Daphne Major**'s 1977 drought boosted **Geospiza fortis** beaks **+4%**; and soot raised dark **peppered moths** until Clean Air reversed it!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sexart",
+     "start": 393.411,
+     "end": 407.427,
+     "cap": "**Nina:** **Sexual selection** boosts mating (**intrasexual** stag antlers; **intersexual** peacock trains). **[HL]** **Artificial selection** (**Brassica oleracea** → broccoli, kale, cabbage) acts fast but risks **inbreeding depression**!",
+     "who": "nina"
+    },
+    {
+     "id": "modes",
+     "start": 407.687,
+     "end": 419.484,
+     "cap": "**Niche:** **[HL]** **Stabilizing** narrows variance around the mean (birth weight); **directional** shifts the mean (MRSA, finches); **disruptive** favours both extremes into a **bimodal** split (seedcracker finches)!",
+     "who": "niche"
+    },
+    {
+     "id": "hweeq",
+     "start": 419.744,
+     "end": 430.965,
+     "cap": "**Codon:** **[HL]** **Hardy–Weinberg** (**p + q = 1**, **p² + 2pq + q² = 1**) assumes **large** population, **random mating**, no **mutation**, no **migration**, and **no selection**. Departure via χ² signals evolution!",
+     "who": "codon"
+    },
+    {
+     "id": "hwemath",
+     "start": 431.225,
+     "end": 445.839,
+     "cap": "**ATP:** **[HL]** Start from **q²**! In **2,500** sheep with **100** black (**bb**): **q² = 0.04** → **q = 0.20**, **p = 0.80**, **2pq = 0.32** → **800** carriers! And **1 in 2,500** cystic fibrosis hides **98** carriers!",
+     "who": "atp"
+    },
+    {
+     "id": "drift",
+     "start": 446.099,
+     "end": 459.624,
+     "cap": "**Dr Ho:** **[HL]** **Genetic drift** shifts alleles **by chance** in small populations: **bottlenecks** slash numbers (elephant seals, cheetahs), while the **founder effect** isolates tiny subgroups (Old Order Amish).",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "stability",
+   "title": "D4.2 Stability, toxins & succession",
+   "short": "D4.2 Stability",
+   "card": true,
+   "start": 460.524,
+   "end": 557.435,
+   "lines": [
+    {
+     "id": "sustain",
+     "start": 462.324,
+     "end": 473.588,
+     "cap": "**Niche:** Self-sustaining ecosystems — tested in sealed **mesocosms** — need four pillars: continuous **sunlight**, saprotrophic **nutrient cycling**, **biodiversity and functional redundancy**, and climatic stability.",
+     "who": "niche"
+    },
+    {
+     "id": "keystone",
+     "start": 473.848,
+     "end": 486.627,
+     "cap": "**ATP:** **Keystone** **sea otters** curb urchins so **kelp forests** capture 12× more CO₂. Clearing **20–25%** of the **Amazon** breaks transpiration 'flying rivers', flipping forest past a **tipping point** into savanna!",
+     "who": "atp"
+    },
+    {
+     "id": "eutro",
+     "start": 486.887,
+     "end": 501.052,
+     "cap": "**Dr Ho:** In **eutrophication**, **nitrate and phosphate** runoff sparks an **algal bloom** blocking light → plants die → **aerobic saprotrophic bacteria** raise **BOD** → dissolved O₂ collapses → fish suffocate!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "bioacc",
+     "start": 501.312,
+     "end": 517.611,
+     "cap": "**Nina:** **Bioaccumulation** builds fat-soluble toxins (**DDT, methylmercury, PCBs, microplastics**) inside **one organism**. **Biomagnification** multiplies concentration up **trophic levels** as ~**90%** of biomass is lost per step!",
+     "who": "nina"
+    },
+    {
+     "id": "bmfmath",
+     "start": 517.871,
+     "end": 531.588,
+     "cap": "**Niche:** Track **×10** across 3 transfers: phytoplankton **0.02 ppm** → zooplankton **0.2** → small fish **2.0** → tuna **20 ppm**! Overall **BMF = 20 ÷ 0.02 = 1,000** (**10³**)!",
+     "who": "niche"
+    },
+    {
+     "id": "succ1",
+     "start": 531.848,
+     "end": 546.077,
+     "cap": "**Dr Ho:** **[HL]** **Primary succession** starts on bare rock (**no soil**): pioneer **lichens and mosses** build humus toward **climax woodland**, raising **humus, GPP, biomass, species richness, and food-web complexity**.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "succ2",
+     "start": 546.337,
+     "end": 556.535,
+     "cap": "**ATP:** **[HL]** **Secondary succession** starts on intact **soil and a seed bank**, recovering faster. Grazing, mowing, or burning locks an **arrested climax (plagioclimax)**!",
+     "who": "atp"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "D4.3 Climate change & feedbacks",
+   "short": "D4.3 Climate change",
+   "card": true,
+   "start": 557.435,
+   "end": 641.993,
+   "lines": [
+    {
+     "id": "ghg",
+     "start": 559.235,
+     "end": 571.309,
+     "cap": "**Niche:** Short-wave sunlight warms Earth, which re-emits **long-wave infrared (IR)** trapped by **CO₂, CH₄, H₂O vapour, and N₂O** — the **enhanced greenhouse effect**, distinct from CFC ozone loss!",
+     "who": "niche"
+    },
+    {
+     "id": "albedo",
+     "start": 571.569,
+     "end": 584.497,
+     "cap": "**ATP:** **Ice–albedo feedback**! Under **300 W m⁻²**, bright sea ice (**albedo 0.85**) absorbs **45 W m⁻²**, while dark ocean (**albedo 0.06**) absorbs **282 W m⁻²** — **+237 W m⁻²** extra heat (>6×!), melting more ice!",
+     "who": "atp"
+    },
+    {
+     "id": "perma",
+     "start": 584.757,
+     "end": 596.661,
+     "cap": "**Dr Ho:** Thawing **Arctic permafrost** wakes anaerobic **methanogenic archaea** releasing potent **CH₄** and **CO₂**, while **boreal wildfires** flip carbon sinks into net CO₂ sources.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "range",
+     "start": 596.921,
+     "end": 605.22,
+     "cap": "**Nina:** Warming pushes species **poleward** and **upslope** — squeezing alpine specialists into a shrinking **summit trap**!",
+     "who": "nina"
+    },
+    {
+     "id": "coral",
+     "start": 605.48,
+     "end": 618.515,
+     "cap": "**Niche:** **Warming** (tracked at Singapore's Pulau Hantu) causes **coral bleaching** — expelling **Symbiodinium** zooxanthellae. **Ocean acidification** (**CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻**) lowers pH and cuts **CO₃²⁻** for **CaCO₃** skeletons!",
+     "who": "niche"
+    },
+    {
+     "id": "pheno",
+     "start": 618.775,
+     "end": 628.439,
+     "cap": "**Codon:** **[HL]** **Phenological mismatch**: warming shifts **temperature-cued** budburst and winter moth caterpillars earlier, while **photoperiod-cued** migratory **great tits** and **caribou** stay fixed — missing peak food!",
+     "who": "codon"
+    },
+    {
+     "id": "sequester",
+     "start": 628.699,
+     "end": 641.093,
+     "cap": "**Dr Ho:** **Carbon sequestration** fights back: **afforestation** locks CO₂ in wood and soil, and **peatland rewetting** in Borneo and Sumatra restores anaerobic, acidic bogs — halting aerobic decay!",
+     "who": "dr_ho"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 641.993,
+   "end": 721.713,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 643.793,
+     "end": 649.745,
+     "cap": "**Dr Ho:** Four Theme D memory hooks and six high-yield IB examiner traps — lock these in.",
+     "who": "dr_ho"
+    },
+    {
+     "id": "hooks",
+     "start": 650.005,
+     "end": 664.064,
+     "cap": "**Nina:** **FO-LP** (FSH → Oestrogen → LH → Progesterone). **Glucagon = GONE**, **Insulin = IN**. **[HL]** **Filter, Pick-up, Loop-salt, Duct-ADH**. And **Large Random Mutations Migrate Never**!",
+     "who": "nina"
+    },
+    {
+     "id": "t1",
+     "start": 664.324,
+     "end": 673.476,
+     "cap": "**ATP:** Trap 1 (SL): confusing **glucagon**, **glycogen**, and **glucose** — or calling positive feedback 'good' instead of **amplifying** and negative 'bad' instead of **reversing**!",
+     "who": "atp"
+    },
+    {
+     "id": "t2",
+     "start": 673.736,
+     "end": 680.968,
+     "cap": "**Codon:** Trap 2 (SL): omitting **X and Y** in sex-linked crosses (**XᴴXʰ × XʰY**), or giving **25% of all children** when asked for **50% of sons**!",
+     "who": "codon"
+    },
+    {
+     "id": "t3",
+     "start": 681.228,
+     "end": 691.767,
+     "cap": "**Dr Ho:** Trap 3 (HL): setting **q** instead of **q²**, dropping **2** in **2pq**, or using **df = n** instead of **df = n − 1** (crit **7.815**) and saying χ² 'proves' linkage!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "t4",
+     "start": 692.027,
+     "end": 701.243,
+     "cap": "**ATP:** Trap 4 (HL): saying high **ADH** makes dilute urine! It inserts **aquaporins** in the **collecting duct** → **small volume of concentrated urine**!",
+     "who": "atp"
+    },
+    {
+     "id": "t5",
+     "start": 701.503,
+     "end": 710.548,
+     "cap": "**Niche:** Trap 5 (SL): writing Lamarckian **need**, **try**, or **immune bacteria**, or blaming living algae instead of **aerobic saprotrophic bacteria raising BOD**!",
+     "who": "niche"
+    },
+    {
+     "id": "t6",
+     "start": 710.808,
+     "end": 720.813,
+     "cap": "**Nina:** Trap 6 (SL): confusing **ozone depletion** (CFCs/UV) with **greenhouse warming** (long-wave IR), or **coral bleaching** (warming) with **acidification** (CO₂ cutting **CO₃²⁻**)!",
+     "who": "nina"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 721.713,
+   "end": 871.208,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 723.513,
+     "end": 728.015,
+     "cap": "**Nina:** Five rapid IB Theme D questions! Call out each answer before time runs out.",
+     "who": "nina"
+    },
+    {
+     "id": "q1",
+     "start": 728.275,
+     "end": 736.701,
+     "cap": "**ATP:** Question 1 (SL): How does peak **oestrogen** around Day 13 trigger **Day 14 ovulation**, and which hormone maintains endometrium afterward?",
+     "who": "atp"
+    },
+    {
+     "id": "a1",
+     "start": 740.961,
+     "end": 750.327,
+     "cap": "**ATP:** Peak oestrogen flips to **positive feedback** → **LH surge**; the **corpus luteum** then secretes **progesterone**, maintaining endometrium and inhibiting FSH/LH!",
+     "who": "atp"
+    },
+    {
+     "id": "q2",
+     "start": 750.587,
+     "end": 762.469,
+     "cap": "**Dr Ho:** Question 2 (HL): Filtrate forms at **125 cm³ min⁻¹** and **99.2%** is reabsorbed. Find urine rate (cm³ min⁻¹) and where **ADH** acts!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a2",
+     "start": 766.729,
+     "end": 777.097,
+     "cap": "**Nina:** **0.8% = 0.008** → **125 × 0.008 = 1.0 cm³ min⁻¹**! **ADH** inserts **aquaporins** in the **collecting duct**!",
+     "who": "nina"
+    },
+    {
+     "id": "q3",
+     "start": 777.357,
+     "end": 784.888,
+     "cap": "**Codon:** Question 3 (SL): A carrier woman (**XᴴXʰ**) and unaffected man (**XᴴY**) have a child. What percentage probability is it an affected son (**XʰY**)?",
+     "who": "codon"
+    },
+    {
+     "id": "a3",
+     "start": 789.148,
+     "end": 793.713,
+     "cap": "**Codon:** Four equal outcomes give **1 in 4 = 25%** of all children (and **50%** if given a son)!",
+     "who": "codon"
+    },
+    {
+     "id": "q4",
+     "start": 793.973,
+     "end": 801.76,
+     "cap": "**Niche:** Question 4 (HL): In **1,000** Hardy–Weinberg mice, **90** have recessive white fur (**aa**). How many heterozygous (**Aa**) mice are expected?",
+     "who": "niche"
+    },
+    {
+     "id": "a4",
+     "start": 806.02,
+     "end": 813.743,
+     "cap": "**ATP:** **q² = 0.09** → **q = 0.3**, **p = 0.7**, **2pq = 0.42** → **420 heterozygous mice**!",
+     "who": "atp"
+    },
+    {
+     "id": "q5",
+     "start": 814.003,
+     "end": 826.632,
+     "cap": "**Dr Ho:** Question 5 (SL): Water holds **0.005 ppm** DDT and an osprey holds **12.5 ppm**. Find **BMF**, and contrast **bioaccumulation** with **biomagnification**!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "a5",
+     "start": 830.892,
+     "end": 843.393,
+     "cap": "**Niche:** **BMF = 12.5 ÷ 0.005 = 2,500**! **Bioaccumulation** builds toxins in **one organism**; **biomagnification** rises up **trophic levels**!",
+     "who": "niche"
+    },
+    {
+     "id": "outro",
+     "start": 843.653,
+     "end": 852.272,
+     "cap": "**Dr Ho:** Full IB Biology mastery across Themes A to D! Open **Practise** for drills, flashcards, and AI-marked Paper 2 questions!",
+     "who": "dr_ho"
+    },
+    {
+     "id": "sting1",
+     "start": 852.532,
+     "end": 861.897,
+     "cap": "**ATP:** Five out of five, Nina! Aquaporins docked, q² square-rooted, BOD blamed on saprotrophs, and IR locked in — season sweep!",
+     "who": "atp"
+    },
+    {
+     "id": "sting2",
+     "start": 862.157,
+     "end": 870.008,
+     "cap": "**Nina:** Wait — I still haven't erased my note calling positive feedback 'good vibes only'! Cut the cameras — that's a wrap on **Cell Division**!",
+     "who": "nina"
+    }
+   ]
+  }
+ ],
+ "total": 871.208
+}
