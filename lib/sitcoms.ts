@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Polar Opposites",
     "dek": "Nina puts hydrogen bonds inside one water molecule and prescribes antibiotics for flu, so Dr Ho, ATP, Codon and Niche rebuild water, nucleic acids, microscopy, endosymbiosis, LUCA and viral evolution — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "xDIjml_zhgo"
   },
   "a3-a4-unity-organisms-ecosystems": {
     "href": "/lessons/sitcom-a3-a4-unity-organisms-ecosystems.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Branching Out",
     "dek": "Nina claims big genomes mean more evolved species, capitalises Homo Sapiens, pairs Bacteria with Archaea, and scores Simpson's D at 0.23, so Dr Ho, ATP, Codon and Niche rebuild species, karyograms, cladistics, speciation and conservation — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "cZxZIO5s-DA"
   },
   "b1-b2-form-molecules-cells": {
     "href": "/lessons/sitcom-b1-b2-form-molecules-cells.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Shape Shifters",
     "dek": "Nina claims denaturation snaps peptide bonds and bigger cells have bigger SA:V ratios, so Dr Ho, ATP, Codon and Niche rebuild carbs, lipids, proteins, fluid mosaic membranes, organelles and specialized cells — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ks-MLc8f8jU"
   },
   "b3-b4-form-organisms-ecosystems": {
     "href": "/lessons/sitcom-b3-b4-form-organisms-ecosystems.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Under Pressure",
     "dek": "Nina claims lungs suck air in, arteries always carry oxygen, actin filaments shrink, and niches equal habitats, so Dr Ho, ATP, Codon and Niche rebuild gas exchange, circulation, vascular plants, sarcomeres, biomes and niches — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "lsVZaAAgKkI"
   },
   "c1-c2-interaction-molecules-cells": {
     "href": "/lessons/sitcom-c1-c2-interaction-molecules-cells.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Chain Reaction",
     "dek": "Nina claims heat kills enzymes, extra substrate beats every inhibitor, plants only respire at night, and stronger stimuli make taller action potentials, so Dr Ho, ATP, Codon and Niche rebuild catalysis, chemiosmosis, the Calvin cycle, cell signaling and synapses — eight scenes.",
     "minutes": 15,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "12_8Barc_sI"
   },
   "c3-c4-interaction-organisms-ecosystems": {
     "href": "/lessons/sitcom-c3-c4-interaction-organisms-ecosystems.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Chain Reaction",
     "dek": "Nina blames low oxygen for exercise breathing, puts auxin on the sunlit side, prescribes antibiotics for viruses, and claims decomposers recycle energy, so Dr Ho, ATP, Codon and Niche rebuild reflexes, tropisms, immunity, chi-squared, energy pyramids and the carbon cycle — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "78tRe1iBB8Q"
   },
   "d1-d2-continuity-molecules-cells": {
     "href": "/lessons/sitcom-d1-d2-continuity-molecules-cells.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Copy, Paste, Mutate",
     "dek": "Nina builds lagging DNA backwards, invents a stop amino acid, plasmolyses red blood cells and sends water uphill, so Dr Ho, ATP, Codon and Niche rebuild replication, protein synthesis, CRISPR, mitosis, meiosis, epigenetics and water potential — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "c5k4BBNdqHU"
   },
   "d3-d4-continuity-organisms-ecosystems": {
     "href": "/lessons/sitcom-d3-d4-continuity-organisms-ecosystems.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Tipping Point",
     "dek": "Nina claims high ADH makes dilute urine, sets q equal to 0.09, blames living algae for dead fish, and confuses ozone loss with greenhouse warming, so Dr Ho, ATP, Codon and Niche rebuild hormones, nephrons, linked genes, Hardy–Weinberg, succession and climate tipping points — nine scenes.",
     "minutes": 15,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "rYZZhs-1wC4"
   }
 };
