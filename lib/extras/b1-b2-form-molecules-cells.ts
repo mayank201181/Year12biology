@@ -60,7 +60,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Label 12 evenly spaced positions along your paper strip as alternating blue (hydrophilic) and red (hydrophobic) R-groups, placing two 'Cys' marks at positions 3 and 10.",
-        "Coil sections into a tight spiral (**α-helix**, 2° structure). In a real protein, hydrogen bonds between C=O and N–H groups of the backbone hold it.",
+        "Coil sections into a tight spiral (**α-helix**, 2° structure). In a real protein, hydrogen bonds between C=O and N–H groups of the backbone hold it in shape.",
         "Now fold the strip as if dropped into **water** (soluble globular protein): tuck ALL red hydrophobic marks inside the core, leave ALL blue hydrophilic marks facing out, and clip positions 3 and 10 together with a paperclip (**disulfide bridge**, 3° structure).",
         "Finally, refold the same strip as an **integral transmembrane channel**: point red hydrophobic marks outward around the middle belt (facing lipid tails) and blue hydrophilic marks inward along the water-filled central pore!",
       ],

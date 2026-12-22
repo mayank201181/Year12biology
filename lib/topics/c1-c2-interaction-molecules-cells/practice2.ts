@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-p3",
-    title: "Written Paper 3 · Core Structured & Extended Responses [SL/HL]",
+    title: "Written Set 3 · Core Structured & Extended Responses [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -30,10 +30,7 @@ export const morePapers: Paper[] = [
             point: "At 4 °C the tertiary structure stays intact (molecules only move and collide less), so activity recovers at 37 °C.",
             keywords: ["kinetic energy", "collision", "reversibly", "recovers"],
           },
-          {
-            point: "At 75 °C hydrogen and other weak bonds break, so the enzyme is denatured (active site loses its shape) and activity does not recover.",
-            keywords: ["thermal vibration", "hydrogen bonds", "denaturing", "irreversibly"],
-          },
+          {"point":"At 75 °C the enzyme is denatured (weak bonds such as hydrogen bonds break, so the active site loses its shape) and activity does not recover at 37 °C.","keywords":["denatur","irreversibl","hydrogen bonds"]},
         ],
         commonError:
           "Claiming that cold temperatures denature enzymes or writing that enzymes are 'killed' by heat (enzymes are non-living proteins).",
@@ -57,7 +54,7 @@ export const morePapers: Paper[] = [
           "Globular polypeptide folding brings specific amino-acid R-groups together into a complementary cleft where the substrate binds. Initial binding triggers a subtle conformational shift in both the protein and substrate, positioning catalytic R-groups to weaken target bonds. By stabilising the distorted transition state, this lowers the activation energy barrier so a far higher fraction of ambient collisions succeed. Because the enzyme is not consumed and leaves starting reactant and final product energy levels identical, net free-energy change and equilibrium position remain unaltered.",
         markScheme: [
           {
-            point: "The substrate binds to the active site, a cleft in the folded (globular) protein lined with particular amino-acid R-groups.",
+            point: "The substrate binds to the enzyme's active site (a cleft formed by the folding of the protein, lined with a few amino-acid R-groups).",
             keywords: ["globular", "r-groups", "complementary", "cleft"],
           },
           {
@@ -394,7 +391,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-p4",
-    title: "Written Paper 4 · HL Synthesis, Pathways & Data Analysis",
+    title: "Written Set 4 · HL Synthesis, Pathways & Data Analysis",
     level: "HL",
     questions: [
       {
@@ -579,7 +576,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "Both substrates ultimately supply 2C acetyl-CoA units that feed the mitochondrial Krebs cycle to generate NADH and FADH₂ for aerobic oxidative phosphorylation. However, long hydrocarbon fatty-acid chains undergo β-oxidation into numerous acetyl-CoA units and contain a much higher proportion of reduced C–H bonds (and less oxygen) per gram than carbohydrates. Consequently, complete aerobic oxidation of lipids yields roughly twice as much energy and ATP per gram as glucose, making fats compact long-term energy reserves. Unlike glucose — which can rapidly generate 2 net ATP per molecule anaerobically via cytosolic glycolysis during sprinting — fatty acids bypass glycolysis and require strictly aerobic mitochondrial oxidation.",
-        markScheme: [{"point":"Similarity: both supply 2C acetyl-CoA (acetyl groups) to the Krebs cycle for aerobic respiration.","keywords":["both","acetyl-coa","krebs cycle","oxidative phosphorylation"]},{"point":"Pathway: fatty acids are broken down straight into 2C acetyl groups (β-oxidation), whereas glucose first goes through glycolysis and the link reaction.","keywords":["β-oxidation","bypass"]},{"point":"Lipids have more C–H bonds to oxidise, and less oxygen, per gram than carbohydrates.","keywords":["c-h bonds","less oxygen","hydrocarbon"]},{"point":"Lipids release roughly twice as much energy per gram as carbohydrates.","keywords":["twice"]},{"point":"Only carbohydrates can make ATP anaerobically (by glycolysis); lipids need oxygen.","keywords":["glycolysis","anaerobically","strictly aerobic"]}],
+        markScheme: [{"point":"Similarity: both supply 2C acetyl-CoA (acetyl groups) to the Krebs cycle for aerobic respiration.","keywords":["both","acetyl-coa","krebs cycle","oxidative phosphorylation"]},{"point":"Pathway: fatty acids are broken down straight into 2C acetyl groups (β-oxidation), whereas glucose first goes through glycolysis and the link reaction.","keywords":["β-oxidation","bypass"]},{"point":"Lipids have more C–H bonds to oxidise per gram than carbohydrates (because they contain less oxygen).","keywords":["c-h bonds","less oxygen","hydrocarbon"]},{"point":"Lipids release roughly twice as much energy per gram as carbohydrates.","keywords":["twice"]},{"point":"Only carbohydrates can make ATP anaerobically (by glycolysis); lipids need oxygen.","keywords":["glycolysis","anaerobically","strictly aerobic"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid substrate comparison." },
           { band: "1–2", marks: [1, 2], descriptor: "States lipids yield more energy without explaining β-oxidation, C–H bond density, or anaerobic contrast." },

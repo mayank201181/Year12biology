@@ -362,11 +362,11 @@ export const paper: ExamPaper = {
         },
         {
           point: "Second, different structural adaptation from the same list, with how it cuts water loss.",
-          keywords: ["humid", "boundary layer", "sunken", "rolled", "trichome", "hairs"],
+          keywords: ["sunken","pits","hairs","trichome","fewer stomata"],
         },
         {
           point: "Third, different structural adaptation from the same list, with how it cuts water loss.",
-          keywords: ["surface area","spines","needles"],
+          keywords: ["rolled","roll up","curled","spines","needles","small leaves","smaller leaves","reduced leaves","surface area"],
         },
       ],
       commonError: "Listing structures ('thick cuticle, sunken stomata, spines') without explaining the physiological mechanism by which each reduces evaporation.",
@@ -794,28 +794,28 @@ export const paper: ExamPaper = {
         "**Marine impacts:** Rising sea-surface temperatures stress reef-building corals, triggering **coral bleaching** in which polyps expel their mutualistic photosynthetic zooxanthellae algae, depriving corals of fixed carbon and leading to reef collapse. Simultaneously, increased atmospheric `CO₂` dissolves into seawater to form carbonic acid, lowering ocean pH (**ocean acidification**) and reducing carbonate ion (`CO₃²⁻`) availability needed by corals, molluscs, and calcifying plankton to build `CaCO₃` skeletons.\n\n**Terrestrial impacts & feedbacks:** Warming drives **poleward and upslope range shifts** as temperate species expand into alpine/polar zones, squeezing cold-adapted endemics toward extinction. Heat and drought also stress **boreal forests**: more wildfires and insect outbreaks can turn them from a carbon sink into a net source of `CO₂`. Positive feedbacks amplify warming further, including thawing Arctic **permafrost** releasing potent methane (`CH₄`) and melting ice lowering surface **albedo**.\n\n**Evaluating sequestration strategies:**\n1. **Reforestation / afforestation:** Growing native forest trees absorbs `CO₂` via photosynthesis into long-lived woody biomass and soils while restoring habitats. However, planting non-native monocultures harms biodiversity, trees take decades to mature, land competes with food production, and intensifying droughts/wildfires can abruptly re-release stored carbon.\n2. **Peatland restoration (rewetting drained bogs):** Waterlogged, anaerobic, acidic peatlands inhibit saprotrophic decomposition, locking vast carbon stores beneath the ground for millennia and greatly reducing `CO₂` emissions from oxidising drained peat. However, newly rewetted bogs can temporarily emit methane (`CH₄`), restoration requires reversing drainage infrastructure across agricultural land, and new peat accumulates very slowly. Consequently, both nature-based strategies are valuable complements but cannot substitute for rapid fossil-fuel emission cuts.",
       markScheme: [
         {
-          point: "Coral bleaching: elevated ocean temperature causes corals to expel symbiotic zooxanthellae algae, causing starvation/mortality.",
+          point: "A marine consequence, explained: e.g. coral bleaching (warmer water makes corals expel their symbiotic zooxanthellae algae, so many starve and die).",
           keywords: ["bleaching", "zooxanthellae", "expel"],
         },
         {
-          point: "Ocean acidification: dissolved CO₂ forms carbonic acid, lowering pH and carbonate ions required for CaCO₃ calcification.",
-          keywords: ["acidification", "carbonic acid", "carbonate", "calcif"],
+          point: "A second marine consequence, explained: e.g. ocean acidification (dissolved CO₂ forms carbonic acid, which lowers pH and the carbonate ions needed to build CaCO₃), or less nutrient upwelling, which cuts marine primary production.",
+          keywords: ["acidification","carbonic acid","carbonate","calcif","upwelling"],
         },
         {
-          point: "Terrestrial range shifts (poleward or higher altitude) displacing cold-adapted/alpine species.",
-          keywords: ["poleward", "upslope", "altitude", "range shift"],
+          point: "A terrestrial consequence, explained: e.g. species ranges shift poleward or to higher altitude and displace cold-adapted/alpine species, or boreal forests hit by drought and fire lose carbon.",
+          keywords: ["poleward","upslope","altitude","range shift","ranges shift","boreal"],
         },
         {
-          point: "One more consequence, explained: e.g. boreal forests hit by drought, fire and insects so that they lose carbon; loss of sea-ice habitat; or a positive feedback that speeds up the change (permafrost thaw releasing CH₄, or ice–albedo decrease). Accept phenological mismatch (HL).",
-          keywords: ["boreal","sea ice","permafrost","methane","albedo","positive feedback","phenological","mismatch"],
+          point: "One more consequence, explained, marine or terrestrial: e.g. another one from the points above, loss of sea-ice habitat, or a positive feedback that speeds up the change (permafrost thaw releasing CH₄, or ice–albedo decrease). Accept phenological mismatch (HL).",
+          keywords: ["sea ice","sea-ice","permafrost","albedo","positive feedback","phenological","mismatch"],
         },
         {
           point: "First strategy, strength: e.g. reforestation/afforestation stores carbon from photosynthesis in long-lived wood and soil.",
-          keywords: ["woody","photosynthesis","biomass"],
+          keywords: ["trees absorb","trees take in","trees remove","trees store","forests absorb","forests store","forests take in","in wood","woody","trunks","biomass"],
         },
         {
           point: "First strategy, limitation: e.g. monocultures harm biodiversity, trees take decades to grow, land is needed for food, or fire and drought release the carbon again.",
-          keywords: ["monoculture","wildfire","decades","land competes"],
+          keywords: ["monoculture","decades","long time to grow","years to mature","years to grow","land competes","food production","less land for","release stored carbon","re-release"],
         },
         {
           point: "Second strategy, strength: e.g. peatland restoration (rewetting) brings back waterlogged, anaerobic, acidic conditions that slow decomposition, so the carbon stays in the ground.",
@@ -823,7 +823,7 @@ export const paper: ExamPaper = {
         },
         {
           point: "Second strategy, limitation: e.g. peat builds up very slowly, rewetted bogs can give off CH₄ at first, or farmland is lost. Also accept a reasoned overall judgement (e.g. sequestration cannot replace cuts in fossil-fuel emissions).",
-          keywords: ["slowly", "fossil", "drained", "complement", "substitute"],
+          keywords: ["slowly","thousands of years","agricultural land","farmland","cannot replace","cannot substitute","not a substitute","emission cuts","temporarily emit"],
         },
       ],
       markbands: [
@@ -845,7 +845,7 @@ export const paper: ExamPaper = {
         {
           band: "7–8",
           marks: [7, 8],
-          descriptor: "Explains marine (bleaching and acidification) and terrestrial consequences (e.g. range shifts, positive feedbacks) with their mechanisms, and gives a strength and a limitation for each of two sequestration strategies.",
+          descriptor: "Explains marine (e.g. bleaching, acidification) and terrestrial consequences (e.g. range shifts, positive feedbacks) with their mechanisms, and gives a strength and a limitation for each of two sequestration strategies.",
           indicators: ["Explicitly distinguishes warming-induced bleaching from CO₂-driven acidification and weighs trade-offs for both carbon sinks."],
         },
       ],

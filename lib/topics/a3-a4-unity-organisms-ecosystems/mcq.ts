@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m1",
-    title: "MCQ Paper 1 — Species, Karyograms, Speciation & Diversity",
+    title: "MCQ Set 1 — Species, Karyograms, Speciation & Diversity",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m1-q01",
@@ -561,7 +561,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m2",
-    title: "MCQ Paper 2 — Keys, Cladograms, Molecular Clocks & Polyploidy",
+    title: "MCQ Set 2 — Keys, Cladograms, Molecular Clocks & Polyploidy",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m2-q01",
@@ -1997,7 +1997,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m4",
-    title: "MCQ Paper 4 — Genomes, Species Limits & Evolutionary Evidence",
+    title: "MCQ Set 4 — Genomes, Species Limits & Evolutionary Evidence",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m4-q01",
@@ -2645,7 +2645,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m5",
-    title: "MCQ Paper 5 — Cladistics, Molecular Clocks, Polyploidy & Field Diversity",
+    title: "MCQ Set 5 — Cladistics, Molecular Clocks, Polyploidy & Field Diversity",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m5-q01",
@@ -3369,7 +3369,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m6",
-    title: "MCQ Paper 6 — IB Paper 1A Challenge & Cross-Topic Synthesis",
+    title: "MCQ Set 6 — IB Paper 1A Challenge & Cross-Topic Synthesis",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m6-q01",
@@ -3480,7 +3480,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Three independent cytogenetic signatures confirm the fusion of ancestral ape chromosomes 2A and 2B into **human chromosome 2**: (1) corresponding **G-banding patterns** along arms 2p and 2q, (2) **vestigial internal telomere repeats** (head-to-head TTAGGG) at band **2q13**, and (3) a **second inactivated centromere**. A common trap is confusing human chromosome 2 fusion (2n = 46 vs 48) with trisomy 21 (three copies of chromosome 21).",
+          "Three independent cytogenetic signatures support the hypothesis that ancestral ape chromosomes 2A and 2B fused to form **human chromosome 2**: (1) corresponding **G-banding patterns** along arms 2p and 2q, (2) **vestigial internal telomere repeats** (head-to-head TTAGGG) at band **2q13**, and (3) a **second inactivated centromere**. A common trap is confusing human chromosome 2 fusion (2n = 46 vs 48) with trisomy 21 (three copies of chromosome 21).",
         hints: [
           "Recall all three lines of molecular cytogenetic evidence for the 2A + 2B fusion.",
           "Think of G-banding alignment, internal TTAGGG repeats at 2q13, and what happened to the extra centromere.",

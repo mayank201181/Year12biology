@@ -10,7 +10,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-p3",
-    title: "Written Paper 3: Biomolecules, Membranes & Ultrastructure",
+    title: "Written Set 3: Biomolecules, Membranes & Ultrastructure",
     level: "SL",
     questions: [
       {
@@ -347,7 +347,7 @@ export const morePapers: Paper[] = [
           "For erythrocytes, give TWO benefits of the biconcave shape: one for SA:V and one for diffusion distance.",
           "For enterocytes, explain why microvilli multiply surface area without significantly adding volume.",
         ],
-        commonError: "Confusing single-cell apical microvilli with multicellular intestinal villi, or forgetting that erythrocytes eject mitochondria as well as their nucleus.",
+        commonError: "Confusing single-cell apical microvilli with multicellular intestinal villi, or describing the biconcave shape without saying how it helps (a larger SA:V and a shorter diffusion distance).",
       },
       {
         id: "b1-b2-form-molecules-cells-p3-q10",
@@ -413,7 +413,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-p4",
-    title: "Written Paper 4: HL Mechanisms, Scaling & Specialized Cells",
+    title: "Written Set 4: HL Mechanisms, Scaling & Specialized Cells",
     level: "HL",
     questions: [
       {

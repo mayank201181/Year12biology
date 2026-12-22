@@ -1925,7 +1925,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m4",
-    title: "MCQ Paper 4: Macromolecules, Membranes & Core Cell Structure",
+    title: "MCQ Set 4: Macromolecules, Membranes & Core Cell Structure",
     level: "SL",
     questions: [
       {
@@ -2507,7 +2507,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m5",
-    title: "MCQ Paper 5: Structure–Function Analysis & Cellular Compartments",
+    title: "MCQ Set 5: Structure–Function Analysis & Cellular Compartments",
     level: "HL",
     questions: [
       {
@@ -2942,7 +2942,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "What physical property of the thin moist film lining every alveolus does pulmonary surfactant lower?",
-          "Recall Neonatal Respiratory Distress Syndrome (NRDS) from the worked examples.",
+          "Water molecules in the film pull on one another. If nothing weakens that pull, what happens to a tiny wet air sac as it empties?",
         ],
         explanation:
           "**Pulmonary surfactant** (secreted via exocytosis from **Type II pneumocyte** lamellar bodies) lowers the **surface tension** of the moist alveolar film; without it, high surface tension causes alveoli to **collapse during exhalation** (NRDS), severely reducing gas-exchange surface area. Surfactant does not bind haemoglobin directly.",
@@ -3049,14 +3049,14 @@ export const mcqPapers: Paper[] = [
           "Ribosomes can translate DNA strands directly inside the nucleus without synthesizing mRNA",
           "Prokaryotic 70S ribosomes can enter nuclear pores to speed up simultaneous protein synthesis",
           "RNA polymerase can copy both DNA strands simultaneously into double-stranded proteins",
-          "Pre-mRNA can undergo post-transcriptional modification such as intron splicing before translation begins",
+          "mRNA can undergo post-transcriptional modification before ribosomes in the cytoplasm translate it",
         ],
         answerIndex: 3,
         hints: [
           "In bacteria, ribosomes begin translating mRNA before RNA polymerase finishes transcription.",
           "What processing steps happen to eukaryotic pre-mRNA inside the nucleus before it exits through nuclear pores?",
         ],
-        explanation: "Nuclear compartmentalization prevents ribosomes from translating unprocessed pre-mRNA prematurely, giving eukaryotic cells time to add a 5′ cap, poly-A tail, and splice out introns (including alternative splicing) before mature mRNA leaves through nuclear pores.",
+        explanation: "The nuclear envelope keeps ribosomes away from mRNA while it is being made, so eukaryotic cells have time for **post-transcriptional modification** before the mRNA leaves through nuclear pores and is translated. (HL detail: a 5′ cap and a poly-A tail are added and introns are spliced out, including alternative splicing.)",
       },
       {
         id: "b1-b2-form-molecules-cells-m5-q25",
@@ -3089,7 +3089,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m6",
-    title: "MCQ Paper 6: HL Mechanisms, Quantitative Biology & Data Analysis",
+    title: "MCQ Set 6: HL Mechanisms, Quantitative Biology & Data Analysis",
     level: "HL",
     questions: [
       {
@@ -3389,7 +3389,7 @@ export const mcqPapers: Paper[] = [
           "Remember that mature eukaryotic mRNA must first be modified and exported through nuclear pores.",
         ],
         explanation:
-          "In prokaryotes (no nucleus), transcription and translation share one cytoplasm and occur **simultaneously (coupled)**; in eukaryotes, the **double nuclear envelope** physically isolates transcription and pre-mRNA processing (intron removal, 5' cap, poly-A tail) inside the nucleus before mature mRNA exits to cytoplasmic **80S ribosomes**.",
+          "In prokaryotes (no nucleus), transcription and translation share one cytoplasm and occur **simultaneously (coupled)**; in eukaryotes, the **double nuclear envelope** keeps transcription, and any modification of the mRNA, inside the nucleus, so mRNA meets **80S ribosomes** only after it has left for the cytoplasm. (HL detail: the modification is intron removal, a 5' cap and a poly-A tail.)",
       },
       {
         id: "b1-b2-form-molecules-cells-m6-q14",

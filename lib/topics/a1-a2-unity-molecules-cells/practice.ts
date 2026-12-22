@@ -368,7 +368,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "water-nucleic-acids",
           question:
-            "A double-stranded DNA fragment has **300 base pairs** (600 nucleotides total) in which **35%** of all bases are **cytosine (C)**. Calculate the **total number of hydrogen bonds** holding the two complementary strands together.",
+            "A double-stranded DNA fragment has **300 base pairs** (600 nucleotides total) in which **35%** of all bases are **cytosine (C)**. Each A–T pair is held by 2 hydrogen bonds and each G–C pair by 3. Calculate the **total number of hydrogen bonds** holding the two complementary strands together.",
           answer: { type: "number", value: 810, display: "810" },
           traps: [
             {
@@ -1283,7 +1283,7 @@ export const practice: TopicPractice = {
       commandTerm: "Determine",
       guideRef: "water-nucleic-acids",
       question:
-        "A double-stranded circular bacterial plasmid consists of **2500 base pairs** (5000 nucleotides) and contains exactly **6100 hydrogen bonds** linking its two strands. Determine the **percentage of guanine (G)** bases in this plasmid (enter the number only).",
+        "A double-stranded circular bacterial plasmid consists of **2500 base pairs** (5000 nucleotides) and contains exactly **6100 hydrogen bonds** linking its two strands (2 for each A–T pair, 3 for each G–C pair). Determine the **percentage of guanine (G)** bases in this plasmid (enter the number only).",
       answer: { type: "number", value: 22, display: "22%" },
       traps: [
         {

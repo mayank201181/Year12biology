@@ -840,7 +840,7 @@ export const guide: TopicGuide = {
       {
         title: "Singapore's NEWater & Glomerular Ultrafiltration",
         detail:
-          "Singapore's NEWater plants force reclaimed water under high pressure across semi-permeable microfiltration and reverse-osmosis membranes — an engineering mirror of the kidney's glomerular basement membrane retaining large molecules while letting water and small solutes pass (reverse osmosis is far finer: it also holds back the salts, glucose and urea that glomerular filtrate still contains).",
+          "Singapore's NEWater plants force reclaimed water under high pressure across semi-permeable microfiltration and reverse-osmosis membranes — an engineering mirror of the kidney's glomerular basement membrane retaining large molecules while letting water and small solutes pass (reverse osmosis is far finer: it also holds back most of the salts and glucose that glomerular filtrate still contains).",
         emoji: "💧",
       },
       {

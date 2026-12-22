@@ -636,25 +636,8 @@ export const practice: TopicPractice = {
           marks: 4,
           question: "Explain FOUR functional advantages of internal membrane compartmentalization in eukaryotic cells.",
           modelAnswer:
-            "First, enclosing enzymes and substrates in a small volume raises their local concentration, so they collide more often and reactions go faster. Second, membranes keep harmful or incompatible processes apart: hydrolytic enzymes stay inside lysosomes and phagocytic vacuoles, which prevents self-digestion of the cell. Third, each compartment can keep the conditions that suit its own enzymes, such as pH 5 inside a lysosome and about pH 7.2 in the cytosol. (HL students could instead explain how the folded membranes and tiny spaces of mitochondria and chloroplasts build steep H⁺ gradients for making ATP.) Fourth, the nuclear envelope separates transcription from translation, so mRNA can be modified (post-transcriptional modification) before it meets ribosomes in the cytoplasm.",
-          markScheme: [
-            {
-              point: "Concentrates enzymes and their substrates in a small volume, so they collide more often and reactions go faster.",
-              keywords: ["concentrat", "collision", "local"],
-            },
-            {
-              point: "Keeps harmful or incompatible processes apart: for example, hydrolytic enzymes stay inside lysosomes or phagocytic vacuoles and do not digest the cell.",
-              keywords: ["isolate", "incompatible", "lysosom", "self-digestion"],
-            },
-            {
-              point: "Gives each compartment the conditions it needs, such as pH 5 in lysosomes and about pH 7.2 in the cytosol. (Accept the HL point that cristae or thylakoids give a large membrane area and small spaces that build H⁺ gradients.)",
-              keywords: ["ph 5","conditions","surface area","cristae","thylakoid","gradient"],
-            },
-            {
-              point: "The nuclear membrane keeps transcription apart from translation, so mRNA can be modified before it meets ribosomes.",
-              keywords: ["splicing","post-transcriptional","separates transcription","modified"],
-            },
-          ],
+            "First, enclosing enzymes and substrates in a small volume raises their local concentration, so they collide more often and reactions go faster. Second, membranes keep harmful or incompatible processes apart: hydrolytic enzymes stay inside lysosomes and phagocytic vacuoles, which prevents self-digestion of the cell. Third, each compartment can keep the conditions that suit its own enzymes, such as pH 5 inside a lysosome and about pH 7.2 in the cytosol. Fourth, the nuclear envelope separates transcription from translation, so mRNA can be modified (post-transcriptional modification) before it meets ribosomes in the cytoplasm. (Any four advantages earn full marks. A fifth: folded internal membranes, such as cristae and thylakoids, give a large surface area for enzymes, and their small spaces let steep H⁺ gradients build up for making ATP.)",
+          markScheme: [{"point":"Concentrates enzymes and their substrates in a small volume, so they collide more often and reactions go faster.","keywords":["concentrat","collision","local"]},{"point":"Keeps harmful or incompatible processes apart: for example, hydrolytic enzymes stay inside lysosomes or phagocytic vacuoles and do not digest the cell.","keywords":["isolate","incompatible","lysosom","self-digestion"]},{"point":"Gives each compartment the conditions its enzymes need, such as pH 5 in lysosomes and about pH 7.2 in the cytosol.","keywords":["ph 5","conditions","optimum"]},{"point":"The nuclear membrane keeps transcription apart from translation, so mRNA can be modified before it meets ribosomes.","keywords":["splicing","post-transcriptional","separates transcription","modified"]},{"point":"Internal membranes (cristae, thylakoids, rough ER) give a large surface area for enzymes, or enclose small spaces in which H⁺ gradients build up (either idea).","keywords":["surface area","cristae","thylakoid","gradient"]}],
           markbands: [
             {
               band: "0",
@@ -1671,7 +1654,7 @@ export const practice: TopicPractice = {
           keywords: ["shorter", "chain length", "van der waals", "intermolecular"],
         },
         {
-          point: "Third difference: more cholesterol in the tropical grouper, which holds tail movement in check at 28 °C. (Accept a correct explanation of what cholesterol does at either temperature.)",
+          point: "Third difference: more cholesterol in the tropical grouper, which limits the movement of the fatty-acid tails at 28 °C. (Accept a correct explanation of what cholesterol does at either temperature.)",
           keywords: ["cholesterol", "crystallization", "restrict"],
         },
         {

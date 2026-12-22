@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-p3",
-    title: "Written Paper 3 — Species, Karyograms, Evolution & Biodiversity",
+    title: "Written Set 3 — Species, Karyograms, Evolution & Biodiversity",
     level: "SL",
     questions: [
       {
@@ -444,7 +444,7 @@ export const morePapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-p4",
-    title: "Written Paper 4 — Cladistics, Molecular Clocks, Polyploidy & Conservation",
+    title: "Written Set 4 — Cladistics, Molecular Clocks, Polyploidy & Conservation",
     level: "HL",
     questions: [
       {

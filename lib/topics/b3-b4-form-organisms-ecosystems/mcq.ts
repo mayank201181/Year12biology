@@ -1706,7 +1706,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "SL",
     questions: [
       {
@@ -2174,7 +2174,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     questions: [
       {
         id: "b3-b4-form-organisms-ecosystems-m5-q01",
@@ -2896,7 +2896,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "HL",
     questions: [
       {

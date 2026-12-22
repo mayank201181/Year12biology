@@ -26,7 +26,7 @@ export const practice: TopicPractice = {
         },
       ],
       solution: [
-        "Use the ventilation rate formula: {{V_E = V_T * f}}.",
+        "Use the pulmonary ventilation rate formula: {{V_E = V_T * f}}.",
         "{{V_E = 0.48 * 15 = 7.2 dm^3 min^(-1)}}.",
       ],
       hints: [
@@ -304,7 +304,7 @@ export const practice: TopicPractice = {
             "Explain three structural features of mammalian alveoli that maximize the rate of passive gas exchange.",
           modelAnswer:
             "Millions of spherical alveoli create a vast cumulative surface area for diffusion. Their walls consist of a single layer of extremely flat type I pneumocytes fused tightly to capillary endothelium, minimizing the diffusion path to under 1 μm. Type II pneumocytes secrete amphipathic surfactant into the moist lining film, lowering water surface tension to prevent alveolar collapse while gases dissolve readily, and dense surrounding capillary perfusion paired with continuous ventilation preserves steep concentration gradients.",
-          markScheme: [{"point":"Huge total surface area created by millions of tiny spherical sacs","keywords":["surface area","millions"]},{"point":"Very short diffusion distance: the alveolar wall (flat type I pneumocytes) and the capillary wall are each one cell thick","keywords":["type i","one cell thick","short diffusion","squamous","minimizing the diffusion"]},{"point":"Moist lining, so gases dissolve before they diffuse, with surfactant (from type II pneumocytes) to stop the alveoli collapsing","keywords":["surfactant","type ii","moist"]},{"point":"Dense network of capillaries around the alveoli, which keeps the concentration gradient steep","keywords":["capillary network","capillary perfusion","concentration gradient","steep"]}],
+          markScheme: [{"point":"Large total surface area: a very large number of small alveoli","keywords":["surface area","millions"]},{"point":"Thin walls: the alveolar wall is very thin (one cell thick), so the diffusion distance is short (no need to name type I pneumocytes or the capillary wall)","keywords":["one cell thick","one-cell-thick","single layer","short diffusion","diffusion distance","minimizing the diffusion"]},{"point":"Moist lining: gases dissolve before they diffuse","keywords":["moist","dissolve"]},{"point":"Surfactant: stops the alveoli collapsing, by lowering surface tension (no need to name type II pneumocytes)","keywords":["surfactant","surface tension"]},{"point":"Dense network of capillaries around the alveoli: keeps the concentration gradient steep","keywords":["capillary network","network of capillaries","capillary perfusion","concentration gradient","steep"]}],
           hints: [
             "Map each structural feature directly onto Fick's diffusion factors: area, thickness, moisture, and gradient.",
             "Any three features score. Naming type I (thin) and type II (surfactant-secreting) pneumocytes is HL precision, not needed for the marks.",
@@ -460,7 +460,7 @@ export const practice: TopicPractice = {
               keywords: ["adhesion", "hydrophilic"],
             },
             {
-              point: "Xylem vessel adaptation: dead hollow continuous tubes reinforced with lignin resisting inward collapse",
+              point: "One adaptation of xylem vessels, e.g. no cell contents or end walls (water flows freely), or lignified walls (they do not collapse under tension)",
               keywords: ["lignin", "collapse", "hollow"],
             },
           ],
@@ -605,7 +605,7 @@ export const practice: TopicPractice = {
           guideRef: "adaptation-biomes-niches",
           marks: 4,
           question:
-            "Explain four adaptations that reduce water loss or enhance water storage in xerophytic plants inhabiting hot deserts or dry coastal sand dunes.",
+            "Explain four adaptations that help xerophytic plants in hot deserts or on dry coastal sand dunes to reduce water loss, store water or obtain water.",
           modelAnswer:
             "A thick waxy cuticle covers the epidermis as a hydrophobic barrier minimizing cuticular evaporation. Rolled leaves with sunken stomatal pits and dense epidermal hairs (trichomes) trap a still humid boundary layer around stomata, flattening the water-vapour concentration gradient. Reducing leaves to sharp spines slashes transpiring surface area while deterring herbivores, whereas fleshy succulent stems store water reserves. Many desert succulents also use CAM photosynthesis, opening stomata only during cool humid nights to fix CO₂ and keeping them shut under scorching daytime heat. Very deep roots, or wide shallow ones, also take up what little water there is.",
           markScheme: [{"point":"Thick waxy cuticle: a waterproof layer, so less water evaporates through the epidermis","keywords":["waxy cuticle","hydrophobic","cuticular"]},{"point":"Rolled leaves: trap humid air next to the stomata, so the water-vapour gradient is smaller","keywords":["rolled"]},{"point":"Stomata sunken in pits: trap humid air, so the water-vapour gradient is smaller","keywords":["sunken"]},{"point":"Epidermal hairs (trichomes): trap humid air, so the water-vapour gradient is smaller","keywords":["trichome","hairs"]},{"point":"Leaves reduced to spines or needles: less surface area for transpiration","keywords":["spine","needle","surface area"]},{"point":"Succulent stems or leaves: store water","keywords":["succulent","store water"]},{"point":"CAM photosynthesis: stomata open in the cool, humid night and stay shut by day","keywords":["cam","night"]},{"point":"Very deep roots, or wide shallow roots: take up scarce water","keywords":["deep root","shallow root"]}],
@@ -615,7 +615,7 @@ export const practice: TopicPractice = {
             { band: "3–4", marks: [3, 4], descriptor: "Explains four distinct xerophytic adaptations with explicit physiological links to lowering transpiration or conserving water." },
           ],
           hints: [
-            "For each adaptation, state BOTH the structure/behaviour AND how it lowers transpiration or stores water.",
+            "For each adaptation, state BOTH the structure/behaviour AND how it lowers transpiration, stores water or obtains water.",
             "Draw from cuticle, rolled leaves/sunken pits/hairs, spines/succulence, roots, and nocturnal CAM opening.",
           ],
         },
@@ -656,7 +656,7 @@ export const practice: TopicPractice = {
             "Outline three abiotic factors that limit the global geographical distribution of reef-building corals, linking each factor to coral biology.",
           modelAnswer:
             "Corals require shallow, clear, low-turbidity water so sufficient sunlight penetrates to power photosynthesis in their mutualistic intracellular zooxanthellae algae. They require warm tropical sea temperatures between roughly 20 °C and 28 °C because excessive heat causes coral bleaching (expulsion of symbionts) while cold slows calcification. Finally, they depend on alkaline seawater (pH ~8.1–8.4) and stable salinity (32–42‰) so ample carbonate ions are available to precipitate calcium carbonate (CaCO₃) skeletons without osmotic stress.",
-          markScheme: [{"point":"Shallow depth: enough light reaches the zooxanthellae for photosynthesis","keywords":["shallow","zooxanthellae"]},{"point":"Clear water (low turbidity): light gets through to the zooxanthellae","keywords":["clear","turbid"]},{"point":"Warm, narrow temperature range (about 20–28 °C): too hot causes bleaching (loss of zooxanthellae), too cold slows calcification","keywords":["20","28","bleaching","temperature","warm"]},{"point":"Alkaline pH (about 8.1–8.4): carbonate ions are available to build CaCO₃ skeletons","keywords":["alkaline","carbonate","caco","calcification"]},{"point":"Stable salinity (about 32–42‰): avoids osmotic stress","keywords":["salinity","osmotic"]}],
+          markScheme: [{"point":"Light or depth: the zooxanthellae need light to photosynthesise, so reefs grow in shallow water (naming either light or shallow depth is enough)","keywords":["shallow","sunlight","enough light","light intensity"]},{"point":"Water clarity: clear water (low turbidity) lets light through to the zooxanthellae","keywords":["clear","turbid","clarity"]},{"point":"Temperature: warm water within a narrow range, because heat causes bleaching (loss of zooxanthellae) or because cold slows calcification","keywords":["bleaching","temperature","warm"]},{"point":"pH: slightly alkaline water, so carbonate ions are available to build CaCO₃ skeletons","keywords":["alkaline","carbonate","caco"]},{"point":"Salinity: stable, so the corals avoid osmotic stress","keywords":["salinity","osmotic"]}],
           hints: [
             "Think about light/depth, temperature, pH, and salinity on tropical reefs.",
             "Tie light directly to zooxanthellae and pH directly to CaCO₃ skeleton deposition.",
@@ -1121,7 +1121,7 @@ export const practice: TopicPractice = {
             "Smooth articular (hyaline) cartilage caps bone ends to absorb compressive shock and reduce bone-on-bone friction, while the synovial membrane secretes lubricating synovial fluid that also nourishes cartilage. Tough fibrous ligaments connect bone to bone across the joint capsule to stabilize alignment and prevent dislocation, whereas inelastic collagen tendons anchor muscle to bone to transfer force cleanly. Because contracting muscle fibres can only exert pulling tension and cannot actively push themselves longer, skeletal muscles must act in antagonistic pairs (such as biceps flexing and triceps extending the elbow) so contraction of one muscle stretches its relaxed partner back out.",
           markScheme: [
             {
-              point: "One named tissue with its role: articular (hyaline) cartilage reduces friction and absorbs shock / synovial membrane secretes lubricating synovial fluid / ligaments join bone to bone and stabilize the joint / tendons join muscle to bone and transmit the pull",
+              point: "One named tissue with its role, e.g. cartilage reduces friction or absorbs shock / synovial membrane secretes lubricating synovial fluid / ligaments join bone to bone / tendons join muscle to bone",
               keywords: ["cartilage", "friction", "shock"],
             },
             {
@@ -1468,7 +1468,7 @@ export const practice: TopicPractice = {
           keywords: ["leak", "exhaust", "deplet", "zero"],
         },
         {
-          point: "Rigor mortis arrest point: lack of fresh ATP prevents myosin detachment, locking static cross-bridges permanently",
+          point: "Rigor mortis arrest point: lack of fresh ATP prevents myosin detachment, so the cross-bridges stay locked (static)",
           keywords: ["cannot detach", "static", "locked", "freeze"],
         },
         {
@@ -1516,13 +1516,13 @@ export const practice: TopicPractice = {
         },
       ],
       solution: [
-        "Resting ventilation rate: {{0.50 * 12 = 6.0 dm^3 min^(-1)}}.",
-        "Maximal sprint ventilation rate: {{2.40 * 45 = 108.0 dm^3 min^(-1)}}.",
+        "Resting pulmonary ventilation rate: {{0.50 * 12 = 6.0 dm^3 min^(-1)}}.",
+        "Maximal sprint pulmonary ventilation rate: {{2.40 * 45 = 108.0 dm^3 min^(-1)}}.",
         "Increase factor: {{108.0 / 6.0 = 18}} (an 18-fold increase).",
       ],
       hints: [
-        "Compute ventilation rate ({{V_T * f}}) at rest and during sprinting.",
-        "Divide the sprint ventilation rate by the resting ventilation rate to obtain the factor.",
+        "Compute the pulmonary ventilation rate ({{V_T * f}}) at rest and during sprinting.",
+        "Divide the sprint value by the resting value to obtain the factor.",
       ],
     },
     {

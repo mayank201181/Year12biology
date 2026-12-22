@@ -207,7 +207,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "DNA polymerase adds complementary nucleotides to the template to build the new strand, joining them by phosphodiester (covalent) bonds (the bond name and the 5'→3' direction are extra detail, not needed for the mark).",
-          keywords: ["phosphodiester", "covalent", "5'"],
+          keywords: ["complementary nucleotide","adds nucleotide","add nucleotide","joins nucleotide","links nucleotide","free nucleotide","new strand","phosphodiester"],
         },
       ],
     },
@@ -529,7 +529,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "First, denaturation at around 95 °C breaks hydrogen bonds to separate double-stranded DNA into single strands. Second, cooling to roughly 55 °C allows short primers to anneal to complementary flanking sequences. Third, extension at 72 °C lets thermostable Taq polymerase synthesize new strands without denaturing during repeated 95 °C heating cycles.",
-          markScheme: [{"point":"Denaturation (~95 °C) breaks hydrogen bonds, separating dsDNA into single strands.","keywords":["denaturation","95","hydrogen bond"]},{"point":"Annealing (~50–65 °C): primers bind to complementary sequences either side of the target.","keywords":["anneal","primers","flanking"]},{"point":"Extension (~72 °C): Taq polymerase adds nucleotides to the primers to build new strands.","keywords":["72","extension"]},{"point":"Taq polymerase is thermostable and does not denature at 95 °C (unlike human DNA polymerase).","keywords":["thermostable","without denaturing","heat-stable"]}],
+          markScheme: [{"point":"Denaturation (~95 °C) breaks hydrogen bonds, separating dsDNA into single strands.","keywords":["denaturation","95","hydrogen bond"]},{"point":"Annealing (~50–65 °C): primers bind to complementary sequences either side of the target.","keywords":["anneal","primers","flanking"]},{"point":"Extension (~72 °C): Taq polymerase adds nucleotides to the primers to build new strands.","keywords":["72","extension","elongation","adds nucleotides","new strand"]},{"point":"Taq polymerase is thermostable and does not denature at 95 °C (unlike human DNA polymerase).","keywords":["thermostable","heat-stable","heat stable","heat-resistant","heat resistant","without denaturing","not denature","doesn't denature","not be denatured","not denatured"]}],
         },
         {
           id: "d1-d2-continuity-molecules-cells-p1-q11",
@@ -554,7 +554,7 @@ export const practice: TopicPractice = {
               keywords: ["antiparallel", "3'-oh", "5'"],
             },
             {
-              point: "The lagging strand has to be built away from the fork, so it is made in short Okazaki fragments, each started by an RNA primer (made by DNA primase).",
+              point: "The lagging strand has to be built away from the fork, so it is made in short pieces, called Okazaki fragments (that each starts from an RNA primer made by DNA primase may be added but is not required).",
               keywords: ["okazaki", "primase", "rna primer"],
             },
             {
@@ -641,7 +641,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Sickled erythrocytes block capillaries, so less O₂ reaches tissues, OR they break down early, causing anaemia (either one scores).",
-              keywords: ["capillar", "clog", "oxygen", "crescent"],
+              keywords: ["capillar","clog","block","oxygen delivery","oxygen supply","less oxygen reaches","rupture","break down","broken down","burst","haemoly","hemoly"],
             },
           ],
         },
@@ -669,11 +669,11 @@ export const practice: TopicPractice = {
             },
             {
               point: "Somatic mutations occur in body cells and are not inherited by offspring (that they may cause cancer in the individual is extra detail, not needed for the mark).",
-              keywords: ["body cell", "not inherited", "cannot be transmitted", "tumour"],
+              keywords: ["body cell","not inherited","not passed","cannot be passed","can't be passed","cannot be inherited","can't be inherited","cannot be transmitted"],
             },
             {
               point: "Germ-line mutations occur in gametes or the cells that make them and can be passed to offspring (that this gives variation for evolution is extra detail, not needed for the mark).",
-              keywords: ["gamete", "inherited", "natural selection", "heritable"],
+              keywords: ["gamete","sperm","eggs","egg cell","can be passed","are passed","is passed","can be inherited","are inherited","heritable"],
             },
           ],
         },
@@ -1162,7 +1162,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Control a key variable (e.g. immersion time, temperature or volume of solution) OR include replicates at each concentration.",
-              keywords: ["constant temperature", "fixed duration", "replicate"],
+              keywords: ["constant temperature","same temperature","temperature constant","fixed duration","same time","same length of time","same volume","replicate","repeat","water bath"],
             },
             {
               point: "Calculate percentage change in mass ((final − initial)/initial × 100%) to normalize starting mass variation.",
@@ -1303,7 +1303,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Medical saline (0.9% NaCl) and transplant storage baths must be isotonic with human cytoplasm so water crosses cell membranes in both directions at equal rates, maintaining zero net movement and preserving normal cell volume. Because animal cells lack rigid cellulose walls, a too-dilute (hypotonic) fluid drives net passive water influx by osmosis, causing erythrocytes and tissue cells to swell and burst through lysis (haemolysis). Conversely, a too-concentrated (hypertonic) fluid causes net water efflux out of cells by osmosis, causing them to shrink and shrivel through crenation and suffer dehydration damage.",
-          markScheme: [{"point":"Isotonic fluid: water crosses membranes in both directions at equal rates, so there is no net movement and cells keep their volume.","keywords":["zero net","equal rates"]},{"point":"Too dilute (hypotonic) fluid: net water enters the cells by osmosis.","keywords":["hypotonic","water influx"]},{"point":"The cells then swell and may burst (lysis / haemolysis).","keywords":["lysis","haemolysis","burst"]},{"point":"Too concentrated (hypertonic) fluid: net water leaves the cells by osmosis.","keywords":["hypertonic","efflux"]},{"point":"The cells then shrink and shrivel (crenation).","keywords":["crenation","shrivel"]},{"point":"Animal cells have no cell wall to resist swelling.","keywords":["lack rigid","no cell wall","cellulose walls"]}],
+          markScheme: [{"point":"Isotonic fluid: water crosses membranes in both directions at equal rates, so there is no net movement and cells keep their volume.","keywords":["zero net","no net","equal rates","same rate"]},{"point":"Too dilute (hypotonic) fluid: net water enters the cells by osmosis.","keywords":["hypotonic","water influx","water enters","water moves into","water moves in","water will enter","enters the cell","into the cell","into cells"]},{"point":"The cells then swell and may burst (lysis / haemolysis).","keywords":["lysis","haemolysis","burst"]},{"point":"Too concentrated (hypertonic) fluid: net water leaves the cells by osmosis.","keywords":["hypertonic","efflux","water leaves","water moves out","water will leave","leaves the cell","out of the cell","out of cells"]},{"point":"The cells then shrink and shrivel (crenation).","keywords":["crenat","shrivel","shrink"]},{"point":"Animal cells have no cell wall to resist swelling.","keywords":["lack rigid","no cell wall","cellulose walls"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate osmotic reasoning provided." },
             { band: "1–2", marks: [1, 2], descriptor: "Mentions isotonic fluids or bursting/shrinking loosely without accurate tonicity terms or net water direction." },
@@ -1486,11 +1486,11 @@ export const practice: TopicPractice = {
         },
         {
           point: "One valid concern about germ-line editing, biological or ethical (e.g. off-target cuts causing unintended mutations, mosaicism or cancer).",
-          keywords: ["off-target", "unintended", "cancer"],
+          keywords: ["off-target","off target","unintended","mosaic","cancer","unequal","enhancement","designer","afford"],
         },
         {
           point: "A second, different concern, biological or ethical (e.g. changes inherited by future generations who cannot consent, unequal access, non-medical enhancement).",
-          keywords: ["consent", "descendant", "future generation", "unequal"],
+          keywords: ["consent","descendant","future generation"],
         },
       ],
       markbands: [
@@ -1510,7 +1510,7 @@ export const practice: TopicPractice = {
       strategy: "Epigenetic switching + reprogramming vs imprinting",
       marks: 6,
       question:
-        "Discuss how epigenetic modifications regulate eukaryotic gene expression and are kept when body cells divide, why most epigenetic tags are erased during early development, and how **genomic imprinting** and **environmental factors** can still produce transgenerational phenotypic effects. [6]",
+        "Discuss how epigenetic modifications regulate eukaryotic gene expression and are kept when body cells divide, why most epigenetic tags are erased during early development, and how **genomic imprinting** and **environmental factors** can still produce transgenerational phenotypic effects, giving one example of each. [6]",
       hints: [
         "Explain promoter DNA methylation vs histone acetylation without DNA mutation.",
         "Explain embryonic reprogramming restoring zygote totipotency.",
@@ -1525,11 +1525,11 @@ export const practice: TopicPractice = {
         },
         {
           point: "Mitotic maintenance copies epigenetic marks across somatic divisions to preserve cell differentiation.",
-          keywords: ["mitotic", "differentiation", "somatic"],
+          keywords: ["mitotic","mitosis","copied to","copied onto","copied when","differentiation","somatic"],
         },
         {
           point: "Embryonic/gametic reprogramming erases most tags to restore zygote totipotency.",
-          keywords: ["reprogramming", "erasure", "totipotency"],
+          keywords: ["reprogramming","erasure","totipotency","totipotent","reset"],
         },
         {
           point: "Genomic imprinting escapes erasure, retaining parent-of-origin allele silencing.",

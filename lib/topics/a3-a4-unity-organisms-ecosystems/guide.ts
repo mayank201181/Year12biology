@@ -784,7 +784,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
       ],
       keyPoints: [
         "Biodiversity operates at three levels: ecosystem diversity, species diversity (richness + evenness), and genetic diversity.",
-        "Current anthropogenic extinction rates exceed natural background rates by 100–1,000×, driven mainly by habitat loss, invasive species, pollution, overexploitation, and climate change.",
+        "Human activity is driving species extinct tens to hundreds of times faster than the natural background rate (IPBES; some other estimates say 100–1,000 times), mainly through habitat loss, invasive species, pollution, overexploitation, and climate change.",
         "Simpson's reciprocal diversity index {{D = (N(N - 1)) / (Σ n(n - 1))}} starts at 1 (monoculture) and increases with both higher species richness and greater evenness.",
         "Effective conservation blends in-situ approaches (protected reserves, corridors, rewilding) with ex-situ safety nets (seed banks, zoos, cryopreservation).",
         "EDGE prioritizes species that are simultaneously Evolutionarily Distinct and Globally Endangered.",

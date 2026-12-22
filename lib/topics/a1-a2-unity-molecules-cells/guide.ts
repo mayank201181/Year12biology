@@ -198,7 +198,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
       keyPoints: [
         "Water's bent polar geometry creates intermolecular hydrogen bonds responsible for cohesion, adhesion, high specific heat capacity, high thermal conductivity, buoyancy, and solvent polarity.",
         "DNA (deoxyribose, A/T/C/G, double-stranded) and RNA (ribose, A/U/C/G, single-stranded) share a covalent sugar–phosphate backbone linked by phosphodiester condensation bonds.",
-        "Complementary base pairing (A=T with 2 H-bonds; C≡G with 3 H-bonds) pairs a purine with a pyrimidine, preserving a uniform 2.0 nm helix diameter and enabling faithful replication.",
+        "Complementary base pairing (A with T, C with G, held by hydrogen bonds) lets DNA be copied accurately. [HL] Each pair is one purine with one pyrimidine, so the helix keeps the same width (~2.0 nm).",
         "[HL] Hershey–Chase (³²P in pellet vs ³⁵S in supernatant) proved DNA is the genetic material; Chargaff's ratios falsified the tetranucleotide hypothesis.",
         "[HL] Eukaryotic DNA wraps ~1.65 turns (146–147 bp) around a positively charged histone octamer plus an H1 linker histone to form nucleosomes.",
       ],

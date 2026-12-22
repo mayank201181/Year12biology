@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-p3",
-    title: "Written Paper 3 · SL Core Structured & Extended Responses",
+    title: "Written Set 3 · SL Core Structured & Extended Responses",
     level: "SL",
     questions: [
       {
@@ -115,29 +115,16 @@ export const morePapers: Paper[] = [
         commandTerm: "Outline",
         guideRef: "mutations-division-cancer",
         strategy: "Mutagen examples + nonsense vs indel distinction",
-        marks: 3,
+        marks: 4,
         question:
-          "Outline **two** causes of random DNA base changes (naming at least one physical or chemical mutagen), and contrast the translational impact of a **nonsense substitution** with a **single-base insertion**. [3]",
+          "Outline **two** causes of random DNA base changes (naming at least one physical or chemical mutagen), and contrast the translational impact of a **nonsense substitution** with a **single-base insertion**. [4]",
         hints: [
           "For example, give replication errors plus a named mutagen such as UV light (thymine dimers), X-rays/gamma rays, tobacco tar, or benzene.",
           "Contrast introducing an early stop codon (`UAA`/`UAG`/`UGA`) with shifting the entire downstream reading frame.",
         ],
         modelAnswer:
           "Permanent sequence errors arise spontaneously during DNA replication or from external mutagens such as ultraviolet light forming thymine dimers, ionizing X-rays, or mutagenic chemicals like benzene and tobacco tar. A nonsense change converts an amino-acid triplet into a premature stop codon (UAA, UAG, or UGA), causing early termination and a truncated polypeptide. In contrast, adding one extra nucleotide shifts every downstream reading frame (frameshift), altering subsequent amino acids along the chain and often generating a premature stop further along.",
-        markScheme: [
-          {
-            point: "Names two valid causes, at least one of them a mutagen (e.g. errors in DNA replication or repair, UV light, X-rays/gamma rays, benzene, tobacco tar).",
-            keywords: ["thymine dimers", "x-rays", "benzene", "tobacco tar"],
-          },
-          {
-            point: "Nonsense substitution converts a coding triplet into a stop codon (UAA, UAG, or UGA), yielding a truncated polypeptide.",
-            keywords: ["stop codon", "truncated", "uaa"],
-          },
-          {
-            point: "Single-base insertion causes a frameshift that alters downstream codons and amino acids.",
-            keywords: ["frameshift", "subsequent amino acids"],
-          },
-        ],
+        markScheme: [{"point":"One valid cause: a named physical or chemical mutagen (e.g. UV light, X-rays/gamma rays, benzene, tobacco tar).","keywords":["uv","ultraviolet","thymine dimer","x-ray","gamma","benzene","tobacco","cigarette","mustard gas","ionizing radiation","ionising radiation"]},{"point":"A second valid cause: errors in DNA replication or repair, or another named mutagen.","keywords":["replication error","errors in replication","errors in dna replication","during replication","during dna replication","replication mistake","mistakes in replication","mistakes in dna replication","repair error","benzene","tobacco","cigarette","mustard gas"]},{"point":"Nonsense substitution converts a coding triplet into a stop codon (UAA, UAG, or UGA), yielding a truncated polypeptide.","keywords":["stop codon","truncated","uaa"]},{"point":"Single-base insertion causes a frameshift that alters downstream codons and amino acids.","keywords":["frameshift","subsequent amino acids"]}],
         commonError:
           "Stating that a nonsense substitution shifts the reading frame (substitutions never shift reading frames—only non-multiple-of-3 insertions or deletions do).",
       },
@@ -437,7 +424,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-p4",
-    title: "Written Paper 4 · HL Extension Mechanisms, Epigenetics & Water Potential",
+    title: "Written Set 4 · HL Extension Mechanisms, Epigenetics & Water Potential",
     level: "HL",
     questions: [
       {
@@ -541,7 +528,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Nearly any change impairs fitness/survival and is removed by purifying (stabilizing) selection (also accept the second hypothesis: these sequences mutate at a slower rate).",
-            keywords: ["purifying selection", "eliminated"],
+            keywords: ["purifying selection","stabilizing selection","stabilising selection","eliminated","selected against","removed by","slower rate","slower mutation","mutate more slowly","mutate slower","lower mutation rate"],
           },
           {
             point: "A knockout (e.g. via CRISPR–Cas9) selectively inactivates the target locus so researchers deduce its normal role from lost traits.",

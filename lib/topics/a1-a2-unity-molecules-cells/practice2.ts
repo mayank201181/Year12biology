@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-p3",
-    title: "Written Paper 3 · SL Core Structured & Extended Responses",
+    title: "Written Set 3 · SL Core Structured & Extended Responses",
     level: "SL",
     questions: [
       {
@@ -348,7 +348,7 @@ export const morePapers: Paper[] = [
         guideRef: "water-nucleic-acids",
         marks: 5,
         question:
-          "Two double-stranded DNA fragments each contain **400 base pairs** (800 nucleotides total). Biochemical analysis shows that **Fragment P** contains **18% adenine (A)**, whereas **Fragment Q** contains **38% adenine (A)**. Calculate the **total number of hydrogen bonds** in each fragment and deduce which fragment requires a **higher temperature** to separate into single strands.",
+          "Two double-stranded DNA fragments each contain **400 base pairs** (800 nucleotides total). Biochemical analysis shows that **Fragment P** contains **18% adenine (A)**, whereas **Fragment Q** contains **38% adenine (A)**. Each A–T pair is held by 2 hydrogen bonds and each G–C pair by 3. Calculate the **total number of hydrogen bonds** in each fragment and deduce which fragment requires a **higher temperature** to separate into single strands.",
         hints: [
           "Multiply the percentage of adenine by 800 total nucleotides — each A base pairs with one T base to form one A–T base pair!",
           "Subtract A–T base pairs from 400 to find G–C base pairs for each fragment.",
@@ -395,7 +395,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-p4",
-    title: "Written Paper 4 · HL Extension Data Analysis & Extended Responses",
+    title: "Written Set 4 · HL Extension Data Analysis & Extended Responses",
     level: "HL",
     questions: [
       {
@@ -664,7 +664,7 @@ export const morePapers: Paper[] = [
             keywords: ["two copies","two ~9.7 kb","30 kb","diploid","conical"],
           },
           {
-            point: "Surface proteins: spike (S) glycoproteins on SARS-CoV-2 vs gp120/gp41 on HIV. The receptors they bind (ACE2, CD4) are extra detail.",
+            point: "Surface proteins: spike (S) glycoproteins on SARS-CoV-2 vs gp120/gp41 on HIV. (Also accept the receptors they bind: ACE2 vs CD4.)",
             keywords: ["spike","ace2","gp120","cd4"],
           },
           {

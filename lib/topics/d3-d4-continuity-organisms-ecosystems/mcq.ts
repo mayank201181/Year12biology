@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-m1",
-    title: "MCQ Paper 1 — Reproduction, Homeostasis & Inheritance (SL Core)",
+    title: "MCQ Set 1 — Reproduction, Homeostasis & Inheritance (SL Core)",
     level: "SL",
     questions: [
       {
@@ -500,7 +500,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-m2",
-    title: "MCQ Paper 2 — Natural Selection, Stability & Climate Change (SL & HL)",
+    title: "MCQ Set 2 — Natural Selection, Stability & Climate Change (SL & HL)",
     questions: [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q01",
@@ -1637,7 +1637,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-m4",
-    title: "MCQ Paper 4 — SL Core Mastery & Applications",
+    title: "MCQ Set 4 — Core Mastery & Applications (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -1742,7 +1742,7 @@ export const mcqPapers: Paper[] = [
         question:
           "During prolonged fasting or endurance exercise, blood glucose concentration drops below ~4 mmol dm⁻³. How does pancreatic glucagon restore blood glucose toward its homeostatic setpoint?",
         options: [
-          "By opening GLUT4 channels in adipose cells and converting blood glucose into stored glycogen",
+          "By moving GLUT4 transporters into adipose cell membranes and converting blood glucose into stored glycogen",
           "By stimulating liver glycogenolysis and gluconeogenesis to release glucose into the bloodstream",
           "By inhibiting pancreatic alpha cells so liver cells permanently halt cellular respiration",
           "By stimulating skeletal muscles to excrete excess amino acids directly into glomerular filtrate",
@@ -2155,7 +2155,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-m5",
-    title: "MCQ Paper 5 — Mixed SL & HL Data Analysis & Mechanism",
+    title: "MCQ Set 5 — Mixed SL & HL Data Analysis & Mechanism",
     questions: [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m5-q01",
@@ -2675,7 +2675,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Pancreatic α cells secrete glucagon, stimulating liver cells to hydrolyse glycogen into glucose (glycogenolysis)",
           "Pancreatic β cells secrete insulin, stimulating liver cells to convert blood glucose into insoluble glycogen",
-          "Pancreatic α cells secrete insulin, accelerating glucose uptake into skeletal muscle through GLUT4 channels",
+          "Pancreatic α cells secrete insulin, accelerating glucose uptake into skeletal muscle through GLUT4 transporters",
           "Pancreatic β cells secrete glucagon, inhibiting hepatic glucose release so blood glucose falls further",
         ],
         answerIndex: 0,
@@ -2878,7 +2878,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-m6",
-    title: "MCQ Paper 6 — HL Mastery: Nephron, Linkage, χ² & Hardy–Weinberg",
+    title: "MCQ Set 6 — HL Mastery: Nephron, Linkage, χ² & Hardy–Weinberg",
     level: "HL",
     questions: [
       {

@@ -2210,7 +2210,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m4",
-    title: "MCQ Paper 4 · D1.1–D1.3 Replication, PCR, Gene Expression & Mutations",
+    title: "MCQ Set 4 · D1.1–D1.3 Replication, PCR, Gene Expression & Mutations",
     level: "SL",
     questions: [
       {
@@ -2914,7 +2914,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m5",
-    title: "MCQ Paper 5 · D2.1–D2.2 Mitosis, Meiosis, Checkpoints & Epigenetics",
+    title: "MCQ Set 5 · D2.1–D2.2 Mitosis, Meiosis, Checkpoints & Epigenetics",
     level: "HL",
     questions: [
       {
@@ -3404,7 +3404,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m6",
-    title: "MCQ Paper 6 · D2.3 Water Potential & Cross-Topic Theme D Synthesis",
+    title: "MCQ Set 6 · D2.3 Water Potential & Cross-Topic Theme D Synthesis",
     level: "HL",
     questions: [
       {

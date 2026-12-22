@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const morePapers: Paper[] = [
   {
     id: "c3-c4-interaction-organisms-ecosystems-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -60,7 +60,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Light suppresses melatonin secretion, so levels are low by day (detected by the retina, which signals the SCN in the hypothalamus; these names are not required)",
-            keywords: ["suprachiasmatic", "scn", "retinal", "inhibit"],
+            keywords: ["suppress","inhibit","less melatonin","reduces melatonin","stops melatonin","lowers melatonin","low by day","low during the day","lower during the day"],
           },
           {
             point: "Time-zone shifts desynchronize internal SCN timing from local daylight until the pacemaker re-entrains",
@@ -94,7 +94,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Names at least two anterior pituitary hormones (e.g. TSH, FSH, LH, ACTH, growth hormone or prolactin)",
-            keywords: ["tsh", "fsh", "lh"],
+            keywords: ["tsh","fsh","lh","acth","growth hormone","prolactin","thyroid-stimulating","thyroid stimulating","follicle-stimulating","follicle stimulating","luteinizing","luteinising"],
           },
           {
             point: "Hypothalamic axons extend directly into the posterior pituitary to release hormones",
@@ -147,11 +147,11 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Intact skin: its tough, dry keratinized outer layer is a physical barrier (acidic sebum or the skin's own microbes are also creditworthy)",
-            keywords: ["keratinized", "sebum", "microbiome"],
+            keywords: ["keratin","physical barrier","tough","sebum","microbiome"],
           },
           {
             point: "Mucous membranes: sticky mucus traps microbes (and in the airways cilia sweep it away)",
-            keywords: ["sticky mucus", "ciliated", "sweeps"],
+            keywords: ["mucus","cilia","sweep"],
           },
           {
             point: "Chemical defences: lysozyme in tears/saliva digests bacterial walls and/or stomach HCl (pH ~2) destroys swallowed microbes",
@@ -238,7 +238,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "The macrophage engulfs the pathogen by endocytosis, enclosing it in a phagosome (moving out of the capillary to the infected tissue first may be added)",
-            keywords: ["amoeboid", "endocytosis", "phagosome"],
+            keywords: ["engulf","endocytosis","phagosome"],
           },
           {
             point: "Lysosomes fuse with the phagosome and digest the pathogen using hydrolytic enzymes",
@@ -246,7 +246,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "The macrophage displays pieces of the pathogen (antigens) on its surface to helper T-cells with matching receptors, which activates them (naming MHC is not required)",
-            keywords: ["mhc", "antigen-presenting", "helper t"],
+            keywords: ["mhc","antigen-presenting","antigen presenting","presents antigen","presents the antigen","presents its antigen","presenting antigen","displays antigen","displays the antigen","displaying antigen","helper t","t-helper"],
           },
         ],
         commonError:
@@ -272,7 +272,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Density-dependent factors have a stronger effect as population density rises (negative feedback that keeps numbers near carrying capacity K)",
-            keywords: ["carrying capacity", "negative feedback", "crowding"],
+            keywords: ["carrying capacity","negative feedback","density increases","density rises","higher density","high density","denser","more crowded","crowding rises","crowding increases","population grows","population increases"],
           },
           {
             point: "Gives two valid density-dependent examples (e.g., intraspecific competition, infectious disease, predation, parasitism)",
@@ -318,7 +318,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Names a valid example of allelopathy, e.g. black walnut releasing juglone (*Penicillium* releasing penicillin, the related case of antibiotic secretion, also scores)",
-            keywords: ["juglone", "black walnut", "penicillium", "penicillin"],
+            keywords: ["juglone","walnut","penicillium","penicillin","garlic mustard","eucalyptus","sorghum","tree of heaven","ailanthus"],
           },
         ],
         markbands: [
@@ -439,7 +439,7 @@ export const morePapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {
@@ -461,7 +461,7 @@ export const morePapers: Paper[] = [
           "In both horizontal shoots and roots, gravity induces PIN3 efflux carriers to redistribute auxin (IAA) laterally so that higher auxin concentrations accumulate along the lower flank of each organ. However, the two organs exhibit opposite sensitivity to elevated auxin: in shoots, high lower-side auxin stimulates H⁺-ATPase wall loosening and faster cell elongation, curving the stem upward (negative gravitropism), whereas in roots, high lower-side auxin inhibits cell elongation so the upper flank grows faster, curving the root downward (positive gravitropism). Upward shoot growth raises leaves into sunlight for photosynthesis, while downward root growth anchors the seedling and reaches soil water and mineral ions.",
         markScheme: [
           {
-            point: "Similarity: gravity makes auxin (IAA) build up on the lower side of BOTH horizontal shoots and roots (carried there by efflux carriers such as PIN3)",
+            point: "Similarity: gravity makes auxin (IAA) build up on the lower side of BOTH horizontal shoots and roots (the carriers that move it there, such as PIN3, need not be named)",
             keywords: ["lower flank", "lower side", "pin3", "both"],
           },
           {
@@ -631,7 +631,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "defense-against-disease",
         strategy: "Detail three immunoglobulin actions (agglutination, neutralization, opsonization) + link plasma-cell rER/Golgi to protein export",
-        marks: 4,
+        marks: 5,
         question:
           "Explain three distinct mechanisms by which specific antibodies help eliminate extracellular pathogens, and justify why mature plasma cells display vastly expanded rough endoplasmic reticulum and Golgi stacks.",
         hints: [
@@ -640,24 +640,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "Specific antibodies (immunoglobulins) bind complementary surface antigens on extracellular threats to aid clearance through three major actions: they agglutinate pathogens into large immobile clumps, neutralize soluble bacterial toxins by blocking active binding sites, and opsonize microbes by coating their surfaces so phagocytes engulf them far more rapidly. Because antibodies are large secreted glycoproteins exported at rates of thousands of molecules per second, mature plasma cells require vastly expanded rough endoplasmic reticulum for high-rate polypeptide translation and folding, alongside extensive Golgi stacks for carbohydrate modification and packaging into exocytic secretory vesicles.",
-        markScheme: [
-          {
-            point: "Any two mechanisms explained: agglutination (clumps pathogens), neutralization (blocks toxins, or stops viruses entering cells), opsonization (tags pathogens for phagocytes) or complement activation",
-            keywords: ["agglutinate", "clumps"],
-          },
-          {
-            point: "A third mechanism from that list explained",
-            keywords: ["neutralize", "opsonize", "phagocytes"],
-          },
-          {
-            point: "Expanded rough ER provides abundant bound ribosomes for rapid polypeptide translation and folding of secreted glycoproteins",
-            keywords: ["glycoproteins", "translation", "folding", "ribosomes"],
-          },
-          {
-            point: "Extensive Golgi stacks modify antibodies and package them into secretory vesicles for exocytosis",
-            keywords: ["package", "secretory vesicles", "exocytosis", "exocytic"],
-          },
-        ],
+        markScheme: [{"point":"One mechanism explained, e.g. agglutination: antibodies clump pathogens together (which helps phagocytes to remove them)","keywords":["agglutinat","clump","activates complement","activate complement","complement activation","complement system"]},{"point":"A second mechanism explained, e.g. neutralization: antibodies block toxins, or stop viruses entering cells","keywords":["neutrali","toxin"]},{"point":"A third mechanism explained, e.g. opsonization (antibodies coat pathogens so that phagocytes recognise them) or complement activation","keywords":["opsoni","activates complement","activate complement","complement activation","complement system"]},{"point":"Expanded rough ER provides abundant bound ribosomes for rapid polypeptide translation and folding of secreted glycoproteins","keywords":["glycoproteins","translation","folding","ribosomes"]},{"point":"Extensive Golgi stacks modify antibodies and package them into secretory vesicles for exocytosis","keywords":["package","secretory vesicles","exocytosis","exocytic"]}],
         markbands: [
           {
             band: "0",
@@ -671,8 +654,8 @@ export const morePapers: Paper[] = [
             indicators: ["Vague statements such as 'antibodies kill germs'"],
           },
           {
-            band: "3–4",
-            marks: [3, 4],
+            band: "3–5",
+            marks: [3,5],
             descriptor: "Accurately explains three mechanisms (e.g. agglutination, neutralization, opsonization), and links secreted glycoprotein synthesis/export directly to expanded rER and Golgi stacks.",
             indicators: ["Precise immunological terminology paired with cell-biology secretory pathway"],
           },
@@ -688,7 +671,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "defense-against-disease",
         strategy: "Connect wildlife–livestock–human spillover interfaces to zoonoses, then link plasmid conjugation + incomplete courses/agriculture to AMR",
-        marks: 5,
+        marks: 6,
         question:
           "State what a zoonotic disease is, giving two named examples, and analyse the ecological factors that make new ones more likely to emerge. Then explain how horizontal plasmid conjugation, incomplete treatment courses, and agricultural antibiotic overuse accelerate antimicrobial resistance.",
         hints: [
@@ -697,28 +680,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "Zoonotic diseases are infectious diseases that pass naturally from vertebrate animals to humans—including rabies, Ebola, influenza, COVID-19, and bovine tuberculosis. Ecological disruptions such as deforestation and intensive high-density livestock farming increase contact at the human–wildlife–livestock interface, creating frequent spillover opportunities. Separately, antimicrobial resistance (AMR) in bacterial pathogens such as *E. coli* and *Klebsiella* escalates when resistance genes on circular plasmids spread rapidly across bacteria via horizontal conjugation without waiting for new mutations. Incomplete patient antibiotic courses leave partially resistant survivors alive to multiply once susceptible competitors are cleared, while routine agricultural antibiotic use in livestock creates continuous selective pressure across vast bacterial populations.",
-        markScheme: [
-          {
-            point: "Defines zoonoses as infectious diseases that pass from other animals to humans, with at least two valid named examples (e.g. rabies, Ebola, influenza, COVID-19, bovine tuberculosis, Japanese encephalitis)",
-            keywords: ["vertebrate", "ebola", "rabies", "bovine tuberculosis", "sars-cov-2"],
-          },
-          {
-            point: "Links deforestation and/or intensive livestock farming to heightened human–wildlife contact and spillover",
-            keywords: ["deforestation", "livestock", "spillover"],
-          },
-          {
-            point: "Horizontal transfer of resistance-bearing plasmids via conjugation spreads resistance rapidly between bacteria",
-            keywords: ["plasmids", "conjugation", "horizontal"],
-          },
-          {
-            point: "Incomplete treatment courses eliminate susceptible cells but leave partially resistant variants alive to reproduce",
-            keywords: ["partially resistant", "survivors", "susceptible"],
-          },
-          {
-            point: "Routine agricultural overuse applies constant selective pressure, so resistant strains become common (e.g. livestock-associated MRSA; a named strain is not required)",
-            keywords: ["selective pressure","mrsa","continuous"],
-          },
-        ],
+        markScheme: [{"point":"Defines a zoonotic disease (zoonosis) as an infectious disease that passes from other animals to humans","keywords":["animals to humans","animal to human","animals to people","animal to a human","from animals","vertebrate"]},{"point":"Gives two valid named examples (e.g. rabies, Ebola, influenza, COVID-19, bovine tuberculosis, Japanese encephalitis)","keywords":["rabies","ebola","influenza","covid","tuberculosis","bird flu","swine flu","japanese encephalitis"]},{"point":"Links deforestation and/or intensive livestock farming to heightened human–wildlife contact and spillover","keywords":["deforestation","livestock","spillover"]},{"point":"Horizontal transfer of resistance-bearing plasmids via conjugation spreads resistance rapidly between bacteria","keywords":["plasmids","conjugation","horizontal"]},{"point":"Incomplete treatment courses eliminate susceptible cells but leave partially resistant variants alive to reproduce","keywords":["partially resistant","survivors","susceptible"]},{"point":"Routine agricultural overuse applies constant selective pressure, so resistant strains become common (e.g. livestock-associated MRSA; a named strain is not required)","keywords":["selective pressure","selection pressure","continuous","constant exposure","constantly exposed"]}],
         markbands: [
           {
             band: "0",
@@ -738,10 +700,10 @@ export const morePapers: Paper[] = [
             indicators: ["Clear Darwinian selection; omits either named zoonoses or agricultural selective pressure"],
           },
           {
-            band: "5",
-            marks: [5, 5],
+            band: "5–6",
+            marks: [5,6],
             descriptor: "Synthesizes zoonotic definitions, named examples, habitat/farming spillover drivers, plasmid conjugation, incomplete courses, and agricultural selective pressure accurately.",
-            indicators: ["All five epidemiological and evolutionary points fully articulated"],
+            indicators: ["All the epidemiological and evolutionary points fully explained"],
           },
         ],
         commonError:
@@ -837,7 +799,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Illustrates with two correct named examples (e.g. cane toads in Australia, lionfish in the Caribbean; any two real invasive species score)",
-            keywords: ["cane toads", "lionfish", "australia", "caribbean"],
+            keywords: ["cane toad","lionfish","grey squirrel","gray squirrel","zebra mussel","brown tree snake","rabbit","water hyacinth","knotweed","kudzu","rhododendron","python","possum","stoat","mink","crayfish","nile perch","terrapin","slider","myna","house crow","apple snail","african snail"],
           },
         ],
         markbands: [
@@ -952,11 +914,11 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that much of the plant material is never eaten (e.g. roots, stems) and/or is egested undigested in faeces",
-            keywords: ["unconsumed", "cellulose", "detritus", "indigestible"],
+            keywords: ["unconsumed","uneaten","not eaten","never eaten","not consumed","undigested","indigestible","cellulose","detritus"],
           },
           {
             point: "Explains that most of the energy voles absorb is released as heat in cell respiration (more so because they are endotherms), so it cannot become new biomass",
-            keywords: ["endothermic", "respiratory heat", "body temperature"],
+            keywords: ["endothermic","endotherm","respiratory heat","as heat","heat loss","heat energy","body temperature"],
           },
         ],
         markbands: [
@@ -974,7 +936,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Completes all three calculations accurately with partial explanation, OR makes one minor arithmetic slip alongside all three loss mechanisms.",
+            descriptor: "Completes all three calculations accurately with partial explanation, OR makes one minor arithmetic slip alongside both explanations of energy loss.",
             indicators: ["Accurate numerical working; omits respiratory heat loss or uneaten/egested plant tissue"],
           },
           {

@@ -339,7 +339,7 @@ export const paper: ExamPaper = {
       strategy: "Cladistics (monophyletic clades, rRNA 3 domains, homologous vs analogous, Scrophulariaceae reclassification) (A3.2 HL)",
       marks: 5,
       question:
-        "**[HL]** Explain, with reference to clades, why molecular cladistics using ribosomal RNA (`rRNA`) and DNA base sequences superseded traditional morphological classification in establishing the three-domain system and in reclassifying plant families such as the figworts (*Scrophulariaceae*).",
+        "**[HL]** State what is meant by a clade, and explain why molecular cladistics using ribosomal RNA (`rRNA`) and DNA base sequences superseded traditional morphological classification in establishing the three-domain system and in reclassifying plant families such as the figworts (*Scrophulariaceae*).",
       hints: [
         "Explain why convergent evolution creates misleading **analogous** morphological traits that falsely group unrelated taxa together.",
         "Explain how cladistics defines a **monophyletic clade** (single common ancestor + all descendants) using shared derived molecular sequences.",
@@ -354,7 +354,7 @@ export const paper: ExamPaper = {
         },
         {
           point: "Defines clade accurately: a monophyletic group containing a common ancestor and ALL of its descendants.",
-          keywords: ["monophyletic", "all of its descendants", "single common ancestor"],
+          keywords: ["monophyletic","all of its descendants","all its descendants","all the descendants","all their descendants","single common ancestor"],
         },
         {
           point: "Explains molecular advantage: conserved DNA/rRNA sequences provide objective homologous data reflecting mutation accumulation over time.",
@@ -365,8 +365,8 @@ export const paper: ExamPaper = {
           keywords: ["bacteria", "archaea", "eukarya"],
         },
         {
-          point: "Explains figwort (Scrophulariaceae) reclassification: chloroplast DNA showed that the family was not a single clade / that its similar flowers were due to convergent evolution, not common ancestry, so many of its genera were moved to other families (e.g. Plantaginaceae).",
-          keywords: ["chloroplast", "genera", "redistributed", "transfer", "plantaginaceae"],
+          point: "Explains the figwort (Scrophulariaceae) case: DNA sequences showed that the family was not a single clade, or that its similar flowers were due to convergent evolution, not common ancestry (so many of its plants were moved to other families; the genes and the new family names are not required).",
+          keywords: ["chloroplast","not a single clade","not one clade","not a true clade","several clades","separate clades","different clades","polyphyletic","other families","different families","plantaginaceae"],
         },
       ],
       markbands: [
@@ -949,7 +949,7 @@ export const paper: ExamPaper = {
         {
           band: "6–7",
           marks: [6, 7],
-          descriptor: "Accurately integrates antiparallel `5' → 3'` polarity, all five enzymes (helicase, primase, Pol III, Pol I, ligase), and environmental DNA methylation vs histone acetylation in identical twins.",
+          descriptor: "Accurately integrates antiparallel `5' → 3'` polarity, the key enzymes (primase, Pol III, Pol I, ligase), and how the environment changes epigenetic tags (promoter DNA methylation and histone modification) in identical twins.",
         },
       ],
       commonError: "Confusing DNA polymerase III (main `5'→3'` synthesising enzyme) with DNA polymerase I (primer replacement), or stating that epigenetic tags mutate the DNA nucleotide sequence.",

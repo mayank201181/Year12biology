@@ -275,7 +275,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "a3-a4-unity-organisms-ecosystems-p1",
-      title: "Practice Paper 1 — SL Core & Data-Based Questions (A3.1, A4.1, A4.2)",
+      title: "Practice Paper 1 — Core & Data-Based Questions (A3.1, A4.1, A4.2; SL & HL)",
       level: "SL",
       questions: [
         {
@@ -497,7 +497,7 @@ export const practice: TopicPractice = {
               keywords: ["selection pressure", "allele frequenc", "natural selection", "different"],
             },
             {
-              point: "Accumulated genetic/behavioural divergence establishes reproductive isolation (allopatric speciation; cannot interbreed to form fertile offspring).",
+              point: "Accumulated genetic and behavioural differences lead to reproductive isolation, so the two groups no longer interbreed and are separate species (allopatric speciation).",
               keywords: ["reproductive isolation", "allopatric", "fertile offspring", "interbreed"],
             },
           ],
@@ -624,16 +624,16 @@ export const practice: TopicPractice = {
             "First, habitat destruction and fragmentation (such as clearing tropical forests for agriculture or urban expansion) reduces carrying capacity and isolates small populations. Second, overexploitation through overfishing, poaching, and unsustainable timber harvesting removes individuals faster than populations can reproduce. Third, introducing invasive alien species disrupts food webs as non-native predators or competitors displace native fauna (additional valid drivers include pollution such as eutrophication/plastics and anthropogenic climate change causing coral bleaching and range shifts).",
           markScheme: [
             {
-              point: "First cause, with how it reduces species. Any one of: habitat loss or fragmentation (deforestation, farming, urbanisation) / overexploitation (overfishing, hunting, poaching, over-logging) / invasive alien species, pests or diseases spread by global transport / pollution / climate change.",
+              point: "First cause, briefly outlined (what people do, or how it harms species). Any one of: habitat loss or fragmentation (deforestation, farming, urbanisation) / overexploitation (overfishing, hunting, poaching, over-logging) / invasive alien species, pests or diseases spread by global transport / pollution / climate change / growth of the human population, which raises demand for land, food and other resources.",
               keywords: ["habitat", "deforestation", "fragmentation", "land-use"],
             },
             {
-              point: "Second, different cause from the same list, with how it reduces species.",
+              point: "Second, different cause from the same list, briefly outlined.",
               keywords: ["overexploitation", "overfishing", "poaching", "overhunting", "harvesting"],
             },
             {
-              point: "Third, different cause from the same list, with how it reduces species.",
-              keywords: ["invasive", "pollution", "eutrophication", "climate change", "bleaching"],
+              point: "Third, different cause from the same list, briefly outlined.",
+              keywords: ["invasive","pollution","eutrophication","climate change","bleaching","population growth"],
             },
           ],
           hints: [
@@ -667,7 +667,7 @@ export const practice: TopicPractice = {
               keywords: ["pholidota", "unique", "critically endangered", "millions of years"],
             },
             {
-              point: "Contrasts the evolutionary loss: losing the pangolin loses far more unique (irreplaceable) evolutionary history, whereas the rodent's many relatives keep most of its shared ancestry.",
+              point: "Contrasts the evolutionary loss: if the pangolin dies out, far more unique (irreplaceable) evolutionary history goes with it, whereas the rodent's many relatives keep most of its shared ancestry.",
               keywords: ["irreplaceable", "erased", "branch", "shared", "relatives"],
             },
           ],
@@ -775,7 +775,7 @@ export const practice: TopicPractice = {
             "Compare and contrast selective breeding (artificial selection) and natural selection as processes changing heritable traits in populations.",
           modelAnswer:
             "Both selective breeding and natural selection act on pre-existing heritable genetic variation within populations and cause allele frequencies and mean phenotypes to shift over successive generations through differential reproduction. However, in natural selection, environmental abiotic and biotic pressures determine which individuals survive and reproduce best (increasing adaptive fitness in nature), whereas in selective breeding, humans intentionally choose parents displaying desired traits (such as higher milk yield or larger broccoli heads in *Brassica oleracea*). Furthermore, selective breeding usually operates much more rapidly over tens to hundreds of generations, often reduces genetic diversity via inbreeding, and can favour traits that would lower survival in the wild.",
-          markScheme: [{"point":"Similarity 1: both act on heritable genetic variation that is already in the population.","keywords":["heritable","genetic variation"]},{"point":"Similarity 2: both change allele frequencies (and so the typical phenotype) over generations, because some individuals reproduce more than others.","keywords":["allele frequenc","generations","differential reproduction"]},{"point":"Difference in the selecting agent: the environment (survival and reproduction) in natural selection, but deliberate human choice of parents in selective breeding.","keywords":["human","environmental","fitness","intentionally","desired"]},{"point":"One more valid difference, e.g. selective breeding is usually faster / can give traits that lower survival in the wild / often reduces genetic diversity through inbreeding.","keywords":["rapid","faster","lower survival","inbreeding","reduces genetic diversity"]}],
+          markScheme: [{"point":"Similarity 1: both act on heritable genetic variation that is already in the population.","keywords":["heritable","genetic variation"]},{"point":"Similarity 2: both change allele frequencies (and so the typical phenotype) over generations, because some individuals reproduce more than others.","keywords":["allele frequenc","generations","differential reproduction"]},{"point":"Difference in the selecting agent: the environment (survival and reproduction) in natural selection, but deliberate human choice of parents in selective breeding.","keywords":["human","environmental","fitness","intentionally","desired"]},{"point":"One more valid difference, e.g. selective breeding is usually faster / can give traits that lower survival in the wild / often reduces genetic diversity through inbreeding.","keywords":["rapid","faster"]},{"point":"Another difference from that list, not the one already given.","keywords":["lower survival","inbreeding","reduces genetic diversity"]}],
           markbands: [
             {
               band: "0",

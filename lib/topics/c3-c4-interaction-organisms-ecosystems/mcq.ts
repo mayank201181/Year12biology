@@ -1710,12 +1710,12 @@ export const mcqPapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-m3-q20",
         kind: "mcq",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "defense-against-disease",
         strategy: "Contrast rapid influenza antigenic drift/shift against stable measles antigens",
         question:
-          "Why must seasonal influenza vaccines be reformulated almost every year, whereas two childhood doses of the MMR vaccine typically confer lifelong protection against measles?",
+          "[HL] Why must seasonal influenza vaccines be reformulated almost every year, whereas two childhood doses of the MMR vaccine typically confer lifelong protection against measles?",
         options: [
           "Measles viruses possess peptidoglycan walls that stimulate permanent macrophage phagocytosis",
           "Influenza's error-prone RNA polymerase and segmented genome drive rapid antigenic drift and shift",
@@ -1845,7 +1845,7 @@ export const mcqPapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-m4",
-    title: "MCQ Paper 4",
+    title: "MCQ Set 4",
     level: "SL",
     questions: [
       {
@@ -2443,7 +2443,7 @@ export const mcqPapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-m5",
-    title: "MCQ Paper 5",
+    title: "MCQ Set 5",
     level: "SL",
     questions: [
       {
@@ -3041,7 +3041,7 @@ export const mcqPapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-m6",
-    title: "MCQ Paper 6",
+    title: "MCQ Set 6",
     level: "HL",
     questions: [
       {

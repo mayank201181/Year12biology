@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-p3",
-    title: "Written Paper 3 — SL Core Structured & Extended Responses",
+    title: "Written Set 3 — Core Structured & Extended Responses (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -327,12 +327,9 @@ export const morePapers: Paper[] = [
             point: "Secondary succession occurs on intact soil with a surviving seed bank, so recovery is much faster.",
             keywords: ["intact soil", "seed bank", "faster"],
           },
+          {"point":"A similarity, e.g. in both, communities replace one another until a climax community forms / in both, each community changes the conditions for the next","keywords":["both","replace one another","sequence"]},
           {
-            point: "Similarity: in both, communities replace one another in sequence towards a climax community, each changing conditions for the next (e.g. pioneers adding humus to the soil).",
-            keywords: ["replacement of communities","replace one another","sequence","humus"],
-          },
-          {
-            point: "Soil organic matter, gross primary productivity (GPP), total biomass, species richness, and food-web complexity all increase.",
+            point: "As succession proceeds, ecosystem properties increase: any two of soil organic matter, primary productivity, total biomass, species richness, food-web complexity",
             keywords: ["gross primary productivity", "biomass", "species richness"],
           },
         ],
@@ -350,7 +347,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain the essential ecological requirements that allow a sealed mesocosm or natural ecosystem to remain stable over long timescales, and explain how afforestation and peatland restoration sequester atmospheric carbon.",
         hints: [
-          "Detail the core stability pillars: continuous external solar energy, saprotrophic nutrient cycling, and biodiversity / functional redundancy.",
+          "Detail the core stability pillars: continuous external solar energy, saprotrophic nutrient cycling, and one of genetic diversity, high biodiversity or a climate that stays within tolerance levels.",
           "Explain how planting trees captures atmospheric CO₂ into long-lived structural pools.",
           "Explain why blocking drainage ditches in peat bogs halts rapid aerobic decomposition of millennia-old peat.",
         ],
@@ -381,7 +378,7 @@ export const morePapers: Paper[] = [
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid requirements for stability or carbon sequestration mechanisms described." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies basic ecosystem needs (light or decomposers) OR gives a brief mention of tree planting without biochemical detail." },
-          { band: "3–4", marks: [3, 4], descriptor: "Explains external energy, saprotrophic nutrient cycling, and functional redundancy plus either afforestation or peatland rewetting clearly." },
+          { band: "3–4", marks: [3, 4], descriptor: "Explains external energy, saprotrophic nutrient cycling, and diversity or a stable climate, plus either afforestation or peatland rewetting clearly." },
           { band: "5", marks: [5, 5], descriptor: "Thoroughly links all sustainability pillars with both woody carbon storage (afforestation) and anaerobic, acidic inhibition of peat decay (rewetting)." },
         ],
         commonError:
@@ -442,7 +439,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "d3-d4-continuity-organisms-ecosystems-p4",
-    title: "Written Paper 4 — HL Extensions & Quantitative Synthesis",
+    title: "Written Set 4 — HL Extensions & Quantitative Synthesis",
     level: "HL",
     questions: [
       {

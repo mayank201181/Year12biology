@@ -244,7 +244,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Antibodies persist longer (decline more slowly) in the secondary response. A correct statement that memory B-cells drive the secondary response also earns this mark",
-          keywords: ["memory b", "memory cell", "persist", "longer duration"],
+          keywords: ["memory b","memory cell","persist","longer duration","last longer","lasts longer","lasting longer","longer-lasting","remain longer","remain for longer","decline more slowly","fall more slowly"],
         },
       ],
     },
@@ -486,7 +486,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "The clot seals the wound and so blocks the entry of pathogens (preventing blood loss is also true but is not needed for this mark)",
-              keywords: ["blood loss", "pathogen", "barrier", "seal"],
+              keywords: ["pathogen","bacteria","microbe","germs","barrier","infection"],
             },
           ],
           markbands: [
@@ -545,7 +545,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "HIV infects and destroys CD4⁺ helper T-cells, so B-cells are no longer activated and antibody production falls (AIDS and opportunistic infections may be mentioned but are not required)",
-              keywords: ["cd4", "opportunistic", "aids", "destroys helper"],
+              keywords: ["destroys helper","kills helper","infects helper","attacks helper","loss of helper","fewer helper","destroys t-helper","kills t-helper","infects t-helper","destroys cd4","infects cd4","kills cd4","attacks cd4","destroys t-cells","destroys t cells","kills t-cells","kills t cells"],
             },
           ],
           markbands: [
@@ -750,7 +750,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Reciprocal benefit to symbiont in Example 1 (e.g., plant supplies photosynthetic carbohydrates/sugars or a protected, low-oxygen nodule)",
-              keywords: ["carbohydrate", "sugar", "leghaemoglobin", "anaerobic", "glucose"],
+              keywords: ["carbohydrate","sugar","leghaemoglobin","low-oxygen","low oxygen","glucose"],
             },
             {
               point: "Example 2 named accurately with benefit to host (e.g., zooxanthellae photosynthesize supplying organic carbon/O₂ to corals)",
@@ -890,7 +890,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Energy moves in a one-way flow, so sunlight must keep entering the ecosystem",
-              keywords: ["open system", "one-way", "unidirectional", "sunlight"],
+              keywords: ["one-way","one way","one direction","unidirectional","constant supply","constant input","continuous supply","continuous input"],
             },
             {
               point: "Energy is lost irreversibly as respiratory heat and cannot be recycled",
@@ -975,12 +975,12 @@ export const practice: TopicPractice = {
               keywords: ["phototropin", "blue light", "apex", "shoot tip"],
             },
             {
-              point: "Auxin efflux carriers (such as PIN3) are placed on one side of the cells and transport IAA laterally to the shaded side",
+              point: "Auxin efflux carriers (e.g. PIN3) move auxin (IAA) sideways to the shaded side of the shoot (that the carriers sit on one side of each cell may be added but is not required)",
               keywords: ["pin3", "efflux", "shaded"],
             },
             {
               point: "Auxin stimulates proton pumps (H⁺-ATPase) in the plasma membrane of shaded-side cells (gene expression may be mentioned but is not required)",
-              keywords: ["h+-atpase", "proton pump", "gene", "transcription"],
+              keywords: ["h+-atpase","atpase","proton pump","h+ pump","hydrogen ion pump","pumps h+","pump h+","pumping h+","pumps protons","pump protons","pumping protons"],
             },
             {
               point: "H⁺ pumping acidifies the cell wall / lowers apoplastic pH",
@@ -1249,55 +1249,20 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           level: "SL",
-          commandTerm: "Evaluate",
+          commandTerm: "Outline",
           guideRef: "populations-communities-chi",
           strategy: "State 4 core Lincoln assumptions AND trace mathematical bias via denominator m",
-          marks: 4,
+          marks: 6,
           question:
-            "Evaluate four assumptions required for a valid Lincoln capture–mark–recapture estimate. Then predict the direction of error for one violation that lowers the number of marked animals recaptured, and for one that raises it.",
+            "Outline four assumptions that must hold for a valid Lincoln (capture–mark–recapture) estimate. Then predict the direction of error for one violation that lowers the number of marked animals recaptured, and for one that raises it.",
           hints: [
             "Recall the four assumptions: closed population, permanent/harmless marks, random remixing, and equal catchability.",
             "Link each violation explicitly to whether recaptured marks m increase (underestimate) or decrease (overestimate).",
           ],
           modelAnswer:
             "A valid Lincoln estimate requires: (1) a closed population with negligible births, deaths, immigration, or emigration between captures; (2) marks that are non-toxic, permanent, and do not increase predation visibility; (3) sufficient time for complete random remixing; and (4) equal catchability of marked and unmarked individuals. If bright tags increase predation or wash off, fewer marked animals are recaptured (smaller denominator m in {{N = (M * n)/m}}), causing an overestimate of true population size. Conversely, if baited traps make marked individuals trap-happy so they re-enter preferentially, m becomes artificially inflated, causing an underestimate.",
-          markScheme: [
-            {
-              point: "Any two valid assumptions: closed population (no births, deaths, immigration or emigration); marks permanent and harmless; random mixing; equal catchability",
-              keywords: ["closed", "immigration", "permanent", "predation"],
-            },
-            {
-              point: "The other two assumptions from that list (four in total)",
-              keywords: ["random mix", "equal catchability", "trap-happy", "trap-shy"],
-            },
-            {
-              point: "Correctly predicts an overestimate when m decreases (e.g., mark loss, immigration, higher marked mortality)",
-              keywords: ["overestimate", "fewer marked", "smaller", "denominator"],
-            },
-            {
-              point: "Correctly predicts an underestimate when m increases (e.g., trap-happy behaviour or incomplete mixing near trap site)",
-              keywords: ["underestimate", "inflated", "trap-happy", "re-enter"],
-            },
-          ],
-          markbands: [
-            {
-              band: "0",
-              marks: [0, 0],
-              descriptor: "No valid Lincoln assumptions or bias directions stated.",
-            },
-            {
-              band: "1–2",
-              marks: [1, 2],
-              descriptor: "Lists 2–3 assumptions but omits or reverses the mathematical direction of estimation bias.",
-              indicators: ["Confuses overestimate with underestimate when m drops"],
-            },
-            {
-              band: "3–4",
-              marks: [3, 4],
-              descriptor: "Accurately evaluates all four core assumptions and rigorously derives both overestimate and underestimate mechanisms via denominator m.",
-              indicators: ["Explicit inverse link between m and N for two contrasting violations"],
-            },
-          ],
+          markScheme: [{"point":"Closed population: numbers do not change between the two samples through births, deaths, immigration or emigration (one or two of these is enough)","keywords":["closed","immigration","migration","births"]},{"point":"Marks last and do no harm (they do not come off or make the animal easier for predators to see)","keywords":["permanent","non-toxic","harmless","not harm","fall off","come off","wash off","predation"]},{"point":"Enough time is left for marked animals to mix randomly with the rest of the population","keywords":["random mix","random remix","mix randomly","mix back","mixed back","randomly mix","time to mix"]},{"point":"Marked and unmarked animals are equally likely to be caught","keywords":["equal catchability","equally catchable","equally likely","equal chance","same chance"]},{"point":"Correctly predicts an overestimate when m decreases (e.g. mark loss, immigration, higher marked mortality)","keywords":["overestimate","over-estimate","too high"]},{"point":"Correctly predicts an underestimate when m increases (e.g. trap-happy behaviour or incomplete mixing near trap site)","keywords":["underestimate","under-estimate","too low"]}],
+          markbands: [{"band":"0","marks":[0,0],"descriptor":"No valid Lincoln assumptions or bias directions stated."},{"band":"1–3","marks":[1,3],"descriptor":"Lists 2–3 assumptions but omits or reverses the direction of the error.","indicators":["Confuses overestimate with underestimate when m drops"]},{"band":"4–6","marks":[4,6],"descriptor":"Outlines the four assumptions and works out both the overestimate and the underestimate from the change in m.","indicators":["Explicit inverse link between m and N for two contrasting violations"]}],
         },
         {
           id: "c3-c4-interaction-organisms-ecosystems-p2-q09",
@@ -1579,13 +1544,13 @@ export const practice: TopicPractice = {
           id: "c3-c4-interaction-organisms-ecosystems-p2-q15",
           kind: "written",
           difficulty: "challenge",
-          level: "SL",
+          level: "HL",
           commandTerm: "Discuss",
           guideRef: "defense-against-disease",
           strategy: "Integrate active vaccination memory, herd-immunity R₀ maths, eradication successes, and viral immune-evasion limits (HIV, influenza)",
           marks: 8,
           question:
-            "Discuss how vaccination programmes utilize immunological memory and herd immunity to control infectious diseases, evaluating biological factors that make pathogens such as HIV and influenza harder to eradicate than smallpox.",
+            "[HL] Discuss how vaccination programmes utilize immunological memory and herd immunity to control infectious diseases, evaluating biological factors that make pathogens such as HIV and influenza harder to eradicate than smallpox.",
           hints: [
             "Part 1: Explain vaccine antigens → primary clonal selection → memory B/T cells → fast, high-titre secondary response.",
             "Part 2: Explain herd immunity ({{p_c = 1 - 1/R_0}}), shielding vulnerable people, and why smallpox succeeded (stable DNA genome, human-only reservoir, clear symptoms).",
@@ -1607,16 +1572,16 @@ export const practice: TopicPractice = {
               keywords: ["shorter lag", "higher peak", "secondary", "prolonged"],
             },
             {
-              point: "Herd immunity: once enough people are immune, transmission chains break and vulnerable people who are not immune are protected (the threshold p_c = 1 − 1/R₀ may be given but is not required)",
-              keywords: ["1 - 1/r", "transmission chain", "immunocompromised", "threshold"],
+              point: "Herd immunity: once enough people are immune, transmission chains break, which protects people who are not immune (either idea scores; the threshold p_c = 1 − 1/R₀ may be given but is not required)",
+              keywords: ["1 - 1/r","transmission chain","chains of transmission","chain of transmission","immunocompromised","vulnerable","unvaccinated","cannot be vaccinated","can't be vaccinated","threshold"],
             },
             {
               point: "Why smallpox could be eradicated: stable antigens (DNA genome) and/or humans were its only host, so there was no animal reservoir (easily recognised symptoms also acceptable)",
-              keywords: ["stable", "dna genome", "reservoir", "ring vaccination"],
+              keywords: ["stable","dna genome","no animal","no zoonotic","no reservoir","no other host","only host","only infects humans","only infected humans","only infect humans","easily recognised","easy to recognise","ring vaccination"],
             },
             {
               point: "Influenza challenge: high mutation rate (antigenic drift/shift), so vaccines need frequent reformulation, and/or animal reservoirs (birds, pigs)",
-              keywords: ["antigenic drift", "segmented", "avian", "swine", "reformulat"],
+              keywords: ["antigenic drift","antigenic shift","segmented","avian","swine","birds","pigs","new strains","reformulat","every year","each year"],
             },
             {
               point: "HIV challenge 1: reverse transcriptase high mutation rate / extreme antigenic variability",
@@ -1624,7 +1589,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "HIV challenge 2: the provirus stays hidden (latent) in host DNA and/or the virus destroys the CD4⁺ helper T-cells that the immune response needs",
-              keywords: ["proviral", "latent", "cd4", "helper t"],
+              keywords: ["proviral","provirus","latent","hides in","hidden in","integrates into","cd4","helper t"],
             },
           ],
           markbands: [
@@ -1810,7 +1775,7 @@ export const practice: TopicPractice = {
         "Tie your analysis to phototropin light perception in the tip, chemical diffusion through agar, lateral PIN3 auxin efflux, and H⁺-ATPase/expansin elongation on the shaded flank.",
       ],
       modelAnswer:
-        "In Treatment 1 (intact control), apical phototropins detect blue light from the left and trigger PIN3 efflux carriers to pump IAA laterally to the shaded right flank; downward IAA transport activates H⁺-ATPase proton pumps, lowering cell-wall pH so expansins loosen cellulose microfibrils and turgor elongates right-side cells faster, curving the shoot left toward the light. In Treatment 2 (opaque tip cap), light perception at the apex is blocked so PIN3 remains symmetrically distributed, IAA descends evenly down both sides, and the shoot grows straight upward. In Treatment 3 (permeable agar block), water-soluble IAA diffuses freely across the agar down the shaded right side, proving the signal is a diffusible chemical and preserving normal leftward curvature. In Treatment 4 (impermeable mica on the shaded right flank), downward IAA flow into the right elongation zone is physically blocked, preventing shaded-side acid growth and stopping leftward phototropic bending.",
+        "In Treatment 1 (intact control), apical phototropins detect blue light from the left and trigger PIN3 efflux carriers to pump IAA laterally to the shaded right flank; downward IAA transport activates H⁺-ATPase proton pumps, lowering cell-wall pH so expansins loosen cellulose microfibrils and turgor elongates right-side cells faster, curving the shoot left toward the light. In Treatment 2 (opaque tip cap), light perception at the apex is blocked so PIN3 remains symmetrically distributed, IAA descends evenly down both sides, and the shoot grows straight upward. In Treatment 3 (permeable agar block), water-soluble IAA diffuses freely across the agar down the shaded right side, proving the signal is a diffusible chemical and preserving normal leftward curvature. In Treatment 4 (impermeable mica on the shaded right flank), downward IAA flow into the right elongation zone is physically blocked, preventing shaded-side acid growth and stopping leftward phototropic bending. Together, the results show that light is sensed in the tip, while growth (cell elongation) takes place in the zone below it, with auxin carrying the signal from one to the other.",
       markScheme: [
         {
           point: "Treatment 1 (control): curves left toward light via PIN3 lateral IAA accumulation on shaded right side",
@@ -1833,8 +1798,8 @@ export const practice: TopicPractice = {
           keywords: ["impermeable", "blocks downward", "prevents", "fails to curve", "stopping"],
         },
         {
-          point: "Synthesizes conclusion: light sensing occurs in apex while differential acid-growth elongation occurs in sub-apical zone via mobile IAA",
-          keywords: ["sub-apical", "elongation zone", "apex", "mobile"],
+          point: "Conclusion: light is sensed in the tip, but growth (cell elongation) happens in the zone below the tip (that auxin carries the signal between them may be added but is not required)",
+          keywords: ["sub-apical","elongation zone","apex","below the tip","sensed in the tip","sensed at the tip","sensed by the tip","detected in the tip","detected at the tip","detected by the tip","tip senses","tip detects"],
         },
       ],
       markbands: [
@@ -1891,15 +1856,15 @@ export const practice: TopicPractice = {
         },
         {
           point: "MRSA interventions justified, e.g. antibiotic stewardship (narrow-spectrum drugs, full courses, none for viral infections) and/or hospital hygiene and isolation",
-          keywords: ["stewardship", "hygiene", "isolation", "narrow-spectrum"],
+          keywords: ["stewardship","hygiene","hand washing","handwashing","isolat","narrow-spectrum","narrow spectrum","full course","complete the course","fewer antibiotics","only when needed"],
         },
         {
           point: "Measles resurgence is epidemiological rather than antigenic escape (measles antigens remain stable)",
           keywords: ["stable", "antigenic", "epidemiological", "threshold"],
         },
         {
-          point: "Explains the breach of herd immunity: with a high R₀ (~12–18) about 92–94% must be immune (p_c = 1 − 1/R₀), so at 85% each case infects more than one other person",
-          keywords: ["93", "94", "1 - 1/r", "susceptible pool", "r_0"],
+          point: "Explains the breach of herd immunity: measles is so contagious that about 92–94% of people must be immune to stop it spreading, so at 85% coverage outbreaks can grow (the exact threshold, R₀ and the formula p_c = 1 − 1/R₀ are not required)",
+          keywords: ["herd-immunity threshold","herd immunity threshold","below the threshold","susceptible pool","more susceptible","more than one","above 1","1 - 1/r","r_0","92","93","94"],
         },
         {
           point: "Measles interventions justified: restoring ≥95% two-dose MMR coverage to rebuild herd immunity and protect vulnerable groups",
@@ -1915,20 +1880,20 @@ export const practice: TopicPractice = {
         {
           band: "1–2",
           marks: [1, 2],
-          descriptor: "Describes antibiotic misuse or low vaccination generally without contrasting natural selection vs R₀ herd-immunity maths.",
-          indicators: ["Lacks evolutionary precision or quantitative threshold logic"],
+          descriptor: "Describes antibiotic misuse or low vaccination generally, without contrasting natural selection with the loss of herd immunity.",
+          indicators: ["Lacks evolutionary precision or the idea of a herd-immunity threshold"],
         },
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Accurately explains both mechanisms and proposes realistic interventions, though quantitative herd-immunity contrast or antigenic stability is incomplete.",
-          indicators: ["Good dual coverage; missing quantitative p_c evaluation"],
+          descriptor: "Accurately explains both mechanisms and proposes realistic interventions, though the herd-immunity argument or the stability of measles antigens is incomplete.",
+          indicators: ["Good dual coverage; does not explain why 85% coverage is not enough"],
         },
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Sharp evaluation contrasting bacterial evolutionary selection (MRSA) against epidemiological R₀ threshold breach (measles) with rigorously justified, distinct public-health interventions.",
-          indicators: ["Explicitly separates evolution from herd-immunity breach with mathematical grounding"],
+          descriptor: "Sharp evaluation contrasting bacterial evolution by selection (MRSA) with the loss of herd immunity (measles), with justified, distinct public-health interventions.",
+          indicators: ["Explicitly separates evolution from the breach of herd immunity"],
         },
       ],
     },
@@ -1955,8 +1920,8 @@ export const practice: TopicPractice = {
           keywords: ["tape", "grid", "barnacle", "seaweed", "heather", "moss", "sessile"],
         },
         {
-          point: "Controls bias: quadrat positions come from a random number generator, plus at least one other control (fixed quadrat size, a consistent edge rule, or a sample large enough for every E ≥ 5)",
-          keywords: ["random number", "bias", "edge", "standardized", "e ≥ 5", "e >= 5"],
+          point: "Controls bias: quadrat positions come from random coordinates (e.g. a random number generator), not from throwing or choosing (a fixed quadrat size, a consistent edge rule and enough quadrats for every E ≥ 5 are good additions, but are not required)",
+          keywords: ["random number","random coordinate","random co-ordinate","randomly generated","random grid"],
         },
         {
           point: "Records presence/absence into 2 × 2 contingency table and states H₀ (independence) and H₁ (association)",
@@ -1990,13 +1955,13 @@ export const practice: TopicPractice = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Sound random-coordinate sampling design and accurate χ² procedure, but misses either a second bias control or the causation limitation.",
+          descriptor: "Sound random-coordinate sampling design and accurate χ² procedure, but misses the causation limitation or a step of the test.",
           indicators: ["Good field method and statistics; lacks epistemological caution"],
         },
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Rigorous IB IA-grade experimental design integrating unbiased random coordinate grids, a further bias control (fixed quadrat size, edge rule or E ≥ 5), full χ² hypothesis testing, positive/negative diagnosis, and causal limits.",
+          descriptor: "Rigorous IB IA-grade experimental design integrating unbiased random coordinate grids, consistent recording, full χ² hypothesis testing, positive/negative diagnosis, and causal limits.",
           indicators: ["Zero biased throwing; mathematically and ecologically watertight"],
         },
       ],
@@ -2035,7 +2000,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Warmer oceans dissolve less CO₂ and/or acidification (H⁺ depleting CO₃²⁻) impairs calcification, so the ocean sink weakens",
-          keywords: ["solubility", "co3", "calcification", "acidification"],
+          keywords: ["solubility","less soluble","dissolve less","dissolves less","hold less","holds less","less co2 dissolves","co3","calcification","acidification"],
         },
         {
           point: "Explains positive climate feedback loop: warming releases more carbon → stronger greenhouse warming → further sink collapse",
@@ -2047,11 +2012,11 @@ export const practice: TopicPractice = {
         },
         {
           point: "Links reduced producer NPP to trophic collapse via one-way energy flow and ~90% loss per trophic level",
-          keywords: ["trophic", "90%", "open system", "bleaching", "starve"],
+          keywords: ["trophic","90%","one way","one-way","food chain","food web","less energy","starve"],
         },
         {
-          point: "Evaluates the implication for global carbon budgets: weaker sinks leave more of the emitted CO₂ in the atmosphere, so sinks need protecting and/or fossil-fuel emissions must fall faster",
-          keywords: ["fossil", "mitigation", "phase-out", "protecting", "stabilize"],
+          point: "Evaluates the implication for global carbon budgets, e.g. weaker sinks leave more of the emitted CO₂ in the atmosphere, or less can be emitted for the same warming (a call to protect the sinks or cut fossil-fuel emissions also scores)",
+          keywords: ["stays in the atmosphere","stay in the atmosphere","remains in the atmosphere","remain in the atmosphere","left in the atmosphere","more co2 in the atmosphere","less can be emitted","budget shrinks","smaller carbon budget","phase-out","phase out","cut fossil","cutting fossil","reduce fossil","reducing fossil","cut emissions","reduce emissions","protecting","protect the"],
         },
       ],
       markbands: [

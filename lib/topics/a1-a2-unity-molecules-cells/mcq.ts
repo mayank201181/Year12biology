@@ -539,7 +539,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "water-nucleic-acids",
         question:
-          "A short double-stranded DNA duplex contains **120 base pairs**, of which **45 base pairs** are **G–C pairs**. How many hydrogen bonds hold the two strands together across the entire duplex?",
+          "A short double-stranded DNA duplex contains **120 base pairs**, of which **45 base pairs** are **G–C pairs**. Each A–T pair is held by 2 hydrogen bonds and each G–C pair by 3. How many hydrogen bonds hold the two strands together across the entire duplex?",
         options: ["240", "255", "285", "315"],
         answerIndex: 2,
         hints: [
@@ -1697,7 +1697,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m4",
-    title: "MCQ Paper 4 · SL Core Application: Water Chemistry, DNA & Microscopy",
+    title: "MCQ Set 4 · Core Application: Water Chemistry, DNA & Microscopy (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -2154,7 +2154,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m5",
-    title: "MCQ Paper 5 · SL & HL Synthesis: Ultrastructure, Nucleosomes & Endosymbiosis",
+    title: "MCQ Set 5 · SL & HL Synthesis: Ultrastructure, Nucleosomes & Endosymbiosis",
     level: "SL",
     questions: [
       {
@@ -2257,7 +2257,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "water-nucleic-acids",
         question:
-          "Biochemical analysis of a double-stranded viral DNA genome containing **2000 total nucleotides** (1000 base pairs) measures **24% A, 24% T, 26% C, and 26% G**. How many **hydrogen bonds** link the two complementary strands across this entire genome?",
+          "Biochemical analysis of a double-stranded viral DNA genome containing **2000 total nucleotides** (1000 base pairs) measures **24% A, 24% T, 26% C, and 26% G**. Each A–T pair is held by 2 hydrogen bonds and each G–C pair by 3. How many **hydrogen bonds** link the two complementary strands across this entire genome?",
         options: ["2520", "2260", "2480", "5040"],
         answerIndex: 0,
         hints: [
@@ -3008,7 +3008,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m6",
-    title: "MCQ Paper 6 · HL Synoptic & Data Mastery: Abiogenesis, LUCA & Virology",
+    title: "MCQ Set 6 · HL Synoptic & Data Mastery: Abiogenesis, LUCA & Virology",
     level: "HL",
     questions: [
       {

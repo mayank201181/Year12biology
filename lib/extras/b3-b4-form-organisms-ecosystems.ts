@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "How does a 110-metre coastal redwood haul hundreds of litres of water into the sky with zero moving parts, while an athlete at full effort moves up to 18 times as much air through the lungs each minute as at rest and Singapore's Sungei Buloh mangroves breathe through snorkel roots stuck in oxygen-free mud? Every single one is a masterclass in **form matching physical law**.",
+    "How does a 110-metre coastal redwood haul hundreds of litres of water into the sky with zero moving parts, while an athlete at full effort can move 18 times as much air through the lungs each minute as at rest and Singapore's Sungei Buloh mangroves breathe through snorkel roots stuck in oxygen-free mud? Every single one is a masterclass in **form matching physical law**.",
   didYouKnow: [
     "If you laid every single blood capillary in one adult human end to end, the network would stretch roughly **9 000–19 000 km** on recent estimates (the famous 100 000 km came from a 1920s over-estimate)—yet capillary walls are just one endothelial cell (~1 μm) thick.",
     "**Titin**, the elastic sarcomere spring linking thick myosin filaments to Z-lines, is the largest known protein in the human body: a single titin polypeptide contains over **34 000 amino acids** and has a molecular mass near 3.8 megadaltons.",

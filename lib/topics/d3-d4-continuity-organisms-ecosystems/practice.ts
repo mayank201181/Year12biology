@@ -275,7 +275,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d3-d4-continuity-organisms-ecosystems-p1",
-      title: "Practice Paper 1 — SL Core Structured & Quantitative",
+      title: "Practice Paper 1 — Core Structured & Quantitative (SL & HL)",
       level: "SL",
       questions: [
         {
@@ -519,8 +519,8 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "stability-climate-change",
           question:
-            "State the ecological term for a stable grassland or heather moorland community prevented from succeeding to woodland by ongoing sheep grazing or controlled burning.",
-          answer: {"type":"text","accept":["arrested succession","plagioclimax","arrested climax","arrested climax community","plagioclimax community","arrested succession (plagioclimax)","plagioclimax (arrested succession)","deflected succession","deflected climax"],"display":"Arrested succession (plagioclimax)"},
+            "State the ecological term used when ongoing sheep grazing or controlled burning keeps a grassland or heather moorland from developing into woodland.",
+          answer: {"type":"text","accept":["arrested succession","plagioclimax","arrested climax","arrested climax community","plagioclimax community","arrested succession (plagioclimax)","plagioclimax (arrested succession)","plagioclimax (arrested climax)","deflected succession","deflected climax"],"display":"Arrested succession (plagioclimax)"},
           hints: [
             "Human land management halts or deflects ecological succession before the natural climatic climax.",
             "Both the plain English two-word term and the Greek-root term starting with *plagio-* are accepted.",
@@ -695,7 +695,7 @@ export const practice: TopicPractice = {
             "Clearly separate within-one-organism buildup from across-trophic-level amplification.",
           ],
           modelAnswer:
-            "A keystone species exerts a disproportionately large stabilising influence on community structure relative to its biomass. Sea otters regulate herbivorous sea urchins through top-down predation; removing otters allows urchin populations to explode and overgraze giant kelp forests into barren reefs (a trophic cascade). Separately, bioaccumulation describes the buildup of persistent, non-biodegradable toxins inside a single organism over its lifetime, whereas biomagnification describes the increasing concentration of those persistent fat-soluble toxins at successively higher trophic levels across a food web.",
+            "A keystone species exerts a disproportionately large stabilising influence on community structure relative to its biomass. Sea otters regulate herbivorous sea urchins through top-down predation; removing otters allows urchin populations to explode and overgraze giant kelp forests into barren reefs (a trophic cascade). Separately, bioaccumulation describes the buildup of persistent, non-biodegradable toxins inside a single organism over its lifetime, whereas biomagnification describes the increasing concentration of those persistent toxins at successively higher trophic levels across a food web.",
           markScheme: [
             {
               point: "Keystone species has a disproportionately large impact on community structure relative to biomass/abundance",
@@ -1089,7 +1089,7 @@ export const practice: TopicPractice = {
           guideRef: "reproduction-homeostasis",
           marks: 4,
           question:
-            "Contrast spermatogenesis with oogenesis in humans, and explain how the acrosome and cortical reactions ensure successful monospermic fertilisation.",
+            "Distinguish between spermatogenesis and oogenesis in humans, and explain how the acrosome and cortical reactions ensure successful monospermic fertilisation.",
           hints: [
             "Contrast timing (puberty vs fetus), number of functional gametes per meiosis, and cytokinesis symmetry.",
             "Explain what enzymes from the sperm head digest, and how the egg membrane prevents a second sperm entering.",

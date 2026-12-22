@@ -633,7 +633,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       },
       {
         front: "Competitive vs non-competitive inhibition on Vmax and Km [HL]",
-        back: "Competitive: binds active site, Vmax unchanged, apparent Km increases (overcome by high [S]). Non-competitive: binds allosteric site, Vmax decreases at every [S], Km unchanged.",
+        back: "Competitive: binds active site, Vmax unchanged, apparent Km increases (overcome by high [S]). Non-competitive: binds allosteric site, so the rate is lower at every [S] and Vmax decreases; Km unchanged.",
         level: "HL",
       },
       {

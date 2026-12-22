@@ -249,7 +249,7 @@ export const practice: TopicPractice = {
         "Outline three sequential events at a cholinergic synapse between the arrival of a nerve impulse at the presynaptic knob and depolarization of the postsynaptic membrane. [3 marks]",
       modelAnswer:
         "Voltage-gated Ca²⁺ channels open in the presynaptic terminal and calcium ions diffuse inward. Ca²⁺ influx causes synaptic vesicles containing acetylcholine to fuse with the membrane by exocytosis. Acetylcholine diffuses across the synaptic cleft and binds to complementary ligand-gated Na⁺ receptors on the postsynaptic cell, opening them so sodium ions rush inward.",
-      markScheme: [{"point":"Voltage-gated Ca²⁺ channels open and Ca²⁺ ions enter the presynaptic terminal","keywords":["ca2+","calcium","channels open"]},{"point":"Synaptic vesicles fuse with the presynaptic membrane and release acetylcholine (exocytosis)","keywords":["vesicles","exocytosis","fuse"]},{"point":"Acetylcholine (neurotransmitter) diffuses across the synaptic cleft","keywords":["diffuses across","synaptic cleft"]},{"point":"Acetylcholine binds to receptors on the postsynaptic membrane","keywords":["binds","receptors"]},{"point":"Na⁺ channels open and Na⁺ enters the postsynaptic cell","keywords":["na+","sodium"]}],
+      markScheme: [{"point":"Ca²⁺ ions enter the presynaptic terminal (through voltage-gated Ca²⁺ channels)","keywords":["ca2+","calcium","channels open"]},{"point":"Synaptic vesicles fuse with the presynaptic membrane and release acetylcholine (exocytosis)","keywords":["vesicles","exocytosis","fuse"]},{"point":"Acetylcholine (neurotransmitter) diffuses across the synaptic cleft","keywords":["diffuses across","synaptic cleft"]},{"point":"Acetylcholine binds to receptors on the postsynaptic membrane","keywords":["binds","receptors"]},{"point":"Na⁺ channels open and Na⁺ enters the postsynaptic cell","keywords":["na+","sodium"]}],
       hints: [
         "Include the divalent ion that triggers vesicle fusion.",
         "Name the transport mechanism releasing ACh and the ion that enters the postsynaptic neuron.",
@@ -829,7 +829,7 @@ export const practice: TopicPractice = {
             "Compare and contrast aerobic and anaerobic pathways of glucose breakdown in human skeletal muscle cells. [4 marks]",
           modelAnswer:
             "Both pathways break down glucose inside muscle cells to phosphorylate ADP into usable ATP while releasing heat. However, aerobic respiration requires oxygen and proceeds across both the cytosol and mitochondria, completely oxidising glucose into carbon dioxide and water with a high yield of roughly 32–36 ATP per glucose. In contrast, anaerobic respiration occurs without oxygen exclusively in the cytosol, partially converting glucose into two molecules of lactate with zero carbon dioxide released and a low yield of only 2 net ATP per glucose.",
-          markScheme: [{"point":"Similarity: both break down glucose to make ATP (and release heat)","keywords":["atp","phosphorylate","heat"]},{"point":"Oxygen: aerobic respiration needs oxygen, whereas anaerobic respiration does not","keywords":["requires oxygen","without oxygen"]},{"point":"Location: aerobic respiration uses the cytosol and mitochondria, whereas anaerobic respiration happens only in the cytosol","keywords":["mitochondria","cytosol"]},{"point":"End products: aerobic gives carbon dioxide and water, whereas anaerobic in humans gives lactate (lactic acid) and no carbon dioxide","keywords":["lactate","lactic acid","carbon dioxide and water"]},{"point":"ATP yield: aerobic gives far more ATP per glucose (accept any figure from about 30 to 38) than anaerobic (2 net ATP)","keywords":["32","36","2 net atp","high yield"]}],
+          markScheme: [{"point":"A similarity, e.g. both break down glucose to make ATP / both begin in the cytosol / both release heat","keywords":["both","phosphorylate"]},{"point":"One difference: aerobic respiration needs oxygen, anaerobic does not / aerobic uses the cytosol and mitochondria, anaerobic only the cytosol / aerobic gives carbon dioxide and water, anaerobic gives lactate and no carbon dioxide / aerobic gives far more ATP per glucose (no figures needed; about 30 to 38 against 2 net)","keywords":["mitochondria","cytosol","requires oxygen","needs oxygen","without oxygen"]},{"point":"A second, different difference: oxygen / location / end products / ATP yield","keywords":["lactate","lactic acid","carbon dioxide and water"]},{"point":"A third, different difference: oxygen / location / end products / ATP yield","keywords":["32","36","2 net atp","high yield","more atp"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant cellular respiration comparison provided." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies oxygen requirement or products only, without location, ATP yield, or a clear similarity." },
@@ -862,7 +862,7 @@ export const practice: TopicPractice = {
             "State the name (or standard abbreviation) of the intracellular second messenger synthesized from ATP by adenylyl cyclase in response to epinephrine binding a GPCR.",
           answer: {
             type: "text",
-            accept: ["camp","cyclic amp","cyclic adenosine monophosphate","camp (cyclic amp)","cyclic amp (camp)","3',5'-cyclic amp","3',5'-cyclic adenosine monophosphate"],
+            accept: ["camp","cyclic amp","cyclic adenosine monophosphate","camp (cyclic amp)","cyclic amp (camp)","camp (cyclic adenosine monophosphate)","cyclic amp (cyclic adenosine monophosphate)","3',5'-cyclic amp","3',5'-cyclic adenosine monophosphate"],
             display: "cAMP",
           },
           solution: [
@@ -1329,7 +1329,7 @@ export const practice: TopicPractice = {
               keywords: ["irreversibly", "resist", "cannot be broken down", "mimic"],
             },
             {
-              point: "Normal synaptic transmission is blocked (acetylcholine can no longer bind, or the channels are held open and overstimulated), so the insect is paralysed and dies",
+              point: "Effect on the synapse: acetylcholine can no longer bind, so transmission is blocked (also accept: the channels stay open and the cell is overstimulated, or the insect is paralysed)",
               keywords: ["blocked","overstimulation","paralysis"],
             },
           ],
@@ -1453,10 +1453,10 @@ export const practice: TopicPractice = {
             "Explain why a signal can pass in only one direction across a chemical synapse between two neurons. [3 marks]",
           modelAnswer:
             "When an impulse arrives at the presynaptic terminal, calcium ions enter and neurotransmitter is released by exocytosis, and this release happens only from the presynaptic membrane. The neurotransmitter diffuses across the synaptic cleft and binds to receptors on the postsynaptic membrane, so a new impulse can be started only in the postsynaptic neuron. Synaptic vesicles storing neurotransmitter exist only inside the presynaptic terminal while the neurotransmitter receptors sit only on the postsynaptic membrane, so the postsynaptic neuron cannot release neurotransmitter back across the cleft and the presynaptic membrane could not respond to it: the signal cannot pass in the reverse direction.",
-          markScheme: [{"point":"Vesicles of neurotransmitter are found only in the presynaptic neuron, so it is released only from the presynaptic membrane","keywords":["vesicles","released","exocytosis"]},{"point":"Receptors for the neurotransmitter are found only on the postsynaptic membrane","keywords":["receptors"]},{"point":"So neurotransmitter diffuses across the cleft and affects only the postsynaptic neuron; no signal can pass back","keywords":["diffuses","diffusion","cannot pass back","reverse direction"]}],
+          markScheme: [{"point":"Neurotransmitter is released only from the presynaptic neuron / only the presynaptic neuron has vesicles of neurotransmitter (either wording)","keywords":["vesicles","released","exocytosis"]},{"point":"Receptors for the neurotransmitter are found only on the postsynaptic membrane","keywords":["receptors"]},{"point":"So neurotransmitter diffuses across the cleft in one direction only, from the presynaptic to the postsynaptic neuron","keywords":["diffuses","diffusion","cannot pass back","reverse direction"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate explanation of one-way transmission across a synapse." },
-            { band: "1–2", marks: [1, 2], descriptor: "Gives one or two of: release only from the presynaptic membrane; one-way diffusion to and binding at the postsynaptic membrane; vesicles only presynaptic and receptors only postsynaptic." },
+            { band: "1–2", marks: [1, 2], descriptor: "Gives one or two of: release only from the presynaptic neuron (which has the vesicles); receptors only on the postsynaptic membrane; diffusion across the cleft in one direction only." },
             { band: "3–3", marks: [3, 3], descriptor: "Clearly explains presynaptic-only release, diffusion to and binding at postsynaptic receptors, and why the asymmetry of vesicles versus receptors prevents the signal passing back." },
           ],
           hints: [

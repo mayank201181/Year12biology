@@ -129,7 +129,7 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
         "Left: Spirometer trace distinguishing tidal volume (V_T), vital capacity (VC), and unmeasurable residual volume (RV). Right [HL]: Monomeric myoglobin (hyperbolic), fetal haemoglobin (left-shifted, higher affinity), adult HbA (sigmoidal), and the Bohr right-shift under elevated CO₂ / low pH.",
       workedExamples: [
         {
-          title: "Spirometer Ventilation Rate & Vital Capacity Calculation",
+          title: "Spirometer: Pulmonary Ventilation Rate & Vital Capacity",
           problem:
             "A resting spirometer trace shows 6 complete breaths in 30 seconds with a tidal volume of {{0.50 dm^3}}. During a subsequent maximal breath, the inspiratory reserve volume (IRV) is {{2.80 dm^3}} and the expiratory reserve volume (ERV) is {{1.10 dm^3}}. Calculate (a) the resting pulmonary ventilation rate in {{dm^3 min^(-1)}} and (b) the vital capacity in {{dm^3}}.",
           steps: [
@@ -137,12 +137,12 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
             "Multiply tidal volume by breathing frequency: {{V_E = V_T * f = 0.50 * 12 = 6.0 dm^3 min^(-1)}}.",
             "Sum the three movable lung volumes for vital capacity: {{VC = V_T + IRV + ERV = 0.50 + 2.80 + 1.10 = 4.40 dm^3}}.",
           ],
-          answer: "Ventilation rate = {{6.0 dm^3 min^(-1)}}; Vital capacity = {{4.40 dm^3}}",
+          answer: "Pulmonary ventilation rate = {{6.0 dm^3 min^(-1)}}; Vital capacity = {{4.40 dm^3}}",
           yourTurn: {
             question:
               "A resting student takes 14 breaths per minute with a tidal volume of {{0.45 dm^3}}. Calculate their pulmonary ventilation rate in {{dm^3 min^(-1)}}.",
             answer: { type: "number", value: 6.3, tolerance: 0.05, display: "6.3 dm³ min⁻¹" },
-            solution: "Ventilation rate = tidal volume × breathing rate = 0.45 × 14 = 6.3 dm³ min⁻¹.",
+            solution: "Pulmonary ventilation rate = tidal volume × breathing rate = 0.45 × 14 = 6.3 dm³ min⁻¹.",
           },
         },
         {
@@ -159,7 +159,7 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
       ],
       keyPoints: [
         "Gas-exchange surfaces maximize **surface area** and **concentration gradient** while minimizing **diffusion distance** and keeping membranes **moist**.",
-        "**Type I pneumocytes** form the thin squamous epithelium for diffusion; **type II pneumocytes** secrete **surfactant** to reduce water surface tension and stop alveolar collapse.",
+        "Alveolar walls are one cell thick for fast diffusion, and **surfactant** lowers water surface tension so alveoli do not collapse. [HL] **Type I pneumocytes** form the thin wall; **type II pneumocytes** secrete the surfactant.",
         "Antagonistic muscles drive ventilation: inspiration contracts the **diaphragm** and **external intercostals** (volume ↑, pressure ↓); forced expiration recruits **internal intercostals** and **abdominal muscles**.",
         "Stomata open when guard cells accumulate {{K^+}}, draw in water by osmosis, and bow outward because of unevenly thickened inner walls; **ABA** triggers closure during drought.",
         "[HL] Cooperative binding gives haemoglobin a **sigmoidal** curve; **fetal Hb** shifts **left** (higher affinity for placental uptake); high {{CO_2}} / low pH triggers a **rightward Bohr shift** (lower affinity, greater unloading in active tissues).",
@@ -793,7 +793,7 @@ An **ecological niche** is a species' complete functional role—combining its a
       },
     ],
     examMistakes: [
-      "Forgetting to convert **{{cm^3}} to {{dm^3}}** (÷ 1000) or scaling a 15 s / 30 s spirometer trace to **per minute** when computing ventilation rate or cardiac output.",
+      "Forgetting to convert **{{cm^3}} to {{dm^3}}** (÷ 1000) or scaling a 15 s / 30 s spirometer trace to **per minute** when computing pulmonary ventilation rate or cardiac output.",
       "Writing 'intercostal muscles contract' without specifying **external** (inspiration) vs **internal** (forced expiration)—IB mark schemes only credit the answer with the qualifier!",
       "[HL] Confusing **type I pneumocytes** (thin squamous gas-exchange barrier) with **type II pneumocytes** (cuboidal surfactant-secreting cells).",
       "[HL] Saying heart valves 'actively open/close using muscles' instead of stating that they snap shut **passively due to a reversal in the pressure gradient** across them.",
@@ -819,7 +819,7 @@ An **ecological niche** is a species' complete functional role—combining its a
       },
       {
         topic: "Sarcomere Contraction Bands [HL]",
-        device: "A = Always the same; I & H = Inward Heading (both narrow)",
+        device: "A = Always the same; I & H = Inwardly shrinking",
         explanation:
           "During sliding-filament contraction, the **A-band** width never changes, whereas both the **I-band** and the **H-zone** shrink as Z-lines slide inward.",
         level: "HL",
@@ -849,7 +849,7 @@ An **ecological niche** is a species' complete functional role—combining its a
         title: "Sungei Buloh Mangroves in Singapore",
         emoji: "🌿",
         detail:
-          "Singapore's coastal mangroves showcase classic B4.1 halophyte form-function engineering: the pencil-like pneumatophores of *Avicennia* and *Sonneratia* pierce anoxic tidal mud for oxygen, *Avicennia* leaves glitter with excreted salt crystals, and the buoyant seedlings of *Rhizophora* germinate on the parent tree before dropping into tidal currents.",
+          "Singapore's coastal mangroves showcase classic B4.1 halophyte form-function engineering: the upright pneumatophores of *Avicennia* (pencil-like) and *Sonneratia* (cone-shaped) pierce anoxic tidal mud for oxygen, *Avicennia* leaves glitter with excreted salt crystals, and *Rhizophora* seeds germinate on the parent tree, so buoyant seedlings drop into the tidal currents.",
       },
       {
         title: "Coronary Stents & Bypass Surgery",

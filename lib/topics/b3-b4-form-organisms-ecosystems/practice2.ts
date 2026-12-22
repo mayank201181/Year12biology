@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -122,7 +122,7 @@ export const morePapers: Paper[] = [
         guideRef: "transport-circulation-plants",
         marks: 3,
         question:
-          "Explain why a bubble potometer does not directly measure a leafy shoot's true transpiration rate, and outline **two** experimental setup precautions needed to obtain reliable readings.",
+          "Explain why a bubble potometer does not directly measure a leafy shoot's true transpiration rate, and outline **two** experimental setup precautions needed to obtain reliable readings, giving a reason for each.",
         modelAnswer:
           "A potometer actually measures the rate of water uptake at the cut stem base rather than water vapour loss from leaves; although over 95% of absorbed water transpires, roughly 1–5% is retained inside cells for photosynthesis, hydrolysis reactions, and maintaining turgor, so uptake slightly overestimates true transpiration. To ensure reliable data, the leafy stem must be cut obliquely under water so air bubbles cannot enter xylem vessels and break the cohesive water column, and every tubing joint must be sealed airtight (e.g. with petroleum jelly) so leaks do not introduce false bubble movement.",
         markScheme: [
@@ -131,7 +131,7 @@ export const morePapers: Paper[] = [
             keywords: ["water uptake", "photosynthesis", "turgor"],
           },
           {
-            point: "One precaution with its reason: cut the stem under water (no air enters the xylem) / make every joint airtight (no leaks) / dry the leaves (no water film) / let the shoot settle before timing / keep light, temperature and air movement constant",
+            point: "One precaution with its reason: cut the stem under water (no air enters the xylem) / make every joint airtight (no leaks) / dry the leaves (no water film) / let the shoot settle before timing (steady uptake) / keep light, temperature and air movement constant (they change the rate)",
             keywords: ["under water", "underwater", "air bubble", "cohesive"],
           },
           {
@@ -402,7 +402,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {

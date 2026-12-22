@@ -1626,7 +1626,7 @@ export const mcqPapers: Paper[] = [
           "A competitive inhibitor that is completely displaced from the active site at saturation",
           "An allosteric activator that raises substrate affinity without changing maximum velocity",
           "A substrate analogue that increases apparent Km while leaving Vmax unchanged at 96",
-          "A non-competitive inhibitor binding an allosteric site and halving Vmax at all [S]",
+          "A non-competitive inhibitor binding an allosteric site and halving the rate at all [S]",
         ],
         answerIndex: 3,
         explanation:
@@ -1737,7 +1737,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m4",
-    title: "MCQ Paper 4 · Core Applications: Enzymes, Bioenergetics & Neurons [SL/HL]",
+    title: "MCQ Set 4 · Core Applications: Enzymes, Bioenergetics & Neurons [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -2209,7 +2209,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m5",
-    title: "MCQ Paper 5 · SL & HL Synthesis: Kinetics, Pathways, Receptors & Synapses",
+    title: "MCQ Set 5 · SL & HL Synthesis: Kinetics, Pathways, Receptors & Synapses",
     level: "SL",
     questions: [
       {
@@ -3047,7 +3047,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m6",
-    title: "MCQ Paper 6 · HL Mastery & Data Analysis: Kinetics, Chemiosmosis, Signaling & Integration",
+    title: "MCQ Set 6 · HL Mastery & Data Analysis: Kinetics, Chemiosmosis, Signaling & Integration",
     level: "HL",
     questions: [
       {
@@ -3339,7 +3339,7 @@ export const mcqPapers: Paper[] = [
           "The insulin receptor sits inside the nucleus whereas the epinephrine GPCR spans the plasma membrane",
           "The insulin receptor opens a direct Na⁺ channel pore whereas the epinephrine GPCR opens Cl⁻ pores",
           "Insulin triggers autophosphorylation of paired intracellular tyrosine domains rather than G-protein/cAMP activation",
-          "Insulin hydrolyses cAMP into ADP whereas epinephrine synthesizes GLUT4 channels directly from glycogen",
+          "Insulin hydrolyses cAMP into ADP whereas epinephrine synthesizes GLUT4 transporters directly from glycogen",
         ],
         answerIndex: 2,
         explanation:

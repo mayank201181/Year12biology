@@ -323,11 +323,11 @@ export const paper: ExamPaper = {
       markScheme: [
         {
           point: "Cells are already fully plasmolysed (membrane pulled away from the cell wall) / most of the available water has already left them.",
-          keywords: ["plasmolysis","plasmolysed","pulls away"],
+          keywords: ["plasmoly","pulls away","pulled away","already left","already lost","most of the water","most of their water","most of its water"],
         },
         {
           point: "So little more water can leave in the stronger solution (cells are close to osmotic equilibrium), and the mass falls only slightly further.",
-          keywords: ["little further","little more water","equilibrium"],
+          keywords: ["little further","little more water","little water left","less water left","no more water","equilibrium"],
         },
         {
           point: "Overlapping error bars: the difference between the two means is unlikely to be statistically significant (accept: the spread of the replicates is larger than the difference between the means).",
@@ -358,19 +358,19 @@ export const paper: ExamPaper = {
       markScheme: [
         {
           point: "Identifies one valid limitation and how it affects the results. Any one of: inconsistent blotting (liquid left on the surface adds mass, squeezing expels cell sap); cylinders from different tubers or tissues; evaporation or temperature change in open tubes; time too short to reach equilibrium.",
-          keywords: ["residual", "surface", "expels", "squeezes", "inflates"],
+          keywords: ["residual","surface","excess liquid","excess water","liquid left","water left","expels","squeez","inflates"],
         },
         {
           point: "Proposes a practical improvement that matches the first limitation (e.g. roll every cylinder on filter paper for the same fixed time).",
-          keywords: ["filter paper", "standardised", "uniform", "fixed time", "roll"],
+          keywords: ["filter paper","standardised","standardized","uniform","fixed time","same time","same pressure","same way","roll each","roll every"],
         },
         {
           point: "Identifies a second, different limitation and how it affects the results (any other from the same list).",
-          keywords: ["different tubers", "cortex", "evaporation", "water bath", "molarity"],
+          keywords: ["different tubers","different potatoes","different potato","cortex","evaporat","water bath","molarity","temperature change","temperature may","not long enough","too short","not reach equilibrium","not reached equilibrium"],
         },
         {
           point: "Proposes a practical improvement that matches the second limitation (e.g. all cylinders from one peeled tuber, covered tubes, or a thermostatic water bath).",
-          keywords: ["single", "parafilm", "seal", "cover", "thermostatic"],
+          keywords: ["single","same potato","same tuber","one potato","one tuber","parafilm","cover","lid","seal","thermostatic","longer time","leave for longer"],
         },
       ],
       markbands: [
@@ -537,11 +537,11 @@ export const paper: ExamPaper = {
         },
         {
           point: "`V_max`: unchanged with Inhibitor 1, because enough substrate outcompetes it, but lower with Inhibitor 2, because extra substrate cannot overcome it.",
-          keywords: ["outcompetes","overcome","cannot restore","drops by half"],
+          keywords: ["outcompete","overcome","cannot restore","same vmax","vmax is the same","vmax stays","vmax remains","vmax is unchanged","vmax unchanged","vmax does not change","vmax is not affected","lower vmax","vmax is lower","vmax decreases","vmax is reduced","reduces vmax"],
         },
         {
           point: "`K_m`: the apparent `K_m` is higher with Inhibitor 1 but unchanged with Inhibitor 2.",
-          keywords: ["increases","stays unchanged"],
+          keywords: ["km increases","increases km","increases the km","km is increased","km is higher","higher km","km rises","km is larger","km is greater","km stays","km remains","km is unchanged","km unchanged","km is the same","same km","km does not change"],
         },
       ],
       markbands: [
