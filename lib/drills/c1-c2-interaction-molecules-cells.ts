@@ -61,7 +61,7 @@ export const drills: Drill[] = [
           const enzyme = rng.pick(ENZYMES);
           const remaining = 100 - pct;
           return {
-            prompt: `An assay of ${enzyme} gives an uninhibited rate of ${v0} μmol min⁻¹. Adding an inhibitor reduces the rate to ${num(vi)} μmol min⁻¹ under identical conditions. Calculate the percentage inhibition.`,
+            prompt: `[HL] An assay of ${enzyme} gives an uninhibited rate of ${v0} μmol min⁻¹. Adding an inhibitor reduces the rate to ${num(vi)} μmol min⁻¹ under identical conditions. Calculate the percentage inhibition.`,
             answer: { type: "number", value: pct, tolerance: 0.1, display: `${pct}%` },
             hint: "Use % inhibition = ((v₀ − vᵢ) / v₀) × 100.",
             solution: [
@@ -117,7 +117,7 @@ export const drills: Drill[] = [
           const vi = roundTo(v0 * (1 - pct / 100), 2);
           const remaining = 100 - pct;
           return {
-            prompt: `Catalase releases ${v0} cm³ of O₂ in ${secs} s without inhibitor, and ${num(vi)} cm³ of O₂ in ${secs} s when a non-competitive inhibitor is added. Calculate the percentage inhibition.`,
+            prompt: `[HL] Catalase releases ${v0} cm³ of O₂ in ${secs} s without inhibitor, and ${num(vi)} cm³ of O₂ in ${secs} s when a non-competitive inhibitor is added. Calculate the percentage inhibition.`,
             answer: { type: "number", value: pct, tolerance: 0.1, display: `${pct}%` },
             hint: "Because both volumes are measured over the exact same time, the ratio of volumes equals the ratio of rates.",
             solution: [
@@ -151,7 +151,7 @@ export const drills: Drill[] = [
         const pct = roundTo(((v0 - vi) / v0) * 100, 1);
         const rem = roundTo(100 - pct, 1);
         return {
-          prompt: `An enzyme follows {{v = (V_max * [S]) / (K_m + [S])}} with {{V_max = ${vmax}}} μmol min⁻¹ and {{K_m = ${km}}} mmol dm⁻³. A competitive inhibitor raises apparent {{K_m}} to ${kmApp} mmol dm⁻³ without changing {{V_max}}. Calculate the percentage inhibition at {{[S] = ${s}}} mmol dm⁻³ to 1 decimal place.`,
+          prompt: `[HL] An enzyme follows {{v = (V_max * [S]) / (K_m + [S])}} with {{V_max = ${vmax}}} μmol min⁻¹ and {{K_m = ${km}}} mmol dm⁻³. A competitive inhibitor raises apparent {{K_m}} to ${kmApp} mmol dm⁻³ without changing {{V_max}}. Calculate the percentage inhibition at {{[S] = ${s}}} mmol dm⁻³ to 1 decimal place.`,
           answer: { type: "number", value: pct, tolerance: 0.15, display: `${num(pct)}%` },
           hint: "Compute both v₀ (using Km) and vᵢ (using apparent Km) at [S], then apply ((v₀ − vᵢ) / v₀) × 100.",
           solution: [
@@ -179,7 +179,7 @@ export const drills: Drill[] = [
         const vi = roundTo((vmaxApp * s) / (km + s), 1);
         const v0 = roundTo((vmax * s) / (km + s), 1);
         return {
-          prompt: `An enzyme has {{V_max = ${vmax}}} μmol min⁻¹ and {{K_m = ${km}}} mmol dm⁻³. A pure non-competitive inhibitor lowers {{V_max}} by ${pct}% while leaving {{K_m}} unchanged. Using {{v = (V_max * [S]) / (K_m + [S])}}, calculate the inhibited rate at {{[S] = ${s}}} mmol dm⁻³ to 1 decimal place (number only).`,
+          prompt: `[HL] An enzyme has {{V_max = ${vmax}}} μmol min⁻¹ and {{K_m = ${km}}} mmol dm⁻³. A pure non-competitive inhibitor lowers {{V_max}} by ${pct}% while leaving {{K_m}} unchanged. Using {{v = (V_max * [S]) / (K_m + [S])}}, calculate the inhibited rate at {{[S] = ${s}}} mmol dm⁻³ to 1 decimal place (number only).`,
           answer: { type: "number", value: vi, tolerance: 0.15, display: `${num(vi)}` },
           hint: `First reduce Vmax by ${pct}% to find apparent Vmax = ${num(vmaxApp)}, then substitute into the Michaelis–Menten equation.`,
           solution: [
@@ -267,7 +267,7 @@ export const drills: Drill[] = [
           return {
             prompt: aerobic
               ? `During complete aerobic respiration, how many moles of {{CO_2}} are produced from ${mol} moles of glucose ({{C_6H_12O_6}})?`
-              : `During anaerobic fermentation in yeast, how many moles of {{CO_2}} are released from ${mol} moles of glucose ({{C_6H_12O_6}})?`,
+              : `[HL] During anaerobic fermentation in yeast, how many moles of {{CO_2}} are released from ${mol} moles of glucose ({{C_6H_12O_6}})?`,
             answer: { type: "number", value: ans, display: `${ans}` },
             hint: aerobic
               ? "Balanced aerobic respiration releases 6 CO₂ per glucose."
@@ -333,7 +333,7 @@ export const drills: Drill[] = [
           const ans = n * stage.perGlu;
           const halfTrap = n * (stage.perGlu / 2);
           return {
-            prompt: `When ${n} molecules of glucose undergo complete aerobic respiration, how many molecules of ${stage.item} are produced in total during ${stage.label}?`,
+            prompt: `[HL] When ${n} molecules of glucose undergo complete aerobic respiration, how many molecules of ${stage.item} are produced in total during ${stage.label}?`,
             answer: { type: "number", value: ans, display: `${ans}` },
             hint: `Remember that 1 glucose forms 2 pyruvates (2 turns of link & Krebs). Find the yield per 1 glucose first, then multiply by ${n}.`,
             solution: [
@@ -389,7 +389,7 @@ export const drills: Drill[] = [
         const ans = askATP ? co2 * 3 : co2 * 2;
         const trapVal = askATP ? co2 * 2 : co2 * 3;
         return {
-          prompt: `In the chloroplast Calvin cycle, RuBisCO fixes ${co2} molecules of {{CO_2}} continuously. How many total molecules of ${askATP ? "ATP (reduction + RuBP regeneration)" : "NADPH"} are consumed?`,
+          prompt: `[HL] In the chloroplast Calvin cycle, RuBisCO fixes ${co2} molecules of {{CO_2}} continuously. How many total molecules of ${askATP ? "ATP (reduction + RuBP regeneration)" : "NADPH"} are consumed?`,
           answer: { type: "number", value: ans, display: `${ans}` },
           hint: askATP
             ? "Fixing 3 CO₂ consumes 6 ATP for reduction plus 3 ATP for RuBP regeneration = 9 ATP (3 ATP per CO₂)."
@@ -518,7 +518,7 @@ export const drills: Drill[] = [
           const netDelta = nEpsp * epsp + ipsp;
           const vm = rest + netDelta;
           return {
-            prompt: `A postsynaptic neuron rests at ${num(rest)} mV. It simultaneously receives ${nEpsp} EPSPs of +${epsp} mV each and one IPSP of ${num(ipsp)} mV. Calculate the resulting membrane potential in mV (include the minus sign if negative).`,
+            prompt: `[HL] A postsynaptic neuron rests at ${num(rest)} mV. It simultaneously receives ${nEpsp} EPSPs of +${epsp} mV each and one IPSP of ${num(ipsp)} mV. Calculate the summed membrane potential in mV, before any action potential starts (include the minus sign if negative).`,
             answer: { type: "number", value: vm, tolerance: 0.1, display: `${num(vm)} mV` },
             hint: "Add all EPSPs and the negative IPSP to find net ΔV, then add ΔV to the resting potential.",
             solution: [
@@ -546,7 +546,7 @@ export const drills: Drill[] = [
         const msTrap = roundTo(1 / tRef, 3);
         const neuronType = rng.pick(["motor axon", "sensory A-fibre", "cortical pyramidal axon", "interneuron"] as const);
         return {
-          prompt: `A ${neuronType} has an absolute refractory period of ${num(tRef)} ms. Calculate its maximum theoretical firing frequency in hertz (impulses per second; enter the number only).`,
+          prompt: `[HL] A ${neuronType} has an absolute refractory period of ${num(tRef)} ms. Calculate its maximum theoretical firing frequency in hertz (impulses per second; enter the number only).`,
           answer: { type: "number", value: fMax, tolerance: 0.5, display: `${num(fMax)}` },
           hint: "Convert the refractory period to seconds (÷ 1000), or simply divide 1000 ms by the refractory period in ms.",
           solution: [

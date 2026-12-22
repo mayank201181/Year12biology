@@ -141,8 +141,8 @@ function MembraneFluidityLab() {
               options={[
                 { value: "simple", label: "Simple" },
                 { value: "facilitated", label: "Facilitated" },
-                { value: "pump", label: "Na⁺/K⁺ Pump" },
-                { value: "sglt1", label: "SGLT1" },
+                { value: "pump", label: "Na⁺/K⁺ Pump [HL]" },
+                { value: "sglt1", label: "SGLT1 [HL]" },
               ]}
             />
           </div>
@@ -227,7 +227,7 @@ function MembraneFluidityLab() {
               <line x1={300} y1={42} x2={300} y2={200} stroke="#4338ca" strokeWidth={2.6} />
               <polygon points="294,193 306,193 300,205" fill="#4338ca" />
               <text x={300} y={36} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#3730a3">
-                Hydrophilic Channel / Aquaporin
+                Channel Protein (ions, polar solutes)
               </text>
               <text x={300} y={220} textAnchor="middle" fontSize={10} fontWeight={700} fill="#3730a3">
                 Facilitated Diffusion (Down gradient · 0 ATP)
@@ -242,18 +242,18 @@ function MembraneFluidityLab() {
                 Na⁺/K⁺-ATPase
               </text>
               <text x={300} y={139} textAnchor="middle" fontSize={9.5} fontWeight={700} fill="#b91c1c">
-                Primary Active Pump
+                Active Pump [HL]
               </text>
               {/* 3 Na+ out */}
-              <line x1={266} y1={198} x2={266} y2={48} stroke="#dc2626" strokeWidth={2.5} />
-              <polygon points="260,54 272,54 266,42" fill="#dc2626" />
-              <text x={266} y={36} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#dc2626">
+              <line x1={242} y1={198} x2={242} y2={48} stroke="#dc2626" strokeWidth={2.5} />
+              <polygon points="236,54 248,54 242,42" fill="#dc2626" />
+              <text x={264} y={36} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#dc2626">
                 3 Na⁺ OUT
               </text>
               {/* 2 K+ in */}
-              <line x1={334} y1={48} x2={334} y2={198} stroke="#2563eb" strokeWidth={2.5} />
-              <polygon points="328,192 340,192 334,204" fill="#2563eb" />
-              <text x={334} y={219} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#1d4ed8">
+              <line x1={358} y1={48} x2={358} y2={198} stroke="#2563eb" strokeWidth={2.5} />
+              <polygon points="352,192 364,192 358,204" fill="#2563eb" />
+              <text x={346} y={219} textAnchor="middle" fontSize={10.5} fontWeight={700} fill="#1d4ed8">
                 2 K⁺ IN
               </text>
               <rect x={212} y={206} width={92} height={20} rx={6} fill="#fef3c7" stroke="#d97706" strokeWidth={1.2} />
@@ -272,13 +272,13 @@ function MembraneFluidityLab() {
               <text x={300} y={139} textAnchor="middle" fontSize={9.5} fontWeight={700} fill="#6d28d9">
                 Secondary Active [HL]
               </text>
-              <line x1={266} y1={48} x2={266} y2={198} stroke="#b45309" strokeWidth={2.5} />
-              <polygon points="260,192 272,192 266,204" fill="#b45309" />
+              <line x1={242} y1={48} x2={242} y2={198} stroke="#b45309" strokeWidth={2.5} />
+              <polygon points="236,192 248,192 242,204" fill="#b45309" />
               <text x={262} y={36} textAnchor="middle" fontSize={10} fontWeight={700} fill="#92400e">
                 Na⁺ (down)
               </text>
-              <line x1={334} y1={48} x2={334} y2={198} stroke="#059669" strokeWidth={2.5} />
-              <polygon points="328,192 340,192 334,204" fill="#059669" />
+              <line x1={358} y1={48} x2={358} y2={198} stroke="#059669" strokeWidth={2.5} />
+              <polygon points="352,192 364,192 358,204" fill="#059669" />
               <text x={340} y={36} textAnchor="middle" fontSize={10} fontWeight={700} fill="#047857">
                 Glucose (uphill)
               </text>
@@ -374,10 +374,10 @@ function SavDiffusionExplorer() {
 
   return (
     <WidgetFrame
-      title="SA:V Ratio & Diffusion Limit Explorer [SL]"
+      title="SA:V Ratio & Diffusion Limit Explorer [SL/HL]"
       tryThis={[
-        "Slide a **Cube** from `6 μm` up to `40 μm` and watch `SA:V = 6/L` plunge below the `0.30 μm⁻¹` metabolic threshold while the hypoxic red core grows.",
-        "Keep size at `40 μm` and switch to **Flattened (Type I)** or **Microvilli Border** to see how specialized cells rescue exchange capacity.",
+        "Slide a **Cube** from `6 μm` up to `40 μm` and watch `SA:V = 6/L` fall below `0.30 μm⁻¹`, the limit chosen for this model, while the red core that O₂ cannot reach grows.",
+        "Set the size to `30 μm`, then switch from **Cube** to **Flattened (Type I)** or **Microvilli** to see how these shapes bring SA:V back up to the limit or above it. [HL]",
       ]}
       caption={
         <span>
@@ -392,7 +392,7 @@ function SavDiffusionExplorer() {
             <M>{`SA/V = ${5 + foldFactor}/L`}</M>
           )}
           . At {shape === "sphere" ? `radius r = ${size} μm` : `width L = ${size} μm`}, SA:V is{" "}
-          <strong>{sav.toFixed(2)} μm⁻¹</strong> ({statusLabel}) and diffusion reaches{" "}
+          <strong>{(sav + 1e-9).toFixed(2)} μm⁻¹</strong> ({statusLabel}) and diffusion reaches{" "}
           <strong>{corePenPct.toFixed(1)}%</strong> of cell volume.
         </span>
       }
@@ -508,7 +508,10 @@ function SavDiffusionExplorer() {
                 strokeWidth={2}
               />
               <text x={142} y={154} textAnchor="middle" fontSize={10} fontWeight={700} fill="#047857">
-                2 μm thin sheet → 100% O₂ reach
+                2 μm thick model sheet → 100% O₂ reach
+              </text>
+              <text x={142} y={168} textAnchor="middle" fontSize={9} fill="#475569">
+                (a real type I pneumocyte is about 0.15 μm thick)
               </text>
             </g>
           ) : null}
@@ -573,7 +576,7 @@ function SavDiffusionExplorer() {
           {/* Threshold line at SA:V = 0.30 */}
           <line x1={325} y1={gy(0.3)} x2={580} y2={gy(0.3)} stroke="#dc2626" strokeWidth={1.3} strokeDasharray="4 3" />
           <text x={576} y={gy(0.3) - 4} textAnchor="end" fontSize={8.5} fontWeight={700} fill="#dc2626">
-            0.30 μm⁻¹ threshold
+            0.30 μm⁻¹ (limit in this model)
           </text>
           {/* Y-axis ticks */}
           {[0, 1, 2, 3].map((v) => (
@@ -613,7 +616,7 @@ function SavDiffusionExplorer() {
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           <Readout label="Surface Area" value={`${Math.round(sa).toLocaleString("en-GB")} μm²`} tone="ink" />
           <Readout label="Volume" value={`${Math.round(vol).toLocaleString("en-GB")} μm³`} tone="ink" />
-          <Readout label="SA:V Ratio" value={`${sav.toFixed(2)} μm⁻¹`} tone={savTone} />
+          <Readout label="SA:V Ratio" value={`${(sav + 1e-9).toFixed(2)} μm⁻¹`} tone={savTone} />
           <Readout label="Exchange Status" value={statusLabel} tone={savTone} />
         </div>
       </div>
@@ -630,7 +633,7 @@ export const widgets: WidgetDef[] = [
   },
   {
     id: "sav-diffusion-explorer",
-    title: "SA:V Ratio & Diffusion Limit Explorer [SL]",
+    title: "SA:V Ratio & Diffusion Limit Explorer [SL/HL]",
     blurb: "Compare cube, sphere, flattened Type I pneumocyte, and microvilli brush-border scaling against the diffusion limit.",
     Component: SavDiffusionExplorer,
   },

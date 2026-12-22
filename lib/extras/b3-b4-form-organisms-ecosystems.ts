@@ -2,13 +2,13 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "How does a 110-metre coastal redwood haul hundreds of litres of water into the sky with zero moving parts, while a 100-metre sprinter ramps oxygen delivery 18-fold in seconds and Singapore's Sungei Buloh mangroves breathe through snorkel roots stuck in oxygen-free mud? Every single one is a masterclass in **form matching physical law**.",
+    "How does a 110-metre coastal redwood haul hundreds of litres of water into the sky with zero moving parts, while an athlete at full effort moves up to 18 times as much air through the lungs each minute as at rest and Singapore's Sungei Buloh mangroves breathe through snorkel roots stuck in oxygen-free mud? Every single one is a masterclass in **form matching physical law**.",
   didYouKnow: [
-    "If you laid every single blood capillary in one adult human end to end, the network would stretch roughly **100 000 km**—more than twice around Earth's equator—yet capillary walls are just one endothelial cell (~1 μm) thick.",
-    "**Titin**, the elastic sarcomere spring linking thick myosin filaments to Z-lines, is the largest known protein in nature: a single human titin polypeptide contains over **34 000 amino acids** and has a molecular mass near 3.8 megadaltons.",
+    "If you laid every single blood capillary in one adult human end to end, the network would stretch roughly **9 000–19 000 km** on recent estimates (the famous 100 000 km came from a 1920s over-estimate)—yet capillary walls are just one endothelial cell (~1 μm) thick.",
+    "**Titin**, the elastic sarcomere spring linking thick myosin filaments to Z-lines, is the largest known protein in the human body: a single titin polypeptide contains over **34 000 amino acids** and has a molecular mass near 3.8 megadaltons.",
     "A single **red blood cell** packs roughly **270 million haemoglobin tetramers**, meaning every single red cell carries over a billion oxygen-binding haem sites—multiplying blood's O₂ capacity ~65-fold above dissolved plasma alone.",
-    "A **coastal redwood** generates negative xylem pressures down to **−1.5 MPa** (−15 atmospheres of tension); if an air bubble breaks that hydrogen-bonded water column (**cavitation**), adjacent bordered pits seal off the embolized vessel like submarine bulkheads.",
-    "During Himalayan migration, **bar-headed geese** cruise above Mount Everest (~8 800 m) using a single amino-acid mutation in haemoglobin that shifts their dissociation curve left, letting them load oxygen where human climbers need bottled tanks.",
+    "A **coastal redwood** generates negative xylem pressures down to **−1.5 MPa** (about 15 atmospheres of tension); if an air bubble breaks that hydrogen-bonded water column (**cavitation**), the bordered pits seal off the affected tracheid like submarine bulkheads. (Conifers have tracheids rather than vessels.)",
+    "On their Himalayan migration, **bar-headed geese** have been tracked at over **7 000 m**. A few amino-acid changes in their haemoglobin shift its dissociation curve left, so they can load oxygen from air that leaves human climbers gasping.",
     "Severed **aphid stylets** embedded inside a single willow phloem sieve tube can continue bleeding pure sucrose-rich sap for over 24 hours—providing direct visual proof of positive Münch hydrostatic pressure.",
   ],
   activities: [
@@ -73,9 +73,9 @@ export const extras: TopicExtras = {
   <!-- Gradient indicator arteriolar -> venular -->
   <rect x="340" y="56" width="274" height="48" rx="20" fill="#dbeafe" opacity="0.72"/>
   <text x="150" y="75" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">Arteriolar End</text>
-  <text x="150" y="92" text-anchor="middle" font-size="9.5" fill="#991b1b">P_hydro = 4.3 kPa &gt; P_onc = 3.3 kPa</text>
+  <text x="157" y="92" text-anchor="middle" font-size="9.5" fill="#991b1b">P_hydro = 4.3 kPa &gt; P_onc = 3.3 kPa</text>
   <text x="530" y="75" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">Venular End</text>
-  <text x="530" y="92" text-anchor="middle" font-size="9.5" fill="#1e40af">P_hydro = 1.6 kPa &lt; P_onc = 3.3 kPa</text>
+  <text x="523" y="92" text-anchor="middle" font-size="9.5" fill="#1e40af">P_hydro = 1.6 kPa &lt; P_onc = 3.3 kPa</text>
   <!-- Blood flow arrow -->
   <line x1="278" y1="80" x2="394" y2="80" stroke="#112416" stroke-width="2.2"/>
   <polygon points="390,75 402,80 390,85" fill="#112416"/>
@@ -87,8 +87,8 @@ export const extras: TopicExtras = {
   <!-- Outward filtration arrows -->
   <line x1="150" y1="108" x2="150" y2="148" stroke="#dc2626" stroke-width="2.4"/>
   <polygon points="145,144 150,155 155,144" fill="#dc2626"/>
-  <text x="148" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">Ultrafiltration OUT</text>
-  <text x="148" y="190" text-anchor="middle" font-size="9" fill="var(--ink-2)">(+1.0 kPa net: H₂O, O₂, glucose)</text>
+  <text x="118" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">Ultrafiltration OUT</text>
+  <text x="118" y="190" text-anchor="middle" font-size="9" fill="var(--ink-2)">(+1.0 kPa net: H₂O, O₂, glucose)</text>
   <!-- Inward reabsorption arrow (~90%) -->
   <line x1="510" y1="150" x2="510" y2="112" stroke="#0284c7" stroke-width="2.4"/>
   <polygon points="505,116 510,106 515,116" fill="#0284c7"/>
@@ -98,10 +98,10 @@ export const extras: TopicExtras = {
   <path d="M404 206 C428 206, 456 206, 634 206" fill="none" stroke="#16a34a" stroke-width="12" stroke-linecap="round" opacity="0.25"/>
   <path d="M404 206 L634 206" fill="none" stroke="#16a34a" stroke-width="2.2"/>
   <polygon points="628,201 640,206 628,211" fill="#16a34a"/>
-  <text x="520" y="224" text-anchor="middle" font-size="9.8" font-weight="700" fill="#15803d">~10% excess fluid + leaked proteins → Lymphatic Capillary → Vena Cava</text>
+  <text x="520" y="224" text-anchor="middle" font-size="9.8" font-weight="700" fill="#15803d">~10% + leaked proteins → lymph vessels → subclavian veins</text>
 </svg>`,
       caption:
-        "Plasma albumin remains trapped inside capillary walls, maintaining steady ~3.3 kPa oncotic pressure while blood hydrostatic pressure falls along the vessel—driving arteriolar filtration out and venular osmotic reabsorption in.",
+        "Plasma albumin stays in the blood inside the capillary, maintaining steady ~3.3 kPa oncotic pressure while blood hydrostatic pressure falls along the vessel—driving arteriolar filtration out and venular osmotic reabsorption in.",
     },
     {
       title: "Antagonistic Biceps–Triceps Pair & Synovial Elbow Hinge Joint [HL]",
@@ -128,15 +128,15 @@ export const extras: TopicExtras = {
   <line x1="178" y1="134" x2="210" y2="156" stroke="#d97706" stroke-width="3.4"/>
   <text x="272" y="88" font-size="10.5" font-weight="700" fill="#dc2626">Biceps (Flexor): CONTRACTS</text>
   <text x="272" y="102" font-size="9.2" fill="var(--ink-2)">Pulls forearm upward via inelastic tendon</text>
-  <text x="268" y="142" font-size="9.5" font-weight="700" fill="#d97706">Tendon (muscle→bone)</text>
+  <text x="222" y="142" font-size="9.5" font-weight="700" fill="#d97706">Tendon (muscle→bone)</text>
   <!-- Triceps (relaxed extensor) -->
   <path d="M128 54 C106 86, 108 124, 128 156" fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
-  <text x="518" y="88" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">Triceps (Extensor): RELAXES</text>
-  <text x="518" y="103" text-anchor="middle" font-size="9.2" fill="var(--ink-2)">Stretched passively by biceps pull;</text>
-  <text x="518" y="117" text-anchor="middle" font-size="9.2" fill="var(--ink-2)">contracts later to straighten elbow</text>
+  <text x="566" y="88" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">Triceps (Extensor): RELAXES</text>
+  <text x="566" y="103" text-anchor="middle" font-size="9.2" fill="var(--ink-2)">Stretched passively by biceps pull;</text>
+  <text x="566" y="117" text-anchor="middle" font-size="9.2" fill="var(--ink-2)">contracts later to straighten elbow</text>
   <!-- Flexion motion arc -->
-  <path d="M368 164 Q388 134 366 108" fill="none" stroke="#ea580c" stroke-width="2.4"/>
-  <polygon points="362,114 364,102 373,110" fill="#ea580c"/>
+  <path d="M368 164 Q386 142 371 122" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <polygon points="367,125 366.8,115.5 375.5,119" fill="#ea580c"/>
   <text x="414" y="138" font-size="10" font-weight="700" fill="#ea580c">Flexion</text>
 </svg>`,
       caption:

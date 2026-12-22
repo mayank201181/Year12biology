@@ -32,7 +32,7 @@ const ABO_CROSSES = [
 const XLINK_TRAITS = [
   { name: "haemophilia", sym: "H" },
   { name: "red–green colour blindness", sym: "B" },
-  { name: "Duchenne muscular dystrophy", sym: "D" },
+  { name: "glucose-6-phosphate dehydrogenase (G6PD) deficiency", sym: "G" },
 ] as const;
 
 const punnettGenetics: Drill = {
@@ -64,7 +64,7 @@ const punnettGenetics: Drill = {
               ? `shows the dominant phenotype (${t.dom})`
               : `is heterozygous (\`${A}${a}\`)`;
         return {
-          prompt: `For autosomal ${t.name} (\`${A}\` dominant, \`${a}\` recessive), two parents with genotypes **${crossStr}** are crossed. What percentage (\`%\`) of offspring are expected to be an individual that ${targetText}?`,
+          prompt: `For autosomal ${t.name} (\`${A}\` dominant, \`${a}\` recessive), two parents with genotypes **${crossStr}** are crossed. Calculate the percentage probability (\`%\`) that one of their offspring ${targetText}.`,
           answer: { type: "number", value: pct, display: `${pct}%` },
           hint: `Draw the 2 × 2 Punnett grid for ${crossStr} and count how many of the 4 boxes match the target.`,
           solution: [
@@ -95,7 +95,7 @@ const punnettGenetics: Drill = {
 
     if (tier === 2) {
       if (rng.bool(0.55)) {
-        const t = rng.pick(RECESSIVE_TRAITS);
+        const t = rng.pick(RECESSIVE_TRAITS.slice(3)); // plants and animals only: one couple has no 480 children
         const A = t.sym;
         const a = t.sym.toLowerCase();
         const N = rng.pick([40, 60, 80, 100, 120, 160, 200, 240, 280, 320, 360, 400, 480]);
@@ -197,7 +197,7 @@ const punnettGenetics: Drill = {
         traps: [
           {
             spec: { type: "number", value: mult / 2 },
-            feedback: "Because all individuals in the cohort are already known to be unaffected (dominant phenotype), `aa` is excluded — leaving 2/3 carriers, not 1/2!",
+            feedback: `Because all individuals in the cohort are already known to be unaffected (dominant phenotype), \`${a}${a}\` is excluded — leaving 2/3 carriers, not 1/2!`,
           },
         ],
         hint: `Among unaffected offspring of \`${A}${a} × ${A}${a}\`, the ratio of \`${A}${A}\` : \`${A}${a}\` is 1 : 2 (so 2/3 are carriers).`,
@@ -514,7 +514,7 @@ const reproductionHomeostasis: Drill = {
             ],
           };
         }
-        const g = roundTo(rng.int(27, 39) / 10, 1);
+        const g = roundTo(rng.int(34, 44) / 10, 1);
         return {
           prompt: `A healthy athlete's blood glucose drops to **${num(g)} mmol dm⁻³** ${fastCtx}. State the **hormone** secreted by pancreatic α cells to restore the setpoint.`,
           answer: { type: "text", accept: ["glucagon"], display: "Glucagon" },
@@ -624,7 +624,7 @@ const reproductionHomeostasis: Drill = {
       const reabPct = roundTo(100 - unreabPct, 1);
       const urine = roundTo((gfr * unreabPct) / 100, 2);
       return {
-        prompt: `A patient's kidneys form glomerular filtrate at **${gfr} cm³ min⁻¹**. Along the nephron and collecting duct, **${num(reabPct)}%** of the filtrate volume is reabsorbed. Calculate the urine production rate in **cm³ min⁻¹** (to 2 d.p.).`,
+        prompt: `[HL] A patient's kidneys form glomerular filtrate at **${gfr} cm³ min⁻¹**. Along the nephron and collecting duct, **${num(reabPct)}%** of the filtrate volume is reabsorbed. Calculate the urine production rate in **cm³ min⁻¹** (to 2 d.p.).`,
         answer: { type: "number", value: urine, tolerance: 0.02, display: `${num(urine)}` },
         traps: [
           {
@@ -650,7 +650,7 @@ const reproductionHomeostasis: Drill = {
       const f2 = roundTo(gfr * g2, 1);
       const e2 = roundTo(f2 - tmax, 1);
       return {
-        prompt: `In an untreated diabetic patient, GFR is **${gfr} cm³ min⁻¹** and plasma glucose is **${num(g2)} mg cm⁻³**. If PCT Na⁺-glucose cotransporters saturate at **${tmax} mg min⁻¹**, calculate the rate of urinary glucose excretion (**mg min⁻¹**).`,
+        prompt: `[HL] In an untreated diabetic patient, GFR is **${gfr} cm³ min⁻¹** and plasma glucose is **${num(g2)} mg cm⁻³**. If PCT Na⁺-glucose cotransporters saturate at **${tmax} mg min⁻¹**, calculate the rate of urinary glucose excretion (**mg min⁻¹**).`,
         answer: { type: "number", value: e2, tolerance: 0.2, display: `${num(e2)}` },
         hint: `Filtered glucose load = GFR × plasma glucose; subtract the PCT transport maximum (${tmax}).`,
         solution: [
@@ -660,7 +660,7 @@ const reproductionHomeostasis: Drill = {
       };
     }
     return {
-      prompt: `In an untreated diabetic patient, GFR is **${gfr} cm³ min⁻¹** and plasma glucose is **${num(gluc)} mg cm⁻³**. If PCT Na⁺-glucose cotransporters saturate at **${tmax} mg min⁻¹**, calculate the rate of urinary glucose excretion (**mg min⁻¹**).`,
+      prompt: `[HL] In an untreated diabetic patient, GFR is **${gfr} cm³ min⁻¹** and plasma glucose is **${num(gluc)} mg cm⁻³**. If PCT Na⁺-glucose cotransporters saturate at **${tmax} mg min⁻¹**, calculate the rate of urinary glucose excretion (**mg min⁻¹**).`,
       answer: { type: "number", value: exc, tolerance: 0.2, display: `${num(exc)}` },
       hint: `Filtered glucose load = GFR × plasma glucose; subtract the PCT transport maximum (${tmax}).`,
       solution: [
@@ -674,11 +674,11 @@ const reproductionHomeostasis: Drill = {
 // =============================================================================
 // 5. SL — BIOMAGNIFICATION, ALBEDO & CLIMATE FEEDBACKS (Level 2, SL Sprint)
 // =============================================================================
-const TOXINS = ["DDT", "methylmercury", "PCBs", "dieldrin", "persistent microplastics"] as const;
+const TOXINS = ["DDT", "methylmercury", "PCBs", "dieldrin"] as const;
 const CHAINS = [
   ["phytoplankton", "zooplankton", "small fish", "tuna"],
   ["algae", "krill", "herring", "harbour seal"],
-  ["phytoplankton", "mussels", "crab", "osprey"],
+  ["phytoplankton", "mussels", "crab", "sea otter"],
   ["aquatic plants", "mayfly larvae", "minnow", "heron"],
 ] as const;
 
@@ -698,7 +698,7 @@ const biomagnificationClimate: Drill = {
         const bmf = rng.pick([200, 400, 500, 800, 1000, 1500, 2000, 2500, 4000, 5000]);
         const top = clean(base * bmf);
         return {
-          prompt: `In a wetland food web, ${chain[0]} contain **${num(base)} ppm** of ${toxin}, whereas apex ${chain[3]} tissue contains **${num(top)} ppm**. Calculate the overall biomagnification factor (**BMF**).`,
+          prompt: `In an aquatic food web, ${chain[0]} contain **${num(base)} ppm** of ${toxin}, whereas apex ${chain[3]} tissue contains **${num(top)} ppm**. Calculate the overall biomagnification factor (**BMF**).`,
           answer: { type: "number", value: bmf, display: `${bmf}` },
           hint: `BMF = predator concentration ÷ producer concentration.`,
           solution: [`{{BMF = ${num(top)} / ${num(base)} = ${bmf}}}.`],

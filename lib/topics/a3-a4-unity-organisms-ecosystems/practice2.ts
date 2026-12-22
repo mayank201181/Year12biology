@@ -23,7 +23,7 @@ export const morePapers: Paper[] = [
           "Under binomial nomenclature, the genus name is written first with a capitalised initial letter followed by the species epithet entirely in lowercase, and both words are italicised in print (or underlined when handwritten). Sharing the genus *Pan* indicates that chimpanzees and bonobos are more closely related to each other than to organisms classified in different genera.",
         markScheme: [
           {
-            point: "States formatting rules: capitalised genus followed by lowercase species epithet, italicised in print (or underlined by hand).",
+            point: "Gives any two formatting rules: genus first, with a capital letter / species name all in lower case / both words in italics in print (underlined by hand).",
             keywords: ["capitalised", "lowercase", "italicised", "underlined"],
           },
           {
@@ -32,7 +32,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Capitalising both words (*Pan Troglodytes*) or forgetting to state that names must be italicised/underlined; also claiming shared genus means identical species.",
+          "Capitalising both words (*Pan Troglodytes*), or giving only one rule when two are asked for; also claiming shared genus means identical species.",
         hints: [
           "Recall the exact capitalisation and styling (print vs handwriting) of Genus and species epithet.",
         ],
@@ -107,7 +107,7 @@ export const morePapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-p3-q04",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "diversity-genomes-karyograms",
         marks: 3,
@@ -307,7 +307,7 @@ export const morePapers: Paper[] = [
             keywords: ["minimum", "cannot", "impossible", ">= 1", "greater than or equal"],
           },
           {
-            point: "Diagnoses the exact error: inverted the fraction (computed {{Σ n(n - 1) / N(N - 1)}} = {{1 / 4.8}} rather than {{N(N - 1) / Σ n(n - 1)}}).",
+            point: "Diagnoses the exact error: inverted the fraction (computed {{(Σ n(n - 1)) / (N(N - 1))}} = {{1 / 4.8}} rather than {{(N(N - 1)) / (Σ n(n - 1))}}).",
             keywords: ["inverted", "reciprocal", "1 / 4.8", "flipped", "upside down"],
           },
         ],
@@ -396,11 +396,11 @@ export const morePapers: Paper[] = [
             keywords: ["food web", "natural", "intact", "behaviour"],
           },
           {
-            point: "Identifies practical limitation 1: ongoing vulnerability to edge effects, invasive species, poaching, or weak enforcement/funding.",
+            point: "First practical limitation. Any one of: edge effects / invasive species / poaching / weak enforcement or short funding / conflict between wildlife and people / climate change.",
             keywords: ["edge effect", "poaching", "enforcement", "funding", "invasive"],
           },
           {
-            point: "Identifies practical limitation 2: human-wildlife conflict (near farms/cities) or shifting abiotic envelopes from climate change.",
+            point: "Second, different practical limitation from the same list.",
             keywords: ["conflict", "climate change", "human-wildlife", "urban", "farm"],
           },
         ],
@@ -461,12 +461,12 @@ export const morePapers: Paper[] = [
           "Mitochondrial *COI* (cytochrome c oxidase I) works as an animal DNA barcode because its substitution rate hits an optimal balance: it mutates fast enough to create reliable sequence differences between closely related animal species yet slowly enough to stay nearly constant among individuals of the same species. Comparing a short *COI* sequence against curated reference databases allows rapid identification of damaged tissues, larvae, and morphologically identical cryptic species. Because plant mitochondrial DNA evolves too slowly, botanists instead barcode plants using standardised chloroplast genes such as *rbcL* and *matK*.",
         markScheme: [
           {
-            point: "Explains *COI* mutation-rate balance: mutates fast enough to separate closely related species yet slowly enough to remain uniform within a species.",
-            keywords: ["fast enough", "slowly enough", "closely related", "within"],
+            point: "*COI* mutates fast enough for closely related species to have clearly different sequences.",
+            keywords: ["fast enough","closely related"],
           },
           {
-            point: "Explains practical application: matched against reference databases to identify cryptic species, larvae, or tissue fragments.",
-            keywords: ["reference", "database", "cryptic", "damaged", "larvae"],
+            point: "*COI* mutates slowly enough for members of one species to have almost the same sequence (so a sample can be matched to a reference database). Also accept another valid reason, e.g. every animal has it / there are many copies per cell.",
+            keywords: ["slowly enough","same species","reference"],
           },
           {
             point: "Names the standardised plant chloroplast barcoding genes *rbcL* and *matK*.",
@@ -725,7 +725,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain how temporal isolation drove sympatric speciation between *Howea forsteriana* and *Howea belmoreana* palms on Lord Howe Island.",
         modelAnswer:
-          "Both palm populations inhabit tiny Lord Howe Island well within wind-pollination distance of one another, meaning no physical geographical barrier ever separated them, so their divergence is sympatric rather than allopatric. Colonising two contrasting local substrates—alkaline calcareous soils versus acidic volcanic soils—altered plant physiology and shifted peak flowering times between the two palm subpopulations by roughly six weeks. Because pollen release and stigma receptivity no longer overlapped seasonally, cross-pollination ceased and gene flow was halted by temporal reproductive isolation. Independent random mutations, genetic drift, and differential natural selection for each soil type subsequently diverged their gene pools until complete reproductive isolation established two distinct species.",
+          "Both palm populations inhabit tiny Lord Howe Island well within wind-pollination distance of one another, meaning no physical geographical barrier ever separated them, so their divergence is sympatric rather than allopatric. Colonising two contrasting local substrates—alkaline calcareous soils versus acidic volcanic soils—altered plant physiology and shifted peak flowering times between the two palm subpopulations by roughly six weeks. Because pollen release in one species now hardly overlapped with receptive stigmas in the other, cross-pollination almost ceased and gene flow was halted by temporal reproductive isolation. Independent random mutations, genetic drift, and differential natural selection for each soil type subsequently diverged their gene pools until complete reproductive isolation established two distinct species.",
         markScheme: [
           {
             point: "Establishes sympatric setting: both populations coexist on the same small island within wind-pollination range without a physical barrier.",
@@ -736,7 +736,7 @@ export const morePapers: Paper[] = [
             keywords: ["calcareous", "volcanic", "six weeks", "6 weeks", "soil"],
           },
           {
-            point: "Links non-overlapping flowering seasons to stopped cross-pollination and halted gene flow (temporal barrier).",
+            point: "Links the different flowering times to little or no cross-pollination, so gene flow stops (temporal barrier).",
             keywords: ["cross-pollination", "gene flow", "non-overlapping", "halted"],
           },
           {
@@ -918,11 +918,11 @@ export const morePapers: Paper[] = [
             keywords: ["recalcitrant", "dipterocarp", "desiccat", "die"],
           },
           {
-            point: "Captive-breeding limitation 1: high financial cost per species and small founder sizes risking genetic bottlenecks.",
+            point: "First limitation of captive breeding. Any one of: high cost per species / few founders, so genetic bottleneck or inbreeding / loss of wild foraging or predator-avoidance behaviour / cannot conserve the ecosystem, food web or co-evolution.",
             keywords: ["expensive", "bottleneck", "founder"],
           },
           {
-            point: "Captive-breeding limitation 2: loss of wild foraging/predator-avoidance behaviours and failure to conserve intact ecosystems, food webs, or co-evolution.",
+            point: "Second, different limitation of captive breeding from the same list.",
             keywords: ["foraging", "predator-avoidance", "intact ecosystem", "co-evolution", "food web"],
           },
           {

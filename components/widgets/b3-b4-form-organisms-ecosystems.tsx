@@ -458,7 +458,7 @@ function SarcomereContractionLab() {
 
   // Visual cross-bridge head tilt depends on step
   const headEngaged = step === "bind" || step === "power" || (mode === "rigor" && (step === "detach" || step === "recock"));
-  const headTilt = step === "power" || (mode === "rigor" && step !== "ca") ? 7 : -7;
+  const headTilt = step === "power" || step === "detach" || (mode === "rigor" && step === "recock") ? 7 : -7;
   const info = STEP_INFO[step];
   const isRigorBlocked = mode === "rigor" && (step === "detach" || step === "recock");
 
@@ -544,13 +544,9 @@ function SarcomereContractionLab() {
               <g key={`actin-${y}`}>
                 <line x1={zLeft} x2={actinLeftEnd} y1={y} y2={y} stroke="#0284c7" strokeWidth={4} strokeLinecap="round" />
                 <line x1={actinRightStart} x2={zRight} y1={y} y2={y} stroke="#0284c7" strokeWidth={4} strokeLinecap="round" />
-                {/* Ca2+ ions glowing on troponin during active Ca/bind/power steps */}
-                {step !== "recock" ? (
-                  <>
-                    <circle cx={zLeft + 92} cy={y - 5} r={2.5} fill="#eab308" />
-                    <circle cx={zRight - 92} cy={y - 5} r={2.5} fill="#eab308" />
-                  </>
-                ) : null}
+                {/* Ca2+ stays on troponin for the whole cross-bridge cycle: it leaves only when the muscle relaxes */}
+                <circle cx={zLeft + 92} cy={y - 5} r={2.5} fill="#eab308" />
+                <circle cx={zRight - 92} cy={y - 5} r={2.5} fill="#eab308" />
               </g>
             ))}
 
@@ -570,7 +566,7 @@ function SarcomereContractionLab() {
                 {[-106, -78, -50, 50, 78, 106].map((offset) => {
                   const hx = cx + offset;
                   const dir = offset < 0 ? -1 : 1;
-                  const tipShift = headTilt * dir;
+                  const tipShift = -headTilt * dir; // cocked heads lean towards the Z-line; the power stroke swings them, and the actin, towards the M-line
                   const reach = headEngaged ? 17 : 10;
                   return (
                     <g key={`hd-${y}-${offset}`}>

@@ -119,14 +119,14 @@ export const morePapers: Paper[] = [
         question:
           "Outline **two** causes of random DNA base changes (naming at least one physical or chemical mutagen), and contrast the translational impact of a **nonsense substitution** with a **single-base insertion**. [3]",
         hints: [
-          "Include spontaneous replication errors plus a named mutagen such as UV light (thymine dimers), X-rays/gamma rays, tobacco tar, or benzene.",
+          "For example, give replication errors plus a named mutagen such as UV light (thymine dimers), X-rays/gamma rays, tobacco tar, or benzene.",
           "Contrast introducing an early stop codon (`UAA`/`UAG`/`UGA`) with shifting the entire downstream reading frame.",
         ],
         modelAnswer:
           "Permanent sequence errors arise spontaneously during DNA replication or from external mutagens such as ultraviolet light forming thymine dimers, ionizing X-rays, or mutagenic chemicals like benzene and tobacco tar. A nonsense change converts an amino-acid triplet into a premature stop codon (UAA, UAG, or UGA), causing early termination and a truncated polypeptide. In contrast, adding one extra nucleotide shifts every downstream reading frame (frameshift), altering subsequent amino acids along the chain and often generating a premature stop further along.",
         markScheme: [
           {
-            point: "Names spontaneous DNA replication errors and a valid mutagen (e.g., UV light / thymine dimers, X-rays/gamma rays, benzene, tobacco tar).",
+            point: "Names two valid causes, at least one of them a mutagen (e.g. errors in DNA replication or repair, UV light, X-rays/gamma rays, benzene, tobacco tar).",
             keywords: ["thymine dimers", "x-rays", "benzene", "tobacco tar"],
           },
           {
@@ -259,7 +259,7 @@ export const morePapers: Paper[] = [
           { band: "3–4", marks: [3, 4], descriptor: "Accurately distinguishes Meiosis I vs II gamete outcomes, traces 24 + 23 = 47 fertilization, and notes the maternal-age correlation." },
         ],
         commonError:
-          "Claiming non-disjunction happens during somatic mitosis or stating that both Meiosis I and Meiosis II failures produce zero normal haploid gametes.",
+          "Putting the error in the parent's body cells (somatic mitosis) instead of in meiosis, or stating that both Meiosis I and Meiosis II failures produce zero normal haploid gametes.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-p3-q08",
@@ -533,14 +533,14 @@ export const morePapers: Paper[] = [
           "Explain what a targeted knockout (e.g., via CRISPR–Cas9) does to a locus and what researchers observe afterward.",
         ],
         modelAnswer:
-          "Random replication errors and mutagen hits still occur across these loci, yet histones, rRNA, and embryonic patterning factors execute indispensable structural and developmental functions such as nucleosome packaging and ribosome catalysis. Consequently, nearly every non-silent base change severely impairs survival or fertility and is rapidly eliminated by purifying selection. To confirm a conserved gene's exact function, scientists engineer a targeted knockout—often using CRISPR–Cas9—to inactivate the locus and identify its physiological role from the specific trait or pathway lost.",
+          "Random replication errors and mutagen hits still occur across these loci, yet histones, rRNA, and embryonic patterning factors execute indispensable structural and developmental functions such as nucleosome packaging and ribosome catalysis. Consequently, nearly every non-silent base change severely impairs survival or fertility and is rapidly eliminated by purifying selection. A second hypothesis is that these sequences mutate at a slower rate. To confirm a conserved gene's exact function, scientists engineer a targeted knockout—often using CRISPR–Cas9—to inactivate the locus and identify its physiological role from the specific trait or pathway lost.",
         markScheme: [
           {
             point: "Mutations still occur randomly, but histones, rRNA, and HOX products perform essential cellular or developmental functions.",
             keywords: ["nucleosome", "indispensable", "essential"],
           },
           {
-            point: "Nearly any change impairs fitness/survival and is removed by purifying (stabilizing) selection.",
+            point: "Nearly any change impairs fitness/survival and is removed by purifying (stabilizing) selection (also accept the second hypothesis: these sequences mutate at a slower rate).",
             keywords: ["purifying selection", "eliminated"],
           },
           {
@@ -549,7 +549,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing that highly conserved genes are physically shielded from mutagens or never mutate, rather than explaining that deleterious mutations are removed by purifying selection.",
+          "Writing that highly conserved genes never mutate. A slower mutation rate is a hypothesis you may use, but mutations still happen, and harmful ones are removed by purifying selection.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-p4-q04",
@@ -678,7 +678,7 @@ export const morePapers: Paper[] = [
           { band: "3–4", marks: [3, 4], descriptor: "Integrates mitotic methyltransferase maintenance, totipotency erasure, reprogramming escape, and reciprocal lion/tiger growth imprints." },
         ],
         commonError:
-          "Claiming ligers and tigons differ in chromosome number or DNA species composition—both carry identical 50% lion and 50% tiger nuclear sets, differing strictly in parent-of-origin imprinting.",
+          "Claiming ligers and tigons differ in chromosome number or DNA species composition—both carry identical 50% lion and 50% tiger nuclear sets, so the size difference comes from parent-of-origin imprinting.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-p4-q07",
@@ -690,13 +690,13 @@ export const morePapers: Paper[] = [
         strategy: "Quantitative CpG analysis & epigenetic drug mechanism",
         marks: 4,
         question:
-          "In a melanoma cell culture, the tumour suppressor gene *RB1* carries zero DNA sequence mutations, yet **39 out of 50** promoter CpG cytosines are methylated and surrounding histone tails are hypoacetylated. Calculate the **percentage CpG methylation**, explain why *RB1* is transcriptionally silent, and predict the mechanism by which an **HDAC inhibitor** or **DNMT inhibitor** could restore *RB1* expression. [4]",
+          "In a melanoma cell culture, the tumour suppressor gene *RB1* carries zero DNA sequence mutations, yet **39 out of 50** promoter CpG cytosines are methylated and surrounding histone tails are hypoacetylated. Calculate the **percentage CpG methylation**, explain why *RB1* is transcriptionally silent, and predict the mechanism by which an **HDAC inhibitor** used together with a **DNMT inhibitor** could restore *RB1* expression. [4]",
         hints: [
           "Convert 39 out of 50 into a percentage: {{(39 / 50) * 100}}.",
           "Connect methylated cytosines + positive unacetylated lysines to heterochromatin, then explain how blocking deacetylases (HDAC) or methyltransferases (DNMT) opens euchromatin.",
         ],
         modelAnswer:
-          "The promoter is (39 ÷ 50) × 100 = 78% methylated. Heavy cytosine methylation recruits chromatin-condensing complexes while unacetylated, positively charged lysine tails bind tightly to the negatively charged DNA phosphate backbone, compacting the locus into dense heterochromatin that blocks transcription factors and RNA polymerase. Treating dividing cells with a histone deacetylase (HDAC) inhibitor preserves neutral acetyl groups on histone lysines, weakening electrostatic attraction to DNA and opening accessible euchromatin; alternatively, a DNA methyltransferase (DNMT) inhibitor stops methyl tags from being copied onto daughter strands. Either intervention relieves silencing and restores functional tumour suppressor transcription to re-establish cell-cycle braking.",
+          "The promoter is (39 ÷ 50) × 100 = 78% methylated. Heavy cytosine methylation recruits chromatin-condensing complexes while unacetylated, positively charged lysine tails bind tightly to the negatively charged DNA phosphate backbone, compacting the locus into dense heterochromatin that blocks transcription factors and RNA polymerase. Treating dividing cells with a histone deacetylase (HDAC) inhibitor preserves neutral acetyl groups on histone lysines, weakening electrostatic attraction to DNA and opening accessible euchromatin; at the same time, a DNA methyltransferase (DNMT) inhibitor stops methyl tags from being copied onto daughter strands, so promoter methylation falls. Together these changes relieve silencing and restore functional tumour suppressor transcription to re-establish cell-cycle braking.",
         markScheme: [
           {
             point: "Correctly calculates percentage CpG methylation = 78%.",

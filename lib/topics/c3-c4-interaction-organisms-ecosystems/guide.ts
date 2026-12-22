@@ -13,15 +13,15 @@ export const guide: TopicGuide = {
   guide: [
     {
       id: "integration-body-systems",
-      heading: "C3.1 Nervous & Hormonal Coordination & Plant Tropisms",
+      heading: "C3.1 Nervous & Hormonal Coordination, plus Plant Tropisms [HL]",
       level: "SL",
       discovery: {
         problem:
           "You accidentally brush a boiling kettle and snatch your hand away *before* you even register the stinging pain. Meanwhile, on the windowsill next to the kettle, a basil seedling silently bends toward the morning sun—despite having no brain, no nerves, and no muscles. How can an animal react faster than conscious thought, and how can a plant move without a single muscle fibre?",
         idea:
-          "The hand withdrawal bypasses the cerebral cortex completely via a three-neuron **spinal reflex arc**, routing sensory input straight through a spinal relay neuron to motor effectors in ~30 ms while a parallel ascending signal informs the brain afterwards. The plant bends by **differential cell elongation**: unilateral blue light redistributes the hormone **auxin (IAA)** to the shaded side of the shoot, loosening cell walls there so shaded cells elongate faster than illuminated cells.",
+          "The hand withdrawal bypasses the cerebral cortex completely via a three-neuron **spinal reflex arc**, routing sensory input straight through a spinal relay neuron to motor effectors within about a tenth of a second, while a parallel ascending signal informs the brain afterwards. **[HL]** The plant bends by **differential cell elongation**: unilateral blue light redistributes the hormone **auxin (IAA)** to the shaded side of the shoot, loosening cell walls there so shaded cells elongate faster than illuminated cells.",
       },
-      body: `Multicellular organisms integrate internal and external signals through two complementary animal systems—the **nervous system** (fast, millisecond electrical impulses along specific axons, short-lived localized effects) and the **endocrine system** (slower blood-borne chemical hormones targeting distant cells with complementary receptors, longer-lasting widespread effects)—while plants coordinate growth through mobile phytohormones such as **auxin** and **ethylene**.
+      body: `Multicellular organisms integrate internal and external signals through two complementary animal systems—the **nervous system** (fast, millisecond electrical impulses along specific axons, short-lived localized effects) and the **endocrine system** (slower blood-borne chemical hormones targeting distant cells with complementary receptors, longer-lasting widespread effects)—while plants coordinate growth through mobile phytohormones (an HL topic) such as **auxin** and **ethylene**.
 
 ### 1. CNS, PNS & the Spinal Reflex Arc
 - **Central Nervous System (CNS)**: Brain and spinal cord (integrates sensory data and coordinates output).
@@ -36,13 +36,13 @@ export const guide: TopicGuide = {
 - **Cerebellum**: Coordinates unconscious balance, posture, and smooth fine-motor execution by comparing intended movement with proprioceptive feedback.
 - **Medulla oblongata**: Autonomic control centre regulating **heart rate** and **ventilation rate** via negative feedback:
   - During exercise, cellular respiration releases CO₂ into blood plasma (CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻), lowering blood pH.
-  - **Chemoreceptors** in the carotid bodies, aortic bodies, and medulla detect the pH drop (elevated CO₂); **baroreceptors** in the carotid sinus and aortic arch monitor arterial blood pressure.
+  - **Chemoreceptors** in the carotid bodies, aortic bodies, and medulla detect the pH drop (elevated CO₂), and those in the carotid and aortic bodies also monitor O₂; **baroreceptors** in the carotid sinus and aortic arch monitor arterial blood pressure.
   - The medulla sends impulses down the **sympathetic cardiac accelerator nerve** (releasing noradrenaline at the sinoatrial node, increasing heart rate) and increases firing frequency to the diaphragm and external intercostal muscles (raising ventilation rate and tidal depth). Once blood CO₂ normalizes, **parasympathetic vagus nerve** impulses (releasing acetylcholine) slow the SA node.
 - **Hypothalamus & Pituitary Gland**: The hypothalamus links nervous and endocrine control. Its neurosecretory cells release hormones into a tiny portal capillary bed controlling the **anterior pituitary** (e.g., TSH, FSH, LH), and extend axons directly into the **posterior pituitary** to secrete ADH and oxytocin.
 - **Melatonin & Circadian Rhythms**: The **pineal gland** secretes melatonin in darkness (regulated by light-sensitive retinal ganglion cells signalling the **suprachiasmatic nucleus, SCN**, in the hypothalamus). Melatonin induces drowsiness and synchronizes the ~24-hour sleep–wake cycle; bright blue light at night suppresses melatonin secretion, and rapid time-zone shifts cause **jet lag** until the SCN re-entrains.
 - **Epinephrine (Adrenaline)**: Secreted by the **adrenal medulla** upon sympathetic stimulation during threat or intense exercise. It elevates heart rate and stroke volume, dilates bronchioles and skeletal-muscle arterioles, constricts gut arterioles, and stimulates hepatic glycogenolysis to raise blood glucose.
 
-### 3. Plant Phototropism & Auxin (IAA)
+### 3. [HL] Plant Phototropism & Auxin (IAA)
 Shoot tips detect unilateral blue light using **phototropin** receptors. The plant hormone **auxin (indole-3-acetic acid, IAA)** is synthesized in the shoot apical meristem and transported downward (basipetally). Under unilateral illumination, auxin accumulates on the **shaded side** of the stem, where it promotes faster cell elongation than on the illuminated side—curving the shoot *toward* light (**positive phototropism**). Conversely, in roots, high auxin concentrations *inhibit* cell elongation, causing the lower side of a horizontal root to elongate less so the root bends *downward* (**positive gravitropism**).
 
 ### 4. [HL] PIN3 Auxin Efflux, Acid-Growth Wall Loosening & Ethylene Positive Feedback
@@ -57,7 +57,7 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <!-- Spinal cord cross-section -->
   <ellipse cx="220" cy="112" rx="74" ry="50" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
   <path d="M188 86 C205 94 210 105 220 105 C230 105 235 94 252 86 C258 98 250 108 242 112 C250 116 258 128 250 139 C235 132 230 121 220 121 C210 121 205 132 190 139 C182 128 190 116 198 112 C190 108 182 98 188 86 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
-  <text x="220" y="176" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#475569">Spinal cord (grey &amp; white matter)</text>
+  <text x="250" y="176" font-family="sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">Spinal cord (grey &amp; white matter)</text>
   <!-- Pain stimulus / skin receptor -->
   <rect x="20" y="54" width="70" height="36" rx="7" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
   <text x="55" y="70" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#991b1b">Hot Stimulus</text>
@@ -66,15 +66,15 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <path d="M90 72 L135 72 C158 72 172 82 196 96" fill="none" stroke="#2563eb" stroke-width="2.5"/>
   <circle cx="138" cy="64" r="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
   <text x="138" y="49" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#1d4ed8">Dorsal root ganglion</text>
-  <text x="122" y="88" font-family="sans-serif" font-size="9" font-weight="700" fill="#1d4ed8">Sensory</text>
+  <text x="102" y="88" font-family="sans-serif" font-size="9" font-weight="700" fill="#1d4ed8">Sensory</text>
   <!-- Relay neuron (purple) -->
   <path d="M198 98 C206 108 206 116 199 124" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
   <circle cx="204" cy="111" r="4" fill="#7c3aed"/>
-  <text x="248" y="114" font-family="sans-serif" font-size="9" font-weight="700" fill="#6d28d9">Relay</text>
+  <text x="193" y="114" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="end" fill="#6d28d9">Relay</text>
   <!-- Ascending tract to brain -->
   <path d="M204 104 L204 42" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 2"/>
   <polygon points="204,36 200,44 208,44" fill="#64748b"/>
-  <text x="253" y="46" font-family="sans-serif" font-size="9" fill="#475569">To brain (pain perceived)</text>
+  <text x="212" y="46" font-family="sans-serif" font-size="9" fill="#475569">To brain (pain perceived)</text>
   <!-- Motor neuron (green) via ventral root -->
   <path d="M198 126 C172 142 156 196 104 202" fill="none" stroke="#15803d" stroke-width="2.5"/>
   <polygon points="94,202 105,197 105,207" fill="#15803d"/>
@@ -82,11 +82,11 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <!-- Effector muscle -->
   <rect x="20" y="184" width="74" height="36" rx="7" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
   <text x="57" y="200" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#14532d">Effector</text>
-  <text x="57" y="213" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#166534">Muscle contracts</text>
-  <text x="170" y="250" font-family="sans-serif" font-size="9.5" text-anchor="middle" fill="#334155">Fast (~30 ms), involuntary; bypasses conscious cortex</text>
+  <text x="57" y="213" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#166534">Muscle contracts</text>
+  <text x="170" y="250" font-family="sans-serif" font-size="9.5" text-anchor="middle" fill="#334155">Fast (about 0.1 s), involuntary; bypasses conscious cortex</text>
 
   <!-- RIGHT PANEL: PHOTOTROPISM & AUXIN -->
-  <text x="488" y="26" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">B. Shoot Phototropism &amp; Auxin [SL/HL]</text>
+  <text x="488" y="26" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">B. Shoot Phototropism &amp; Auxin [HL]</text>
   <!-- Sun & light arrows -->
   <circle cx="378" cy="68" r="14" fill="#fde047" stroke="#ca8a04" stroke-width="1.8"/>
   <line x1="396" y1="68" x2="438" y2="78" stroke="#d97706" stroke-width="2"/>
@@ -122,7 +122,7 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <text x="488" y="250" font-family="sans-serif" font-size="9.5" text-anchor="middle" fill="#334155">Differential elongation bends shoot toward light</text>
 </svg>`,
       diagramCaption:
-        "Left: Three-neuron spinal pain-withdrawal reflex arc bypassing conscious processing. Right: Unilateral blue light redirects auxin (IAA) to the shaded side via PIN3 efflux pumps [HL], promoting faster cell elongation and positive phototropism.",
+        "Left: Three-neuron spinal pain-withdrawal reflex arc bypassing conscious processing. Right [HL]: Unilateral blue light redirects auxin (IAA) to the shaded side via PIN3 efflux pumps, promoting faster cell elongation and positive phototropism.",
       workedExamples: [
         {
           title: "Autonomic Regulation & Cardiac Output During Exercise",
@@ -158,21 +158,21 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
       ],
       keyPoints: [
         "Spinal reflex arc pathway: stimulus → receptor → sensory neuron (dorsal root) → relay neuron (spinal grey matter) → motor neuron (ventral root) → effector.",
-        "Medulla oblongata regulates heart rate and ventilation rate primarily in response to blood CO₂/pH detected by chemoreceptors, NOT directly to low O₂.",
+        "Medulla oblongata regulates heart rate and ventilation rate primarily in response to blood CO₂/pH detected by chemoreceptors. Chemoreceptors also monitor O₂, but low O₂ becomes a strong stimulus only when it falls a long way.",
         "Melatonin (pineal gland) is secreted in darkness and inhibited by light via the SCN, synchronizing circadian rhythms.",
-        "Auxin (IAA) promotes cell elongation in shoots (higher on shaded side → bends toward light) but inhibits elongation at high concentrations in roots.",
+        "[HL] Auxin (IAA) promotes cell elongation in shoots (higher on shaded side → bends toward light) but inhibits elongation at high concentrations in roots.",
         "[HL] PIN3 efflux carriers redistribute IAA laterally; auxin activates plasma-membrane H⁺ pumps, acidifying cell walls so expansins loosen cellulose microfibrils.",
         "[HL] Ethylene drives climacteric fruit ripening via a self-amplifying positive feedback loop.",
       ],
       whyItWorks:
-        "Separation of fast reflex circuits (local spinal loops) from slower endocrine coordination (hypothalamus–pituitary–adrenal/pineal axes) balances survival speed against energy-efficient whole-body homeostasis. In plants, decoupling light perception (apical tip) from mechanical growth (elongation zone below) via a diffusible chemical messenger (auxin) solves directional movement without nerves or muscles.",
+        "Separation of fast reflex circuits (local spinal loops) from slower endocrine coordination (hypothalamus–pituitary–adrenal/pineal axes) balances survival speed against energy-efficient whole-body homeostasis. [HL] In plants, decoupling light perception (apical tip) from mechanical growth (elongation zone below) via a diffusible chemical messenger (auxin) solves directional movement without nerves or muscles.",
       strategies: [
         "Trace every reflex-arc question in strict order: Receptor → Sensory (Dorsal) → Relay (CNS) → Motor (Ventral) → Effector.",
         "When explaining exercise heart/breathing increases, always link CO₂ → carbonic acid → H⁺ → pH drop → chemoreceptors → medulla oblongata → autonomic nerves.",
-        "In phototropism diagrams, locate the shaded side first: in shoots, shaded side = more auxin = longer cells = bends toward light.",
+        "[HL] In phototropism diagrams, locate the shaded side first: in shoots, shaded side = more auxin = longer cells = bends toward light.",
       ],
       thinkDeeper:
-        "Why do athletes experience a temporary overshoot in breathing rate even *before* blood CO₂ rises at the starting blocks? Anticipatory motor cortex commands (" +
+        "Why do athletes experience a rise in breathing rate even *before* blood CO₂ rises at the starting blocks? Anticipatory motor cortex commands (" +
         "central command) and epinephrine secretion prime the medulla ahead of metabolic demand—a feed-forward mechanism complementing negative feedback.",
     },
 
@@ -216,7 +216,7 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
 - **HIV & AIDS**: HIV is a retrovirus that specifically infects and destroys **CD4⁺ helper T-cells**. As T_H counts fall over years, B-cells and cytotoxic T-cells can no longer be effectively activated → progressive immunodeficiency (**AIDS**), leaving patients vulnerable to opportunistic infections.
 - **Antibiotics vs Viruses**: Antibiotics inhibit **prokaryotic-specific** targets (e.g., penicillin blocks peptidoglycan cell-wall cross-linking; tetracyclines/streptomycin block bacterial 70S ribosomes). Viruses are acellular obligate parasites with no cell wall, no ribosomes, and no independent metabolism—so antibiotics have **zero effect** on viral infections.
 - **Antimicrobial Resistance (AMR)**: Arises by **Darwinian natural selection**, NOT because bacteria "learn" to resist. Pre-existing random mutations (or resistance genes transferred on plasmids via conjugation) confer survival in the presence of an antibiotic. Over-prescription, incomplete courses, and routine agricultural use kill susceptible cells, allowing resistant strains (e.g., MRSA, MDR-TB) to dominate.
-- **Zoonotic diseases**: Infectious diseases naturally transmissible from vertebrate animals to humans (e.g., rabies, Ebola, influenza, SARS-CoV-2, bovine tuberculosis), often emerging where deforestation or intensive livestock farming increases human–wildlife contact.`,
+- **Zoonotic diseases**: Infectious diseases naturally transmissible from vertebrate animals to humans (e.g., rabies, Ebola, influenza, COVID-19, bovine tuberculosis), often emerging where deforestation or intensive livestock farming increases human–wildlife contact.`,
       diagram: `<svg viewBox="0 0 640 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual diagram showing the blood clotting cascade on the left and a log-scale primary versus secondary antibody concentration graph on the right">
   <rect x="4" y="4" width="632" height="267" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="278" y1="16" x2="278" y2="259" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
@@ -257,7 +257,7 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <!-- Axes -->
   <line x1="330" y1="226" x2="615" y2="226" stroke="#334155" stroke-width="1.8"/>
   <line x1="330" y1="226" x2="330" y2="48" stroke="#334155" stroke-width="1.8"/>
-  <text x="472" y="254" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#334155">Time / days</text>
+  <text x="472" y="264" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#334155">Time / days</text>
   <text x="305" y="138" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#334155" transform="rotate(-90 305 138)">Antibody concentration (log scale)</text>
   <!-- Gridlines -->
   <line x1="330" y1="180" x2="610" y2="180" stroke="#e2e8f0" stroke-width="1"/>
@@ -280,8 +280,8 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   <text x="412" y="139" font-family="sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">Primary peak</text>
   <text x="412" y="128" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#3b82f6">(slow clonal selection)</text>
   <text x="546" y="54" font-family="sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#15803d">Secondary peak</text>
-  <text x="556" y="76" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#166534">Fast, huge &amp; sustained</text>
-  <text x="556" y="88" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#166534">(memory B-cells)</text>
+  <text x="556" y="144" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#166534">Fast, huge &amp; sustained</text>
+  <text x="556" y="156" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#166534">(memory B-cells)</text>
 </svg>`,
       diagramCaption:
         "Left: Enzyme cascade converting soluble fibrinogen into an insoluble fibrin clot. Right: Memory B-cells make the secondary antibody response faster (shorter lag), much higher in peak concentration, and longer-lasting than the primary response.",
@@ -354,7 +354,7 @@ Shoot tips detect unilateral blue light using **phototropin** receptors. The pla
   - {{N = "mean per quadrat" * ("total habitat area" / "quadrat area")}}.
 - **Capture–Mark–Recapture & Lincoln Index** (motile animals: insects, birds, fish, small mammals):
   - Capture and mark {{M}} individuals → release and allow random mixing → recapture a second sample of {{n}} individuals, of which {{m}} are marked:
-  - {{N = (M * n) / m}}.
+  - {{N = (M * n) / m}}. (The IB guide writes this as M × N ÷ R, where N is the total in the second catch and R is the number of marked animals in it, so check which letters a question uses.)
   - **Key assumptions**: (1) Closed population (no births, deaths, immigration, or emigration between samples); (2) marks are non-toxic, permanent, and do not alter predation risk; (3) complete random mixing; (4) equal catchability (no "trap-happy" or "trap-shy" behavioural bias).
 
 ### 2. Sigmoid Population Growth & Carrying Capacity (K)
@@ -362,7 +362,7 @@ When a population colonizes a finite habitat, numbers typically follow an **S-sh
 1. **Exponential (log) phase**: Abundant food/space and little disease/predation → (natality + immigration) ≫ (mortality + emigration); population accelerates steeply.
 2. **Transitional phase**: Increasing population density intensifies competition, waste accumulation, parasitism, and predation → growth rate decelerates.
 3. **Plateau phase**: Population fluctuates around **carrying capacity (K)**—the maximum population size the environment can sustainably support—where (natality + immigration) ≈ (mortality + emigration).
-- **Density-dependent limiting factors** (scale with population density, regulating K via negative feedback): intraspecific competition, infectious disease, predation, parasitism.
+- **Density-dependent limiting factors** (their effect grows with population density, so they push numbers back towards K by negative feedback): intraspecific competition, infectious disease, predation, parasitism.
 - **Density-independent limiting factors** (act regardless of density): wildfires, flash floods, hurricanes, volcanic eruptions, sudden frosts.
 
 ### 3. Chi-Squared Test of Association (2 × 2 Contingency Table)
@@ -375,14 +375,14 @@ To test whether two species (e.g., heather and bracken) are associated across N 
 6. **Conclusion**: If {{χ^2 > 3.841}}, **reject {{H_0}}** (accept {{H_1}}). Compare {{O}} vs {{E}} in the "Both present" cell: {{O > E}} indicates a **positive association** (shared microhabitat or mutualism); {{O < E}} indicates a **negative association** (competitive exclusion or opposing abiotic tolerances).
 
 ### 4. Community Interactions, Cycles & Control
-- **Competition**: **Intraspecific** (within one species—intense because niches are identical) vs **interspecific** (between different species—leads to resource partitioning or competitive exclusion). **Allelopathy** occurs when organisms secrete chemical inhibitors to suppress competitors (e.g., *Penicillium* secreting penicillin; black walnut secreting juglone).
+- **Competition**: **Intraspecific** (within one species—intense because niches are identical) vs **interspecific** (between different species—leads to resource partitioning or competitive exclusion). **Allelopathy** (e.g., black walnut releasing juglone, which suppresses nearby plants) and **secretion of antibiotics** (e.g., *Penicillium* releasing penicillin, which inhibits bacteria) are similar: each releases a chemical that deters competitors.
 - **Mutualism (+/+) — three classic IB examples**:
   - **Root nodules in legumes** (*Fabaceae* + *Rhizobium* bacteria): bacteria fix atmospheric N₂ into NH₃ for the plant; the plant provides sugars and low-O₂ leghaemoglobin protection.
   - **Mycorrhizae in orchids & forest trees**: fungal hyphae dramatically boost water and phosphate absorption; the plant supplies photosynthetic carbohydrates.
   - **Reef-building corals & zooxanthellae** (*Symbiodinium*): photosynthetic dinoflagellates supply organic carbon and O₂; coral polyps provide shelter, CO₂, and nitrogenous wastes.
 - **Predator–prey oscillations**: Coupled negative-feedback cycles (e.g., snowshoe hare and Canadian lynx) in which **predator population peaks lag behind prey peaks** because predators reproduce only after prey become abundant and crash after over-consuming prey.
 - **Top-down vs Bottom-up control**: **Top-down** = predators/herbivores limit lower trophic levels (e.g., sea otters suppressing sea urchins so kelp forests thrive); **bottom-up** = abiotic nutrients/light limit primary producers and cascade upward (e.g., algal blooms after nitrate runoff).
-- **Invasive alien species**: Non-native species introduced by humans that spread aggressively because they lack natural predators, parasites, or competitors in the new ecosystem (e.g., cane toads in Australia, lionfish in the Caribbean), reducing endemic biodiversity.`,
+- **Invasive alien species**: Non-native species introduced by humans that spread aggressively because they out-compete endemic species for resources and/or lack natural predators and parasites in the new ecosystem (e.g., cane toads in Australia, lionfish in the Caribbean), reducing endemic biodiversity.`,
       diagram: `<svg viewBox="0 0 640 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual ecological graph showing a sigmoid population growth curve with carrying capacity K on the left and lagged predator-prey oscillations on the right">
   <rect x="4" y="4" width="632" height="267" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="322" y1="16" x2="322" y2="259" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
@@ -406,7 +406,7 @@ To test whether two species (e.g., heather and bracken) are associated across N 
   <text x="87" y="64" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#166534">Exponential</text>
   <text x="163" y="64" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#92400e">Transitional</text>
   <text x="250" y="64" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#075985">Plateau</text>
-  <text x="87" y="213" font-family="sans-serif" font-size="8.2" text-anchor="middle" fill="#166534">b+i ≫ d+e</text>
+  <text x="82" y="178" font-family="sans-serif" font-size="8.2" text-anchor="middle" fill="#166534">b+i ≫ d+e</text>
   <text x="250" y="106" font-family="sans-serif" font-size="8.2" text-anchor="middle" fill="#075985">b+i ≈ d+e</text>
 
   <!-- RIGHT PANEL: PREDATOR-PREY OSCILLATION -->
@@ -426,11 +426,11 @@ To test whether two species (e.g., heather and bracken) are associated across N 
   <line x1="442" y1="70" x2="442" y2="110" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="2 2"/>
   <text x="430" y="63" font-family="sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" fill="#6d28d9">Lag</text>
   <!-- Legend -->
-  <rect x="478" y="42" width="136" height="36" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-  <line x1="486" y1="54" x2="508" y2="54" stroke="#0d9488" stroke-width="2.8"/>
-  <text x="514" y="57" font-family="sans-serif" font-size="9" font-weight="700" fill="#0f766e">Prey (e.g., hare)</text>
-  <line x1="486" y1="68" x2="508" y2="68" stroke="#ea580c" stroke-width="2.8" stroke-dasharray="5 2"/>
-  <text x="514" y="71" font-family="sans-serif" font-size="9" font-weight="700" fill="#c2410c">Predator (e.g., lynx)</text>
+  <rect x="478" y="32" width="136" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="486" y1="43" x2="508" y2="43" stroke="#0d9488" stroke-width="2.8"/>
+  <text x="514" y="46" font-family="sans-serif" font-size="9" font-weight="700" fill="#0f766e">Prey (e.g., hare)</text>
+  <line x1="486" y1="57" x2="508" y2="57" stroke="#ea580c" stroke-width="2.8" stroke-dasharray="5 2"/>
+  <text x="514" y="60" font-family="sans-serif" font-size="9" font-weight="700" fill="#c2410c">Predator (e.g., lynx)</text>
 </svg>`,
       diagramCaption:
         "Left: Logistic (sigmoid) growth plateaus around carrying capacity K as density-dependent limiting factors match natality and mortality. Right: Predator population peaks lag behind prey peaks in a negative-feedback oscillation.",
@@ -476,7 +476,7 @@ To test whether two species (e.g., heather and bracken) are associated across N 
         "Know three mutualisms (legume root nodules + *Rhizobium*, mycorrhizal fungi + orchids/trees, corals + zooxanthellae) and distinguish top-down vs bottom-up control.",
       ],
       whyItWorks:
-        "Ecological sampling replaces impossible total censuses with probability ratios: Lincoln's index exploits equal recapture odds, while χ² measures how far observed co-occurrences deviate from the product of independent probabilities. Recognizing positive vs negative feedback explains why populations stabilize around K or oscillate with their predators.",
+        "Ecological sampling replaces impossible total censuses with probability ratios: Lincoln's index exploits equal recapture odds, while χ² measures how far observed co-occurrences deviate from the product of independent probabilities. Negative feedback explains why populations stabilize around K, and delayed negative feedback explains why they oscillate with their predators.",
       strategies: [
         "Always check that your four expected values {{E}} sum to the exact grand total {{T}} before squaring differences in χ².",
         "Never say a χ² test 'proves' mutualism or competition—it only shows a statistically significant **association**; ecological reasons must be argued separately.",
@@ -496,7 +496,7 @@ To test whether two species (e.g., heather and bracken) are associated across N 
         idea:
           "At every trophic transfer, ~90% of chemical energy is lost—mostly as **respiratory heat** that cannot be re-captured—so by the 4th or 5th trophic level too little energy remains to support a viable predator population. Meanwhile, the annual CO₂ sawtooth reflects the **Northern Hemisphere growing season** (huge forests draw down CO₂ in May–September and release it via respiration/decay in October–April), superimposed on the long-term rise from burning fossil carbon.",
       },
-      body: `Ecosystems obey two contrasting conservation laws: **energy flows one way** through an **open system** (entering as sunlight or chemical energy and leaving as heat), whereas **matter cycles continuously** within a largely **closed system**.
+      body: `An ecosystem is an **open system**: both energy and matter can enter and leave it (in a closed system, only energy can). The two still behave very differently: **energy flows one way**, entering as sunlight or chemical energy and leaving as heat, whereas **matter is mostly recycled** within the ecosystem.
 
 ### 1. Autotrophs, Heterotrophs & Food Webs
 - **Autotrophs (Producers)** synthesize organic carbon compounds from inorganic CO₂:
@@ -520,7 +520,7 @@ To test whether two species (e.g., heather and bracken) are associated across N 
   - **Secondary productivity**: Rate at which heterotrophs convert assimilated chemical energy into new consumer biomass (always far lower than NPP due to high consumer respiration and egestion).
 
 ### 3. The Carbon Cycle: Pools, Sinks, Sources & Ocean Acidification
-- **Major carbon pools (sinks/reservoirs)**: Atmosphere (CO₂, CH₄), biosphere (biomass & soil organic matter), hydrosphere (dissolved CO₂, H₂CO₃, HCO₃⁻, CO₃²⁻), and lithosphere (fossil fuels—coal, oil, natural gas; peat; carbonate limestone CaCO₃).
+- **Major carbon pools (reservoirs)**: Atmosphere (CO₂, CH₄), biosphere (biomass & soil organic matter), hydrosphere (dissolved CO₂, H₂CO₃, HCO₃⁻, CO₃²⁻), and lithosphere (fossil fuels—coal, oil, natural gas; peat; carbonate limestone CaCO₃).
 - **Carbon sink** = net carbon uptake exceeds release (e.g., regrowing forest, surface oceans, waterlogged acidic anaerobic **peat bogs** where lack of O₂ and low pH inhibit saprotrophs so dead plant matter accumulates partially undecayed, marine organisms precipitating CaCO₃ shells → limestone).
 - **Carbon source** = net carbon release exceeds uptake (e.g., burning fossil fuels, deforestation/wildfires, draining peatlands which exposes organic carbon to aerobic decomposers).
 - **Ocean acidification**: Roughly a quarter of anthropogenic CO₂ dissolves in seawater (CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻). Excess H⁺ lowers ocean pH and reacts with carbonate ions (H⁺ + CO₃²⁻ → HCO₃⁻), depleting CO₃²⁻ required by reef-building corals and shelled molluscs to build calcium carbonate (CaCO₃) skeletons.
@@ -534,6 +534,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
   <line x1="316" y1="16" x2="316" y2="259" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>
   <!-- LEFT PANEL: PYRAMID OF ENERGY -->
   <text x="158" y="26" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">A. Pyramid of Energy (kJ m⁻² yr⁻¹)</text>
+  <text x="24" y="44" font-family="sans-serif" font-size="8.5" fill="#475569">Bars not to scale</text>
   <!-- Stepped bars (log/exaggerated visual clarity with exact values labelled) -->
   <!-- Tertiary consumers -->
   <rect x="122" y="54" width="32" height="30" rx="3" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
@@ -552,7 +553,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
   <!-- Sunlight arrow -->
   <line x1="138" y1="234" x2="138" y2="212" stroke="#d97706" stroke-width="2.5"/>
   <polygon points="138,207 133,215 143,215" fill="#d97706"/>
-  <text x="138" y="248" font-family="sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b45309">Sunlight energy input (~10% transferred/level)</text>
+  <text x="138" y="248" font-family="sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b45309">Sunlight in, then ~10% passes up each level</text>
   <!-- Heat loss arrows -->
   <line x1="158" y1="69" x2="262" y2="69" stroke="#ef4444" stroke-width="1.6"/>
   <polygon points="268,69 260,65 260,73" fill="#ef4444"/>
@@ -562,7 +563,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
   <polygon points="268,145 260,141 260,149" fill="#ef4444"/>
   <line x1="256" y1="187" x2="274" y2="187" stroke="#ef4444" stroke-width="1.6"/>
   <polygon points="280,187 272,183 272,191" fill="#ef4444"/>
-  <text x="292" y="122" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#dc2626" transform="rotate(90 292 122)">Respiratory heat loss (~90%)</text>
+  <text x="292" y="122" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#dc2626" transform="rotate(90 292 122)">~90% lost, mostly as heat</text>
 
   <!-- RIGHT PANEL: KEELING CURVE -->
   <text x="478" y="26" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#0f172a">B. Keeling Curve (Mauna Loa CO₂)</text>
@@ -626,7 +627,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
         },
       ],
       keyPoints: [
-        "Ecosystems are **open systems for energy** (one-way flow, dissipated as heat) and **closed systems for matter** (nutrients recycled by saprotrophs).",
+        "Ecosystems are **open systems**: both energy and matter can enter and exit. Energy flows one way and is lost as heat; chemical elements are mostly **recycled**, with decomposers playing a key role.",
         "Pyramids of energy use units **kJ m⁻² yr⁻¹**, are drawn as proportional stepped horizontal bars, and can never be inverted.",
         "{{NPP = GPP - R}}; only NPP is available as chemical energy for primary consumers.",
         "Only ~10% of energy transfers between trophic levels due to respiratory heat loss, uneaten material, and egested/excreted waste.",
@@ -636,7 +637,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
       whyItWorks:
         "The Second Law of Thermodynamics guarantees that every metabolic energy transformation (photosynthesis, cellular respiration, biosynthesis) converts part of the chemical energy into unusable heat—preventing energy recycling and capping food chains. By contrast, carbon atoms are never destroyed; they merely change oxidation states and chemical reservoirs between CO₂, biomass, bicarbonate, and rock.",
       strategies: [
-        "Always check units on energy pyramids and productivity questions: IB strictly expects **kJ m⁻² yr⁻¹** (energy per area per time), not plain kJ.",
+        "Always check units. Energy pyramids need **kJ m⁻² yr⁻¹** (energy per area per time), not plain kJ. Primary production is usually given as **g C m⁻² yr⁻¹** (mass of carbon per area per time), so use the unit in the question.",
         "When explaining the Keeling curve's annual zig-zag, specify **Northern Hemisphere** summer photosynthesis vs winter respiration—do NOT say Earth's distance from the Sun!",
         "Remember: food-web arrows point **from prey to predator** (direction of energy flow), never from predator to prey.",
       ],
@@ -735,7 +736,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
       "Antibiotic resistance evolves by natural selection of pre-existing randomly mutated bacteria under antibiotic selective pressure—never by bacteria 'deciding' to adapt.",
       "Random quadrats sample sessile organisms; the Lincoln index {{N = (M * n) / m}} samples motile animals and overestimates N if marks are lost or animals immigrate.",
       "For a 2 × 2 chi-squared association test, {{df = 1}} and critical value = 3.841 at {{p = 0.05}}; always distinguish positive (O > E) vs negative (O < E) association.",
-      "Energy flows one way through open ecosystems (~10% transferred per trophic level; ~90% lost mainly as respiratory heat), whereas carbon cycles within closed matter loops.",
+      "Energy flows one way through open ecosystems (~10% transferred per trophic level; ~90% lost mainly as respiratory heat), whereas carbon and other elements are recycled, mainly by decomposers.",
       "Pyramids of energy always have units kJ m⁻² yr⁻¹, stepped horizontal bars, and an upright shape.",
       "Anaerobic, acidic, waterlogged conditions inhibit saprotrophic decomposers, allowing undecayed organic carbon to accumulate as peat (a major carbon sink).",
     ],
@@ -748,7 +749,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
       {
         wrong: "Auxin moves to the sunlit side of a stem to make it bend toward the light.",
         right: "Auxin (IAA) accumulates on the **shaded** side of a shoot, stimulating faster cell elongation on the shaded flank so the shoot curves *toward* the light source.",
-        level: "SL",
+        level: "HL",
       },
       {
         wrong: "Antibiotics cause bacteria to mutate and become resistant, and can help fight off stubborn viral colds.",
@@ -815,7 +816,7 @@ Continuous atmospheric CO₂ measurements at Mauna Loa Observatory (Hawaii) sinc
     realWorld: [
       {
         title: "Measles Resurgence & Herd-Immunity Maths",
-        detail: "Because measles has an R₀ of 12–18, herd immunity demands ~93–95% vaccination coverage. Communities where MMR uptake drops even to 85% quickly experience explosive school outbreaks despite most children still being vaccinated.",
+        detail: "Because measles has an R₀ of 12–18, about 92–94% of people must be immune, so health agencies aim for at least 95% vaccination coverage. Communities where MMR uptake drops even to 85% quickly experience explosive school outbreaks despite most children still being vaccinated.",
         emoji: "💉",
       },
       {

@@ -21,7 +21,7 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Compare two tiny molecules with almost identical molar mass: **water** ({{H_2O}}, {{18}} g mol⁻¹) and **methane** ({{CH_4}}, {{16}} g mol⁻¹). Methane boils at −161.5 °C and is a gas across all of Earth's surface, yet water remains a liquid from 0 °C to 100 °C and can climb 100 m up a redwood xylem vessel without a mechanical pump. What single molecular asymmetry explains both miracles?",
+          "Compare two tiny molecules with almost identical molar mass: **water** ({{H_2O}}, {{18}} g mol⁻¹) and **methane** ({{CH_4}}, {{16}} g mol⁻¹). Methane boils at −161.5 °C and is a gas across all of Earth's surface, yet water remains a liquid from 0 °C to 100 °C and can climb 100 m up the xylem of a giant redwood without a mechanical pump. What single molecular asymmetry explains both miracles?",
         idea:
           "Oxygen is far more electronegative than hydrogen, pulling shared electrons closer to itself inside the bent {{H_2O}} molecule (104.5°). This creates a **polar dipole** (partial negative {{δ^-}} on O, partial positive {{δ^+}} on each H). Electrostatic attractions called **hydrogen bonds** then link neighbouring water molecules into a dynamic network — requiring large thermal energy to break (high boiling point and specific heat capacity) and pulling water columns together by **cohesion**. Non-polar {{CH_4}} lacks dipoles and hydrogen bonds.",
       },
@@ -33,7 +33,7 @@ Life originated in aqueous solution, and every metabolic reaction inside cytopla
 |---|---|---|
 | **Cohesion** | Hydrogen bonds pull adjacent water molecules together | Continuous columns of water pulled under tension up plant **xylem**; high **surface tension** supports habitats like water striders (*Gerridae*) |
 | **Adhesion** | Water molecules form H-bonds with polar or charged surfaces | **Capillary action** draws water through porous soil and hydrophilic cellulose plant cell walls, keeping mesophyll walls moist for gas exchange |
-| **Solvent of life** | Polar water forms **hydration shells** around ions and polar solutes | Dissolves glucose, amino acids, {{Na^+}}, {{Cl^-}}, and urea for transport in **blood plasma** and **phloem sap**, and lets enzymes collide with substrates in cytoplasm. Non-polar lipids are hydrophobic and travel in blood inside **lipoprotein** droplets |
+| **Solvent of life** | Polar water forms **hydration shells** around ions and polar solutes | Dissolves glucose, amino acids, {{Na^+}}, {{Cl^-}}, and urea for transport in **blood plasma**, and sucrose and amino acids in **phloem sap**, and lets enzymes collide with substrates in cytoplasm. Non-polar lipids are hydrophobic and travel in blood inside **lipoprotein** droplets |
 | **High specific heat capacity** ({{4.18}} J g⁻¹ °C⁻¹) | Extensive H-bonds absorb heat energy before molecular kinetic energy rises | Aquatic habitats (oceans, ponds) and water-rich organisms buffer rapid temperature swings, stabilizing enzyme rates |
 | **High thermal conductivity** | Closely packed H-bonded molecules transfer kinetic energy rapidly (~25× faster than air) | Marine endotherms lose heat quickly in cold water and need thick blubber (ringed seal) or trapped-air feathers (black-throated loon) |
 | **Buoyancy & viscosity** | High density (~{{1000}} kg m⁻³) gives upward buoyant force; H-bonds resist shear flow | Supports large aquatic organisms against gravity (reducing skeletal load), while demanding streamlined bodies (ringed seal, loon) to overcome drag |
@@ -41,7 +41,7 @@ Life originated in aqueous solution, and every metabolic reaction inside cytopla
 **Contrasting physical properties in air vs water (IB case study):** Compare the **black-throated loon** (*Gavia arctica*) and the **ringed seal** (*Pusa hispida*). In water, high buoyancy supports body mass effortlessly, whereas air provides negligible buoyancy — so in flight the loon must generate all of its lift with its wings (unusually for a bird, its bones are dense and solid, which helps it dive). Conversely, water's high viscosity creates substantial drag (solved by streamlined flippers and webbed feet placed posteriorly) and its high thermal conductivity drains body heat rapidly (countered by seal blubber and oil-waterproofed plumage).
 
 #### Extraplanetary Origin of Water & the Goldilocks Zone [HL]
-Earth formed ~4.5 billion years ago at temperatures too high to retain volatile surface water initially. Most planetary scientists explain Earth's abundant oceans through delivery by water-rich **asteroids** (carbonaceous chondrites) during the Late Heavy Bombardment, retained because Earth has sufficient **gravitational pull** to prevent water vapour escaping to space and moderate temperatures that keep water liquid. Astrobiologists searching for extraterrestrial life therefore prioritize exoplanets orbiting within their star's **habitable ("Goldilocks") zone** — the orbital distance range where surface temperatures permit stable **liquid water**.
+Earth formed ~4.5 billion years ago at temperatures too high to retain volatile surface water initially. The leading hypothesis (the only one the IB guide asks for) is that much of Earth's water arrived in water-rich **asteroids** (carbonaceous chondrites) that struck the young planet. It stayed because Earth has enough **gravitational pull** to stop water vapour escaping to space, and because the surface cooled to temperatures low enough for the vapour to condense into liquid oceans. Astrobiologists searching for extraterrestrial life therefore prioritize exoplanets orbiting within their star's **habitable ("Goldilocks") zone** — the orbital distance range where surface temperatures permit stable **liquid water**.
 
 ---
 
@@ -67,7 +67,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
 
 ### Molecular Directionality, Evidence & Packaging [HL]
 
-1. **Antiparallel 5' → 3' directionality [HL]:** Every polynucleotide strand has a free phosphate at its **5' end** and a free –OH group at its **3' end**. The two strands of DNA run in opposite orientations (one \`5' → 3'\`, its partner \`3' ← 5'\`), which is geometrically required for complementary hydrogen bonds to align properly and forces DNA and RNA polymerases to synthesize new strands strictly in the **5' → 3'** direction.
+1. **Antiparallel 5' → 3' directionality [HL]:** Every polynucleotide strand has a free phosphate at its **5' end** and a free –OH group at its **3' end**. The two strands of DNA run in opposite orientations (one \`5' → 3'\`, its partner \`3' ← 5'\`), which is geometrically required for complementary hydrogen bonds to align properly. DNA and RNA polymerases can only add a nucleotide to a free **3' –OH** group, so every new strand is built strictly in the **5' → 3'** direction, while its template is read 3' → 5'.
 2. **Purine–pyrimidine pairing & Chargaff's data [HL]:** Pairing one double-ring purine (A or G) with one single-ring pyrimidine (T or C) keeps the helix width uniform (~{{2.0}} nm) across the entire chromosome. Erwin Chargaff's biochemical assays revealed that across diverse species **%A = %T** and **%C = %G** (so purines = pyrimidines = 50%), while the \`(A + T) : (C + G)\` ratio varied markedly between species. This **falsified the tetranucleotide hypothesis** (which predicted equal 25% proportions of all four bases in a monotonous repeat incapable of encoding genetic diversity).
 3. **Hershey–Chase experiment (1952) [HL]:** Before 1952, many biologists assumed **proteins** (20 amino acids) rather than DNA (4 bases) carried heredity. Alfred Hershey and Martha Chase labelled bacteriophage T2 using two radioisotopes: **³⁵S** (incorporated exclusively into **protein** cysteine/methionine, absent from DNA) and **³²P** (incorporated exclusively into **DNA** phosphate groups, absent from phage protein coats). After allowing phages to infect *E. coli*, agitating them in a kitchen blender to shear off empty viral coats, and centrifuging:
    - **³⁵S radioactivity** remained overwhelmingly in the **supernatant** (empty protein capsids outside cells).
@@ -87,7 +87,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
   <text x="88" y="69" font-size="11" font-weight="700" text-anchor="middle" fill="#b91c1c">δ−</text>
   <circle cx="55" cy="128" r="12" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
   <text x="55" y="132" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">H</text>
-  <text x="34" y="140" font-size="11" font-weight="700" fill="#1d4ed8">δ+</text>
+  <text x="25" y="140" font-size="11" font-weight="700" fill="#1d4ed8">δ+</text>
   <circle cx="128" cy="112" r="12" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
   <text x="128" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">H</text>
   <text x="128" y="95" font-size="11" font-weight="700" text-anchor="middle" fill="#1d4ed8">δ+</text>
@@ -99,7 +99,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
   <line x1="205" y1="142" x2="225" y2="184" stroke="#334155" stroke-width="3"/>
   <circle cx="205" cy="142" r="20" fill="#ef4444" stroke="#b91c1c" stroke-width="1.5"/>
   <text x="205" y="146" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">O</text>
-  <text x="180" y="160" font-size="11" font-weight="700" fill="#b91c1c">δ−</text>
+  <text x="169" y="164" font-size="11" font-weight="700" fill="#b91c1c">δ−</text>
   <circle cx="242" cy="124" r="12" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
   <text x="242" y="128" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">H</text>
   <text x="262" y="120" font-size="11" font-weight="700" fill="#1d4ed8">δ+</text>
@@ -115,11 +115,11 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
   <!-- Left sugar-phosphate backbone (5' top -> 3' bottom) -->
   <line x1="348" y1="60" x2="348" y2="210" stroke="#6366f1" stroke-width="4"/>
   <text x="330" y="64" font-size="12" font-weight="700" fill="#4338ca">5′</text>
-  <text x="330" y="214" font-size="12" font-weight="700" fill="#4338ca">3′</text>
+  <text x="330" y="202" font-size="12" font-weight="700" fill="#4338ca">3′</text>
   <!-- Right sugar-phosphate backbone (3' top <- 5' bottom) -->
   <line x1="580" y1="60" x2="580" y2="210" stroke="#0d9488" stroke-width="4"/>
   <text x="592" y="64" font-size="12" font-weight="700" fill="#0f766e">3′</text>
-  <text x="592" y="214" font-size="12" font-weight="700" fill="#0f766e">5′</text>
+  <text x="592" y="202" font-size="12" font-weight="700" fill="#0f766e">5′</text>
   <!-- Row 1: Purine A (2 rings) = 2 H-bonds = Pyrimidine T (1 ring) -->
   <circle cx="348" cy="92" r="9" fill="#eef2ff" stroke="#4338ca" stroke-width="1.5"/>
   <text x="348" y="96" font-size="9" font-weight="700" text-anchor="middle" fill="#4338ca">S</text>
@@ -162,7 +162,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
             "A double-stranded DNA fragment contains **400 base pairs** (800 nucleotides in total). Biochemical analysis reveals that **22%** of all bases in the fragment are **adenine (A)**. Calculate (a) the percentage of guanine (G), (b) the number of cytosine (C) nucleotides, and (c) the total number of hydrogen bonds between the two strands.",
           steps: [
             "By Chargaff's complementary pairing rules in double-stranded DNA, {{%T = %A = 22%}}. Therefore {{%A + %T = 44%}}.",
-            "The remaining bases must be C and G in equal proportions: {{%C + %G = 100% - 44% = 56%}}, so {{%G = %C = 56% / 2 = 28%}}.",
+            "The remaining bases must be C and G in equal proportions: {{%C + %G = 100% - 44% = 56%}}, so {{%G = %C = (56%) / 2 = 28%}}.",
             "Number of cytosine nucleotides out of 800 total bases: {{0.28 * 800 = 224}} C nucleotides (and 224 G nucleotides, forming **224 G–C base pairs**).",
             "Number of A–T base pairs: {{0.22 * 800 = 176}} A nucleotides paired with 176 T nucleotides, forming **176 A–T base pairs**. Check: {{176 + 224 = 400}} base pairs.",
             "Count hydrogen bonds (2 per A–T pair, 3 per G–C pair): {{(176 * 2) + (224 * 3) = 352 + 672 = 1024}} hydrogen bonds.",
@@ -189,7 +189,7 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
           yourTurn: {
             question:
               "A DNA template strand reads `3'-GCTAGTA-5'`. Write the complementary **mRNA** strand in the `5' → 3'` direction (type the 7 capital letters only, e.g. without dashes).",
-            answer: { type: "text", accept: ["CGAUCAU", "5'-CGAUCAU-3'", "5-CGAUCAU-3"], display: "CGAUCAU" },
+            answer: { type: "text", accept: ["CGAUCAU","5'-CGAUCAU-3'","5-CGAUCAU-3","5' CGAUCAU 3'","5'CGAUCAU3'"], display: "CGAUCAU" },
             solution:
               "Because the template already runs 3' → 5', the complementary mRNA synthesized antiparallel runs 5' → 3' left-to-right. Pair G→C, C→G, T→A, A→U (RNA uses uracil, not thymine): 5'-CGAUCAU-3'.",
           },
@@ -207,8 +207,8 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
       strategies: [
         "In **water property** exam questions, always trace the three-link chain: *unequal O–H electronegativity → intermolecular hydrogen bonding → specific biological consequence* (never confuse covalent bonds inside one water molecule with H-bonds between molecules!).",
         "In **Chargaff** calculations, first check whether the question gives **total nucleotides** or **base pairs** (1 base pair = 2 nucleotides!), and note that `%G–C pairs` equals `%G + %C` (twice `%G`).",
-        "When writing an antiparallel **5' → 3'** DNA complement, ALWAYS write the aligned `3' → 5'` complement first, then reverse it carefully letter-by-letter to prevent direction slips.",
-        "For **Hershey–Chase**, anchor the isotopes to molecular elements: **P**hosphate in DNA (³²P → **P**ellet) and **S**ulfur in protein amino acids (³⁵S → **S**upernatant).",
+        "[HL] When writing an antiparallel **5' → 3'** DNA complement, ALWAYS write the aligned `3' → 5'` complement first, then reverse it carefully letter-by-letter to prevent direction slips.",
+        "[HL] For **Hershey–Chase**, anchor the isotopes to molecular elements: **P**hosphate in DNA (³²P → **P**ellet) and **S**ulfur in protein amino acids (³⁵S → **S**upernatant).",
       ],
       thinkDeeper:
         "Single-stranded RNA molecules do NOT have to obey Chargaff's rule (%A = %U, %C = %G) — why? If an astrobiologist isolated an unknown nucleic acid from an extraterrestrial sample with 31% A, 19% U, 27% C, and 23% G, what two structural conclusions could they immediately deduce?",
@@ -229,13 +229,13 @@ Nucleotides link by **condensation reactions** between the 3' hydroxyl (–OH) o
       },
       body: `### Cell Theory & Atypical Cell Structures [SL]
 
-Cell theory states that all living organisms are composed of cells, the cell is the smallest unit of life, and new cells arise only from pre-existing cells. All cells share four universal features: a **plasma membrane**, **cytoplasm**, **DNA**, and **ribosomes** for protein synthesis.
+Cell theory states that all living organisms are composed of cells, the cell is the smallest unit of life, and new cells arise only from pre-existing cells. Typical cells in all living organisms share four features: a **plasma membrane**, **cytoplasm**, **DNA**, and **ribosomes** for protein synthesis.
 
 However, IB Biology emphasizes **atypical eukaryotic structures** that challenge a simplistic "one cell = one small compartment with one nucleus" stereotype:
-- **Striated skeletal muscle fibres:** Huge cylindrical cells (up to 30+ mm long) formed by fusion of embryonic myoblasts, containing **hundreds of nuclei** (multinucleated / syncytial) in a shared sarcoplasm.
+- **Striated skeletal muscle fibres:** Huge cylindrical cells (often 30 mm or more long) formed by fusion of embryonic myoblasts, containing **hundreds of nuclei** (multinucleated / syncytial) in a shared sarcoplasm.
 - **Aseptate fungal hyphae:** Continuous tubular filaments lacking cross-walls (septa), so cytoplasm and many nuclei flow freely along the hypha.
-- **Giant algae (*Acetabularia*):** Single-celled marine green algae growing up to 5–10 cm tall with complex rhizoid, stalk, and cap morphology — yet governed by a **single nucleus** at the base.
-- *(Also note mature mammalian **red blood cells** and plant **phloem sieve tube elements**, which lose their nuclei during differentiation to maximize haemoglobin or sap transport.)*
+- **Red blood cells and phloem sieve tube elements:** Mature mammalian red blood cells and plant sieve tube elements lose their nuclei during differentiation, leaving more room for haemoglobin or for sap flow — working cells with **no nucleus**.
+- Extra example, not named in the 2025 IB guide: the giant marine alga *Acetabularia*, a single cell 5–10 cm tall with a rhizoid, stalk and cap, yet only **one nucleus**, at its base.
 
 ---
 
@@ -248,7 +248,7 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
 | **Scanning EM (SEM)** | Electrons scanned across metal-coated surface (dead, in vacuum) | ~3–10 nm | High-depth-of-field **3D surface topography** (pollen, cilia, microvilli) |
 | **Freeze-fracture EM** | Rapidly frozen sample split along hydrophobic core of lipid bilayer | ~1–2 nm | Exposes embedded **transmembrane proteins** inside membranes |
 | **Cryogenic EM (cryo-EM)** | Flash-frozen aqueous sample at −180 °C (no crystals needed) | ~0.2 nm (atomic) | 3D native structure of fragile **protein complexes & viruses** |
-| **Fluorescence / Immunofluorescence** | UV/laser excites fluorophores attached to **antibodies** | ~200 nm (higher in super-res) | Pinpoints **specific proteins or organelles** in living or fixed cells |
+| **Fluorescence / Immunofluorescence** | UV/laser light excites **fluorescent stains**, or fluorophores attached to **antibodies** (immunofluorescence) | ~200 nm (higher in super-res) | Pinpoints **specific proteins or organelles** in living or fixed cells |
 
 **Magnification equation:** {{M = I / A}}, where {{M}} is magnification (no units, e.g. ×2500), {{I}} is measured image size, and {{A}} is actual specimen size — **both {{I}} and {{A}} MUST be in the same units!**
 - {{1}} m = {{1000}} mm = {{10^6}} μm = {{10^9}} nm
@@ -264,7 +264,7 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
 - **Cell wall** (peptidoglycan in bacteria), **plasma membrane**, **cytoplasm**, plus optional **plasmids** (small accessory DNA rings), **pili** (adhesion/conjugation), **flagella** (motility), and outer **capsule**.
 - Divide asexually by **binary fission** (circular DNA replicates, cell elongates, plasma membrane & wall pinch inward).
 
-**Eukaryotes** (Animals, Plants, Fungi, Protists; typically {{10}}–{{100}} μm) compartmentalize reactions inside **membrane-bound organelles**: nucleus with double envelope and nuclear pores, rough endoplasmic reticulum (rER, studded with **80S ribosomes** for secreted/membrane proteins), smooth ER (lipid synthesis), Golgi apparatus (protein modification and vesicle packaging), mitochondria (aerobic respiration), lysosomes (hydrolytic enzymes), vacuoles, and cytoskeleton.
+**Eukaryotes** (Animals, Plants, Fungi, Protists; typically {{10}}–{{100}} μm) compartmentalize reactions inside **membrane-bound organelles**: nucleus with double envelope and nuclear pores, rough endoplasmic reticulum (rER, studded with **80S ribosomes** for secreted/membrane proteins), smooth ER (lipid synthesis), Golgi apparatus (protein modification and vesicle packaging), mitochondria (aerobic respiration), lysosomes (hydrolytic enzymes), and vacuoles. They also have a cytoskeleton of protein fibres (microtubules and microfilaments), which is not enclosed by a membrane.
 
 | Feature | Animal cell | Plant cell | Fungal cell |
 |---|---|---|---|
@@ -300,7 +300,7 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
   <!-- Flagellum -->
   <path d="M 230 121 Q 248 100 258 121 T 275 121" fill="none" stroke="#475569" stroke-width="2.5"/>
   <!-- Nucleoid tangled circular DNA -->
-  <path d="M 92 105 C 110 85 150 92 145 118 C 140 144 98 148 95 122 C 92 98 135 96 158 112 C 175 124 152 152 122 144" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+  <path d="M 92 105 C 110 85 150 92 145 118 C 140 144 98 148 95 122 C 92 98 135 96 158 112 C 175 124 152 152 122 144 C 100 138 78 120 92 105 Z" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
   <!-- Plasmid -->
   <circle cx="188" cy="100" r="10" fill="none" stroke="#db2777" stroke-width="2"/>
   <!-- 70S Ribosomes -->
@@ -328,12 +328,12 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
   <circle cx="436" cy="92" r="2.8" fill="#0f172a"/><circle cx="439" cy="110" r="2.8" fill="#0f172a"/><circle cx="438" cy="128" r="2.8" fill="#0f172a"/>
   <text x="454" y="76" font-size="9.5" font-weight="700" fill="#0284c7">rER + 80S</text>
   <!-- Golgi -->
-  <path d="M 446 154 Q 470 146 494 154" fill="none" stroke="#d97706" stroke-width="3"/>
-  <path d="M 448 164 Q 470 156 492 164" fill="none" stroke="#d97706" stroke-width="3"/>
-  <path d="M 452 174 Q 470 167 488 174" fill="none" stroke="#d97706" stroke-width="3"/>
-  <text x="470" y="188" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b45309">Golgi</text>
+  <path d="M 436 154 Q 460 146 484 154" fill="none" stroke="#d97706" stroke-width="3"/>
+  <path d="M 438 164 Q 460 156 482 164" fill="none" stroke="#d97706" stroke-width="3"/>
+  <path d="M 442 174 Q 460 167 478 174" fill="none" stroke="#d97706" stroke-width="3"/>
+  <text x="460" y="188" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b45309">Golgi</text>
   <!-- Endosymbiotic Mitochondrion zoomed highlight -->
-  <ellipse cx="544" cy="114" rx="48" ry="28" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+  <ellipse cx="544" cy="114" rx="48" ry="28" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/><ellipse cx="544" cy="114" rx="43.5" ry="23.5" fill="none" stroke="#dc2626" stroke-width="1.2"/>
   <path d="M 504 114 Q 514 96 524 114 T 544 114 T 564 114 T 584 114" fill="none" stroke="#991b1b" stroke-width="2"/>
   <!-- Circular DNA & 70S inside mitochondrion -->
   <circle cx="534" cy="126" r="6" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
@@ -373,7 +373,7 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
         "Electron microscopes (TEM for 2D internal ultrastructure; SEM for 3D surfaces) vastly outperform light microscopes in resolution (~0.1 nm vs ~200 nm) because electrons have much shorter wavelengths than visible light.",
         "Always convert image size (I) and actual size (A) into the same unit before using M = I / A (1 mm = 1000 μm = 10⁶ nm).",
         "Prokaryotes contain naked circular DNA in a nucleoid, 70S ribosomes, and a peptidoglycan wall (bacteria), dividing by binary fission; eukaryotes possess a double-membrane nucleus, 80S ribosomes, and membrane-bound organelles.",
-        "Atypical cells (multinucleated striated muscle fibres, aseptate fungal hyphae, giant single-celled Acetabularia) show the diversity of cellular organization.",
+        "Atypical cells (skeletal muscle fibres and aseptate fungal hyphae with many nuclei; red blood cells and phloem sieve tube elements with none) show the diversity of cellular organization.",
         "[HL] Endosymbiosis is evidenced by mitochondria and chloroplasts having double membranes, circular naked DNA, 70S ribosomes, binary fission, bacterial size, and prokaryotic sequence homology.",
       ],
       whyItWorks:
@@ -381,7 +381,7 @@ However, IB Biology emphasizes **atypical eukaryotic structures** that challenge
       strategies: [
         "For EVERY magnification question, write the **MIA triangle** (`M = I / A`) and convert mm → μm (`× 1000`) or μm → nm (`× 1000`) *before* dividing — then run a **biological realism check** (bacteria ~1–5 μm, mitochondria ~1–3 μm, animal/plant cells ~10–100 μm, viruses ~20–300 nm).",
         "Never write that an electron microscope has 'better clarity' or 'zooms in more' — IB mark schemes specifically award marks for **higher resolution** (ability to distinguish two close points) due to the **shorter wavelength** of electrons.",
-        "When identifying unknown TEM micrographs, check for a **nuclear envelope** and **mitochondria/ER** first: if absent with a dark diffuse central region, it is prokaryotic; if a thick wall plus chloroplasts/large vacuole appear, it is a plant cell.",
+        "When identifying unknown TEM micrographs, check for a **nuclear envelope** and **mitochondria/ER** first: if absent, with a paler, irregular central region (the nucleoid), it is prokaryotic; if a thick wall plus chloroplasts/large vacuole appear, it is a plant cell.",
         "For [HL] **endosymbiosis** questions, cite at least **three structural/molecular traits** shared by mitochondria/chloroplasts and prokaryotes (double membrane, circular naked DNA, 70S ribosomes, binary fission) rather than merely saying 'they were eaten'.",
       ],
       thinkDeeper:
@@ -413,7 +413,7 @@ These high-energy, oxygen-free conditions enabled the **spontaneous abiotic form
 1. Boiled water in a lower flask to generate steam (simulating warm primordial oceans).
 2. Mixed water vapour with methane ({{CH_4}}), ammonia ({{NH_3}}), and hydrogen ({{H_2}}) in an upper chamber.
 3. Discharged continuous electrical **sparks** across electrodes (simulating lightning).
-4. Condensed the mixture back into a collection trap. Within one week, the clear liquid turned amber-brown and contained multiple **amino acids** and simple organic monomers.
+4. Condensed the mixture back into a collection trap. Within a week the water had turned pink and then deep red, and it contained several **amino acids** and simple organic monomers.
 *Evaluation / NOS:* Later geochemical evidence suggests Earth's early atmosphere may have been less strongly reducing (richer in {{CO_2}} and {{N_2}}), yet subsequent experiments under revised gas mixtures and volcanic-plume conditions still yield organic monomers — and carbonaceous meteorites also deliver amino acids from space.
 
 ---
@@ -553,7 +553,7 @@ All cellular life — Bacteria, Archaea, and Eukarya — descends from the **Las
       body: `### Common Features & Structural Diversity of Viruses [HL]
 
 Despite enormous structural variety, all viruses share key features:
-- Very **small fixed size** (typically {{20}}–{{300}} nm, well below light-microscope resolution).
+- Very **small fixed size** (typically {{20}}–{{300}} nm, so most are too small for a light microscope to resolve).
 - **Genetic material** made of either **DNA or RNA** (never both), either **single-stranded (ss)** or **double-stranded (ds)**, linear or circular, sometimes segmented.
 - A protective protein shell (**capsid**) built from repeating protein subunits (**capsomeres**).
 - Complete dependence on a living host cell's ribosomes, tRNA, amino acids, nucleotides, and ATP (**obligate intracellular parasites**).
@@ -562,7 +562,7 @@ Despite enormous structural variety, all viruses share key features:
 
 | Virus | Genome type | Envelope & surface features | Key structural & replication traits |
 |---|---|---|---|
-| **Bacteriophage lambda (λ)** | Linear **dsDNA** | **Non-enveloped**; icosahedral head, helical tail sheath, tail fibres | Infects *E. coli*; injects DNA through bacterial wall while capsid stays outside; switches between **lytic** and **lysogenic** cycles |
+| **Bacteriophage lambda (λ)** | Linear **dsDNA** | **Non-enveloped**; icosahedral head, long flexible tail, tail fibres | Infects *E. coli*; injects DNA through bacterial wall while capsid stays outside; switches between **lytic** and **lysogenic** cycles |
 | **Coronavirus (SARS-CoV-2)** | Positive-sense **+ssRNA** (~30 kb) | **Enveloped** (host-derived phospholipid bilayer) studded with **spike (S) glycoproteins** | Spike binds host **ACE2** receptor; +ssRNA acts immediately as mRNA on host ribosomes; replicated by viral RNA-dependent RNA polymerase |
 | **HIV (retrovirus)** | Two copies of **+ssRNA** (diploid) inside conical capsid | **Enveloped** with **gp120 / gp41** glycoproteins | Infects CD4⁺ **helper T-cells**; carries **reverse transcriptase** (synthesizes viral cDNA from RNA) and **integrase** (inserts viral DNA into host chromosome as a provirus) |
 
@@ -594,7 +594,7 @@ Unlike cellular organisms — which all trace back to LUCA via universal ribosom
 
 ### Rapid Evolution of Viruses: Influenza & HIV [HL]
 
-Viruses evolve orders of magnitude faster than cellular organisms due to **huge population sizes**, **short replication cycles** (hours), and **high mutation rates**. Crucially, **RNA viruses** (influenza, HIV, SARS-CoV-2) mutate roughly 100–10 000× faster than DNA organisms because **RNA-dependent RNA polymerase (RdRp)** and **reverse transcriptase** lack **3' → 5' exonuclease proofreading** activity.
+Viruses evolve orders of magnitude faster than cellular organisms due to **huge population sizes**, **short replication cycles** (hours), and **high mutation rates**. Crucially, **RNA viruses** such as influenza and HIV have mutation rates up to about a million times higher than those of cells, because **RNA-dependent RNA polymerase (RdRp)** and **reverse transcriptase** lack **3' → 5' exonuclease proofreading** activity. (Coronaviruses are an exception: a separate enzyme proofreads their RNA, so they mutate more slowly than influenza or HIV.)
 
 - **Influenza:** High point-mutation rate in genes encoding surface **haemagglutinin (HA)** and **neuraminidase (NA)** glycoproteins causes **antigenic drift** — gradually altering surface epitopes so antibodies from last year's infection or vaccine no longer bind effectively (requiring updated annual flu vaccines). Because influenza has a **segmented** (8-segment) RNA genome, co-infection of one host cell (e.g. in a pig or bird) by two distinct influenza strains allows **reassortment** of whole RNA segments — **antigenic shift** — abruptly generating novel pandemic strains.
 - **HIV:** Reverse transcriptase makes ~1 error every 1–3 replication cycles across its ~9.7 kb genome, generating a genetically diverse swarm of variants inside a single patient within weeks. Mutations rapidly alter envelope **gp120** epitopes (evading antibodies and blocking vaccine design) and alter viral enzyme active sites (producing drug resistance). Clinicians therefore treat HIV with **combination antiretroviral therapy (ART / HAART)** — targeting multiple viral enzymes simultaneously so the probability of one virion evolving resistance to all drugs at once becomes vanishingly small.`,
@@ -669,7 +669,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
   <path d="M 484 188 L 462 188" stroke="#d97706" stroke-width="2.5"/>
   <polygon points="462,183 454,188 462,193" fill="#d97706"/>
   <text x="471" y="232" font-size="10" font-weight="700" text-anchor="middle" fill="#b45309">Host stress (UV / DNA damage) induces excision → Lytic cycle</text>
-  <text x="471" y="246" font-size="9.8" text-anchor="middle" fill="#64748b">RNA viruses lack proofreading → rapid antigenic drift &amp; resistance</text>
+  <text x="471" y="246" font-size="9.8" text-anchor="middle" fill="#64748b">Most RNA viruses lack proofreading → rapid drift &amp; resistance</text>
 </svg>`,
       diagramCaption:
         "Viruses span diverse nucleic acid and envelope architectures (left); bacteriophage lambda toggles between rapid lytic destruction and dormant lysogenic prophage integration (right).",
@@ -677,12 +677,12 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
         {
           title: "Viral Lytic Amplification & RNA Polymerase Error Rate [HL]",
           problem:
-            "(a) A single bacteriophage λ infects a dense *E. coli* culture and completes **3** consecutive lytic cycles with a burst size of **100** virions per infected host cell (assume every released virion infects a new cell). Calculate the number of virions released at the end of the third cycle. (b) SARS-CoV-2 has a genome of **30 000** nucleotides and an RNA polymerase error rate of {{1.0 * 10^(-4)}} mutations per nucleotide copied. Calculate the expected average number of mutations per genome copy.",
+            "(a) A single bacteriophage λ infects a dense *E. coli* culture and completes **3** consecutive lytic cycles with a burst size of **100** virions per infected host cell (assume every released virion infects a new cell). Calculate the number of virions released at the end of the third cycle. (b) Suppose an RNA virus with no proofreading has a genome of **30 000** nucleotides and an RNA polymerase error rate of {{1.0 * 10^(-4)}} mutations per nucleotide copied. Calculate the expected average number of mutations per genome copy.",
           steps: [
             "(a) After {{k}} consecutive lytic cycles from {{N_0}} initial phage with burst size {{B}}, the virion count is {{N = N_0 * B^k}}.",
             "Substitute {{N_0 = 1}}, {{B = 100}}, {{k = 3}}: {{N = 1 * 100^3 = 1000000}} ({{1.0 * 10^6}}) virions.",
             "(b) Expected mutations per genome = genome length × error rate per nucleotide: {{30000 * 1.0 * 10^(-4) = 3.0}} mutations per copied genome.",
-            "Note: real coronaviruses carry a rare partial proofreading enzyme (ExoN) that lowers their effective error rate slightly compared to influenza or HIV, yet massive global host numbers still generate rapid variant evolution.",
+            "Note: real coronaviruses have genomes about this long, but they carry a proofreading enzyme (ExoN) that makes their error rate at least ten times lower than that of influenza, so a new SARS-CoV-2 genome carries far fewer than 3 mutations. Huge numbers of infections still produce new variants.",
           ],
           answer: "(a) 1 000 000 virions; (b) 3.0 mutations per genome copy.",
           yourTurn: {
@@ -690,7 +690,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
               "HIV has an RNA genome of **9700** nucleotides and reverse transcriptase introduces approximately {{3.0 * 10^(-5)}} errors per nucleotide copied. Calculate the expected average number of mutations per genome replication (give your answer to **2 decimal places**).",
             answer: { type: "number", value: 0.29, tolerance: 0.01, display: "0.29" },
             solution:
-              "Expected mutations = 9700 × 3.0 × 10⁻⁵ = 0.291, which rounds to 0.29 mutations per replication cycle (nearly 1 in every 3 new HIV genomes carries a brand-new mutation!).",
+              "Expected mutations = 9700 × 3.0 × 10⁻⁵ = 0.291, which rounds to 0.29 mutations per replication cycle (about 3 new mutations for every 10 new HIV genomes!).",
           },
         },
       ],
@@ -736,8 +736,8 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
         level: "SL",
       },
       {
-        front: "How do purines and pyrimidines pair in DNA, and how many hydrogen bonds hold each pair?",
-        back: "Two-ring purines (A, G) always pair with one-ring pyrimidines (T, C) to keep helix diameter constant (~2.0 nm). A=T has 2 hydrogen bonds; C≡G has 3 hydrogen bonds.",
+        front: "Which bases pair together in DNA, and what holds each pair together?",
+        back: "A pairs with T, and C pairs with G, by hydrogen bonds (2 for A–T, 3 for C–G; the IB does not ask you to memorise the numbers). [HL] Each pair is one two-ring purine (A, G) and one one-ring pyrimidine (T, C), so the helix keeps the same width (~2.0 nm).",
         level: "SL",
       },
       {
@@ -762,7 +762,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       },
       {
         front: "Give three atypical eukaryotic structures that challenge the simplest view of cell theory.",
-        back: "1) Striated skeletal muscle fibres (very long, multinucleated). 2) Aseptate fungal hyphae (continuous cytoplasm with many nuclei, no cross-walls). 3) Giant alga Acetabularia (huge 5–10 cm single cell with one nucleus).",
+        back: "1) Striated skeletal muscle fibres (very long, multinucleated). 2) Aseptate fungal hyphae (continuous cytoplasm with many nuclei, no cross-walls). 3) Mature red blood cells and phloem sieve tube elements (no nucleus). Extra, not named in the 2025 guide: the giant alga Acetabularia (one 5–10 cm cell with one nucleus).",
         level: "SL",
       },
       {
@@ -800,13 +800,13 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       "Hydrogen bonds form BETWEEN adjacent polar water molecules (intermolecular), whereas polar covalent bonds hold O and H together WITHIN one water molecule.",
       "Cohesion = water-to-water (xylem pull, surface tension); Adhesion = water-to-polar-surface (capillary action in cell walls/soil).",
       "DNA uses deoxyribose, A/T/C/G, and is double-stranded antiparallel (5'→3' paired with 3'←5'); RNA uses ribose, A/U/C/G, and is single-stranded.",
-      "A–T pairs have 2 H-bonds; C–G pairs have 3 H-bonds; purines (A, G — 2 rings) always pair with pyrimidines (T, C, U — 1 ring).",
+      "A pairs with T and C pairs with G, by hydrogen bonds (2 for A–T, 3 for C–G; the IB does not ask you to memorise the numbers). [HL] Each pair is one purine (A, G — 2 rings) and one pyrimidine (T, C, U — 1 ring).",
       "Always convert mm, μm, and nm to the SAME unit before applying M = I / A (1 mm = 1000 μm; 1 μm = 1000 nm).",
       "Electron microscopes achieve ~1000× better resolution than light microscopes because electrons have a much shorter wavelength than visible light.",
       "Prokaryotes have naked circular DNA in a nucleoid, 70S ribosomes, peptidoglycan wall (bacteria), and divide by binary fission; eukaryotes have a double-membrane nucleus, histone-bound linear DNA, 80S ribosomes, and membrane-bound organelles.",
       "[HL] Endosymbiosis evidence: mitochondria and chloroplasts have double membranes, 70S ribosomes, circular naked DNA, and divide by binary fission.",
       "[HL] RNA World: RNA is both genetic template and catalytic ribozyme; LUCA (~3.8–4.2 Ga) is supported by the universal genetic code and conserved vent-adapted genes.",
-      "[HL] Viruses are non-cellular obligate intracellular parasites (DNA or RNA + protein capsid); RNA viruses mutate rapidly because reverse transcriptase and RdRp lack proofreading.",
+      "[HL] Viruses are non-cellular obligate intracellular parasites (DNA or RNA + protein capsid); most RNA viruses mutate rapidly because reverse transcriptase and RdRp lack proofreading.",
     ],
     misconceptions: [
       {
@@ -826,7 +826,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       },
       {
         wrong: "Prokaryotes have no DNA or ribosomes because they lack organelles.",
-        right: "All cells possess DNA and ribosomes. Prokaryotes have circular naked DNA in a nucleoid region (no nuclear envelope) and 70S ribosomes (smaller than eukaryotic 80S ribosomes).",
+        right: "Prokaryotes have both: circular naked DNA in a nucleoid region (no nuclear envelope) and 70S ribosomes (smaller than eukaryotic 80S ribosomes).",
         level: "SL",
       },
       {
@@ -849,10 +849,10 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
       "Forgetting to convert millimetres (mm) to micrometres (μm) in M = I / A — producing an answer that is off by a factor of 1000!",
       "Saying 'electron microscopes have higher magnification' when the IB mark scheme asks why ultrastructure is visible — ALWAYS state **higher resolution** due to **shorter wavelength** of electrons.",
       "Writing the complementary DNA strand in the 3' → 5' orientation when an HL question explicitly asks for the 5' → 3' sequence (forgetting to reverse the string).",
-      "Mixing up Hershey–Chase isotopes: remember **³²P = DNA (Pellet)** and **³⁵S = Protein (Supernatant)**.",
-      "Writing 'mitochondria have DNA' without specifying **circular naked DNA** (eukaryotic nuclei also have DNA — the endosymbiotic evidence is that mitochondrial DNA is *circular and lacks histones*, plus *70S ribosomes* and a *double membrane*).",
-      "Describing RNA World solely as 'RNA came before DNA' without stating BOTH properties that make it viable: **information storage/replication** AND **catalytic ribozyme activity**.",
-      "Confusing **antigenic drift** (point mutations via error-prone RNA polymerase) with **antigenic shift** (reassortment of segmented genomes during co-infection).",
+      "[HL] Mixing up Hershey–Chase isotopes: remember **³²P = DNA (Pellet)** and **³⁵S = Protein (Supernatant)**.",
+      "[HL] Writing 'mitochondria have DNA' without specifying **circular naked DNA** (eukaryotic nuclei also have DNA — the endosymbiotic evidence is that mitochondrial DNA is *circular and lacks histones*, plus *70S ribosomes* and a *double membrane*).",
+      "[HL] Describing RNA World solely as 'RNA came before DNA' without stating BOTH properties that make it viable: **information storage/replication** AND **catalytic ribozyme activity**.",
+      "[HL] Confusing **antigenic drift** (point mutations via error-prone RNA polymerase) with **antigenic shift** (reassortment of segmented genomes during co-infection).",
       "Writing 'prokaryotes reproduce by mitosis' — prokaryotes divide by **binary fission**, never mitosis.",
     ],
     mnemonics: [
@@ -860,7 +860,7 @@ Viruses evolve orders of magnitude faster than cellular organisms due to **huge 
         topic: "Purines vs Pyrimidines",
         device: "PURE As Gold (A, G = 2 rings) · CUT the PY (C, U, T = 1 ring)",
         explanation: "Purines (Adenine, Guanine) have 2 fused carbon–nitrogen rings; Pyrimidines (Cytosine, Uracil, Thymine) have 1 single ring — and notice 'Thymine', 'Cytosine', and 'Pyrimidine' all contain the letter Y!",
-        level: "SL",
+        level: "HL",
       },
       {
         topic: "Magnification Triangle",

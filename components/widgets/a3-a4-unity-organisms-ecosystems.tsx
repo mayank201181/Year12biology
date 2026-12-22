@@ -60,7 +60,7 @@ function SimpsonsDiversityLab() {
         ? "High diversity & high evenness — resilient community buffered against species-specific blight or disturbance."
         : D >= 2.2
           ? "Moderate diversity — balanced partly across species, though more dominant taxa lower evenness."
-          : "Low diversity — heavy dominance by one species (or monoculture), signalling disturbance, pollution, or low resilience.";
+          : "Low diversity — few species, or one species dominating, often a sign of disturbance, pollution, or low resilience.";
 
   return (
     <WidgetFrame
@@ -217,7 +217,7 @@ const NODE_INFO: Record<
 > = {
   n1: {
     label: "Node 1 (Root)",
-    synapomorphy: "Vertebrae & jaws",
+    synapomorphy: "Jaws",
     members: ["Shark", "Frog", "Mammal", "Lizard", "Bird"],
     explanation: "The deepest root node unites all five jawed vertebrates (Gnathostomata) into one all-inclusive clade.",
   },
@@ -319,10 +319,10 @@ function CladogramMolecularClockExplorer() {
         ) : (
           <span>
             <strong>Clock calibration:</strong> Pairwise rate{" "}
-            <M>{`r = ${calDiff} / ${calAge} = ${pairwiseRate.toFixed(2)}`}</M> bp/Ma ({" "}
-            <M>{`r_L = ${perLineageRate.toFixed(2)}`}</M> bp/Ma per lineage). A pair differing at{" "}
+            <M>{`r = ${calDiff} / ${calAge} ≈ ${pairwiseRate.toFixed(2)}`}</M> bp/Ma ({" "}
+            <M>{`r_L ≈ ${perLineageRate.toFixed(2)}`}</M> bp/Ma per lineage). A pair differing at{" "}
             <strong>{testDiff} bp</strong> yields estimated divergence{" "}
-            <M>{`t = ${testDiff} / ${pairwiseRate.toFixed(2)} = ${estAge.toFixed(1)}`}</M> Ma.
+            <M>{`t = d / r = ${testDiff} * (${calAge} / ${calDiff}) ≈ ${estAge.toFixed(1)}`}</M> Ma.
           </span>
         )
       }
@@ -381,7 +381,7 @@ function CladogramMolecularClockExplorer() {
               className="h-auto w-full rounded-xl border border-line bg-surface-2"
             >
               {/* Root stem */}
-              <line x1={n1.x} y1="198" x2={n1.x} y2={n1.y} stroke={selectedNode === "n1" ? "#059669" : "#334155"} strokeWidth="2.8" />
+              <line x1={n1.x} y1="191" x2={n1.x} y2={n1.y} stroke={selectedNode === "n1" ? "#059669" : "#334155"} strokeWidth="2.8" />
 
               {/* Branches */}
               <line x1={n1.x} y1={n1.y} x2={tipX.Shark} y2="42" stroke={strokeFor(isEdgeHighlighted("n1-shark"))} strokeWidth={widthFor(isEdgeHighlighted("n1-shark"))} />
@@ -522,6 +522,9 @@ function CladogramMolecularClockExplorer() {
                 fontSize="9.5"
                 fontWeight="700"
                 fill="#1d4ed8"
+                stroke="var(--surface-2)"
+                strokeWidth="3.5"
+                paintOrder="stroke"
               >
                 Fossil ({calAge} Ma, {calDiff} bp)
               </text>

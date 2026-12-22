@@ -62,7 +62,7 @@ export const morePapers: Paper[] = [
           "Clinicians first administer daily GnRH agonist or antagonist drugs to down-regulate the patient's natural cycle. Next, daily FSH injections (often alongside LH) stimulate superovulation so multiple ovarian follicles mature simultaneously. An hCG or LH trigger then matures oocytes prior to surgical retrieval and fertilisation with prepared sperm inside a culture dish. Finally, selected embryos are placed in the uterus alongside supplemental progesterone to maintain a thick vascular endometrium for implantation.",
         markScheme: [
           {
-            point: "Daily GnRH agonist or antagonist drugs first suppress the patient's natural pituitary cycle.",
+            point: "Drugs (e.g. a GnRH agonist or antagonist) are given first to stop the patient's own pituitary from secreting FSH and LH.",
             keywords: ["gnrh", "agonist", "antagonist"],
           },
           {
@@ -112,7 +112,7 @@ export const morePapers: Paper[] = [
             keywords: ["oxygen", "aerobic respiration", "temperature"],
           },
           {
-            point: "Gibberellin stimulates aleurone cells to produce amylase, hydrolysing insoluble starch into soluble maltose and glucose.",
+            point: "In germination, stored food is mobilised for the growing embryo: amylase (made in response to gibberellin) hydrolyses insoluble starch into soluble sugar such as maltose.",
             keywords: ["gibberellin", "amylase", "maltose"],
           },
         ],
@@ -150,7 +150,7 @@ export const morePapers: Paper[] = [
             keywords: ["vasoconstriction", "shivering"],
           },
           {
-            point: "Thyroxin and brown adipose tissue increase cellular respiration to elevate metabolic heat production.",
+            point: "Thyroxin and/or brown adipose tissue increases cellular respiration to elevate metabolic heat production.",
             keywords: ["thyroxin", "brown adipose"],
           },
         ],
@@ -207,14 +207,14 @@ export const morePapers: Paper[] = [
           "Recall which X chromosome an affected mother (`X^h X^h`) MUST pass to every one of her sons.",
         ],
         modelAnswer:
-          "If two unaffected parents have an affected child, the allele must be recessive because both parents carry a hidden recessive copy (`Aa × Aa → aa`). Conversely, if two affected parents have an unaffected child, the allele must be dominant because both parents are heterozygous (`Aa`) and pass `a`. Once recessive inheritance is established, an affected daughter (`X^h X^h`) with an unaffected father (`X^H Y`) rules out X-linked recessive inheritance because she had to receive `X^h` from her father. Similarly, an affected mother (`X^h X^h`) with an unaffected son (`X^H Y`) falsifies X-linked recessive inheritance because every son receives his sole X chromosome from his mother.",
+          "If two unaffected parents have an affected child, the allele must be recessive because it was hidden in an unaffected carrier parent (in both parents if the gene is autosomal: `Aa × Aa → aa`). Conversely, if two affected parents have an unaffected child, the allele must be dominant because a recessive allele was hidden in an affected parent (if the gene is autosomal, both parents are `Aa`). Once recessive inheritance is established, an affected daughter (`X^h X^h`) with an unaffected father (`X^H Y`) rules out X-linked recessive inheritance because she had to receive `X^h` from her father. Similarly, an affected mother (`X^h X^h`) with an unaffected son (`X^H Y`) falsifies X-linked recessive inheritance because every son receives his sole X chromosome from his mother.",
         markScheme: [
           {
-            point: "Two unaffected parents producing an affected child prove the trait is recessive (parents are heterozygous carriers).",
+            point: "Two unaffected parents producing an affected child prove the trait is recessive (the allele was hidden in an unaffected carrier parent).",
             keywords: ["unaffected parents", "affected child"],
           },
           {
-            point: "Two affected parents producing an unaffected child prove the trait is dominant (both parents are heterozygous).",
+            point: "Two affected parents producing an unaffected child prove the trait is dominant (a recessive allele was hidden in an affected parent).",
             keywords: ["affected parents", "unaffected child"],
           },
           {
@@ -313,7 +313,7 @@ export const morePapers: Paper[] = [
           "Compare and contrast primary ecological succession on bare volcanic substrate with secondary succession after severe disturbance, and describe how key ecosystem properties change as succession proceeds toward a climax community.",
         hints: [
           "Contrast starting substrate conditions (bare lifeless rock with no soil vs intact soil and seed bank) and relative speed.",
-          "Describe how pioneer lichens and mosses physically and chemically create early soil.",
+          "Give a similarity: what do both kinds of succession lead towards, and how does each community prepare the way for the next (e.g. pioneers building soil)?",
           "Name at least three ecological quantities that steadily increase from pioneer stage to climax woodland.",
         ],
         modelAnswer:
@@ -328,8 +328,8 @@ export const morePapers: Paper[] = [
             keywords: ["intact soil", "seed bank", "faster"],
           },
           {
-            point: "Pioneer species (lichens, mosses) weather rock, trap dust, and contribute organic humus to build soil.",
-            keywords: ["lichens", "mosses", "humus"],
+            point: "Similarity: in both, communities replace one another in sequence towards a climax community, each changing conditions for the next (e.g. pioneers adding humus to the soil).",
+            keywords: ["replacement of communities","replace one another","sequence","humus"],
           },
           {
             point: "Soil organic matter, gross primary productivity (GPP), total biomass, species richness, and food-web complexity all increase.",
@@ -343,7 +343,7 @@ export const morePapers: Paper[] = [
         id: "d3-d4-continuity-organisms-ecosystems-p3-q10",
         kind: "written",
         level: "SL",
-        commandTerm: "Evaluate",
+        commandTerm: "Explain",
         difficulty: "challenge",
         guideRef: "stability-climate-change",
         marks: 5,
@@ -355,7 +355,7 @@ export const morePapers: Paper[] = [
           "Explain why blocking drainage ditches in peat bogs halts rapid aerobic decomposition of millennia-old peat.",
         ],
         modelAnswer:
-          "Long-term ecosystem stability requires a continuous external supply of solar energy (sunlight) driving photosynthesis, because energy dissipates as heat and cannot cycle. Second, saprotrophic bacteria and fungi must perform closed nutrient cycling, decomposing dead organic matter back into inorganic mineral ions. Third, high biodiversity provides functional redundancy so multiple species performing similar roles buffer disturbances alongside climatic stability. For climate mitigation, afforestation and reforestation lock atmospheric CO₂ into woody biomass and soil organic carbon through photosynthesis. Meanwhile, peatland restoration blocks drainage ditches to rewet bogs, restoring waterlogged, anaerobic, acidic conditions that inhibit saprotrophic decomposers and preserve millennia of accumulated carbon.",
+          "Long-term ecosystem stability requires a continuous external supply of solar energy (sunlight) driving photosynthesis, because energy dissipates as heat and cannot cycle. Second, saprotrophic bacteria and fungi must perform closed nutrient cycling, decomposing dead organic matter back into inorganic mineral ions. Third, genetic diversity lets populations adapt, high biodiversity provides functional redundancy (multiple species performing similar roles buffer disturbances), and climatic variables must stay within tolerance levels. For climate mitigation, afforestation and reforestation lock atmospheric CO₂ into woody biomass and soil organic carbon through photosynthesis. Meanwhile, peatland restoration blocks drainage ditches to rewet bogs, restoring waterlogged, anaerobic, acidic conditions that inhibit saprotrophic decomposers and preserve millennia of accumulated carbon.",
         markScheme: [
           {
             point: "Requires continuous external solar energy input (sunlight) because energy cannot be recycled.",
@@ -366,8 +366,8 @@ export const morePapers: Paper[] = [
             keywords: ["saprotrophic", "nutrient cycling"],
           },
           {
-            point: "Requires biodiversity and functional redundancy (multiple species buffering disturbances) plus relative climatic stability.",
-            keywords: ["functional redundancy", "biodiversity"],
+            point: "Requires genetic diversity (populations can adapt) or high biodiversity (other species can take over a lost role: functional redundancy), or climatic variables that stay within tolerance levels.",
+            keywords: ["functional redundancy","biodiversity","genetic diversity","tolerance"],
           },
           {
             point: "Afforestation / reforestation captures atmospheric CO₂ into woody biomass and soil organic carbon via photosynthesis.",
@@ -396,13 +396,13 @@ export const morePapers: Paper[] = [
         guideRef: "stability-climate-change",
         marks: 5,
         question:
-          "Explain the ecological sequence by which agricultural nutrient runoff causes freshwater hypoxia and aquatic animal deaths, and distinguish between bioaccumulation and biomagnification of persistent lipophilic pollutants. [5]",
+          "Explain the ecological sequence by which agricultural nutrient runoff causes freshwater hypoxia and aquatic animal deaths, and distinguish between bioaccumulation and biomagnification of persistent pollutants.",
         hints: [
           "Trace all eutrophication steps clearly: nitrates/phosphates → algal bloom blocking sunlight → plant death → aerobic saprotrophic bacteria surge → high BOD depleting dissolved O₂.",
           "Explicitly state that bioaccumulation occurs within ONE individual over time whereas biomagnification occurs across HIGHER trophic levels because ~90% of biomass is lost at each step.",
         ],
         modelAnswer:
-          "When excess nitrates and phosphates leach from farmland into lakes or estuaries, they stimulate an explosive algal bloom on the surface that blocks sunlight from reaching submerged aquatic plants. Deprived of light, submerged plants and dense surface algae die and sink as organic detritus. Aerobic saprotrophic bacteria multiply rapidly while decomposing this dead biomass, driving up biochemical oxygen demand (BOD) and depleting dissolved oxygen to hypoxic or anoxic levels that suffocate fish and invertebrates. Separately, bioaccumulation is the gradual buildup of a persistent, non-biodegradable, fat-soluble chemical (such as DDT or methylmercury) inside a single organism over its lifetime when intake exceeds excretion. By contrast, biomagnification is the sharp increase in toxin concentration across successively higher trophic levels because each consumer eats many times its own body mass of contaminated food: roughly 90% of that ingested biomass is lost through respiration, egestion and excretion, while nearly all of the persistent toxin is retained in the consumer's tissues.",
+          "When excess nitrates and phosphates leach from farmland into lakes or estuaries, they stimulate an explosive algal bloom on the surface that blocks sunlight from reaching submerged aquatic plants. Deprived of light, submerged plants and dense surface algae die and sink as organic detritus. Aerobic saprotrophic bacteria multiply rapidly while decomposing this dead biomass, driving up biochemical oxygen demand (BOD) and depleting dissolved oxygen to hypoxic or anoxic levels that suffocate fish and invertebrates. Separately, bioaccumulation is the gradual buildup of a persistent, non-biodegradable chemical (such as DDT or methylmercury) inside a single organism over its lifetime when intake exceeds excretion. By contrast, biomagnification is the sharp increase in toxin concentration across successively higher trophic levels because each consumer eats many times its own body mass of contaminated food: roughly 90% of that ingested biomass is lost through respiration, egestion and excretion, while nearly all of the persistent toxin is retained in the consumer's tissues.",
         markScheme: [
           {
             point: "Excess nitrates and phosphates trigger a rapid surface algal bloom that blocks light to submerged plants.",
@@ -417,7 +417,7 @@ export const morePapers: Paper[] = [
             keywords: ["biochemical oxygen demand", "bod", "dissolved oxygen", "suffocate"],
           },
           {
-            point: "Bioaccumulation is buildup of persistent fat-soluble toxins inside a single organism over its lifetime.",
+            point: "Bioaccumulation is buildup of a persistent toxin inside a single organism over its lifetime.",
             keywords: ["single organism", "lifetime", "exceeds excretion"],
           },
           {
@@ -843,7 +843,7 @@ export const morePapers: Paper[] = [
             keywords: ["sedge", "medium-beaked", "starve"],
           },
           {
-            point: "Notes disruptive selection widens variance into a bimodal distribution and can initiate sympatric speciation.",
+            point: "Notes disruptive selection widens variance into a bimodal distribution (which can, in time, lead to speciation).",
             keywords: ["bimodal", "sympatric speciation"],
           },
         ],
@@ -851,7 +851,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "No relevant Hardy–Weinberg calculation or selection explanation." },
           { band: "1–2", marks: [1, 2], descriptor: "Mentions carriers hiding recessive alleles OR defines disruptive selection briefly without quantitative math or finch mechanism." },
           { band: "3–4", marks: [3, 4], descriptor: "Accurately computes `q = 0.02` and `2pq = 0.0392` and explains masking in heterozygotes, OR gives full disruptive selection analysis with bimodal outcome." },
-          { band: "5–6", marks: [5, 6], descriptor: "Integrates accurate HWE math (`98` carriers vs `1` affected per `2,500`), phenotypic masking in `Aa`, and full disruptive selection dynamics (seedcrackers, bimodal curve, sympatric speciation)." },
+          { band: "5–6", marks: [5, 6], descriptor: "Integrates accurate HWE math (`98` carriers vs `1` affected per `2,500`), phenotypic masking in `Aa`, and full disruptive selection dynamics (seedcrackers, bimodal curve)." },
         ],
         commonError:
           "Assuming carrier frequency equals affected prevalence (`1 in 2,500`), or confusing disruptive selection (bimodal split favouring both extremes) with stabilizing selection (favouring the intermediate).",

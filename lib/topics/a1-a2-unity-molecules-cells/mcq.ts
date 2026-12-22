@@ -235,7 +235,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "cell-structure-microscopy",
         question:
-          "Which set of four structures is present in **all** living prokaryotic and eukaryotic cells?",
+          "Which set of four structures is common to typical cells of **all** living organisms, prokaryotic and eukaryotic?",
         options: [
           "Nuclear envelope, mitochondria, cytoplasm, and 80S ribosomes",
           "Plasma membrane, cytoplasm, DNA, and ribosomes",
@@ -247,7 +247,7 @@ export const mcqPapers: Paper[] = [
           "Eliminate any structure restricted to eukaryotes (like nuclei or mitochondria) or restricted to plants/bacteria (like cellulose or peptidoglycan walls).",
         ],
         explanation:
-          "Every living cell — prokaryotic or eukaryotic — has a **plasma membrane**, **cytoplasm**, **DNA**, and **ribosomes** (70S in prokaryotes, 80S in eukaryotic cytoplasm). Animal cells lack cell walls, and prokaryotes lack membrane-bound nuclei and mitochondria.",
+          "A typical cell — prokaryotic or eukaryotic — has a **plasma membrane**, **cytoplasm**, **DNA**, and **ribosomes** (70S in prokaryotes, 80S in eukaryotic cytoplasm). Animal cells lack cell walls, and prokaryotes lack membrane-bound nuclei and mitochondria.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m1-q12",
@@ -367,7 +367,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "water-nucleic-acids",
         question:
-          "During transport in plant **phloem sap** and human **blood plasma**, hydrophilic molecules such as glucose, amino acids, and urea remain dissolved in water. How does water keep these solutes in solution?",
+          "During transport in plant **phloem sap** and human **blood plasma**, hydrophilic molecules such as sugars, amino acids, and urea remain dissolved in water. How does water keep these solutes in solution?",
         options: [
           "Partial charges on polar water molecules form stabilizing hydration shells around polar groups and ions",
           "Water molecules form permanent covalent peptide bonds to dissolved sugars and mineral ions",
@@ -1410,7 +1410,7 @@ export const mcqPapers: Paper[] = [
           "Which combination of features is shared by **bacteriophage lambda (λ)**, **SARS-CoV-2**, and **HIV**?",
         options: [
           "Host-derived phospholipid envelope, spike glycoproteins, and reverse transcriptase enzyme",
-          "Linear double-stranded DNA genome, helical tail sheath, and peptidoglycan-digesting lysozyme",
+          "Linear double-stranded DNA genome, long flexible tail, and peptidoglycan-digesting lysozyme",
           "70S ribosomes, circular naked chromosome, and autonomous ATP generation by glycolysis",
           "Small fixed size, nucleic acid genetic material, protein capsid, and obligate intracellular parasitism",
         ],
@@ -1813,7 +1813,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-a2-unity-molecules-cells-m4-q06",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "water-nucleic-acids",
         question:
@@ -1835,7 +1835,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-a2-unity-molecules-cells-m4-q07",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "water-nucleic-acids",
         question:
@@ -1984,7 +1984,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "cell-structure-microscopy",
         question:
-          "The marine green alga ***Acetabularia*** grows 5–10 cm tall with a distinct root-like rhizoid, stalk, and umbrella-shaped cap. Why is *Acetabularia* highlighted as an atypical example in IB cell theory?",
+          "The marine green alga *Acetabularia* grows 5–10 cm tall with a distinct root-like rhizoid, stalk, and umbrella-shaped cap. Why is *Acetabularia* a well-known atypical example when cell theory is discussed?",
         options: [
           "It is a prokaryotic bacterium that evolved macroscopic cellulose tissues without DNA",
           "It reaches macroscopic size and complex morphology while remaining a single cell with one nucleus",
@@ -1997,7 +1997,7 @@ export const mcqPapers: Paper[] = [
           "Focus on how big a single unicellular eukaryote can grow.",
         ],
         explanation:
-          "***Acetabularia*** is a giant unicellular green alga that attains 5–10 cm height with differentiated body regions yet consists of just **one single cell controlled by a single nucleus** at its base — challenging the assumption that large complex organisms must be multicellular. Students often confuse *Acetabularia* with multinucleated aseptate fungal hyphae.",
+          "*Acetabularia* is a giant unicellular green alga that attains 5–10 cm height with differentiated body regions yet consists of just **one single cell controlled by a single nucleus** at its base — challenging the assumption that large complex organisms must be multicellular. Students often confuse *Acetabularia* with multinucleated aseptate fungal hyphae.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m4-q15",
@@ -2049,7 +2049,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-a2-unity-molecules-cells-m4-q17",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Outline",
         guideRef: "cell-structure-microscopy",
         question:
@@ -2126,7 +2126,7 @@ export const mcqPapers: Paper[] = [
         id: "a1-a2-unity-molecules-cells-m4-q20",
         kind: "mcq",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "cell-structure-microscopy",
         question:
@@ -2201,7 +2201,7 @@ export const mcqPapers: Paper[] = [
           "Connect a planet's mass to its gravitational hold on atmospheric gases and water vapour.",
         ],
         explanation:
-          "Orbiting within the Goldilocks zone guarantees suitable surface temperatures, yet a planet also requires **sufficient gravitational pull** (mass) to stop water vapour escaping to space. A frequent trap is assuming orbital distance alone guarantees liquid oceans on any exoplanet.",
+          "Orbiting within the Goldilocks zone makes suitable surface temperatures possible, yet a planet also requires **sufficient gravitational pull** (mass) to stop water vapour escaping to space. A frequent trap is assuming orbital distance alone guarantees liquid oceans on any exoplanet.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q03",
@@ -2559,7 +2559,7 @@ export const mcqPapers: Paper[] = [
           "Think of the universal cellular energy molecule and universal molecular handedness (chirality) shared by ALL cellular life.",
         ],
         explanation:
-          "All three cellular domains rely on **ATP** as universal energy currency and use identical molecular chirality (**L-amino acids** and **D-sugars**, plus core glycolysis), providing powerful evidence of shared ancestry in **LUCA**. Traits like cellulose walls, histones, or lysosomes evolved much later in specific eukaryotic lineages.",
+          "All three cellular domains rely on **ATP** as universal energy currency and use identical molecular chirality (**L-amino acids** and **D-sugars**, plus core glycolysis), providing powerful evidence of shared ancestry in **LUCA**. Traits like cellulose walls, chitin, or lysosomes evolved much later, in eukaryotes.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q19",
@@ -2594,7 +2594,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which set of structural and enzymatic features uniquely distinguishes **HIV** from **bacteriophage lambda (λ)**?",
         options: [
-          "Non-enveloped icosahedral head, contractile tail sheath, linear dsDNA genome, and phage lysozyme",
+          "Non-enveloped icosahedral head, long non-contractile tail, linear dsDNA genome, and phage lysozyme",
           "Single non-enveloped positive-sense ssRNA strand, helical capsid, and RNA-dependent RNA polymerase",
           "Host-derived envelope with gp120/gp41 glycoproteins, two +ssRNA copies in a conical capsid, and reverse transcriptase",
           "Circular naked dsDNA genome, peptidoglycan cell wall, 70S ribosomes, and binary fission division",
@@ -2681,7 +2681,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         level: "SL",
-        commandTerm: "Apply",
+        commandTerm: "Distinguish",
         guideRef: "water-nucleic-acids",
         question:
           "Which grouping correctly separates solutes that dissolve freely in aqueous **blood plasma** via hydration shells from hydrophobic solutes requiring **lipoprotein** complexes for blood transport?",
@@ -2927,7 +2927,7 @@ export const mcqPapers: Paper[] = [
           "Check which listed structure exists exclusively in eukaryotes.",
         ],
         explanation:
-          "Peptidoglycan walls, plasmids, 70S ribosomes, and binary fission identify a **prokaryotic** bacterial cell, which **lacks a nuclear envelope** and membrane-bound organelles. All cells — both prokaryotic and eukaryotic — share a plasma membrane, cytoplasm, DNA, and ribosomes.",
+          "Peptidoglycan walls, plasmids, 70S ribosomes, and binary fission identify a **prokaryotic** bacterial cell, which **lacks a nuclear envelope** and membrane-bound organelles. Typical cells, prokaryotic and eukaryotic, all have a plasma membrane, cytoplasm, DNA, and ribosomes.",
       },
       {
         id: "a1-a2-unity-molecules-cells-m5-q35",

@@ -55,7 +55,7 @@ export const morePapers: Paper[] = [
           "Condensation is an anabolic reaction that joins one glycerol molecule to three fatty acids via three covalent ester bonds, releasing three water molecules. Conversely, hydrolysis is a catabolic reaction that consumes three water molecules to cleave those three ester bonds, regenerating free glycerol and three fatty acids during digestion. Both reactions strictly involve one water molecule per ester bond formed or broken.",
         markScheme: [
           {
-            point: "Condensation is anabolic, joining 1 glycerol and 3 fatty acids via 3 ester bonds.",
+            point: "Condensation joins 1 glycerol and 3 fatty acids with 3 ester bonds (it builds a larger molecule, so it is anabolic).",
             keywords: ["anabolic", "three ester", "ester bond"],
           },
           {
@@ -63,7 +63,7 @@ export const morePapers: Paper[] = [
             keywords: ["releasing three water", "releases three water", "3 h₂o", "three water molecules"],
           },
           {
-            point: "Hydrolysis is catabolic and adds/consumes 3 water molecules to break the 3 ester bonds back into glycerol and fatty acids.",
+            point: "Hydrolysis uses 3 water molecules to break the 3 ester bonds, giving back glycerol and fatty acids (a catabolic reaction).",
             keywords: ["catabolic", "consumes three water", "regenerating free glycerol", "cleave"],
           },
         ],
@@ -88,7 +88,7 @@ export const morePapers: Paper[] = [
           "Both amylopectin and glycogen are polymers of alpha-glucose linked by alpha-1,4 and alpha-1,6 glycosidic bonds, making both compact, insoluble, osmotically inactive energy stores. However, glycogen exhibits far more frequent alpha-1,6 branching than plant amylopectin. Because digestive and mobilizing enzymes act on free terminal ends, glycogen's denser branching allows liver hepatocytes and skeletal muscle fibres to hydrolyse glucose much more rapidly to meet high animal metabolic demands.",
         markScheme: [
           {
-            point: "Similarity: both are insoluble, osmotically inactive polymers of α-glucose containing α-1,4 and α-1,6 glycosidic bonds.",
+            point: "Similarity (any one): both are polymers of α-glucose; both have α-1,4 and α-1,6 bonds, so both are branched; both are compact, insoluble energy stores.",
             keywords: ["alpha-glucose", "α-glucose", "osmotically inactive"],
           },
           {
@@ -200,7 +200,7 @@ export const morePapers: Paper[] = [
           },
         ],
         hints: [
-          "Define osmosis in terms of water potential and confirm whether ATP is needed.",
+          "Define osmosis in terms of solute concentration (at HL you can use water potential) and say whether ATP is needed.",
           "Avoid the myth that water is 100% blocked by phospholipids — explain why direct crossing is merely too slow.",
           "Describe what an aquaporin pore adds to the membrane.",
         ],
@@ -210,7 +210,7 @@ export const morePapers: Paper[] = [
         id: "b1-b2-form-molecules-cells-p3-q07",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Outline",
         guideRef: "organelles-compartmentalization",
         strategy: "Link four specific chloroplast structures directly to light-dependent reactions and Calvin cycle biochemistry",
@@ -259,20 +259,20 @@ export const morePapers: Paper[] = [
           "Cover outer architecture (double envelope), membrane stacks (thylakoids/grana), enclosed space (lumen), and fluid interior (stroma).",
           "Always state WHY each feature improves efficiency (surface area, rapid H⁺ gradient, enzyme concentration).",
         ],
-        commonError: "Listing 'grana' or 'stroma' without stating their exact functional advantages, or confusing chloroplast cristae/matrix with mitochondrial structures.",
+        commonError: "Listing 'grana' or 'stroma' without stating their exact functional advantages, or using the mitochondrial words cristae and matrix for a chloroplast.",
       },
       {
         id: "b1-b2-form-molecules-cells-p3-q08",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Distinguish",
         guideRef: "organelles-compartmentalization",
         strategy: "Match each biosynthetic structure in a hepatocyte to its distinct molecular product and destination",
         marks: 3,
         question: "Distinguish between the biosynthetic functions of **free cytoplasmic 80S ribosomes**, **rough ER-bound 80S ribosomes**, and the **smooth endoplasmic reticulum** in a human liver hepatocyte.",
         modelAnswer:
-          "Free cytoplasmic 80S ribosomes translate polypeptides that remain and function directly within the cytosol, such as glycolytic enzymes. Rough ER-bound 80S ribosomes thread newly synthesized polypeptides into the rER lumen for proteins destined for export/secretion, insertion into membranes, or packaging into lysosomes. By contrast, the smooth endoplasmic reticulum lacks ribosomes altogether and synthesizes phospholipids and steroid hormones while detoxifying drugs in hepatocytes.",
+          "Free cytoplasmic 80S ribosomes translate polypeptides that remain and function directly within the cytosol, such as glycolytic enzymes. Rough ER-bound 80S ribosomes thread newly synthesized polypeptides into the rER lumen for proteins destined for export/secretion, insertion into membranes, or packaging into lysosomes. By contrast, the smooth endoplasmic reticulum lacks ribosomes altogether; in a hepatocyte it synthesizes lipids such as phospholipids and cholesterol, and it detoxifies drugs.",
         markScheme: [
           {
             point: "Free 80S ribosomes synthesize proteins functioning inside the cytosol (e.g. glycolytic enzymes).",
@@ -283,7 +283,7 @@ export const morePapers: Paper[] = [
             keywords: ["secretion", "membrane", "lysosome"],
           },
           {
-            point: "Smooth ER lacks ribosomes and synthesizes phospholipids/steroid hormones and detoxifies drugs in hepatocytes.",
+            point: "Smooth ER has no ribosomes. It makes lipids (such as phospholipids and steroids) or detoxifies drugs; either function is enough.",
             keywords: ["lacks ribosomes", "phospholipids", "detoxif"],
           },
         ],
@@ -297,7 +297,7 @@ export const morePapers: Paper[] = [
         id: "b1-b2-form-molecules-cells-p3-q09",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "cell-specialization-sav",
         strategy: "Link volume-vs-surface-area scaling to both biconcave erythrocyte design and apical enterocyte microvilli",
@@ -311,12 +311,12 @@ export const morePapers: Paper[] = [
             keywords: ["metabolic demand", "outpaces", "grow faster"],
           },
           {
-            point: "Erythrocyte geometry: biconcave disc shape raises SA:V and shortens internal diffusion distance for O₂.",
-            keywords: ["biconcave", "shortens", "diffusion path"],
+            point: "Erythrocyte: the biconcave disc shape gives a larger SA:V than a sphere of the same volume.",
+            keywords: ["biconcave"],
           },
           {
-            point: "Erythrocyte organelle loss: ejecting nucleus and mitochondria maximizes space for haemoglobin packing (and avoids O₂ consumption).",
-            keywords: ["ejecting", "haemoglobin", "nucleus"],
+            point: "Erythrocyte: the thin disc also shortens the distance that O₂ diffuses to reach haemoglobin. (Also accept: with no nucleus or mitochondria there is more room for haemoglobin.)",
+            keywords: ["shortens","diffusion path","diffusion distance","ejecting","nucleus"],
           },
           {
             point: "Enterocyte adaptation: apical plasma-membrane folding into microvilli multiplies absorptive surface area with negligible volume increase.",
@@ -344,7 +344,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Open by stating why unspecialized large cells hit an exchange bottleneck (volume vs surface area).",
-          "For erythrocytes, mention BOTH biconcave geometry AND ejection of nucleus/mitochondria.",
+          "For erythrocytes, give TWO benefits of the biconcave shape: one for SA:V and one for diffusion distance.",
           "For enterocytes, explain why microvilli multiply surface area without significantly adding volume.",
         ],
         commonError: "Confusing single-cell apical microvilli with multicellular intestinal villi, or forgetting that erythrocytes eject mitochondria as well as their nucleus.",
@@ -353,7 +353,7 @@ export const morePapers: Paper[] = [
         id: "b1-b2-form-molecules-cells-p3-q10",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Describe",
         guideRef: "cell-specialization-sav",
         strategy: "Identify Type II pneumocytes, secretory organelles, surfactant composition, surface-tension physics, and collapse prevention",
@@ -367,7 +367,7 @@ export const morePapers: Paper[] = [
             keywords: ["type ii pneumocyte", "pulmonary surfactant", "immature"],
           },
           {
-            point: "Describes secretion: phospholipid–protein film packaged in lamellar bodies (via rER/Golgi) and released by exocytosis.",
+            point: "Says what surfactant is or how it is released: a film rich in phospholipids, stored in lamellar bodies (secretory vesicles) and released by exocytosis. Any one of these is enough.",
             keywords: ["lamellar bodies", "phospholipid", "exocytosis"],
           },
           {
@@ -388,13 +388,13 @@ export const morePapers: Paper[] = [
           {
             band: "1–2",
             marks: [1, 2],
-            descriptor: "Identifies surfactant deficiency or alveolar collapse without specifying Type II pneumocytes, lamellar bodies, or surface-tension physics.",
+            descriptor: "Identifies surfactant deficiency or alveolar collapse without naming Type II pneumocytes or explaining surface tension.",
             indicators: ["Confuses Type I and Type II pneumocytes or omits surface tension."],
           },
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurately links immature Type II pneumocytes, exocytosis from lamellar bodies, reduced surface tension, and prevention of expiratory collapse.",
+            descriptor: "Links immature Type II pneumocytes to too little surfactant, higher surface tension, and collapse of alveoli on breathing out.",
             indicators: ["Clear cellular-to-physical causal chain."],
           },
         ],
@@ -438,7 +438,7 @@ export const morePapers: Paper[] = [
             keywords: ["backbone", "alpha-helices", "α-helices", "beta-pleated", "β-pleated"],
           },
           {
-            point: "Tertiary (3°): 3D folding of one chain stabilized by R-group interactions (H-bonds, ionic bonds, cysteine disulfide bridges, hydrophobic clustering).",
+            point: "Tertiary (3°): the 3D folding of one chain, held by interactions between R-groups, with at least two named (hydrogen bonds, ionic bonds, disulfide bridges, hydrophobic interactions).",
             keywords: ["r-group", "disulfide", "ionic bond", "hydrophobic clustering"],
           },
           {
@@ -461,7 +461,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Precisely separates covalent peptide backbone (1°), backbone H-bonds (2°), all four R-group forces (3°), and multi-subunit assembly (4°).",
+            descriptor: "Precisely separates covalent peptide backbone (1°), backbone H-bonds (2°), R-group interactions (3°), and multi-subunit assembly (4°).",
             indicators: ["All four structural levels accurately distinguished."],
           },
         ],
@@ -486,7 +486,7 @@ export const morePapers: Paper[] = [
           "Extreme pH alters ambient H⁺ concentration, changing the electrical charge on acidic and basic amino-acid R-groups and breaking ionic and hydrogen bonds; this unfolds tertiary conformation and distorts the active site while leaving covalent peptide bonds untouched. In a water-soluble globular enzyme, water's hydrogen-bonded network energetically excludes non-polar R-groups into a dry interior core while placing hydrophilic polar and charged R-groups on the outer surface to stay soluble. By contrast, an integral transmembrane channel reverses this belt geometry: non-polar hydrophobic R-groups face outward along its middle membrane-spanning helices to anchor among fatty-acid tails, while hydrophilic polar R-groups line the central aqueous pore and the cytoplasmic and extracellular ends.",
         markScheme: [
           {
-            point: "Extreme pH alters ionization/charges on R-groups, breaking ionic and hydrogen bonds and distorting the 3D active site without breaking peptide bonds.",
+            point: "Extreme pH changes the charges on R-groups, breaking ionic and hydrogen bonds, so the 3D shape and active site of the enzyme change.",
             keywords: ["electrical charge", "ionic", "active site", "peptide bonds untouched"],
           },
           {
@@ -542,12 +542,12 @@ export const morePapers: Paper[] = [
           "A proteome is the entire set of proteins actually expressed by a cell or organism. Although a neuron and hepatocyte contain identical genomic DNA, cell differentiation activates distinct subsets of genes in each tissue so each translates a specialized complement of structural and enzymatic proteins. To synthesize those proteins, humans can manufacture non-essential amino acids internally but must ingest essential amino acids from food; pairing complementary plant sources such as legumes and grains supplies the full balance of essential amino acids.",
         markScheme: [
           {
-            point: "Defines proteome as the entire complement of expressed proteins in a cell or organism.",
-            keywords: ["entire set", "entire complement", "actually expressed"],
+            point: "Uses the idea that a proteome is the set of proteins a cell actually makes, or that the genome is the same in both cells.",
+            keywords: ["entire set","entire complement","actually expressed","identical genomic dna"],
           },
           {
-            point: "Differentiation causes selective expression of different subsets of the same genome in neurons versus hepatocytes.",
-            keywords: ["identical genomic dna", "distinct subsets", "selective expression"],
+            point: "Differentiation switches on different genes in each cell, so different proteins are made.",
+            keywords: ["distinct subsets","selective expression"],
           },
           {
             point: "Humans cannot synthesize essential amino acids; combining complementary plant foods (legumes + grains) provides all essential amino acids.",
@@ -575,7 +575,7 @@ export const morePapers: Paper[] = [
           "Na⁺/K⁺-ATPase is a primary active transport antiporter embedded in the neuronal plasma membrane that hydrolyses one ATP molecule per pumping cycle. Each cycle drives conformational changes that export three Na⁺ ions out of the axon and import two K⁺ ions into the cytoplasm, moving both ion species uphill against their steep concentration gradients. Because three positive charges leave for every two positive charges entering, each cycle exports a net +1 elementary positive charge. This unbalanced charge transfer makes the pump electrogenic, directly helping maintain the negative intracellular resting membrane potential.",
         markScheme: [
           {
-            point: "Identifies Na⁺/K⁺-ATPase as a primary active transport antiporter that hydrolyses 1 ATP per cycle.",
+            point: "The pump carries out active transport, using energy from ATP (1 ATP per cycle).",
             keywords: ["antiporter", "one atp", "1 atp", "primary active"],
           },
           {
@@ -583,7 +583,7 @@ export const morePapers: Paper[] = [
             keywords: ["three na⁺", "3 na⁺", "two k⁺", "2 k⁺"],
           },
           {
-            point: "States that both ions are moved uphill against their concentration gradients via conformational changes.",
+            point: "Both ions are moved against their concentration gradients (by a change in the shape of the pump).",
             keywords: ["against their", "uphill", "conformational"],
           },
           {
@@ -606,7 +606,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Gives exact 3 Na⁺ out / 2 K⁺ in per ATP stoichiometry, uphill antiporter mechanism, and electrogenic link to negative resting potential.",
+            descriptor: "Gives exact 3 Na⁺ out / 2 K⁺ in per ATP stoichiometry, movement of both ions against their gradients, and electrogenic link to negative resting potential.",
             indicators: ["All four points clear and accurate."],
           },
         ],
@@ -799,7 +799,7 @@ export const morePapers: Paper[] = [
           "Hydrolytic enzymes (proteases, lipases, and nucleases) translated on rough ER are delivered to the Golgi apparatus, where cisternae chemically modify, sort, and bud them from the trans face inside single-membrane lysosomes. To eliminate the engulfed bacterium, lysosomes fuse with the phagocytic vesicle (phagocytosis), while worn-out mitochondria are enclosed in autophagosome vesicles that fuse with lysosomes and are broken down (autophagy) so their monomers can be recycled. Inside every lysosome, ATP-driven proton pumps maintain an acidic microenvironment near pH 5, sequestered behind the single membrane away from neutral cytosol at pH 7.2. Even if minor lysosomal leakage occurs, acid hydrolases are poorly active at neutral cytosolic pH, protecting cellular proteins from self-digestion.",
         markScheme: [
           {
-            point: "Golgi apparatus modifies and sorts rER-derived hydrolytic enzymes (proteases/lipases/nucleases) and packages them at the trans face into single-membrane lysosomes.",
+            point: "The Golgi apparatus modifies and sorts hydrolytic enzymes made on the rough ER and packages them into lysosomes (naming the trans face is not needed).",
             keywords: ["trans face", "single-membrane", "proteases", "cisternae"],
           },
           {
@@ -807,11 +807,11 @@ export const morePapers: Paper[] = [
             keywords: ["phagocytosis", "autophagy", "recycled"],
           },
           {
-            point: "Active proton pumps maintain an acidic lysosomal interior (~pH 5) isolated by the membrane from neutral cytosol (~pH 7.2).",
+            point: "The enzymes stay inside the lysosome's membrane, where the pH is kept low (about 5, by proton pumps), away from the cytosol (about pH 7.2).",
             keywords: ["proton pumps", "ph 5", "ph 7.2", "sequestered"],
           },
           {
-            point: "Dual safety against self-digestion: membrane sequestration PLUS poor activity of acid hydrolases at neutral cytosolic pH if minor leakage happens.",
+            point: "If some enzyme leaks out, it works poorly at the neutral pH of the cytosol, so the cell is not digested.",
             keywords: ["self-digestion", "poorly active", "neutral cytosolic"],
           },
         ],
@@ -830,7 +830,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurately links trans-Golgi lysosomal packaging, dual phagocytosis/autophagy digestion, active pH 5 maintenance, and membrane + pH fail-safe protection.",
+            descriptor: "Links packaging of the enzymes by the Golgi apparatus, digestion of both targets, and the two protections (the membrane and the pH).",
             indicators: ["All four points well reasoned."],
           },
         ],
@@ -845,7 +845,7 @@ export const morePapers: Paper[] = [
         id: "b1-b2-form-molecules-cells-p4-q09",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Analyse",
         guideRef: "cell-specialization-sav",
         strategy: "Compute exact 3/r values, apply cubic vs quadratic scaling AND t ∝ d², then link to two named geometric cell adaptations",
@@ -867,11 +867,11 @@ export const morePapers: Paper[] = [
             keywords: ["100 times", "starving", "waste"],
           },
           {
-            point: "Adaptation 1 (flattening / biconcave): Type I pneumocytes (~0.15 μm) or biconcave erythrocytes slash diffusion distance and raise SA:V.",
+            point: "One structural adaptation with its effect: flattening (type I pneumocyte), a biconcave disc (erythrocyte), folds such as microvilli, or a long thin shape (root hair cell, neuron).",
             keywords: ["type i pneumocytes", "biconcave", "flatten"],
           },
           {
-            point: "Adaptation 2 (folding / elongation): apical microvilli (enterocytes/kidney) or narrow elongation (root hairs/neurons) boost SA without adding bulky volume.",
+            point: "A second, different adaptation from the same list, with its effect.",
             keywords: ["microvilli", "root hair", "elongate"],
           },
         ],
@@ -918,11 +918,11 @@ export const morePapers: Paper[] = [
         marks: 5,
         question: "Evaluate the biological capabilities and limitations of **induced pluripotent stem cells (iPSCs)** compared with **embryonic totipotent cells** and **adult multipotent niches** (bone marrow and hair follicles) for tissue repair.",
         modelAnswer:
-          "All three stem-cell sources remain undifferentiated, self-renew by mitosis, and differentiate through selective gene expression. Compared with adult multipotent stem cells — which are restricted to narrow related families such as haematopoietic blood lineages in red bone marrow or hair-shaft and epidermal repair in hair follicle bulges — iPSCs are pluripotent and can generate specialized cells across all three germ layers for multi-organ repair. However, iPSCs have narrower developmental potency than totipotent zygote and early morula (~8-cell) cells because pluripotent cells cannot generate extra-embryonic tissues like the placenta or umbilical cord. A key biological advantage of iPSCs over embryonic blastocyst sources is that they can be derived from adult tissues without harvesting early embryos, though unlike resident multipotent stem cells held safely inside regulated adult niches by local chemical signals and physical anchorage, reprogrammed stem cells require strict external control of proliferation and differentiation. Overall, iPSCs bridge wide differentiation versatility with non-embryonic sourcing, whereas adult niches remain essential for continuous localized tissue homeostasis.",
+          "All three stem-cell sources remain undifferentiated, self-renew by mitosis, and differentiate through selective gene expression. Compared with adult multipotent stem cells — which are restricted to narrow related families such as haematopoietic blood lineages in red bone marrow or hair-shaft and epidermal repair in hair follicle bulges — iPSCs are pluripotent and can generate specialized cells across all three germ layers for multi-organ repair. However, iPSCs have narrower developmental potency than totipotent zygote and early morula (~8-cell) cells because pluripotent cells cannot generate extra-embryonic tissues like the placenta or umbilical cord. A key biological advantage of iPSCs over embryonic blastocyst sources is that they can be derived from adult tissues without harvesting early embryos, though unlike resident multipotent stem cells held safely inside regulated adult niches by local chemical signals and physical anchorage, reprogrammed stem cells require strict external control of proliferation and differentiation, because uncontrolled division could form tumours. Overall, iPSCs bridge wide differentiation versatility with non-embryonic sourcing, whereas adult niches remain essential for continuous localized tissue homeostasis.",
         markScheme: [
           {
-            point: "Shared foundation: all stem-cell classes self-renew via mitosis and differentiate by selective gene expression.",
-            keywords: ["self-renew", "selective gene expression", "undifferentiated"],
+            point: "A strength or shared feature of iPSCs (any one): they keep dividing and can differentiate; they can be made from a patient's own adult cells, so rejection is less likely; no embryo is destroyed.",
+            keywords: ["self-renew","selective gene expression","undifferentiated","adult tissues"],
           },
           {
             point: "Advantage of iPSCs over adult multipotent niches: iPSCs are pluripotent (form any body tissue across all three germ layers), whereas bone marrow (blood cells) and hair follicles (epidermis/hair) are limited to narrow related lineages.",
@@ -937,7 +937,7 @@ export const morePapers: Paper[] = [
             keywords: ["chemical signals", "physical anchorage", "homeostasis"],
           },
           {
-            point: "Balanced evaluative judgement weighing iPSCs' non-embryonic multi-tissue versatility against strict proliferation control / localized role of adult niches.",
+            point: "An overall judgement that weighs at least one strength of iPSCs against at least one limitation (for example, wide potential without using embryos against the risk of uncontrolled division or tumours).",
             keywords: ["overall", "versatility", "non-embryonic", "strict external control"],
           },
         ],

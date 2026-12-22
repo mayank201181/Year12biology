@@ -5,9 +5,9 @@ export const extras: TopicExtras = {
     "How can a 100-metre giant redwood haul tonnes of water into the sky without a single mechanical pump, why do two tiny metres of DNA fold neatly inside a 6 μm human nucleus, and how did an ancient engulfed bacterium end up powering every heartbeat you take? Welcome to Theme A (1–2) — where polar water molecules, universal nucleic acids, nanoscale electron beams, deep-sea vents, and hijacking viruses expose both the astonishing unity and wild diversity of life.",
   didYouKnow: [
     "Every diploid human cell holds roughly **2 metres** of linear DNA (~{{6 * 10^9}} base pairs) coiled around ~30 million **nucleosome** beads inside a nucleus only ~{{6}} μm wide! Stretched end-to-end, all the DNA in your ~{{3 * 10^(12)}} nucleated cells (most of your ~{{3 * 10^(13)}} cells are red blood cells with no nucleus) would span about **20 round trips** between Earth and the Sun.",
-    "Because water's **thermal conductivity** is ~25 times higher than air's, an unprotected human loses heat fast enough in 4 °C seawater to develop hypothermia in under 30 minutes — yet Arctic **ringed seals** (*Pusa hispida*) swim comfortably for hours insulated by blubber up to 5 cm thick.",
+    "Because water's **thermal conductivity** is ~25 times higher than air's, an unprotected human loses heat fast enough in 4 °C seawater to develop hypothermia within about an hour — yet Arctic **ringed seals** (*Pusa hispida*) swim comfortably for hours insulated by blubber up to 5 cm thick.",
     "The catalytic core of every ribosome in every living species — the peptidyl transferase site that forges every peptide bond in your body — is made entirely of **ribosomal RNA (rRNA)**, not protein! You carry a 4-billion-year-old **RNA World ribozyme** inside every cell.",
-    "The giant marine green alga ***Acetabularia*** (mermaid's wineglass) grows up to **10 cm tall** with a root-like rhizoid, stalk, and umbrella cap — yet the entire organism is **one single eukaryotic cell** controlled by a single nucleus in its base!",
+    "The giant marine green alga *Acetabularia* (mermaid's wineglass) grows up to **10 cm tall** with a root-like rhizoid, stalk, and umbrella cap — yet the entire organism is **one single eukaryotic cell** controlled by a single nucleus in its base!",
     "When **HIV** replicates inside an untreated host, error-prone reverse transcriptase generates roughly {{10^9}}–{{10^(10)}} virions per day — meaning every possible single-point mutation across HIV's 9700-nucleotide genome arises multiple times *every single day* inside one patient.",
     "In 2003, biologists discovered **Mimivirus**, a giant DNA virus measuring **750 nm** across — larger than some parasitic bacteria and visible under a high-power light microscope — reigniting the debate over the **regressive origin** of giant viruses!",
   ],
@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
       materials: [
         "2 ripe strawberries (octoploid — 8 copies of every chromosome!), zip-lock bag, coffee filter/strainer",
         "Extraction buffer: 100 mL tap water + 1 teaspoon dishwashing detergent + 1/2 teaspoon table salt (NaCl)",
-        "Ice-cold rubbing alcohol (70–99% ethanol or isopropanol, chilled in a freezer for 30 min) and a clear glass",
+        "Ice-cold rubbing alcohol (70–99% ethanol or isopropanol, chilled in a freezer for 30 min) and a clear glass. Alcohol is highly flammable: keep the bottle closed, stay away from flames and hot plates, and do not taste anything",
       ],
       steps: [
         "Mash the strawberries thoroughly inside the sealed zip-lock bag for 2 minutes to mechanically break the **cellulose cell walls**.",
@@ -52,16 +52,16 @@ export const extras: TopicExtras = {
       title: "Logarithmic Scale of Biology (0.1 nm to 10 cm) & Microscope Resolution Limits",
       caption:
         "Every step on this logarithmic ruler multiplies actual size by 10×. Visible light microscopes hit a physical diffraction wall at ~200 nm — explaining why viruses, ribosomes, and DNA require TEM or cryo-EM.",
-      svg: `<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logarithmic scale of biological sizes from 0.1 nanometres to 10 centimetres showing water molecules, DNA diameter, ribosomes, viruses, bacteria, eukaryotic cells, and resolution cutoffs for TEM, SEM, light microscopes, and the unaided eye.">
+      svg: `<svg viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logarithmic scale of biological sizes from 0.1 nanometres to 10 centimetres showing water molecules, DNA diameter, ribosomes, viruses, bacteria, eukaryotic cells, and resolution cutoffs for TEM, light microscopes, and the unaided eye.">
   <rect x="0" y="0" width="640" height="225" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
   <text x="320" y="24" font-size="13.5" font-weight="700" text-anchor="middle" fill="#0f172a">Logarithmic Scale of Life &amp; Microscope Resolution Cutoffs</text>
   <!-- Resolution bands -->
   <rect x="36" y="40" width="568" height="24" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.2"/>
   <text x="210" y="56" font-size="10.5" font-weight="700" text-anchor="middle" fill="#5b21b6">TEM / Cryo-EM (≥ 0.1–0.2 nm)</text>
-  <rect x="260" y="68" width="344" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
-  <text x="432" y="83" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">Light Microscope (≥ 200 nm)</text>
-  <rect x="444" y="94" width="160" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
-  <text x="524" y="108" font-size="10" font-weight="700" text-anchor="middle" fill="#166534">Unaided Eye (≥ 100 μm)</text>
+  <rect x="244" y="68" width="360" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="424" y="83" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">Light Microscope (≥ 200 nm)</text>
+  <rect x="414" y="94" width="190" height="20" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="509" y="108" font-size="10" font-weight="700" text-anchor="middle" fill="#166534">Unaided Eye (≥ 100 μm)</text>
   <!-- Main axis line: x=36 (0.1 nm = 10^-10 m) to x=604 (10 cm = 10^-1 m) => 9 decades => 63.1 px/decade -->
   <line x1="36" y1="142" x2="604" y2="142" stroke="#0f172a" stroke-width="2.5"/>
   <!-- Decade ticks -->
@@ -92,7 +92,7 @@ export const extras: TopicExtras = {
   <circle cx="225" cy="142" r="5" fill="#dc2626"/><text x="225" y="210" font-size="9.2" font-weight="600" text-anchor="middle" fill="#b91c1c">Virus (100 nm)</text>
   <circle cx="307" cy="142" r="5" fill="#d97706"/><text x="307" y="184" font-size="9.2" font-weight="600" text-anchor="middle" fill="#b45309">E. coli / Mito</text><text x="307" y="196" font-size="8.5" text-anchor="middle" fill="#64748b">2 μm</text>
   <circle cx="385" cy="142" r="5" fill="#16a34a"/><text x="385" y="184" font-size="9.2" font-weight="600" text-anchor="middle" fill="#15803d">Plant Cell</text><text x="385" y="196" font-size="8.5" text-anchor="middle" fill="#64748b">40 μm</text>
-  <circle cx="572" cy="142" r="5" fill="#0d9488"/><text x="562" y="184" font-size="9.2" font-weight="600" text-anchor="middle" fill="#0f766e">Acetabularia</text><text x="562" y="196" font-size="8.5" text-anchor="middle" fill="#64748b">5 cm (1 cell!)</text>
+  <circle cx="585" cy="142" r="5" fill="#0d9488"/><text x="562" y="184" font-size="9.2" font-weight="600" text-anchor="middle" fill="#0f766e">Acetabularia</text><text x="562" y="196" font-size="8.5" text-anchor="middle" fill="#64748b">5 cm (1 cell!)</text>
   <!-- 200 nm dashed vertical cutoff -->
   <line x1="244" y1="68" x2="244" y2="142" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
 </svg>`,
@@ -117,7 +117,7 @@ export const extras: TopicExtras = {
   <path d="M 320 76 L 342 76" stroke="#475569" stroke-width="2"/><polygon points="342,71 350,76 342,81" fill="#475569"/>
   <rect x="352" y="42" width="272" height="68" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
   <text x="488" y="62" font-size="11" font-weight="700" text-anchor="middle" fill="#92400e">Centrifuge → ³⁵S in SUPERNATANT</text>
-  <text x="488" y="80" font-size="9.8" text-anchor="middle" fill="#334155">Pellet (bacteria) is non-radioactive</text>
+  <text x="488" y="80" font-size="9.8" text-anchor="middle" fill="#334155">Pellet (bacteria) has little ³⁵S</text>
   <text x="488" y="97" font-size="9.8" font-weight="700" text-anchor="middle" fill="#b45309">→ Protein does NOT enter host cell</text>
 
   <!-- Row 2: 32P DNA track -->
@@ -142,6 +142,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Fifteen Rejections and a Revolution: Lynn Margulis & Endosymbiosis",
     story:
-      "In 1966, a young American biologist named **Lynn Margulis** submitted a radical manuscript proposing that eukaryotic **mitochondria** and **chloroplasts** were once free-living bacteria engulfed by ancestral cells — turning evolutionary cooperation into the engine of complex life. Leading biology journals rejected her paper **fifteen times in a row**; many biologists dismissed the idea outright. Yet Margulis persisted until the *Journal of Theoretical Biology* published it in 1967. Within fifteen years, rapid advances in electron microscopy and DNA sequencing vindicated her completely: mitochondrial and chloroplast genomes turned out to be **circular naked DNA** closely related to α-proteobacteria and cyanobacteria, translated on bacterial **70S ribosomes**! Like Erwin Chargaff dismantling the tetranucleotide dogma and Rosalind Franklin's sharp X-ray diffraction Photo 51 unlocking DNA's antiparallel helix, Margulis proved how stubborn empirical evidence eventually overturns even the most entrenched scientific orthodoxy.",
+      "In 1966, a young American biologist named **Lynn Margulis** submitted a radical manuscript proposing that eukaryotic **mitochondria** and **chloroplasts** were once free-living bacteria engulfed by ancestral cells — turning evolutionary cooperation into the engine of complex life. Leading biology journals rejected her paper **fifteen times in a row**; many biologists dismissed the idea outright. Yet Margulis persisted until the *Journal of Theoretical Biology* published it in 1967. Within fifteen years, rapid advances in electron microscopy and DNA sequencing vindicated her on both organelles: mitochondrial and chloroplast genomes turned out to be **circular naked DNA** closely related to α-proteobacteria and cyanobacteria, translated on bacterial **70S ribosomes**! Like Erwin Chargaff dismantling the tetranucleotide dogma and Rosalind Franklin's sharp X-ray diffraction Photo 51 unlocking DNA's antiparallel helix, Margulis proved how stubborn empirical evidence eventually overturns even the most entrenched scientific orthodoxy.",
   },
 };

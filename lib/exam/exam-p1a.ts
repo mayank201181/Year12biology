@@ -9,31 +9,31 @@ const SVG_CLADOGRAM_Q06 = `<svg viewBox="0 0 420 220" xmlns="http://www.w3.org/2
   <text x="95" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Root node</text>
   <!-- Branch to P -->
   <line x1="105" y1="185" x2="105" y2="62" stroke="#0f172a" stroke-width="2.5"/>
-  <line x1="105" y1="62" x2="145" y2="62" stroke="#0f172a" stroke-width="2.5"/>
-  <text x="155" y="66" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species P</text>
+  <line x1="105" y1="62" x2="326" y2="62" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="334" y="66" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species P</text>
   <!-- Branch to Node 1 -->
   <line x1="105" y1="185" x2="205" y2="185" stroke="#0f172a" stroke-width="2.5"/>
   <circle cx="205" cy="185" r="4.5" fill="#16a34a"/>
   <text x="205" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Node 1</text>
   <!-- Branch to Q -->
   <line x1="205" y1="185" x2="205" y2="100" stroke="#0f172a" stroke-width="2.5"/>
-  <line x1="205" y1="100" x2="245" y2="100" stroke="#0f172a" stroke-width="2.5"/>
-  <text x="255" y="104" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species Q</text>
+  <line x1="205" y1="100" x2="326" y2="100" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="334" y="104" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species Q</text>
   <!-- Branch to Node 2 -->
   <line x1="205" y1="185" x2="295" y2="185" stroke="#0f172a" stroke-width="2.5"/>
   <circle cx="295" cy="185" r="4.5" fill="#16a34a"/>
   <text x="295" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Node 2</text>
   <!-- Branch to R and S -->
   <line x1="295" y1="185" x2="295" y2="132" stroke="#0f172a" stroke-width="2.5"/>
-  <line x1="295" y1="132" x2="340" y2="132" stroke="#0f172a" stroke-width="2.5"/>
-  <text x="348" y="136" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species R</text>
+  <line x1="295" y1="132" x2="326" y2="132" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="334" y="136" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species R</text>
   <line x1="295" y1="185" x2="295" y2="165" stroke="#0f172a" stroke-width="2.5"/>
-  <line x1="295" y1="165" x2="340" y2="165" stroke="#0f172a" stroke-width="2.5"/>
-  <text x="348" y="169" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species S</text>
+  <line x1="295" y1="165" x2="326" y2="165" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="334" y="169" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Species S</text>
   <!-- Time arrow -->
-  <line x1="40" y1="42" x2="375" y2="42" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
-  <polygon points="375,38 384,42 375,46" fill="#64748b"/>
-  <text x="385" y="45" font-family="system-ui, sans-serif" font-size="10" fill="#475569">Present</text>
+  <line x1="40" y1="42" x2="318" y2="42" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <polygon points="318,38 327,42 318,46" fill="#64748b"/>
+  <text x="334" y="45" font-family="system-ui, sans-serif" font-size="10" fill="#475569">Present</text>
 </svg>`;
 
 const SVG_ACTION_POTENTIAL_Q15 = `<svg viewBox="0 0 420 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Action potential oscilloscope trace showing membrane potential in millivolts against time with Phase X marking the falling repolarization slope from +30 mV to -70 mV">
@@ -45,8 +45,8 @@ const SVG_ACTION_POTENTIAL_Q15 = `<svg viewBox="0 0 420 220" xmlns="http://www.w
   <!-- Grid & labels -->
   <line x1="65" y1="54" x2="390" y2="54" stroke="#e2e8f0" stroke-width="1"/>
   <text x="58" y="58" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#334155">+30</text>
-  <line x1="65" y1="90" x2="390" y2="90" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="58" y="94" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#334155">0</text>
+  <line x1="65" y1="85.2" x2="390" y2="85.2" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="58" y="89.2" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#334155">0</text>
   <line x1="65" y1="142" x2="390" y2="142" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="4,3"/>
   <text x="58" y="146" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#b45309">−55</text>
   <line x1="65" y1="158" x2="390" y2="158" stroke="#e2e8f0" stroke-width="1"/>
@@ -54,9 +54,9 @@ const SVG_ACTION_POTENTIAL_Q15 = `<svg viewBox="0 0 420 220" xmlns="http://www.w
   <text x="18" y="114" text-anchor="middle" transform="rotate(-90 18 114)" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Potential (mV)</text>
   <text x="230" y="209" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Time (ms)</text>
   <!-- Action potential curve -->
-  <path d="M 70 158 L 135 158 Q 152 156 164 142 L 195 54 Q 204 42 214 54 L 248 168 Q 262 178 282 166 Q 305 158 380 158" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 70 158 L 135 158 Q 152 156 164 142 L 192.9 60 Q 204 48 215.8 60 L 248 168 Q 262 178 282 166 Q 305 158 380 158" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
   <!-- Highlight Phase X -->
-  <line x1="214" y1="54" x2="248" y2="168" stroke="#dc2626" stroke-width="3.2"/>
+  <line x1="215.8" y1="60" x2="248" y2="168" stroke="#dc2626" stroke-width="3.2"/>
   <rect x="256" y="88" width="68" height="24" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
   <text x="290" y="104" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">Phase X</text>
   <line x1="256" y1="100" x2="233" y2="108" stroke="#dc2626" stroke-width="1.4"/>
@@ -68,7 +68,7 @@ export const paper: ExamPaper = {
   level: "SL",
   paperType: "Paper 1A · Multiple Choice (SL & HL)",
   calculator: true,
-  minutes: 45,
+  minutes: 40,
   questions: [
     // ==================== THEME A1–A2 (2 SL + 1 HL) ========================
     {
@@ -209,7 +209,7 @@ export const paper: ExamPaper = {
       strategy: "Cladogram node reading and monophyletic clades (A3.2 HL)",
       diagram: SVG_CLADOGRAM_Q06,
       question:
-        "Based on the cladogram shown above, which statement is correct regarding evolutionary relationships among species P, Q, R, and S?",
+        "Based on the cladogram shown below, which statement is correct regarding evolutionary relationships among species P, Q, R, and S?",
       options: [
         "Species R and S share a more recent common ancestor with each other than either shares with species Q.",
         "Species P and Q together form a complete monophyletic clade that validly excludes species R and S.",
@@ -435,13 +435,13 @@ export const paper: ExamPaper = {
       kind: "mcq",
       topicId: "c1-c2-interaction-molecules-cells",
       guideRef: "neural-signaling",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Describe",
-      strategy: "Voltage-gated Na⁺ vs K⁺ channels during an action potential (C2.2)",
+      strategy: "Voltage-gated Na⁺ vs K⁺ channels during an action potential (C2.2 HL)",
       diagram: SVG_ACTION_POTENTIAL_Q15,
       question:
-        "Which ion movement directly causes the rapid repolarization phase labelled Phase X on the action potential trace above?",
+        "Which ion movement directly causes the rapid repolarization phase labelled Phase X on the action potential trace below?",
       options: [
         "Voltage-gated sodium (Na⁺) channels remain fully open while chloride pumps actively export negative ions out of the axoplasm.",
         "Voltage-gated calcium (Ca²⁺) channels open along the node of Ranvier, allowing Ca²⁺ ions to diffuse rapidly into the myelin sheath.",
@@ -590,10 +590,10 @@ export const paper: ExamPaper = {
       kind: "mcq",
       topicId: "d1-d2-continuity-molecules-cells",
       guideRef: "mutations-division-cancer",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Calculate",
-      strategy: "Mitotic index = (P + M + A + T) / total cells (D2.1)",
+      strategy: "Mitotic index = (P + M + A + T) / total cells (D2.1 HL)",
       question:
         "A student examines a stained onion root-tip squash under a light microscope and counts `168` cells in interphase, `14` in prophase, `7` in metaphase, `6` in anaphase, and `5` in telophase. What is the mitotic index of this root-tip sample?",
       options: [

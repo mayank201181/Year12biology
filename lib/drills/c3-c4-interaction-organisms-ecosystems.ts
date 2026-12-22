@@ -13,17 +13,17 @@ const ACTIVITIES = [
 
 const PATHOGENS = [
   "an airborne respiratory virus",
-  "a measles-like viral strain",
-  "a rubella variant",
-  "a pertussis bacterial outbreak",
-  "an influenza A subtype",
-  "a mumps cluster",
-  "a diphtheria outbreak",
-  "a parainfluenza strain",
+  "a newly identified virus",
+  "a new bacterial strain",
+  "an unfamiliar childhood infection",
+  "an emerging virus",
+  "a newly sequenced pathogen",
+  "an imported infection",
+  "a virus new to the region",
 ] as const;
 
 const COMMUNITIES = [
-  "island community",
+  "remote island community",
   "coastal city",
   "regional district",
   "university campus",
@@ -66,6 +66,9 @@ const SPECIES_PAIRS: ReadonlyArray<readonly [string, string]> = [
   ["glasswort", "sea purslane"],
 ];
 
+/** Land only: used where soil decomposition and wildfires are part of the carbon budget. */
+const LAND_BIOMES = ["temperate meadow", "tropical rainforest", "boreal spruce forest", "savannah grassland"] as const;
+
 const BIOMES = [
   "temperate meadow",
   "tropical rainforest",
@@ -90,7 +93,7 @@ export const drills: Drill[] = [
 
       if (tier === 1) {
         if (rng.bool(0.55)) {
-          const hr = rng.int(6, 16) * 10; // 60..160 bpm (multiples of 10 → exact 2 d.p. in dm³)
+          const hr = rng.int(10, 18) * 10; // 100..180 bpm during exercise (multiples of 10 → exact 2 d.p. in dm³)
           const sv = rng.int(12, 24) * 5; // 60..120 cm³
           const coCm3 = hr * sv;
           const coDm3 = clean(coCm3 / 1000);
@@ -111,8 +114,8 @@ export const drills: Drill[] = [
           };
         }
 
-        const tv = roundTo(rng.int(8, 22) * 0.05, 2); // 0.40..1.10 dm³
-        const br = rng.int(6, 18) * 2; // 12..36 breaths min⁻¹
+        const tv = roundTo(rng.int(16, 44) * 0.05, 2); // 0.80..2.20 dm³ during exercise
+        const br = rng.int(9, 20) * 2; // 18..40 breaths min⁻¹
         const vent = roundTo(tv * br, 2);
         return {
           prompt: `During ${activity}, chemoreceptors adjust ventilation so a student's tidal volume is ${num(tv)} dm³ and breathing frequency is ${br} breaths min⁻¹. Calculate the minute ventilation rate in dm³ min⁻¹.`,
@@ -209,7 +212,7 @@ export const drills: Drill[] = [
       const alveolar = roundTo((tv - deadSpace) * br, 2);
       const totalVent = roundTo(tv * br, 2);
       return {
-        prompt: `During ${activity}, a rower's tidal volume is ${num(tv)} dm³ and breathing rate is ${br} breaths min⁻¹. Given an anatomical dead space of 0.15 dm³ per breath (air that never reaches alveoli), calculate the *alveolar* ventilation rate in dm³ min⁻¹ (to 2 decimal places).`,
+        prompt: `During ${activity}, an athlete's tidal volume is ${num(tv)} dm³ and breathing rate is ${br} breaths min⁻¹. Given an anatomical dead space of 0.15 dm³ per breath (air that never reaches alveoli), calculate the *alveolar* ventilation rate in dm³ min⁻¹ (to 2 decimal places).`,
         answer: { type: "number", value: alveolar, tolerance: 0.05, display: `${num(alveolar)} dm³ min⁻¹` },
         hint: "Subtract anatomical dead space (0.15 dm³) from tidal volume first, then multiply by breathing rate.",
         traps: [
@@ -279,7 +282,7 @@ export const drills: Drill[] = [
               : undefined;
           return {
             prompt: `A ${community} of ${big(pop)} residents faces ${pathogen} with {{R_0 = ${num(r0)}}}. Calculate the minimum number of immune residents required for herd immunity.`,
-            answer: { type: "number", value: need, tolerance: 2, display: `${need} individuals` },
+            answer: { type: "number", value: need, tolerance: Math.max(2, roundTo(pop * 0.0006, 0)), display: `${need} individuals` },
             hint: "Compute {{p_c = 1 - 1/R_0}}, then multiply by the total population.",
             traps,
             solution: [
@@ -294,7 +297,7 @@ export const drills: Drill[] = [
         const gap = need - currImmune;
         return {
           prompt: `A ${community} of ${big(pop)} people faces ${pathogen} ({{R_0 = ${num(r0)}}}). Currently ${big(currImmune)} residents (${currPct}%) are immune. How many *additional* residents must gain immunity to reach the herd-immunity threshold?`,
-          answer: { type: "number", value: gap, tolerance: 2, display: `${gap} individuals` },
+          answer: { type: "number", value: gap, tolerance: Math.max(2, roundTo(pop * 0.0006, 0)), display: `${gap} individuals` },
           hint: "Find total immune residents required via {{P * (1 - 1/R_0)}}, then subtract the currently immune residents.",
           traps: [
             {
@@ -561,7 +564,7 @@ export const drills: Drill[] = [
         const expected = roundTo((rowA * targetCol) / total, 1);
         const cellLabel = askBoth ? `both ${spA} and ${spB}` : `${spA} only (without ${spB})`;
         return {
-          prompt: `Across ${total} random quadrats, ${spA} occur in ${rowA} quadrats and ${spB} occur in ${colB} quadrats. Under the null hypothesis of independence, calculate the expected number of quadrats containing ${cellLabel}.`,
+          prompt: `Of ${total} random quadrats, ${rowA} contain ${spA} and ${colB} contain ${spB}. Under the null hypothesis of independence, calculate the expected number of quadrats containing ${cellLabel}.`,
           answer: { type: "number", value: expected, tolerance: 0.1, display: `${num(expected)} quadrats` },
           hint: askBoth
             ? "Use {{E = (" + '"row total"' + " * " + '"column total"' + ") / " + '"grand total"' + "}}."
@@ -731,19 +734,20 @@ export const drills: Drill[] = [
         }
 
         // Carbon flux balance (signed net uptake)
-        const photo = roundTo(rng.int(60, 160) * 0.1, 1); // 6.0..16.0 Gt C yr⁻¹
+        const land = rng.pick(LAND_BIOMES);
+        const photo = roundTo(rng.int(60, 160) * 0.1, 1); // 6.0..16.0 t C ha⁻¹ yr⁻¹
         const rAuto = roundTo(photo * rng.pick([0.45, 0.5, 0.55]), 2);
         const rSoil = roundTo(rng.int(25, 75) * 0.1, 1);
         const fire = roundTo(rng.int(0, 25) * 0.1, 1);
         const totalOut = roundTo(rAuto + rSoil + fire, 2);
         const net = roundTo(photo - totalOut, 2);
         return {
-          prompt: `A regional ${biome} absorbs ${num(photo)} Gt C yr⁻¹ by photosynthesis while releasing ${num(rAuto)} Gt C yr⁻¹ via plant respiration, ${num(rSoil)} Gt C yr⁻¹ via soil decomposition, and ${num(fire)} Gt C yr⁻¹ from wildfires. Calculate the net carbon uptake (photosynthesis minus total release) in Gt C yr⁻¹ (use a minus sign if net source).`,
+          prompt: `A ${land} absorbs ${num(photo)} t C ha⁻¹ yr⁻¹ by photosynthesis while releasing ${num(rAuto)} t C ha⁻¹ yr⁻¹ via plant respiration, ${num(rSoil)} t C ha⁻¹ yr⁻¹ via soil decomposition, and ${num(fire)} t C ha⁻¹ yr⁻¹ from wildfires. Calculate the net carbon uptake (photosynthesis minus total release) in t C ha⁻¹ yr⁻¹ (use a minus sign if net source).`,
           answer: { type: "number", value: net, tolerance: 0.05, display: num(net) },
           hint: "Sum all three carbon-release pathways first, then subtract that sum from photosynthetic uptake.",
           solution: [
-            `Total carbon release = {{${num(rAuto)} + ${num(rSoil)} + ${num(fire)} = ${num(totalOut)}}} Gt C yr⁻¹.`,
-            `Net carbon uptake = {{${num(photo)} - ${num(totalOut)} = ${num(net)}}} Gt C yr⁻¹ (${net >= 0 ? "net carbon sink" : "net carbon source"}).`,
+            `Total carbon release = {{${num(rAuto)} + ${num(rSoil)} + ${num(fire)} = ${num(totalOut)}}} t C ha⁻¹ yr⁻¹.`,
+            `Net carbon uptake = {{${num(photo)} - ${num(totalOut)} = ${num(net)}}} t C ha⁻¹ yr⁻¹ (${net >= 0 ? "net carbon sink" : "net carbon source"}).`,
           ],
         };
       }
@@ -758,7 +762,7 @@ export const drills: Drill[] = [
       const t2 = roundTo((npp * e1) / 100, 0);
       const t3 = roundTo((t2 * e2) / 100, 1);
       return {
-        prompt: `In a ${biome}, secondary predators require ${num(t3)} kJ m⁻² yr⁻¹. Trophic transfer efficiencies are ${e1}% (producer NPP → primary consumers) and ${e2}% (primary → secondary consumers). Producers lose ${respPct}% of their GPP to autotrophic respiration. Calculate the minimum producer GPP required in kJ m⁻² yr⁻¹.`,
+        prompt: `In a ${biome}, secondary consumers require ${num(t3)} kJ m⁻² yr⁻¹. Trophic transfer efficiencies are ${e1}% (producer NPP → primary consumers) and ${e2}% (primary → secondary consumers). Producers lose ${respPct}% of their GPP to autotrophic respiration. Calculate the minimum producer GPP required in kJ m⁻² yr⁻¹.`,
         answer: { type: "number", value: gpp, tolerance: 10, display: `${gpp} kJ m⁻² yr⁻¹` },
         hint: `Work backwards: divide by ${num(e2 / 100)}, then by ${num(e1 / 100)} to get NPP, then divide by ${num(nppPct / 100)} (since NPP is ${nppPct}% of GPP).`,
         traps: [

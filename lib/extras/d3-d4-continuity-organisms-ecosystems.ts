@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
     "Every day your two kidneys filter roughly **180 litres** of blood plasma — enough to fill an entire bathtub — yet carefully recover 99% of that water down to the millilitre. Across the same biological principle of feedback and continuity, a single drought in 1977 reshaped the beaks of Galápagos finches within one generation, and clearing just one quarter of the Amazon rainforest could flip the remaining forest into dry savanna. Theme D (Levels 3–4) reveals how feedback loops, genes, and selection govern life from a single nephron to the whole biosphere.",
   didYouKnow: [
     "Your kidneys filter about **180 dm³** of plasma every 24 hours, yet healthy adults excrete only ~1.5 dm³ of urine — meaning **99.2%** of glomerular filtrate is reabsorbed along the PCT, Loop of Henle, and collecting duct.",
-    "The North American desert **kangaroo rat** (*Dipodomys*) has extraordinarily long Loops of Henle extending deep into its renal medulla, concentrating urine to over **5,000 mOsm kg⁻¹** so it survives its entire life without drinking liquid water — relying solely on metabolic water from cellular respiration.",
+    "The North American desert **kangaroo rat** (*Dipodomys*) has extraordinarily long Loops of Henle extending deep into its renal medulla, concentrating urine to over **5,000 mOsm kg⁻¹** so it survives its entire life without drinking liquid water — about 90% of its water is made by cellular respiration (metabolic water) and the rest comes from moisture in its food.",
     "In populations where autosomal recessive cystic fibrosis affects roughly **1 in 2,500** newborns ({{q^2 = 0.0004}}), Hardy–Weinberg equilibrium predicts almost **1 in 25** healthy adults ({{2pq ≈ 0.0392}}) are silent heterozygous carriers — nearly **100× more carriers** than affected individuals.",
     "Male fruit flies (*Drosophila melanogaster*) perform **zero crossing over** during meiosis, which helped early geneticists cleanly separate linked-gene recombination in females from complete linkage in males.",
     "Amazon rainforest trees transpire roughly **20 billion tonnes of water vapour** into the atmosphere every single day — creating 'flying rivers' of rainfall that exceed the daily freshwater discharge of the Amazon River itself.",
@@ -13,7 +13,7 @@ export const extras: TopicExtras = {
   ],
   activities: [
     {
-      title: "Bean-Bag Hardy–Weinberg & Genetic Drift Lab",
+      title: "Bean-Bag Hardy–Weinberg & Genetic Drift Lab [HL]",
       emoji: "🫘",
       materials: [
         "100 dried beans: 60 white (dominant allele A) and 40 dark (recessive allele a)",
@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
         "Expected genotypes under HWE: {{p^2 = 0.36}} (18 AA), {{2pq = 0.48}} (24 Aa), {{q^2 = 0.16}} (8 aa). Compute {{χ^2 = Σ((O - E)^2 / E)}} with {{df = 2}} (critical value `5.991` at `p = 0.05`; three genotype classes and `p`, `q` fixed by the bag rather than estimated from your sample).",
     },
     {
-      title: "Corn-Kernel Dihybrid χ² Goodness-of-Fit Investigation",
+      title: "Corn-Kernel Dihybrid χ² Goodness-of-Fit Investigation [HL]",
       emoji: "🌽",
       materials: [
         "Genetic maize ear from an F₂ dihybrid cross (purple/yellow × smooth/shrunken) or photo printout",
@@ -84,7 +84,7 @@ export const extras: TopicExtras = {
         '<polygon points="432,64 422,59 422,69" fill="#dc2626"/>' +
         '<path d="M524 86 Q524 138 411 138" fill="none" stroke="#0284c7" stroke-width="2.2"/>' +
         '<polygon points="405,138 415,133 415,143" fill="#0284c7"/>' +
-        '<text x="488" y="128" font-size="9" font-weight="700" fill="#0369a1">Glucose ↓</text>' +
+        '<text x="534" y="116" font-size="9" font-weight="700" fill="#0369a1">Glucose ↓</text>' +
         '<path d="M235 128 Q116 128 116 92" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 3"/>' +
         '<polygon points="116,86 111,96 121,96" fill="#dc2626"/>' +
         '<rect x="434" y="196" width="180" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" rx="8"/>' +
@@ -99,7 +99,7 @@ export const extras: TopicExtras = {
         '<polygon points="208,218 218,213 218,223" fill="#d97706"/>' +
         '<path d="M116 196 Q116 148 229 148" fill="none" stroke="#7c3aed" stroke-width="2.2"/>' +
         '<polygon points="235,148 225,143 225,153" fill="#7c3aed"/>' +
-        '<text x="148" y="160" font-size="9" font-weight="700" fill="#5b21b6">Glucose ↑</text>' +
+        '<text x="58" y="172" font-size="9" font-weight="700" fill="#5b21b6">Glucose ↑</text>' +
         '<text x="320" y="266" text-anchor="middle" font-size="9" fill="#475569">Type 1 Diabetes: β cells destroyed · Type 2 Diabetes: target receptors insulin-resistant</text>' +
         '</svg>',
       caption:
@@ -111,7 +111,7 @@ export const extras: TopicExtras = {
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 265" role="img" aria-label="Dual ecological diagram comparing primary and secondary ecological succession on the left with the Amazon deforestation evapotranspiration tipping point loop on the right">' +
         '<rect x="0" y="0" width="640" height="265" fill="#ffffff" rx="10"/>' +
         '<rect x="10" y="10" width="310" height="245" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>' +
-        '<text x="165" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Primary vs Secondary Succession (D4.2)</text>' +
+        '<text x="165" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Primary vs Secondary Succession (D4.2, HL)</text>' +
         '<rect x="22" y="168" width="286" height="20" fill="#94a3b8" rx="3"/>' +
         '<text x="165" y="182" text-anchor="middle" font-size="8.5" font-weight="700" fill="#ffffff">Bedrock → Deepening Organic Soil &amp; Humus →</text>' +
         '<rect x="26" y="148" width="44" height="20" fill="#cbd5e1" rx="3"/><text x="48" y="161" text-anchor="middle" font-size="8" fill="#0f172a">Lichens</text>' +
@@ -123,7 +123,7 @@ export const extras: TopicExtras = {
         '<polygon points="302,52 293,48 293,56" fill="#0369a1"/>' +
         '<text x="165" y="47" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1">Primary: Bare rock (centuries) · Secondary: Intact soil (decades)</text>' +
         '<rect x="22" y="198" width="286" height="46" fill="#fef3c7" stroke="#f59e0b" rx="5"/>' +
-        '<text x="165" y="215" text-anchor="middle" font-size="8.8" font-weight="700" fill="#92400e">Arrested Climax (Plagioclimax)</text>' +
+        '<text x="165" y="215" text-anchor="middle" font-size="8.8" font-weight="700" fill="#92400e">Arrested Succession (Plagioclimax)</text>' +
         '<text x="165" y="230" text-anchor="middle" font-size="8.2" fill="#78350f">Grazing / mowing / burning halts progression at grass/shrub stage</text>' +
         '<rect x="330" y="10" width="300" height="245" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>' +
         '<text x="480" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Amazon Deforestation Tipping Point</text>' +
@@ -148,6 +148,6 @@ export const extras: TopicExtras = {
   history: {
     title: "The Fly Room & the World's First Chromosome Map (1910–1913)",
     story:
-      "In a cramped, banana-scented laboratory at Columbia University nicknamed the **Fly Room**, biologist **Thomas Hunt Morgan** bred millions of *Drosophila melanogaster* fruit flies in recycled milk bottles. When a single white-eyed male appeared in 1910, Morgan's crosses revealed that eye colour segregated strictly with biological sex — providing the first direct proof that Mendelian genes physically sit on chromosomes (X-linked inheritance). Soon after, Morgan's group crossed flies for two traits on the same chromosome and noticed a stunning anomaly: instead of Mendel's 1 : 1 : 1 : 1 test-cross ratio, parental combinations dominated while rare recombinant flies appeared in fixed percentages. In 1911, Morgan's 19-year-old undergraduate **Alfred Sturtevant** realised that recombination frequency measures physical distance along a chromosome; skipping his homework for one sleepless night, he drew the world's very first linear genetic map (published in 1913) — establishing the exact recombination-frequency method still tested in IB Biology HL today.",
+      "In a cramped, banana-scented laboratory at Columbia University nicknamed the **Fly Room**, biologist **Thomas Hunt Morgan** bred millions of *Drosophila melanogaster* fruit flies in recycled milk bottles. When a single white-eyed male appeared in 1910, Morgan's crosses revealed that eye colour segregated strictly with biological sex — providing the first strong evidence that Mendelian genes physically sit on chromosomes (X-linked inheritance). Soon after, Morgan's group crossed flies for two traits on the same chromosome and noticed a stunning anomaly: instead of Mendel's 1 : 1 : 1 : 1 test-cross ratio, parental combinations dominated while rare recombinant flies appeared in fixed percentages. In 1911, Morgan's 19-year-old undergraduate **Alfred Sturtevant** realised that recombination frequency measures physical distance along a chromosome; skipping his homework for one sleepless night, he drew the world's very first linear genetic map (published in 1913) — establishing the exact recombination-frequency method still tested in IB Biology HL today.",
   },
 };

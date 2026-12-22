@@ -41,7 +41,7 @@ export const IA_GUIDE = {
   keyChanges2025: [
     "Old 'Personal Engagement' and 'Communication' standalone criteria are GONE — replaced by 4 equally weighted 6-mark criteria (A Research Design, B Data Analysis, C Conclusion, D Evaluation).",
     "Strict **3,000-word cap** replaces the old 12-page limit (data tables, graphs, statistical formulas, citations, and bibliography are excluded; examiners stop reading at 3,000 words).",
-    "Collaborative data collection (up to 3 students sharing a fieldwork transect or lab protocol) is permitted ONLY if each student chooses a distinct **independent or dependent variable** and writes a 100% independent report.",
+    "Collaborative data collection (up to 3 students sharing a fieldwork transect or lab protocol) is permitted ONLY if each student has their **own research question** (for example, a different independent or dependent variable), and analyses the data and writes the report alone.",
     "Wet-lab biology, ecological fieldwork, validated bioinformatics/simulations, or open biological databases (e.g. NCBI GenBank, WHO epidemiology, GBIF biodiversity, NOAA reef datasets) are all eligible.",
   ],
   criteria: [
@@ -108,7 +108,7 @@ export const IA_GUIDE = {
         "Distinguishes **systematic errors** (and states direction of bias! e.g. incomplete blotting leaves surface water on potato cylinders, artificially inflating final mass) from **random biological variation** (genetic/age differences inflating SD).",
         "Evaluates the **relative impact** of each limitation (e.g. natural biological variation among seeds or enzymatic substrate depletion vs minor ruler uncertainty).",
         "Proposes concrete, realistic biological improvements targeting each named weakness (e.g. colorimeter/O₂ data-logger instead of counting bubbles, standardized single-cultivar clonal tissue, buffered pH solutions, larger `n ≥ 10` sample size).",
-        "Concise, realistic biological extension within the 3,000-word budget.",
+        "Explains HOW each improvement would reduce the weakness it is paired with. (The 2025 criteria do not ask for an extension, so do not spend words on one.)",
       ],
       bands: [
         { marks: "5–6", descriptor: "Specific biological and methodological limitations are clearly explained with relative impact and direction of bias; realistic, directly linked improvements are justified." },
@@ -157,10 +157,10 @@ export const IA_GUIDE = {
   ] as IaMilestone[],
   exemplarStructure: [
     { heading: "1. Focused RQ & Biological Context", targetWords: "350–450 words", whatToInclude: "Exact IV (units/range), DV (units/method), italicised binomial species name, underlying biological mechanism, and cited literature baseline." },
-    { heading: "2. Variables, Methodology, Ethics & Safety", targetWords: "650–800 words", whatToInclude: "Control table (what/how/why), ≥ 5 IV levels × ≥ 5 biological replicates, reproducible numbered method, and IB ethical/biosafety/disposal compliance." },
+    { heading: "2. Variables, Methodology, Ethics & Safety", targetWords: "600–700 words", whatToInclude: "Control table (what/how/why), ≥ 5 IV levels × ≥ 5 biological replicates, reproducible numbered method, and IB ethical/biosafety/disposal compliance." },
     { heading: "3. Raw Data, Processing & Statistical Analysis", targetWords: "500–650 words", whatToInclude: "Clean raw tables with ± uncertainties, qualitative notes, worked sample calculation, mean ± SD, inferential test (`H₀`, `df`, `p`-value), and graph with ±1 SD error bars." },
     { heading: "4. Conclusion & Peer-Reviewed Comparison", targetWords: "450–550 words", whatToInclude: "Direct answer to RQ citing means, error-bar overlap & `p`-value verdict, quantitative comparison with published literature, and mechanistic explanation." },
-    { heading: "5. Evaluation & Targeted Improvements", targetWords: "600–750 words", whatToInclude: "3–5 specific systematic (direction of bias!) & random biological limitations ranked by impact, paired with concrete realistic improvements + brief extension." },
+    { heading: "5. Evaluation & Targeted Improvements", targetWords: "550–650 words", whatToInclude: "3–5 specific systematic (direction of bias!) & random biological limitations ranked by impact, each paired with a concrete, realistic improvement." },
   ] as IaSectionGuide[],
   moderatorTraps: [
     "Violating the IB Animal Experimentation Policy or culturing unknown swabs at 37 °C — automatic safety/ethics disqualification or severe Criterion A penalty!",

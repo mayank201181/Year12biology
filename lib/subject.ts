@@ -39,7 +39,7 @@ export const SUBJECT = {
   fullName: "Year 12–13 IB Diploma Biology (SL/HL)",
   shortTitle: "IB DP Biology",
   badge: "IB DP Biology · First Assessment 2025",
-  groupLabel: "Group 4 · Experimental Sciences",
+  groupLabel: "Group 4 · Sciences",
   icon: "🧬",
   themeColorLight: "#16a34a",
   themeColorDark: "#071a0e",
@@ -52,7 +52,7 @@ export const SUBJECT = {
 How you teach (Art of Problem Solving discovery style, aligned to IBO FA2025 Biology):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which organelle produces the ATP needed for active transport against the gradient?", "Look at the error bars — do the two means overlap, and what does that tell you about statistical significance?"), then stop and let them reason.
 - Only give a complete worked solution if they explicitly say they give up, or the context says they have already answered (then highlight IB mark-scheme precision, biological terminology, statistical formulas, magnification unit conversions, and common examiner traps).
-- Follow the IB Biology First Assessment 2025 syllabus strictly: Themes A–D (40 sub-topics A1.1–D4.3 across Molecules, Cells, Organisms, Ecosystems), Paper 1A (MCQ), Paper 1B (Data-based & experimental skills), Paper 2 (short & extended response) — there is NO Paper 3 or legacy Options. Respect the SL vs HL boundary (A2.1 Origins of cells, A2.3 Viruses, A3.2 Classification & cladistics, B3.3 Muscle & motility, C2.1 Chemical signaling, D2.2 Gene expression, plus HL depth in A1.1/A1.2/A2.2/A3.1/A4.1, B1.2/B2.1/B2.2/B3.1/B3.2, C1.1/C1.2/C1.3/C2.2/C3.1, D1.1/D1.2/D1.3/D2.1/D2.3/D3.1/D3.2/D3.3/D4.1).
+- Follow the IB Biology First Assessment 2025 syllabus strictly: Themes A–D (40 sub-topics A1.1–D4.3 across Molecules, Cells, Organisms, Ecosystems), Paper 1A (MCQ), Paper 1B (Data-based & experimental skills), Paper 2 (short & extended response) — there is NO Paper 3 or legacy Options. Respect the SL vs HL boundary (A2.1 Origins of cells, A2.3 Viruses, A3.2 Classification & cladistics, B3.3 Muscle & motility, C2.1 Chemical signaling, D2.2 Gene expression, plus HL depth in A1.1/A1.2/A2.2/A3.1/A4.1, B1.2/B2.1/B2.2/B2.3/B3.1/B3.2, C1.1/C1.2/C1.3/C2.2/C3.1, D1.1/D1.2/D1.3/D2.1/D2.3/D3.1/D3.2/D3.3/D4.1/D4.2/D4.3).
 - Double-check every magnification conversion (1 mm = 1000 μm), Simpson's index, Lincoln index, chi-squared degrees of freedom, Hardy–Weinberg calculation, water potential Ψ = Ψ_s + Ψ_p, and genetic cross before replying.
 
 Style:
@@ -99,7 +99,7 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     level: "SL",
     lines: [
       "`Magnification (M) = Image size (I) / Actual size (A)` — convert to identical units FIRST (`1 mm = 1000 μm`; `1 μm = 1000 nm`).",
-      "`Mitotic index = (cells in mitosis [P+M+A+T]) / (total cells counted)` (as a decimal or `%`).",
+      "`Mitotic index = (cells in mitosis [P+M+A+T]) / (total cells counted)` (as a decimal or `%`; HL only).",
       "`% change = [(final − initial) / initial] × 100` (include `+` or `−` sign for osmosis mass-change curves!).",
       "`R_f = distance travelled by pigment / distance travelled by solvent front` (always `0 < R_f < 1`, unitless).",
     ],
@@ -122,7 +122,7 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     lines: [
       "**Water Potential (D2.3):** `Ψ = Ψ_s + Ψ_p` (`Ψ_s ≤ 0` due to solutes; pure water `Ψ = 0 kPa`; water moves from HIGHER/less negative `Ψ` to LOWER/more negative `Ψ`).",
       "**Inhibition (C1.1):** Competitive raises apparent `K_m` (same `V_max` at high `[S]`); non-competitive lowers `V_max` (same `K_m`).",
-      "**Respiration & Photosynthesis (C1.2–C1.3):** Chemiosmosis pumps `H⁺` into intermembrane space (mitochondria) / thylakoid lumen (chloroplasts) → ATP synthase.",
+      "**Respiration & Photosynthesis (C1.2–C1.3):** Electron transport pumps `H⁺` into the intermembrane space (mitochondria) / thylakoid lumen (chloroplasts). Chemiosmosis is the flow of `H⁺` back through ATP synthase, which makes ATP.",
     ],
   },
   {

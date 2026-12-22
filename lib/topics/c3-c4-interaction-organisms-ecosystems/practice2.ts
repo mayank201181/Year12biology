@@ -25,7 +25,7 @@ export const morePapers: Paper[] = [
           "The cerebellum coordinates unconscious balance, posture, and smooth fine-motor execution by comparing intended movements with proprioceptive feedback. In contrast, the medulla oblongata acts as an autonomic control centre that integrates chemoreceptor and baroreceptor signals to regulate involuntary heart rate and ventilation rate via negative feedback.",
         markScheme: [
           {
-            point: "Cerebellum coordinates balance, posture, and smooth fine-motor movement using proprioceptive feedback",
+            point: "Cerebellum coordinates skeletal muscle movement, balance and posture (use of proprioceptive feedback may be added but is not required)",
             keywords: ["balance", "posture", "proprioceptive", "fine-motor"],
           },
           {
@@ -59,7 +59,7 @@ export const morePapers: Paper[] = [
             keywords: ["pineal", "darkness", "drowsiness", "24-hour"],
           },
           {
-            point: "Retinal ganglion cells detect light and signal the suprachiasmatic nucleus (SCN) to suppress melatonin secretion",
+            point: "Light suppresses melatonin secretion, so levels are low by day (detected by the retina, which signals the SCN in the hypothalamus; these names are not required)",
             keywords: ["suprachiasmatic", "scn", "retinal", "inhibit"],
           },
           {
@@ -93,7 +93,7 @@ export const morePapers: Paper[] = [
             keywords: ["portal capillary", "portal vessel", "neurosecretory"],
           },
           {
-            point: "Names at least two anterior pituitary hormones (TSH, FSH, or LH)",
+            point: "Names at least two anterior pituitary hormones (e.g. TSH, FSH, LH, ACTH, growth hormone or prolactin)",
             keywords: ["tsh", "fsh", "lh"],
           },
           {
@@ -146,11 +146,11 @@ export const morePapers: Paper[] = [
           "Intact skin provides a tough, dry keratinized epidermal barrier coated with acidic sebum and a protective commensal microbiome that outcompetes invaders. Internal passageways lined by mucous membranes trap inhaled or ingested microbes in sticky mucus, which ciliated respiratory epithelium sweeps away from the lungs. Chemical secretions reinforce these surfaces: lysozyme in tears and saliva digests bacterial cell walls, while stomach hydrochloric acid (pH ~2) kills swallowed microbes.",
         markScheme: [
           {
-            point: "Intact dry keratinized epidermis reinforced by acidic sebum and protective skin microbiome",
+            point: "Intact skin: its tough, dry keratinized outer layer is a physical barrier (acidic sebum or the skin's own microbes are also creditworthy)",
             keywords: ["keratinized", "sebum", "microbiome"],
           },
           {
-            point: "Sticky mucus traps microbes and ciliated respiratory epithelium sweeps mucus away",
+            point: "Mucous membranes: sticky mucus traps microbes (and in the airways cilia sweep it away)",
             keywords: ["sticky mucus", "ciliated", "sweeps"],
           },
           {
@@ -237,7 +237,7 @@ export const morePapers: Paper[] = [
           "Macrophages squeeze out of capillaries by amoeboid movement and engulf invading microbes via endocytosis, enclosing them inside a membrane-bound vesicle called a phagosome. Lysosomes fuse with the phagosome, releasing hydrolytic enzymes that break down the pathogen. The macrophage then displays digested foreign peptide fragments on surface MHC proteins—acting as an antigen-presenting cell (APC)—to bind complementary helper T-lymphocytes and initiate adaptive immunity.",
         markScheme: [
           {
-            point: "Amoeboid movement out of capillaries followed by endocytosis engulfing pathogen into a phagosome",
+            point: "The macrophage engulfs the pathogen by endocytosis, enclosing it in a phagosome (moving out of the capillary to the infected tissue first may be added)",
             keywords: ["amoeboid", "endocytosis", "phagosome"],
           },
           {
@@ -245,7 +245,7 @@ export const morePapers: Paper[] = [
             keywords: ["lysosomes", "hydrolytic enzymes", "fuse"],
           },
           {
-            point: "Displays digested fragments on surface MHC proteins (APC) to activate complementary helper T-cells",
+            point: "The macrophage displays pieces of the pathogen (antigens) on its surface to helper T-cells with matching receptors, which activates them (naming MHC is not required)",
             keywords: ["mhc", "antigen-presenting", "helper t"],
           },
         ],
@@ -264,14 +264,14 @@ export const morePapers: Paper[] = [
         question:
           "Distinguish between density-dependent and density-independent limiting factors in population ecology, giving two named examples of each.",
         hints: [
-          "Explain how the intensity of a density-dependent factor scales with crowding to regulate carrying capacity K.",
+          "Explain how the effect of a density-dependent factor grows with crowding, which keeps numbers near carrying capacity K.",
           "Contrast this with abiotic events that strike regardless of population size, and provide two concrete examples per type.",
         ],
         modelAnswer:
           "Density-dependent limiting factors exert stronger mortality or lower natality as population crowding rises, regulating populations around carrying capacity K via negative feedback; examples include intraspecific competition for food and rapid spread of infectious disease (or predation and parasitism). Density-independent limiting factors kill a similar proportion of individuals regardless of crowding; examples include severe wildfires and flash floods (or hurricanes, volcanic eruptions, and sudden frosts).",
         markScheme: [
           {
-            point: "Density-dependent factors intensify as crowding rises, regulating carrying capacity K via negative feedback",
+            point: "Density-dependent factors have a stronger effect as population density rises (negative feedback that keeps numbers near carrying capacity K)",
             keywords: ["carrying capacity", "negative feedback", "crowding"],
           },
           {
@@ -299,7 +299,7 @@ export const morePapers: Paper[] = [
           "Explain how intraspecific competition, interspecific competition, and allelopathy influence organism distribution in ecological communities, including one named example of allelopathy.",
         hints: [
           "Compare competition within a single species (identical niches) against competition between different species (resource partitioning or competitive exclusion).",
-          "Define chemical inhibition via allelopathy and cite *Penicillium* secreting penicillin or black walnut secreting juglone.",
+          "Define chemical inhibition via allelopathy and name an example, such as black walnut releasing juglone.",
         ],
         modelAnswer:
           "Intraspecific competition occurs among members of the same species sharing identical niches, limiting population density around carrying capacity and spacing individuals across territories. Interspecific competition occurs between different species utilizing overlapping resources, driving either competitive exclusion of the weaker competitor or resource partitioning so both coexist in narrower realized niches. Allelopathy is chemical suppression in which an organism secretes inhibitory compounds into its surroundings to exclude rivals—for example, black walnut trees releasing juglone from roots to suppress nearby plant germination (a closely related microbial strategy is *Penicillium* secreting the antibiotic penicillin against competing bacteria).",
@@ -317,7 +317,7 @@ export const morePapers: Paper[] = [
             keywords: ["chemical inhibitors", "inhibitory compounds", "suppress"],
           },
           {
-            point: "Names a valid biological example of allelopathy (black walnut secreting juglone OR Penicillium secreting penicillin)",
+            point: "Names a valid example of allelopathy, e.g. black walnut releasing juglone (*Penicillium* releasing penicillin, the related case of antibiotic secretion, also scores)",
             keywords: ["juglone", "black walnut", "penicillium", "penicillin"],
           },
         ],
@@ -461,7 +461,7 @@ export const morePapers: Paper[] = [
           "In both horizontal shoots and roots, gravity induces PIN3 efflux carriers to redistribute auxin (IAA) laterally so that higher auxin concentrations accumulate along the lower flank of each organ. However, the two organs exhibit opposite sensitivity to elevated auxin: in shoots, high lower-side auxin stimulates H⁺-ATPase wall loosening and faster cell elongation, curving the stem upward (negative gravitropism), whereas in roots, high lower-side auxin inhibits cell elongation so the upper flank grows faster, curving the root downward (positive gravitropism). Upward shoot growth raises leaves into sunlight for photosynthesis, while downward root growth anchors the seedling and reaches soil water and mineral ions.",
         markScheme: [
           {
-            point: "Similarity: gravity causes PIN3-mediated auxin (IAA) accumulation on the lower side of BOTH horizontal shoots and roots",
+            point: "Similarity: gravity makes auxin (IAA) build up on the lower side of BOTH horizontal shoots and roots (carried there by efflux carriers such as PIN3)",
             keywords: ["lower flank", "lower side", "pin3", "both"],
           },
           {
@@ -627,13 +627,13 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q04",
         kind: "written",
         difficulty: "core",
-        level: "HL",
+        level: "SL",
         commandTerm: "Explain",
         guideRef: "defense-against-disease",
         strategy: "Detail three immunoglobulin actions (agglutination, neutralization, opsonization) + link plasma-cell rER/Golgi to protein export",
         marks: 4,
         question:
-          "[HL] Explain three distinct mechanisms by which specific antibodies help eliminate extracellular pathogens, and justify why mature plasma cells display vastly expanded rough endoplasmic reticulum and Golgi stacks.",
+          "Explain three distinct mechanisms by which specific antibodies help eliminate extracellular pathogens, and justify why mature plasma cells display vastly expanded rough endoplasmic reticulum and Golgi stacks.",
         hints: [
           "Recall how antibodies clump pathogens together, block microbial toxins, and tag microbes for phagocytes.",
           "Connect antibody macromolecular structure (secreted glycoproteins) directly to ribosome-studded rough ER and Golgi secretory vesicles.",
@@ -642,11 +642,11 @@ export const morePapers: Paper[] = [
           "Specific antibodies (immunoglobulins) bind complementary surface antigens on extracellular threats to aid clearance through three major actions: they agglutinate pathogens into large immobile clumps, neutralize soluble bacterial toxins by blocking active binding sites, and opsonize microbes by coating their surfaces so phagocytes engulf them far more rapidly. Because antibodies are large secreted glycoproteins exported at rates of thousands of molecules per second, mature plasma cells require vastly expanded rough endoplasmic reticulum for high-rate polypeptide translation and folding, alongside extensive Golgi stacks for carbohydrate modification and packaging into exocytic secretory vesicles.",
         markScheme: [
           {
-            point: "Agglutination: cross-links pathogens into clumps to restrict spread and aid clearance",
+            point: "Any two mechanisms explained: agglutination (clumps pathogens), neutralization (blocks toxins, or stops viruses entering cells), opsonization (tags pathogens for phagocytes) or complement activation",
             keywords: ["agglutinate", "clumps"],
           },
           {
-            point: "Neutralization of microbial toxins AND/OR opsonization tagging pathogens for enhanced phagocytosis",
+            point: "A third mechanism from that list explained",
             keywords: ["neutralize", "opsonize", "phagocytes"],
           },
           {
@@ -673,7 +673,7 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurately explains agglutination, neutralization, and opsonization, and links secreted glycoprotein synthesis/export directly to expanded rER and Golgi stacks.",
+            descriptor: "Accurately explains three mechanisms (e.g. agglutination, neutralization, opsonization), and links secreted glycoprotein synthesis/export directly to expanded rER and Golgi stacks.",
             indicators: ["Precise immunological terminology paired with cell-biology secretory pathway"],
           },
         ],
@@ -684,22 +684,22 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q05",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Analyse",
         guideRef: "defense-against-disease",
         strategy: "Connect wildlife–livestock–human spillover interfaces to zoonoses, then link plasmid conjugation + incomplete courses/agriculture to AMR",
         marks: 5,
         question:
-          "[HL] Analyse the ecological factors that increase the emergence of zoonotic diseases, and explain how horizontal plasmid conjugation, incomplete treatment courses, and agricultural antibiotic overuse accelerate antimicrobial resistance.",
+          "State what a zoonotic disease is, giving two named examples, and analyse the ecological factors that make new ones more likely to emerge. Then explain how horizontal plasmid conjugation, incomplete treatment courses, and agricultural antibiotic overuse accelerate antimicrobial resistance.",
         hints: [
-          "Define zoonoses using named examples (e.g., rabies, Ebola, influenza, SARS-CoV-2, bovine TB) and link spillover to deforestation and intensive farming.",
+          "Define zoonoses using named examples (e.g., rabies, Ebola, influenza, COVID-19, bovine TB) and link spillover to deforestation and intensive farming.",
           "Explain why horizontal conjugation spreads resistance rapidly across strains, and how partial courses and routine livestock antibiotics impose intense Darwinian selection.",
         ],
         modelAnswer:
-          "Zoonotic diseases are infectious pathogens transmitted naturally from vertebrate animals to humans—including rabies, Ebola, influenza, SARS-CoV-2, and bovine tuberculosis. Ecological disruptions such as deforestation and intensive high-density livestock farming increase contact at the human–wildlife–livestock interface, creating frequent spillover opportunities. Separately, antimicrobial resistance (AMR) in bacterial pathogens like MRSA and MDR-TB escalates when resistance genes on circular plasmids spread rapidly across bacteria via horizontal conjugation without waiting for new mutations. Incomplete patient antibiotic courses leave partially resistant survivors alive to multiply once susceptible competitors are cleared, while routine agricultural antibiotic use in livestock creates continuous selective pressure across vast bacterial populations.",
+          "Zoonotic diseases are infectious diseases that pass naturally from vertebrate animals to humans—including rabies, Ebola, influenza, COVID-19, and bovine tuberculosis. Ecological disruptions such as deforestation and intensive high-density livestock farming increase contact at the human–wildlife–livestock interface, creating frequent spillover opportunities. Separately, antimicrobial resistance (AMR) in bacterial pathogens such as *E. coli* and *Klebsiella* escalates when resistance genes on circular plasmids spread rapidly across bacteria via horizontal conjugation without waiting for new mutations. Incomplete patient antibiotic courses leave partially resistant survivors alive to multiply once susceptible competitors are cleared, while routine agricultural antibiotic use in livestock creates continuous selective pressure across vast bacterial populations.",
         markScheme: [
           {
-            point: "Defines zoonoses as vertebrate-to-human infectious diseases with at least two valid named examples (rabies, Ebola, influenza, SARS-CoV-2, bovine TB)",
+            point: "Defines zoonoses as infectious diseases that pass from other animals to humans, with at least two valid named examples (e.g. rabies, Ebola, influenza, COVID-19, bovine tuberculosis, Japanese encephalitis)",
             keywords: ["vertebrate", "ebola", "rabies", "bovine tuberculosis", "sars-cov-2"],
           },
           {
@@ -715,8 +715,8 @@ export const morePapers: Paper[] = [
             keywords: ["partially resistant", "survivors", "susceptible"],
           },
           {
-            point: "Routine agricultural overuse imposes continuous Darwinian selective pressure, allowing resistant strains (e.g., MRSA, MDR-TB) to dominate",
-            keywords: ["selective pressure", "mrsa", "mdr-tb", "continuous"],
+            point: "Routine agricultural overuse applies constant selective pressure, so resistant strains become common (e.g. livestock-associated MRSA; a named strain is not required)",
+            keywords: ["selective pressure","mrsa","continuous"],
           },
         ],
         markbands: [
@@ -751,13 +751,13 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q06",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Analyse",
         guideRef: "populations-communities-chi",
         strategy: "Compute asymmetric marginals, expected frequencies (20, 20, 30, 30), full χ² = 24.0, reject H₀, and state negative association + correlation caveat",
         marks: 4,
         question:
-          "[HL] Across 100 random woodland quadrats, observed counts for wood sorrel (A) and bracken (B) are: Both present = 8, Wood sorrel only = 32, Bracken only = 42, Neither = 18. Calculate the expected frequency for 'Both present' and the full {{χ^2}} statistic, then state the statistical and ecological conclusions ({{df = 1}}, critical value = 3.841 at {{p = 0.05}}).",
+          "Across 100 random woodland quadrats, observed counts for wood sorrel (A) and bracken (B) are: Both present = 8, Wood sorrel only = 32, Bracken only = 42, Neither = 18. Calculate the expected frequency for 'Both present' and the full {{χ^2}} statistic, then state the statistical and ecological conclusions ({{df = 1}}, critical value = 3.841 at {{p = 0.05}}).",
         hints: [
           "Find marginal totals first: A present = 40, A absent = 60; B present = 50, B absent = 50; grand total = 100.",
           "Compute all four expected counts {{E = (" + '"row"' + " * " + '"col"' + ") / 100}}, then sum {{(O - E)^2 / E}} across all four cells.",
@@ -809,16 +809,16 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q07",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Evaluate",
         guideRef: "populations-communities-chi",
-        strategy: "Define invasive alien species, explain enemy release, detail predation/competition impacts on endemics, and cite named IB examples",
+        strategy: "Define invasive alien species, explain enemy release, detail predation/competition impacts on endemics, and give two named examples",
         marks: 4,
         question:
-          "[HL] Evaluate how invasive alien species establish rapidly after human introduction and explain why they severely threaten endemic biodiversity, illustrating your answer with two named examples.",
+          "Evaluate how invasive alien species establish rapidly after human introduction and explain why they severely threaten endemic biodiversity, illustrating your answer with two named examples.",
         hints: [
           "Explain the 'enemy release' advantage: lacking co-evolved natural predators, parasites, and pathogens in the new habitat.",
-          "Cite both cane toads in Australia and Indo-Pacific lionfish in the Caribbean, detailing how they outcompete or prey on native species.",
+          "Give two named examples, such as cane toads in Australia and Indo-Pacific lionfish in the Caribbean, and say how each outcompetes or preys on native species.",
         ],
         modelAnswer:
           "Invasive alien species are non-native organisms transported by humans outside their natural range that establish and spread aggressively. Because they arrive without the co-evolved natural predators, parasites, and diseases that regulated their numbers natively (enemy release), mortality stays low and populations expand rapidly. Once abundant, invaders outcompete endemic species for shared food and shelter, or exert devastating predation on naïve native prey lacking evolved defences. Classic examples include cane toads introduced into Australia—whose skin toxins poison native predators while they monopolize insect prey—and Indo-Pacific lionfish in the Caribbean, whose venomous spines deter native reef predators while they decimate juvenile reef fish, sharply lowering endemic biodiversity.",
@@ -836,7 +836,7 @@ export const morePapers: Paper[] = [
             keywords: ["outcompete", "naïve", "naive", "predation"],
           },
           {
-            point: "Illustrates accurately with two named IB examples (cane toads in Australia AND lionfish in the Caribbean)",
+            point: "Illustrates with two correct named examples (e.g. cane toads in Australia, lionfish in the Caribbean; any two real invasive species score)",
             keywords: ["cane toads", "lionfish", "australia", "caribbean"],
           },
         ],
@@ -855,8 +855,8 @@ export const morePapers: Paper[] = [
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Clearly connects human introduction, lack of co-evolved natural enemies, competitive/predatory impacts on naïve endemics, and both named IB examples.",
-            indicators: ["Enemy release + ecological mechanisms + cane toads and lionfish"],
+            descriptor: "Clearly connects human introduction, lack of co-evolved natural enemies, competitive/predatory impacts on naïve endemics, and two named examples.",
+            indicators: ["Enemy release + ecological mechanisms + two correct named species"],
           },
         ],
         commonError:
@@ -866,13 +866,13 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q08",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Compare and contrast",
         guideRef: "transfers-energy-matter",
         strategy: "Resolve instantaneous standing biomass vs annual energy flux in oceans, then compare photoautotrophic vs hydrothermal chemoautotrophic production",
         marks: 4,
         question:
-          "[HL] Explain why a pelagic ocean pyramid of standing biomass can appear inverted while the pyramid of energy for the same water column remains upright, and contrast sunlit ocean primary production with deep-sea hydrothermal vent primary production.",
+          "Explain why a pelagic ocean pyramid of standing biomass can appear inverted while the pyramid of energy for the same water column remains upright, and contrast sunlit ocean primary production with deep-sea hydrothermal vent primary production.",
         hints: [
           "Compare instantaneous snapshot mass (g m⁻²) against annual cumulative energy flow (kJ m⁻² yr⁻¹) for fast-dividing phytoplankton.",
           "Contrast photoautotrophs using sunlight (phytoplankton/algae) with deep-sea vent chemoautotrophic bacteria oxidizing H₂S in total darkness.",
@@ -923,13 +923,13 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q09",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Analyse",
         guideRef: "transfers-energy-matter",
         strategy: "Calculate NPP (11,200), vole net secondary productivity (336), transfer efficiency (3.0%), and explain high endothermic + unconsumed/faecal losses",
         marks: 5,
         question:
-          "[HL] A temperate grassland records a gross primary productivity (GPP) of 28,000 kJ m⁻² yr⁻¹ and autotrophic respiration of 16,800 kJ m⁻² yr⁻¹. Herbivorous meadow voles ingest 2,800 kJ m⁻² yr⁻¹ of plant tissue, egest 1,120 kJ m⁻² yr⁻¹ in faeces, and lose 1,344 kJ m⁻² yr⁻¹ via cellular respiration. Calculate (a) grassland NPP, (b) vole net secondary productivity, and (c) percentage energy-transfer efficiency from producers (NPP) to voles, then explain why vole secondary productivity is far lower than grassland NPP.",
+          "A temperate grassland records a gross primary productivity (GPP) of 28,000 kJ m⁻² yr⁻¹ and autotrophic respiration of 16,800 kJ m⁻² yr⁻¹. Herbivorous meadow voles ingest 2,800 kJ m⁻² yr⁻¹ of plant tissue, egest 1,120 kJ m⁻² yr⁻¹ in faeces, and lose 1,344 kJ m⁻² yr⁻¹ via cellular respiration. Calculate (a) grassland NPP, (b) vole net secondary productivity, and (c) percentage energy-transfer efficiency from producers (NPP) to voles, then explain why vole secondary productivity is far lower than grassland NPP.",
         hints: [
           "Compute {{NPP = GPP - R}}, then compute vole new biomass = {{Ingested - Egested - Respiration}}.",
           "Divide vole net secondary productivity by grassland NPP and multiply by 100.",
@@ -951,11 +951,11 @@ export const morePapers: Paper[] = [
             keywords: ["3.0%", "3%"],
           },
           {
-            point: "Explains unconsumed plant biomass (roots/stems entering detritus) AND incomplete digestion/egestion of indigestible cellulose in faeces",
+            point: "Explains that much of the plant material is never eaten (e.g. roots, stems) and/or is egested undigested in faeces",
             keywords: ["unconsumed", "cellulose", "detritus", "indigestible"],
           },
           {
-            point: "Explains high endothermic cellular respiration dissipating assimilated chemical energy as unrecyclable heat for thermoregulation",
+            point: "Explains that most of the energy voles absorb is released as heat in cell respiration (more so because they are endotherms), so it cannot become new biomass",
             keywords: ["endothermic", "respiratory heat", "body temperature"],
           },
         ],
@@ -975,12 +975,12 @@ export const morePapers: Paper[] = [
             band: "3–4",
             marks: [3, 4],
             descriptor: "Completes all three calculations accurately with partial explanation, OR makes one minor arithmetic slip alongside all three loss mechanisms.",
-            indicators: ["Accurate numerical working; omits endothermic thermoregulation or uneaten plant tissue"],
+            indicators: ["Accurate numerical working; omits respiratory heat loss or uneaten/egested plant tissue"],
           },
           {
             band: "5",
             marks: [5, 5],
-            descriptor: "Accurately computes NPP (11,200), NSP (336), and efficiency (3.0%), and integrates uneaten biomass, faecal egestion, and endothermic respiratory heat loss.",
+            descriptor: "Accurately computes NPP (11,200), NSP (336), and efficiency (3.0%), and explains the losses (uneaten or egested plant material, and heat from respiration).",
             indicators: ["All three values exact plus complete physiological and ecological energy-loss accounting"],
           },
         ],
@@ -991,13 +991,13 @@ export const morePapers: Paper[] = [
         id: "c3-c4-interaction-organisms-ecosystems-p4-q10",
         kind: "written",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Explain",
         guideRef: "transfers-energy-matter",
         strategy: "Write seawater carbonic acid + carbonate depletion equilibria, link to CaCO₃ coral calcification, and explain peatland drainage oxygen flip",
         marks: 5,
         question:
-          "[HL] Explain the seawater carbonate chemical reactions driving ocean acidification and their impact on marine calcifiers, then explain how draining waterlogged peatlands converts a long-term terrestrial carbon sink into a carbon source.",
+          "Explain the seawater carbonate chemical reactions driving ocean acidification and their impact on marine calcifiers, then explain how draining waterlogged peatlands converts a long-term terrestrial carbon sink into a carbon source.",
         hints: [
           "Trace {{CO_2 + H_2O}} forming carbonic acid, releasing H⁺ ions, and reacting with carbonate ions ({{CO_3^(2-)}}) to form bicarbonate.",
           "Explain why depleted carbonate ions impair CaCO₃ skeleton deposition in corals and molluscs.",

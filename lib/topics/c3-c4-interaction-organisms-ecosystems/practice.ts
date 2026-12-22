@@ -74,7 +74,7 @@ export const practice: TopicPractice = {
         "State the name of the active plasma enzyme in the blood clotting cascade that directly converts soluble fibrinogen into insoluble fibrin threads.",
       answer: {
         type: "text",
-        accept: ["thrombin"],
+        accept: ["thrombin","active thrombin","the enzyme thrombin","thrombin enzyme"],
         display: "thrombin",
       },
       hints: [
@@ -243,7 +243,7 @@ export const practice: TopicPractice = {
           keywords: ["higher peak", "greater concentration", "titre", "higher concentration"],
         },
         {
-          point: "Longer persistence of antibodies driven by memory B-cells rapidly forming plasma cells",
+          point: "Antibodies persist longer (decline more slowly) in the secondary response. A correct statement that memory B-cells drive the secondary response also earns this mark",
           keywords: ["memory b", "memory cell", "persist", "longer duration"],
         },
       ],
@@ -356,7 +356,7 @@ export const practice: TopicPractice = {
             "State the name of the hormone secreted by the pineal gland in darkness to synchronize human circadian sleep–wake rhythms.",
           answer: {
             type: "text",
-            accept: ["melatonin"],
+            accept: ["melatonin","the hormone melatonin","melatonin hormone"],
             display: "melatonin",
           },
           hints: [
@@ -477,7 +477,7 @@ export const practice: TopicPractice = {
               keywords: ["platelet", "clotting factor"],
             },
             {
-              point: "Clotting factors convert inactive prothrombin into active thrombin",
+              point: "Clotting factors start a cascade that produces active thrombin (from inactive prothrombin)",
               keywords: ["prothrombin", "thrombin"],
             },
             {
@@ -485,7 +485,7 @@ export const practice: TopicPractice = {
               keywords: ["soluble fibrinogen", "insoluble fibrin", "fibrin mesh"],
             },
             {
-              point: "Seals wound to prevent excessive blood loss AND block entry of pathogens",
+              point: "The clot seals the wound and so blocks the entry of pathogens (preventing blood loss is also true but is not needed for this mark)",
               keywords: ["blood loss", "pathogen", "barrier", "seal"],
             },
           ],
@@ -504,8 +504,8 @@ export const practice: TopicPractice = {
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Traces platelets → clotting factors → prothrombin → thrombin → soluble fibrinogen → insoluble fibrin mesh and links clotting to haemostasis and pathogen exclusion.",
-              indicators: ["Exact enzyme sequence plus dual protective significance"],
+              descriptor: "Traces platelets → clotting factors → prothrombin → thrombin → soluble fibrinogen → insoluble fibrin mesh and links the clot to keeping pathogens out.",
+              indicators: ["Enzyme sequence plus the clot's role in defence against disease"],
             },
           ],
         },
@@ -544,7 +544,7 @@ export const practice: TopicPractice = {
               keywords: ["plasma cell", "memory"],
             },
             {
-              point: "HIV infects and destroys CD4⁺ helper T-cells, blocking activation of adaptive immunity and allowing opportunistic infections",
+              point: "HIV infects and destroys CD4⁺ helper T-cells, so B-cells are no longer activated and antibody production falls (AIDS and opportunistic infections may be mentioned but are not required)",
               keywords: ["cd4", "opportunistic", "aids", "destroys helper"],
             },
           ],
@@ -564,7 +564,7 @@ export const practice: TopicPractice = {
               band: "3–4",
               marks: [3, 4],
               descriptor: "Explains antigen presentation, T-helper cytokines, and B-cell differentiation into plasma/memory cells, with partial link to HIV.",
-              indicators: ["Accurate lymphocyte cascade; misses either memory cells or opportunistic AIDS consequence"],
+              indicators: ["Accurate lymphocyte cascade; misses either memory cells or why losing helper T-cells stops the response"],
             },
             {
               band: "5",
@@ -749,7 +749,7 @@ export const practice: TopicPractice = {
               keywords: ["rhizobium", "nitrogen", "ammonium", "mycorrhiz", "phosphate"],
             },
             {
-              point: "Reciprocal benefit to symbiont in Example 1 (e.g., plant supplies photosynthetic carbohydrates/sugars and anaerobic protection)",
+              point: "Reciprocal benefit to symbiont in Example 1 (e.g., plant supplies photosynthetic carbohydrates/sugars or a protected, low-oxygen nodule)",
               keywords: ["carbohydrate", "sugar", "leghaemoglobin", "anaerobic", "glucose"],
             },
             {
@@ -873,23 +873,23 @@ export const practice: TopicPractice = {
           level: "SL",
           commandTerm: "Compare and contrast",
           guideRef: "transfers-energy-matter",
-          strategy: "Give explicit similarities (trophic links, biological transfers) AND key differences (open flow vs closed cycling)",
+          strategy: "Give explicit similarities (trophic links, biological transfers) AND key differences (one-way flow vs recycling)",
           marks: 4,
           question:
             "Compare and contrast the movement of energy and carbon through a terrestrial woodland ecosystem.",
           hints: [
             "Include at least one clear similarity (how both enter producers and pass through food webs).",
-            "Contrast open one-way energy flow (dissipated as heat) with closed cyclic carbon recycling (via saprotrophs).",
+            "Contrast the one-way flow of energy (dissipated as heat) with the recycling of carbon (via saprotrophs).",
           ],
           modelAnswer:
-            "Both energy and carbon enter the woodland through photoautotrophs during photosynthesis and move together through feeding links in organic carbon compounds along food webs, with both undergoing transformations during cellular respiration. However, the ecosystem is an open system for energy—sunlight must enter continuously and chemical energy flows strictly one way, dissipating irreversibly as respiratory heat to space and never being recycled. By contrast, the woodland is largely a closed system for matter: carbon atoms are never destroyed and are continuously recycled between atmospheric CO₂, living biomass, detritus, and soil pools by saprotrophic decomposers.",
+            "Both energy and carbon enter the woodland through photoautotrophs during photosynthesis and move together through feeding links in organic carbon compounds along food webs, with both undergoing transformations during cellular respiration. However, energy flows strictly one way: sunlight must enter continuously, and chemical energy is dissipated irreversibly as respiratory heat and never recycled. By contrast, carbon atoms are never destroyed and are recycled again and again between atmospheric CO₂, living biomass, detritus, and soil pools, with saprotrophic decomposers playing a key role. The woodland is an open system, so some carbon can also enter and leave it.",
           markScheme: [
             {
               point: "Similarity: both enter via autotrophic photosynthesis and transfer together in organic molecules through food chains/webs",
               keywords: ["photosynthesis", "organic", "food web", "feeding"],
             },
             {
-              point: "Energy moves through an open system in a one-way flow requiring continuous external sunlight input",
+              point: "Energy moves in a one-way flow, so sunlight must keep entering the ecosystem",
               keywords: ["open system", "one-way", "unidirectional", "sunlight"],
             },
             {
@@ -897,8 +897,8 @@ export const practice: TopicPractice = {
               keywords: ["heat", "not recycled", "never recycled", "irreversibly"],
             },
             {
-              point: "Carbon moves in a closed system and is continuously recycled between inorganic CO₂ and biomass via saprotrophic decomposers",
-              keywords: ["closed system", "recycled", "saprotroph", "decomposer"],
+              point: "Carbon is recycled between inorganic CO₂ and biomass, with decomposers (saprotrophs) playing a key role",
+              keywords: ["recycled","saprotroph","decomposer"],
             },
           ],
           markbands: [
@@ -911,12 +911,12 @@ export const practice: TopicPractice = {
               band: "1–2",
               marks: [1, 2],
               descriptor: "States differences only (e.g., energy flows, carbon cycles) without biological mechanisms or similarities.",
-              indicators: ["Missing explicit similarity or open/closed thermodynamic basis"],
+              indicators: ["Missing explicit similarity, or the reason energy cannot be recycled"],
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Provides clear similarities (photosynthetic entry and organic trophic transfer) and sharp contrasts (open one-way heat-dissipating energy vs closed saprotroph-recycled carbon).",
+              descriptor: "Provides clear similarities (photosynthetic entry and organic trophic transfer) and sharp contrasts (energy flows one way and is lost as heat; carbon is recycled by saprotrophs).",
               indicators: ["Balanced compare AND contrast with precise IB terminology"],
             },
           ],
@@ -926,7 +926,7 @@ export const practice: TopicPractice = {
 
     {
       id: "c3-c4-interaction-organisms-ecosystems-p2",
-      title: "Paper 2 · Set 2: Data Analysis, Extended Response & HL Synthesis",
+      title: "Paper 2 · Set 2: Data Analysis & Extended Response",
       level: "HL",
       questions: [
         {
@@ -941,7 +941,7 @@ export const practice: TopicPractice = {
             "[HL] State the name of the membrane-bound auxin efflux pump protein that relocalizes laterally in plant shoot cells under unilateral blue light.",
           answer: {
             type: "text",
-            accept: ["PIN3", "PIN3 protein", "PIN3 efflux pump", "PIN3 proteins", "PIN proteins"],
+            accept: ["PIN3","PIN3 protein","PIN3 efflux pump","PIN3 proteins","PIN proteins","PIN","PIN protein","PIN3 pump","PIN3 carrier","PIN3 carrier protein","PIN3 efflux carrier","PIN3 auxin efflux carrier","PIN3 efflux protein","PIN3 transporter"],
             display: "PIN3",
           },
           hints: [
@@ -971,15 +971,15 @@ export const practice: TopicPractice = {
             "Phototropin receptors in the shoot apex detect unilateral blue light and trigger lateral relocalization of PIN3 auxin efflux proteins to the shaded-side plasma membrane of cells. PIN3 carriers actively export indole-3-acetic acid (IAA) laterally so auxin accumulates at higher concentration on the shaded flank and moves basipetally into the elongation zone. Inside shaded-side cells, IAA binds intracellular receptors to alter gene transcription and activate plasma-membrane H⁺-ATPase proton pumps. Pumping H⁺ ions into the cell wall lowers apoplastic pH, activating expansin proteins that break hydrogen bonds between cellulose microfibrils and hemicelluloses. With cell walls loosened, osmotic water uptake increases turgor pressure and irreversibly elongates shaded-side cells faster than illuminated cells, curving the shoot toward the light.",
           markScheme: [
             {
-              point: "Phototropin receptors in shoot tip detect unilateral blue light",
+              point: "Photoreceptors (phototropins) in the shoot tip detect the unilateral blue light",
               keywords: ["phototropin", "blue light", "apex", "shoot tip"],
             },
             {
-              point: "PIN3 auxin efflux pumps relocalize laterally to transport IAA to the shaded side",
+              point: "Auxin efflux carriers (such as PIN3) are placed on one side of the cells and transport IAA laterally to the shaded side",
               keywords: ["pin3", "efflux", "shaded"],
             },
             {
-              point: "Elevated auxin regulates gene expression and activates plasma-membrane H⁺-ATPase proton pumps",
+              point: "Auxin stimulates proton pumps (H⁺-ATPase) in the plasma membrane of shaded-side cells (gene expression may be mentioned but is not required)",
               keywords: ["h+-atpase", "proton pump", "gene", "transcription"],
             },
             {
@@ -987,7 +987,7 @@ export const practice: TopicPractice = {
               keywords: ["acidif", "ph", "apoplast", "cell wall"],
             },
             {
-              point: "Low pH activates expansins that loosen cellulose microfibril hydrogen bonds",
+              point: "Low pH loosens the cross-links (hydrogen bonds) between cellulose microfibrils (by activating expansins; naming them is not required)",
               keywords: ["expansin", "hydrogen bond", "cellulose", "loosen"],
             },
             {
@@ -1004,19 +1004,19 @@ export const practice: TopicPractice = {
             {
               band: "1–2",
               marks: [1, 2],
-              descriptor: "States only SL outline (auxin moves to shaded side causing faster elongation) without HL molecular transport or acid-growth steps.",
+              descriptor: "States only the outline (auxin moves to shaded side causing faster elongation) without HL molecular transport or acid-growth steps.",
               indicators: ["Omits PIN3 pumps, H⁺ pumps, and expansins"],
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Includes PIN3 lateral auxin efflux AND partial acid-growth mechanism (proton pumps or wall loosening) but misses full sequence.",
-              indicators: ["Includes PIN3 and H⁺ pumping but omits expansins or turgor link"],
+              descriptor: "Includes lateral auxin efflux AND partial acid-growth mechanism (proton pumps or wall loosening) but misses full sequence.",
+              indicators: ["Includes efflux carriers and H⁺ pumping but omits wall loosening or the turgor link"],
             },
             {
               band: "5–6",
               marks: [5, 6],
-              descriptor: "Full HL molecular pathway: phototropin perception → PIN3 lateral efflux → IAA gene/H⁺-ATPase activation → cell-wall acidification → expansin cleavage of H-bonds → turgor-driven differential elongation.",
+              descriptor: "Full molecular pathway: light detected at the tip → auxin efflux carriers move IAA to the shaded side → proton pumps activated → cell walls acidified → cross-links between cellulose loosened → turgor-driven differential elongation. (Naming phototropin, PIN3 and expansins is good but not required.)",
               indicators: ["All six molecular and mechanical links cleanly sequenced"],
             },
           ],
@@ -1044,7 +1044,7 @@ export const practice: TopicPractice = {
               keywords: ["gaseous", "diffus", "climacteric"],
             },
             {
-              point: "Triggers ripening enzymes (starch → sugars via amylase; wall softening via pectinase; chlorophyll breakdown)",
+              point: "Triggers ripening changes, e.g. starch → sugars (amylase), wall softening (pectinase) or chlorophyll breakdown",
               keywords: ["starch", "sugar", "pectinase", "soften", "enzyme"],
             },
             {
@@ -1121,7 +1121,7 @@ export const practice: TopicPractice = {
           strategy: "Explain Darwinian AMR selection (random prior mutation + plasmids + selective pressure) AND why viruses lack antibiotic targets",
           marks: 6,
           question:
-            "Explain how antibiotic resistance evolves in bacterial populations and why antibiotics cannot treat viral diseases.",
+            "Explain how antibiotic resistance evolves in bacterial populations, how people's use of antibiotics speeds this up, and why antibiotics cannot treat viral diseases.",
           hints: [
             "Make sure you state that resistance mutations arise *randomly before* antibiotic exposure (or arrive via horizontal plasmid transfer).",
             "Explain how misuse/incomplete courses select for resistant strains, and contrast prokaryotic antibiotic targets with viral structure.",
@@ -1254,7 +1254,7 @@ export const practice: TopicPractice = {
           strategy: "State 4 core Lincoln assumptions AND trace mathematical bias via denominator m",
           marks: 4,
           question:
-            "Evaluate four assumptions required for a valid Lincoln capture–mark–recapture estimate and predict the direction of error if two of these assumptions are violated.",
+            "Evaluate four assumptions required for a valid Lincoln capture–mark–recapture estimate. Then predict the direction of error for one violation that lowers the number of marked animals recaptured, and for one that raises it.",
           hints: [
             "Recall the four assumptions: closed population, permanent/harmless marks, random remixing, and equal catchability.",
             "Link each violation explicitly to whether recaptured marks m increase (underestimate) or decrease (overestimate).",
@@ -1263,11 +1263,11 @@ export const practice: TopicPractice = {
             "A valid Lincoln estimate requires: (1) a closed population with negligible births, deaths, immigration, or emigration between captures; (2) marks that are non-toxic, permanent, and do not increase predation visibility; (3) sufficient time for complete random remixing; and (4) equal catchability of marked and unmarked individuals. If bright tags increase predation or wash off, fewer marked animals are recaptured (smaller denominator m in {{N = (M * n)/m}}), causing an overestimate of true population size. Conversely, if baited traps make marked individuals trap-happy so they re-enter preferentially, m becomes artificially inflated, causing an underestimate.",
           markScheme: [
             {
-              point: "Lists closed population (no migration/births/deaths) AND permanent, non-harmful/inconspicuous marks",
+              point: "Any two valid assumptions: closed population (no births, deaths, immigration or emigration); marks permanent and harmless; random mixing; equal catchability",
               keywords: ["closed", "immigration", "permanent", "predation"],
             },
             {
-              point: "Lists complete random mixing AND equal catchability (no trap-shy/trap-happy bias)",
+              point: "The other two assumptions from that list (four in total)",
               keywords: ["random mix", "equal catchability", "trap-happy", "trap-shy"],
             },
             {
@@ -1359,7 +1359,7 @@ export const practice: TopicPractice = {
             {
               band: "5",
               marks: [5, 5],
-              descriptor: "Thorough analysis linking negative-feedback predator lag, top-down trophic cascades, and bottom-up resource limitation with precise named IB examples.",
+              descriptor: "Thorough analysis linking negative-feedback predator lag, top-down trophic cascades, and bottom-up resource limitation with precise named examples.",
               indicators: ["All three concepts richly supported by specific organisms"],
             },
           ],
@@ -1579,13 +1579,13 @@ export const practice: TopicPractice = {
           id: "c3-c4-interaction-organisms-ecosystems-p2-q15",
           kind: "written",
           difficulty: "challenge",
-          level: "HL",
+          level: "SL",
           commandTerm: "Discuss",
           guideRef: "defense-against-disease",
           strategy: "Integrate active vaccination memory, herd-immunity R₀ maths, eradication successes, and viral immune-evasion limits (HIV, influenza)",
           marks: 8,
           question:
-            "[HL] Discuss how vaccination programmes utilize immunological memory and herd immunity to control infectious diseases, evaluating biological factors that make pathogens such as HIV and influenza harder to eradicate than smallpox.",
+            "Discuss how vaccination programmes utilize immunological memory and herd immunity to control infectious diseases, evaluating biological factors that make pathogens such as HIV and influenza harder to eradicate than smallpox.",
           hints: [
             "Part 1: Explain vaccine antigens → primary clonal selection → memory B/T cells → fast, high-titre secondary response.",
             "Part 2: Explain herd immunity ({{p_c = 1 - 1/R_0}}), shielding vulnerable people, and why smallpox succeeded (stable DNA genome, human-only reservoir, clear symptoms).",
@@ -1607,15 +1607,15 @@ export const practice: TopicPractice = {
               keywords: ["shorter lag", "higher peak", "secondary", "prolonged"],
             },
             {
-              point: "Herd immunity threshold p_c = 1 − 1/R₀ breaks transmission chains and shields vulnerable/immunocompromised individuals",
+              point: "Herd immunity: once enough people are immune, transmission chains break and vulnerable people who are not immune are protected (the threshold p_c = 1 − 1/R₀ may be given but is not required)",
               keywords: ["1 - 1/r", "transmission chain", "immunocompromised", "threshold"],
             },
             {
-              point: "Smallpox eradication factors: stable DNA genome / invariant antigens AND human-only host (no zoonotic animal reservoir)",
+              point: "Why smallpox could be eradicated: stable antigens (DNA genome) and/or humans were its only host, so there was no animal reservoir (easily recognised symptoms also acceptable)",
               keywords: ["stable", "dna genome", "reservoir", "ring vaccination"],
             },
             {
-              point: "Influenza challenge: high RNA mutation rate (antigenic drift/shift) requiring frequent reformulation and animal reservoirs",
+              point: "Influenza challenge: high mutation rate (antigenic drift/shift), so vaccines need frequent reformulation, and/or animal reservoirs (birds, pigs)",
               keywords: ["antigenic drift", "segmented", "avian", "swine", "reformulat"],
             },
             {
@@ -1623,7 +1623,7 @@ export const practice: TopicPractice = {
               keywords: ["reverse transcriptase", "hypervariab", "variability", "mutation rate"],
             },
             {
-              point: "HIV challenge 2: proviral latency in host DNA and direct destruction of CD4⁺ helper T-cells",
+              point: "HIV challenge 2: the provirus stays hidden (latent) in host DNA and/or the virus destroys the CD4⁺ helper T-cells that the immune response needs",
               keywords: ["proviral", "latent", "cd4", "helper t"],
             },
           ],
@@ -1643,12 +1643,12 @@ export const practice: TopicPractice = {
               band: "3–5",
               marks: [3, 5],
               descriptor: "Accurately explains primary/secondary vaccine memory and herd immunity, plus partial biological comparison with smallpox, influenza, or HIV.",
-              indicators: ["Solid vaccination mechanism; missing either quantitative R₀ logic or viral reservoir/latency distinctions"],
+              indicators: ["Solid vaccination mechanism; missing either how herd immunity breaks transmission or viral reservoir/latency distinctions"],
             },
             {
               band: "6–8",
               marks: [6, 8],
-              descriptor: "Comprehensive, synoptic HL discussion integrating vaccine immunology, herd-immunity R₀ dynamics, smallpox eradication advantages, and distinct molecular/ecological barriers in influenza and HIV.",
+              descriptor: "Comprehensive, synoptic discussion integrating vaccine immunology, herd immunity, smallpox eradication advantages, and distinct molecular/ecological barriers in influenza and HIV.",
               indicators: ["Evaluates antigenic stability, zoonotic reservoirs, proviral latency, and CD4⁺ targeting cohesively"],
             },
           ],
@@ -1662,12 +1662,12 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q01",
       kind: "short",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Calculate",
       guideRef: "populations-communities-chi",
       strategy: "Compute unbiased expected m first, apply 20% mark loss, then re-evaluate Lincoln N",
       question:
-        "[HL] A lake actually holds exactly 400 perch. Ecologists capture, tag, and release 100 perch, then later sample 80 perch. Without tag loss, they would expect 20 tagged recaptures, but 20% of tags fall off before the second capture (leaving only 16 tagged recaptures). Calculate the biased Lincoln index population estimate produced by this tag loss.",
+        "A lake actually holds exactly 400 perch. Ecologists capture, tag, and release 100 perch, then later sample 80 perch. Without tag loss, they would expect 20 tagged recaptures, but 20% of tags fall off before the second capture (leaving only 16 tagged recaptures). Calculate the biased Lincoln index population estimate produced by this tag loss.",
       answer: {
         type: "number",
         value: 500,
@@ -1698,12 +1698,12 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q02",
       kind: "short",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Calculate",
       guideRef: "defense-against-disease",
       strategy: "Divide critical immune threshold p_c = 1 − 1/R₀ by vaccine efficacy",
       question:
-        "[HL] A viral disease has {{R_0 = 4}}. A newly licensed vaccine has 80% efficacy (meaning 80% of vaccinated individuals actually develop protective immunity). Calculate the minimum percentage of the total population that must be vaccinated to achieve herd immunity (give your answer to 2 decimal places).",
+        "A viral disease has {{R_0 = 4}}. A newly licensed vaccine has 80% efficacy (meaning 80% of vaccinated individuals actually develop protective immunity). Calculate the minimum percentage of the total population that must be vaccinated to achieve herd immunity (give your answer to 2 decimal places).",
       answer: {
         type: "number",
         value: 93.75,
@@ -1734,12 +1734,12 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q03",
       kind: "short",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Calculate",
       guideRef: "populations-communities-chi",
       strategy: "Compute asymmetric expected counts E across 200 quadrats and sum (O − E)² / E",
       question:
-        "[HL] In 200 random dune quadrats, observed counts for marram grass (A) and sea holly (B) are: Both present = 54, Marram only = 26, Sea holly only = 66, Neither = 54. Calculate the chi-squared statistic ({{χ^2}}) to 3 decimal places.",
+        "In 200 random dune quadrats, observed counts for marram grass (A) and sea holly (B) are: Both present = 54, Marram only = 26, Sea holly only = 66, Neither = 54. Calculate the chi-squared statistic ({{χ^2}}) to 3 decimal places.",
       answer: {
         type: "number",
         value: 3.125,
@@ -1761,12 +1761,12 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q04",
       kind: "short",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Calculate",
       guideRef: "transfers-energy-matter",
       strategy: "Work backwards down three trophic levels and convert NPP back to GPP",
       question:
-        "[HL] A tertiary apex-predator population requires 18 kJ m⁻² yr⁻¹ of biomass energy. Trophic transfer efficiencies are 15% (producers NPP → primary consumers), 10% (primary → secondary), and 6% (secondary → tertiary). Producers lose 60% of their GPP to cellular respiration. Calculate the minimum producer GPP required in kJ m⁻² yr⁻¹.",
+        "A tertiary apex-predator population requires 18 kJ m⁻² yr⁻¹ of biomass energy. Trophic transfer efficiencies are 15% (producers NPP → primary consumers), 10% (primary → secondary), and 6% (secondary → tertiary). Producers lose 60% of their GPP to cellular respiration. Calculate the minimum producer GPP required in kJ m⁻² yr⁻¹.",
       answer: {
         type: "number",
         value: 50000,
@@ -1804,7 +1804,7 @@ export const practice: TopicPractice = {
       strategy: "Deduce tip perception, permeable agar diffusion, and shaded-side PIN3/IAA blockage systematically",
       marks: 6,
       question:
-        "[HL] Four oat coleoptiles receive unilateral blue light from the left under distinct treatments: (1) intact control, (2) opaque foil cap over tip, (3) permeable agar block inserted below tip, (4) impermeable mica blade inserted halfway into the *shaded right* side below tip. Analyse the predicted growth outcome of all four treatments using PIN3 auxin transport and acid-growth mechanics.",
+        "[HL] Four oat coleoptiles receive unilateral blue light from the left under distinct treatments: (1) intact control, (2) opaque foil cap over tip, (3) permeable agar block inserted below tip, (4) impermeable mica blade inserted halfway into the *shaded right* side below tip. Analyse the predicted growth outcome of all four treatments using PIN3 auxin transport and acid-growth mechanics. Then state what the results together show about where light is sensed and where growth occurs.",
       hints: [
         "Predict growth direction (curves left / grows straight) for each of the four treatments.",
         "Tie your analysis to phototropin light perception in the tip, chemical diffusion through agar, lateral PIN3 auxin efflux, and H⁺-ATPase/expansin elongation on the shaded flank.",
@@ -1867,16 +1867,16 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q06",
       kind: "written",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Evaluate",
       guideRef: "defense-against-disease",
       strategy: "Contrast Darwinian bacterial AMR selection against epidemiological herd-immunity breakdown in measles",
       marks: 6,
       question:
-        "[HL] Two modern public-health crises threaten hospital wards: rising methicillin-resistant *Staphylococcus aureus* (MRSA) driven by broad-spectrum antibiotic overuse, and recurring measles outbreaks where MMR vaccination drops from 95% to 85%. Evaluate the distinct evolutionary and epidemiological mechanisms behind these two threats and justify targeted interventions for each.",
+        "Two modern public-health crises threaten hospital wards: rising methicillin-resistant *Staphylococcus aureus* (MRSA) driven by broad-spectrum antibiotic overuse, and recurring measles outbreaks where MMR vaccination drops from 95% to 85%. Evaluate the distinct evolutionary and epidemiological mechanisms behind these two threats and justify targeted interventions for each.",
       hints: [
         "For MRSA: random pre-existing mutation / plasmid conjugation + intense antibiotic selection + stewardship/hygiene interventions.",
-        "For measles: very high {{R_0}} (12–18) requiring ~94% immunity ({{p_c = 1 - 1/R_0}}); dropping to 85% breaches herd immunity even though the virus did *not* mutate away from vaccine memory.",
+        "For measles: very high {{R_0}} (12–18) requiring ~92–94% immunity ({{p_c = 1 - 1/R_0}}); dropping to 85% breaches herd immunity even though the virus did *not* mutate away from vaccine memory.",
       ],
       modelAnswer:
         "MRSA represents rapid microevolution driven by strong directional natural selection: random mutations or horizontally transferred resistance plasmids arise prior to drug exposure, and routine broad-spectrum antibiotic overuse eliminates susceptible commensals and competitors, allowing resistant clones to proliferate and spread across patients. Effective countermeasures target selective pressure and transmission—strict antibiotic stewardship (narrow-spectrum prescriptions, completing courses, eliminating unnecessary viral prescriptions), rigorous hand hygiene, and patient isolation. By contrast, measles resurgence at 85% coverage is not caused by vaccine-escape evolution (measles surface antigens remain highly stable) but by epidemiological threshold mathematics: with {{R_0 ≈ 15}}, the critical herd-immunity threshold {{p_c = 1 - 1/15 ≈ 93.3%}}. Dropping uptake from 95% to 85% triples the susceptible pool (from 5% to 15%), pushing effective transmission above 1 and allowing explosive school/ward clusters that endanger unvaccinated infants and immunocompromised patients. Countermeasures therefore require restoring >95% two-dose MMR vaccine coverage and countering vaccine hesitancy rather than redesigning the vaccine.",
@@ -1890,7 +1890,7 @@ export const practice: TopicPractice = {
           keywords: ["susceptible", "competitor", "proliferate", "frequency"],
         },
         {
-          point: "MRSA interventions justified: antibiotic stewardship (narrow-spectrum, full courses, zero viral use) and hospital hygiene/isolation",
+          point: "MRSA interventions justified, e.g. antibiotic stewardship (narrow-spectrum drugs, full courses, none for viral infections) and/or hospital hygiene and isolation",
           keywords: ["stewardship", "hygiene", "isolation", "narrow-spectrum"],
         },
         {
@@ -1898,7 +1898,7 @@ export const practice: TopicPractice = {
           keywords: ["stable", "antigenic", "epidemiological", "threshold"],
         },
         {
-          point: "Quantifies measles herd-immunity breach: high R₀ (~12–18) needs ~93–95% immunity (p_c = 1 − 1/R₀), so 85% allows R_eff > 1 outbreaks",
+          point: "Explains the breach of herd immunity: with a high R₀ (~12–18) about 92–94% must be immune (p_c = 1 − 1/R₀), so at 85% each case infects more than one other person",
           keywords: ["93", "94", "1 - 1/r", "susceptible pool", "r_0"],
         },
         {
@@ -1927,7 +1927,7 @@ export const practice: TopicPractice = {
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Sharp HL evaluation contrasting bacterial evolutionary selection (MRSA) against epidemiological R₀ threshold breach (measles) with rigorously justified, distinct public-health interventions.",
+          descriptor: "Sharp evaluation contrasting bacterial evolutionary selection (MRSA) against epidemiological R₀ threshold breach (measles) with rigorously justified, distinct public-health interventions.",
           indicators: ["Explicitly separates evolution from herd-immunity breach with mathematical grounding"],
         },
       ],
@@ -1955,7 +1955,7 @@ export const practice: TopicPractice = {
           keywords: ["tape", "grid", "barnacle", "seaweed", "heather", "moss", "sessile"],
         },
         {
-          point: "Eliminates sampling bias using random number generator coordinates, fixed quadrat size, consistent edge rule, and large sample size (ensuring E ≥ 5)",
+          point: "Controls bias: quadrat positions come from a random number generator, plus at least one other control (fixed quadrat size, a consistent edge rule, or a sample large enough for every E ≥ 5)",
           keywords: ["random number", "bias", "edge", "standardized", "e ≥ 5", "e >= 5"],
         },
         {
@@ -1990,13 +1990,13 @@ export const practice: TopicPractice = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Sound random-coordinate sampling design and accurate χ² procedure, but misses either E ≥ 5 / boundary control or causation limitation.",
+          descriptor: "Sound random-coordinate sampling design and accurate χ² procedure, but misses either a second bias control or the causation limitation.",
           indicators: ["Good field method and statistics; lacks epistemological caution"],
         },
         {
           band: "5–6",
           marks: [5, 6],
-          descriptor: "Rigorous IB IA-grade experimental design integrating unbiased random coordinate grids, edge rules, E ≥ 5 sample sizing, full χ² hypothesis testing, positive/negative diagnosis, and causal limits.",
+          descriptor: "Rigorous IB IA-grade experimental design integrating unbiased random coordinate grids, a further bias control (fixed quadrat size, edge rule or E ≥ 5), full χ² hypothesis testing, positive/negative diagnosis, and causal limits.",
           indicators: ["Zero biased throwing; mathematically and ecologically watertight"],
         },
       ],
@@ -2006,23 +2006,23 @@ export const practice: TopicPractice = {
       id: "c3-c4-interaction-organisms-ecosystems-ch-q08",
       kind: "written",
       difficulty: "challenge",
-      level: "HL",
+      level: "SL",
       commandTerm: "Discuss",
       guideRef: "transfers-energy-matter",
-      strategy: "Integrate terrestrial permafrost/peatland/forest sink-to-source flips, marine ocean acidification, and open energy vs closed carbon dynamics",
+      strategy: "Integrate terrestrial permafrost/peatland/forest sink-to-source flips, marine ocean acidification, and one-way energy flow vs carbon recycling",
       marks: 8,
       question:
-        "[HL] Discuss how human-driven warming and land-use changes can convert major natural carbon sinks—including Arctic permafrost, tropical peatlands, forests, and surface oceans—into positive climate feedback sources, evaluating implications for global carbon budgets and ecosystem energy flow.",
+        "Discuss how human-driven warming and land-use changes can convert major natural carbon sinks—including Arctic permafrost, tropical peatlands, forests, and surface oceans—into positive climate feedback sources, evaluating implications for global carbon budgets and ecosystem energy flow.",
       hints: [
         "Explain how permafrost thaw and peatland drainage restore oxygen/warmth to saprotrophic decomposers (releasing CO₂ and CH₄ → positive feedback).",
         "Explain deforestation/wildfire loss of photosynthetic GPP uptake, plus warming oceans holding less dissolved CO₂ and experiencing H⁺/CO₃²⁻ acidification.",
         "Evaluate how altered NPP cascades up ecological energy pyramids (because energy cannot be recycled and ~90% is lost per trophic step).",
       ],
       modelAnswer:
-        "Earth's carbon cycle relies on vast natural sinks where photosynthetic uptake or inhibited decomposition historically exceeded respiratory release. In Arctic permafrost, sub-zero soils freeze ancient plant detritus; anthropogenic warming thaws these soils, activating aerobic saprotrophic respiration (releasing CO₂) and anaerobic methanogenesis (releasing methane, CH₄, a potent greenhouse gas). Similarly, draining tropical peatlands for agriculture introduces oxygen into previously waterlogged, acidic bogs, unleashing rapid aerobic microbial oxidation and deep peat fires that flip millennia-old carbon sinks into massive carbon sources. Deforestation and climate-intensified wildfires simultaneously oxidize standing woody biomass and permanently slash regional gross and net primary productivity (NPP), reducing future photosynthetic drawdown. In surface oceans, two limits compound: warmer water holds less dissolved CO₂ gas physically, while absorbed CO₂ forms carbonic acid whose H⁺ ions deplete carbonate ions (CO₃²⁻), impairing coral and plankton calcification and weakening the biological carbon pump. Together, these sink-to-source flips operate as amplifying positive feedbacks—higher atmospheric CO₂ drives further warming, which accelerates further carbon release, pushing ecosystems toward irreversible tipping points. Because ecosystems are open systems for energy with ~90% loss per trophic transfer, any climate- or acidification-driven collapse in producer NPP (such as coral-zooxanthellae bleaching or drought-stressed forests) immediately starves upper trophic levels, demonstrating why protecting intact peatlands, forests, and oceans alongside rapid fossil-fuel phase-out is essential to stabilize global carbon budgets.",
+        "Earth's carbon cycle relies on vast natural sinks where photosynthetic uptake or inhibited decomposition historically exceeded respiratory release. In Arctic permafrost, sub-zero soils freeze ancient plant detritus; anthropogenic warming thaws these soils, activating aerobic saprotrophic respiration (releasing CO₂) and anaerobic methanogenesis (releasing methane, CH₄, a potent greenhouse gas). Similarly, draining tropical peatlands for agriculture introduces oxygen into previously waterlogged, acidic bogs, unleashing rapid aerobic microbial oxidation and deep peat fires that flip millennia-old carbon sinks into massive carbon sources. Deforestation and climate-intensified wildfires simultaneously oxidize standing woody biomass and cut regional gross and net primary productivity (NPP), reducing future photosynthetic drawdown. In surface oceans, two limits compound: warmer water holds less dissolved CO₂ gas physically, while absorbed CO₂ forms carbonic acid whose H⁺ ions deplete carbonate ions (CO₃²⁻), impairing coral and plankton calcification and weakening the biological carbon pump. Together, these sink-to-source flips operate as amplifying positive feedbacks—higher atmospheric CO₂ drives further warming, which accelerates further carbon release, pushing ecosystems toward irreversible tipping points. Because energy flows one way through ecosystems, with ~90% lost at each trophic transfer, any climate- or acidification-driven collapse in producer NPP (such as coral-zooxanthellae bleaching or drought-stressed forests) immediately starves upper trophic levels, demonstrating why protecting intact peatlands, forests, and oceans alongside rapid fossil-fuel phase-out is essential to stabilize global carbon budgets.",
       markScheme: [
         {
-          point: "Permafrost thaw activates microbial decomposition releasing CO₂ and potent greenhouse gas CH₄",
+          point: "Permafrost thaw lets microbes decompose old organic matter, releasing CO₂ and/or methane (CH₄)",
           keywords: ["permafrost", "methane", "ch4", "methanogen"],
         },
         {
@@ -2030,11 +2030,11 @@ export const practice: TopicPractice = {
           keywords: ["drain", "anaerobic", "saprotroph", "oxygen"],
         },
         {
-          point: "Deforestation/wildfires release stored biomass carbon AND reduce photosynthetic carbon drawdown (NPP)",
+          point: "Deforestation/wildfires release carbon stored in biomass and/or reduce photosynthetic uptake (NPP)",
           keywords: ["deforestation", "wildfire", "drawdown", "biomass"],
         },
         {
-          point: "Ocean warming lowers physical CO₂ gas solubility while ocean acidification (H⁺ depleting CO₃²⁻) impairs calcification / marine carbon pump",
+          point: "Warmer oceans dissolve less CO₂ and/or acidification (H⁺ depleting CO₃²⁻) impairs calcification, so the ocean sink weakens",
           keywords: ["solubility", "co3", "calcification", "acidification"],
         },
         {
@@ -2050,7 +2050,7 @@ export const practice: TopicPractice = {
           keywords: ["trophic", "90%", "open system", "bleaching", "starve"],
         },
         {
-          point: "Evaluates mitigation imperative: protecting natural sinks AND rapidly cutting fossil combustion to prevent runaway feedbacks",
+          point: "Evaluates the implication for global carbon budgets: weaker sinks leave more of the emitted CO₂ in the atmosphere, so sinks need protecting and/or fossil-fuel emissions must fall faster",
           keywords: ["fossil", "mitigation", "phase-out", "protecting", "stabilize"],
         },
       ],
@@ -2075,7 +2075,7 @@ export const practice: TopicPractice = {
         {
           band: "6–8",
           marks: [6, 8],
-          descriptor: "Synoptic HL discussion integrating permafrost/peatland saprotrophic activation, forest NPP loss, marine solubility/acidification chemistry, positive feedback tipping points, trophic energy constraints, and mitigation evaluation.",
+          descriptor: "Synoptic discussion integrating permafrost/peatland saprotrophic activation, forest NPP loss, marine solubility/acidification chemistry, positive feedback tipping points, trophic energy constraints, and implications for carbon budgets.",
           indicators: ["Cohesive synthesis across all four sinks plus energy-flow evaluation"],
         },
       ],

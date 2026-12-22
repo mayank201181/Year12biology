@@ -2,10 +2,10 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "In 30 milliseconds, a three-neuron spinal loop jerks your fingers off a hot stove before your brain even knows you were burned. Over decades, microscopic memory B-cells patrol your blood ready to crush viruses you met in primary school. And across an entire hemisphere, billions of trees inhale and exhale 6 parts per million of CO₂ every year—proving that interaction and feedback govern biology at every scale from a single synapse to the whole biosphere.",
+    "In about a tenth of a second, a three-neuron spinal loop starts to jerk your fingers off a hot stove, before your brain even knows you were burned. Over decades, microscopic memory B-cells patrol your blood ready to crush viruses you met in primary school. And across an entire hemisphere, billions of trees inhale and exhale 6 parts per million of CO₂ every year—proving that interaction and feedback govern biology at every scale from a single synapse to the whole biosphere.",
   didYouKnow: [
-    "Memory B-cells can outlive nearly every other dividing cell lineage in your body: survivors of the 1918 influenza pandemic still possessed circulating memory B-cells capable of making neutralizing 1918-specific antibodies 90 years later!",
-    "Wild measles infection causes 'immune amnesia'—destroying 11–73% of a child's pre-existing memory antibodies against *other* diseases, whereas the MMR vaccine triggers measles memory safely without erasing prior immunity.",
+    "Memory B-cells can last for most of a lifetime: survivors of the 1918 influenza pandemic still possessed circulating memory B-cells capable of making neutralizing 1918-specific antibodies 90 years later!",
+    "Wild measles infection causes 'immune amnesia'—wiping out 11–73% of a child's existing antibodies against *other* diseases, whereas the MMR vaccine triggers measles memory safely without erasing prior immunity.",
     "Waterlogged peatlands cover only ~3% of Earth's land surface, yet their anaerobic acidic inhibition of saprotrophs locks away roughly twice as much organic carbon as all the world's standing forests combined.",
     "Charles Darwin and his son Francis first deduced the existence of a mobile phototropic messenger in 1880 by placing tiny foil caps on canary-grass tips—more than 45 years before Frits Went isolated auxin (IAA) into agar blocks.",
     "Over 90 years of fur-trading pelts logged by the Hudson's Bay Company (1845–1935) provided ecologists with the most famous empirical proof of lagged ~10-year predator–prey oscillations between snowshoe hares and Canadian lynx.",
@@ -67,7 +67,7 @@ export const extras: TopicExtras = {
   <!-- Step 2: Helper T-cell (CD4+) -->
   <rect x="186" y="64" width="132" height="72" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
   <text x="252" y="86" font-family="sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#92400e">2. Helper T-Cell</text>
-  <text x="252" y="101" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#78350f">Complementary CD4⁺</text>
+  <text x="252" y="101" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#78350f">CD4⁺ cell with matching</text>
   <text x="252" y="114" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#78350f">receptor binds Ag &amp;</text>
   <text x="252" y="127" font-family="sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#b45309">secretes cytokines</text>
   <!-- HIV attack callout -->
@@ -123,7 +123,7 @@ export const extras: TopicExtras = {
   <!-- Peat & Fossil Fuels -->
   <rect x="22" y="182" width="236" height="46" rx="9" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
   <text x="140" y="201" font-family="sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#78350f">Peat &amp; Lithospheric Fossil Fuels</text>
-  <text x="140" y="216" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#92400e">Anaerobic acidic bogs → coal, oil, gas</text>
+  <text x="140" y="216" font-family="sans-serif" font-size="8.5" text-anchor="middle" fill="#92400e">Bogs → peat → coal; sea mud → oil &amp; gas</text>
   <!-- Surface & Deep Ocean -->
   <rect x="444" y="112" width="174" height="46" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
   <text x="531" y="131" font-family="sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1e3a8a">Oceans (Dissolved Carbon)</text>
@@ -135,7 +135,7 @@ export const extras: TopicExtras = {
   <!-- Arrows Atmosphere <-> Biosphere -->
   <path d="M210 60 L122 108" fill="none" stroke="#15803d" stroke-width="2.2"/>
   <polygon points="117,111 126,111 121,103" fill="#15803d"/>
-  <text x="116" y="79" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#15803d">Photosynthesis ↓</text>
+  <text x="98" y="79" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#15803d">Photosynthesis ↓</text>
   <path d="M150 112 L236 80" fill="none" stroke="#ea580c" stroke-width="2"/>
   <polygon points="241,78 232,77 236,85" fill="#ea580c"/>
   <text x="206" y="107" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#c2410c">Respiration ↑</text>
@@ -165,6 +165,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Charles David Keeling (1958) — Listening to Earth Breathe Atop a Volcano",
     story:
-      "In the mid-1950s, most atmospheric scientists believed measuring global CO₂ accurately was impossible because local chimneys, traffic, and soil microbes made readings jump wildly from hour to hour. Young geochemist Charles David Keeling disagreed: he hand-built an ultra-precise manometer, used it to calibrate a continuous infrared gas analyzer, and installed that analyzer 3,400 metres high on the barren lava slopes of Mauna Loa, Hawaii, thousands of kilometres from continental industry. Within just two years (1958–1960), his chart paper revealed two astonishing discoveries simultaneously—a crisp seasonal pulse dipping every Northern Hemisphere summer and rising every winter as boreal forests inhaled and exhaled, riding atop a relentless upward staircase driven by human coal and oil combustion. Despite repeated funding threats in the 1960s and 1970s, Keeling kept the Mauna Loa record unbroken for nearly half a century; today the Keeling Curve stands as the foundational benchmark connecting C4.2 ecosystem carbon fluxes to global climate science.",
+      "In the mid-1950s, most atmospheric scientists believed measuring global CO₂ accurately was impossible because local chimneys, traffic, and soil microbes made readings jump wildly from hour to hour. Young geochemist Charles David Keeling disagreed: he hand-built an ultra-precise manometer, used it to calibrate a continuous infrared gas analyzer, and installed that analyzer 3,400 metres high on the barren lava slopes of Mauna Loa, Hawaii, thousands of kilometres from continental industry. Within just two years (1958–1960), his chart paper revealed two astonishing discoveries simultaneously—a crisp seasonal pulse dipping every Northern Hemisphere summer and rising every winter as boreal forests inhaled and exhaled, riding atop a relentless upward staircase driven by human coal and oil combustion. Despite repeated funding threats in the 1960s and 1970s, Keeling kept the Mauna Loa record going for nearly half a century, with only a short gap in 1964; today the Keeling Curve stands as the foundational benchmark connecting C4.2 ecosystem carbon fluxes to global climate science.",
   },
 };

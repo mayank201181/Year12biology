@@ -128,8 +128,13 @@ function CodonMutationSandbox() {
       if (mode === "ins" || mode === "del") {
         cls = "Frameshift (Indel)";
         tone = "bad";
+        const stopNote = !res.hasStop
+          ? " and losing the original STOP codon"
+          : res.aaChain.length < wildChain.length
+            ? " and creating a premature STOP codon"
+            : "; this time a STOP codon is still read at the end";
         cap =
-          `${mode === "ins" ? `Inserting ${base}` : `Deleting base ${WILD_ANTISENSE[idx]}`} at position ${pos} shifts the non-overlapping triplet reading frame for every downstream codon, altering ${diffs} amino acid position${diffs === 1 ? "" : "s"} and disrupting the original terminal stop codon.`;
+          `${mode === "ins" ? `Inserting ${base}` : `Deleting base ${WILD_ANTISENSE[idx]}`} at position ${pos} shifts the non-overlapping triplet reading frame from there on, altering ${diffs} amino acid position${diffs === 1 ? "" : "s"}${stopNote}.`;
       } else if (res.aaChain.length < wildChain.length) {
         cls = "Nonsense (Premature STOP)";
         tone = "bad";
@@ -254,7 +259,7 @@ function CodonMutationSandbox() {
             <Stepper
               label={`DNA Base Position (wild: ${WILD_ANTISENSE[pos - 1]})`}
               value={pos}
-              min={1}
+              min={4}
               max={WILD_ANTISENSE.length}
               onChange={setPos}
             />
@@ -282,7 +287,7 @@ function CodonMutationSandbox() {
         {/* Clickable antisense base strip */}
         <div className="space-y-1.5">
           <div className="text-xs font-bold uppercase tracking-wide text-ink-2">
-            Tap any base on Wild-type Antisense DNA (3&apos; → 5&apos;) to target mutation:
+            Tap a base of the wild-type antisense DNA (3&apos; → 5&apos;) to choose where to mutate. Bases 1–3 give the start codon AUG, so they stay fixed:
           </div>
           <div className="grid grid-cols-5 gap-1 sm:grid-cols-[repeat(15,minmax(0,1fr))]">
             {WILD_ANTISENSE.split("").map((b, i) => {
@@ -291,9 +296,10 @@ function CodonMutationSandbox() {
                 <button
                   key={`${i}-${b}`}
                   type="button"
+                  disabled={i < 3}
                   onClick={() => setPos(i + 1)}
                   aria-label={`Select base position ${i + 1} (${b})`}
-                  className={`flex flex-col items-center rounded-lg border px-1 py-1 text-xs font-extrabold transition ${
+                  className={`flex flex-col items-center rounded-lg border px-1 py-1 text-xs font-extrabold transition disabled:cursor-not-allowed disabled:opacity-40 ${
                     isSelected
                       ? "border-brand bg-brand text-white shadow-sm"
                       : "border-line bg-surface text-ink hover:border-brand"
@@ -324,7 +330,7 @@ function CodonMutationSandbox() {
                   <div className="text-ink-2">3&apos; {r.antisense} 5&apos;</div>
                   <div className="text-[11px] text-ink-2">5&apos; {r.sense} 3&apos;</div>
                   <div className="font-extrabold text-brand">mRNA: {r.mrna}</div>
-                  <div className="text-[11px] text-ink-2">tRNA: {r.anticodon}</div>
+                  <div className="text-[11px] text-ink-2">tRNA: {r.anticodon === "—" ? "—" : `3'${r.anticodon}5'`}</div>
                 </div>
                 <div
                   className={`mt-2 rounded-lg px-2 py-1 text-xs font-extrabold ${
@@ -412,6 +418,19 @@ function WaterPotentialSimulator() {
     }
 
     // Animal RBC (no cellulose wall => Ψ_p ≈ 0 always)
+    // Mildly hypotonic: it only swells. It bursts once the bath is about half its normal solute concentration or less.
+    if (diff > 0 && psiExt < psiS / 2) {
+      return {
+        tonicity: "Hypotonic Bath",
+        cellStatus: "Swollen (not burst)",
+        shortOutcome: "Swollen",
+        tone: "brand" as const,
+        eqPsiP: 0,
+        eqPsiCell: psiExt,
+        flowDir: "in" as const,
+        caption: `External Ψ (${psiExt} kPa) is a little higher than erythrocyte cytoplasm (${psiS} kPa). Net water enters by osmosis, so the red blood cell swells and its contents are diluted until Ψ_cell = ${psiExt} kPa. In a much more dilute bath it would burst (lysis).`,
+      };
+    }
     if (diff > 0) {
       return {
         tonicity: "Hypotonic Bath",
@@ -596,7 +615,15 @@ function WaterPotentialSimulator() {
               </g>
             ) : (
               <g>
-                {state.flowDir === "in" ? (
+                {state.shortOutcome === "Swollen" ? (
+                  /* Swollen RBC in a mildly hypotonic bath */
+                  <g>
+                    <circle cx="144" cy="103" r="46" fill="#ef4444" stroke="#991b1b" strokeWidth="2.5" />
+                    <text x="144" y="107" textAnchor="middle" fontSize="10" fontWeight="700" fill="#ffffff">
+                      Swollen RBC
+                    </text>
+                  </g>
+                ) : state.flowDir === "in" ? (
                   /* Lysed bursting RBC */
                   <g>
                     <circle cx="144" cy="103" r="46" fill="#fecaca" stroke="#dc2626" strokeWidth="3" strokeDasharray="12 6 8 5" />
@@ -685,7 +712,7 @@ function WaterPotentialSimulator() {
             {/* Marker for Initial Cell Ψ_s */}
             <circle cx="336" cy={yInit} r="5" fill="#16a34a" />
             <text x="346" y={yInit + (Math.abs(yInit - yExt) < 12 ? 12 : 3)} fontSize="8.5" fontWeight="700" fill="#15803d">
-              Cell Ψs (−{Math.abs(psiS)})
+              Cell (−{Math.abs(psiS)})
             </text>
 
             {/* Downhill gradient arrow */}
@@ -721,7 +748,7 @@ function WaterPotentialSimulator() {
           />
           <Readout
             label="Equilibrium Ψ_cell"
-            value={`${state.eqPsiCell === 0 ? "0" : `−${Math.abs(state.eqPsiCell)}`} kPa`}
+            value={state.shortOutcome === "Lysis!" ? "none (bursts)" : `${state.eqPsiCell === 0 ? "0" : `−${Math.abs(state.eqPsiCell)}`} kPa`}
             tone="brand"
           />
           <Readout label="Cell Outcome" value={state.shortOutcome} tone={state.tone} />

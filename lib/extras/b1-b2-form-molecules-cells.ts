@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "Roughly **20–40% of your resting daily ATP budget** (and up to **60% inside active neurons**) is consumed by a single membrane protein: the **Na⁺/K⁺-ATPase pump** exporting 3 Na⁺ and importing 2 K⁺ every cycle.",
     "Unfolding all ~300 million alveoli in a pair of human lungs spreads out roughly **70 m² of wafer-thin Type I pneumocyte surface area** — roughly a quarter of a doubles tennis court folded inside your ribcage.",
-    "Antarctic icefish living in **−1.8 °C** polar oceans pack up to twice as many **cis-polyunsaturated omega-3 fatty acids** into their neuronal membranes as tropical fish so their bilayers stay fluid instead of freezing solid.",
+    "Antarctic icefish living in **−1.8 °C** polar oceans have a higher proportion of **cis-unsaturated fatty acids** in their nerve-cell membranes than tropical fish do, so their bilayers stay fluid instead of freezing solid.",
     "A single mature human red blood cell ejects its nucleus and mitochondria during maturation so it can pack roughly **270 million haemoglobin tetramers** inside a high-SA:V biconcave disc — carrying over a billion O₂ molecules at once without burning a single one.",
     "Because cellulose uses β-1,4 linkages with alternating 180° monomer flips, a strand of plant cellulose has a **tensile strength per unit mass comparable to steel**, yet is assembled purely from glucose and hydrogen bonds.",
     "Premature infants born before ~32 weeks of gestation often lack mature **Type II pneumocytes**, leaving alveoli with dangerously high surface tension; administering intratracheal **pulmonary surfactant** revolutionized neonatal survival worldwide.",
@@ -22,11 +22,11 @@ export const extras: TopicExtras = {
       materials: [
         "Alkaline agar gel block tinted pink with phenolphthalein indicator",
         "Plastic ruler and sharp scalpel or knife",
-        "100 cm³ beaker of 0.1 mol dm⁻³ dilute hydrochloric acid (or white vinegar)",
+        "250 cm³ beaker with enough 0.1 mol dm⁻³ hydrochloric acid (or white vinegar) to cover the cubes; safety goggles",
         "Stopwatch and paper towels",
       ],
       steps: [
-        "Cut three exact agar cubes with side lengths **1.0 cm**, **2.0 cm**, and **3.0 cm**.",
+        "With an adult or teacher present, and cutting away from your fingers on a flat board, cut three exact agar cubes with side lengths **1.0 cm**, **2.0 cm**, and **3.0 cm**.",
         "Submerge all three cubes simultaneously in dilute acid for exactly **10 minutes**, gently swirling so fresh acid contacts every face.",
         "Remove the cubes, blot dry, slice each cleanly down the centre, and measure the **depth of colourless acid penetration (`d`)** and the width of the remaining **pink core (`L − 2d`)**.",
         "Compare the **percentage of total volume reached by diffusion** across all three cubes — notice that `d` is identical in every cube, yet the 3 cm cube remains mostly unpenetrated!",
@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
         "Colorimeter (or smartphone light-meter app / white card colour scale)",
       ],
       steps: [
-        "Place one washed beetroot core into each equilibrated tube of distilled water for **15 minutes**.",
+        "With an adult or teacher present, wear goggles, handle the hot tubes with tongs, and keep the ethanol away from any flame. Place one washed beetroot core into each equilibrated tube for **15 minutes**.",
         "Remove the cores gently and compare the intensity of purple **betalain** pigment leaked from the central vacuole into the surrounding water.",
         "Observe the sharp jump in pigment leakage above **50–60 °C** and in the **30% ethanol** solvent tube.",
         "Relate the sudden spike to **phospholipid kinetic energy** increasing bilayer fluidity AND **thermal denaturation of integral membrane proteins**, creating leaky pores.",
@@ -60,7 +60,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Label 12 evenly spaced positions along your paper strip as alternating blue (hydrophilic) and red (hydrophobic) R-groups, placing two 'Cys' marks at positions 3 and 10.",
-        "Coil sections into a tight spiral (**α-helix**, 2° structure) stabilized by backbone folds.",
+        "Coil sections into a tight spiral (**α-helix**, 2° structure). In a real protein, hydrogen bonds between C=O and N–H groups of the backbone hold it.",
         "Now fold the strip as if dropped into **water** (soluble globular protein): tuck ALL red hydrophobic marks inside the core, leave ALL blue hydrophilic marks facing out, and clip positions 3 and 10 together with a paperclip (**disulfide bridge**, 3° structure).",
         "Finally, refold the same strip as an **integral transmembrane channel**: point red hydrophobic marks outward around the middle belt (facing lipid tails) and blue hydrophilic marks inward along the water-filled central pore!",
       ],
@@ -109,7 +109,7 @@ export const extras: TopicExtras = {
         '<text x="400" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">3° Tertiary</text>' +
         '<path d="M356,122 C352,82 396,74 406,102 C416,130 448,118 440,90 C432,74 396,136 376,134" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round"/>' +
         '<line x1="366" y1="100" x2="404" y2="100" stroke="#d97706" stroke-width="2.2"/>' +
-        '<text x="385" y="95" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">−S−S−</text>' +
+        '<text x="383" y="113" text-anchor="middle" font-size="8.5" font-weight="700" fill="#b45309">−S−S−</text>' +
         '<text x="400" y="166" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">R-group 3D folding</text>' +
         '<text x="400" y="181" text-anchor="middle" font-size="9" fill="#475569">H-bond · ionic · S–S</text>' +
         '<text x="400" y="196" text-anchor="middle" font-size="9" fill="#475569">hydrophobic core</text>' +
@@ -160,7 +160,7 @@ export const extras: TopicExtras = {
         '<line x1="122" y1="154" x2="250" y2="154" stroke="#059669" stroke-width="2.2"/>' +
         '<polygon points="244,149 254,154 244,159" fill="#059669"/>' +
         '<text x="118" y="158" text-anchor="end" font-size="9.5" font-weight="700" fill="#047857">Glucose (uphill)</text>' +
-        '<text x="184" y="188" text-anchor="middle" font-size="9" font-weight="700" fill="#4c1d95">Apical microvilli</text>' +
+        '<text x="194" y="188" text-anchor="start" font-size="9" font-weight="700" fill="#4c1d95">Apical membrane (microvilli)</text>' +
         // Basolateral Na/K pump
         '<rect x="432" y="92" width="54" height="58" rx="10" fill="#dc2626" stroke="#991b1b" stroke-width="1.8"/>' +
         '<text x="459" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Na⁺/K⁺</text>' +
@@ -174,7 +174,7 @@ export const extras: TopicExtras = {
         '<text x="372" y="102" text-anchor="end" font-size="8.8" font-weight="700" fill="#b45309">1 ATP → ADP + Pᵢ</text>' +
         // Basolateral GLUT2
         '<rect x="432" y="166" width="54" height="44" rx="10" fill="#059669" stroke="#065f46" stroke-width="1.8"/>' +
-        '<text x="459" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">GLUT2</text>' +
+        '<text x="459" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">GLUT2</text>' +
         '<line x1="382" y1="188" x2="530" y2="188" stroke="#047857" stroke-width="2.2"/>' +
         '<polygon points="524,183 534,188 524,193" fill="#047857"/>' +
         '<text x="536" y="192" font-size="9.5" font-weight="700" fill="#047857">Glucose (down)</text>' +
@@ -187,6 +187,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How Scientists Falsified the Membrane 'Sandwich' (1925–1972)",
     story:
-      "In 1925, Dutch physiologists Evert Gorter and François Grendel extracted the lipids from red blood cells and spread them into a single-molecule-thick film on water — discovering the lipid surface area was almost exactly **twice** the total surface area of the cells, proving membranes are a **lipid bilayer**. Ten years later, Hugh Davson and James Danielli proposed a 'protein–lipid–protein sandwich' model in which flat sheets of protein coated both outer surfaces of the bilayer. That sandwich model survived for decades until **freeze-fracture electron microscopy** split frozen membranes right down their hydrophobic midline and revealed scattered globular protein bumps embedded *inside* the core, while David Frye and Michael Edidin (1970) fused fluorescently tagged mouse and human cells and watched membrane proteins drift and intermix within 40 minutes. In **1972**, Jonathan Singer and Garth Nicolson synthesized these discoveries into the **Fluid Mosaic Model** — a triumph of falsification in modern cell biology.",
+      "In 1925, Dutch scientists Evert Gorter and François Grendel extracted the lipids from red blood cells and spread them into a single-molecule-thick film on water — discovering the lipid surface area was about **twice** the total surface area of the cells, which suggested that membranes are a **lipid bilayer**. Ten years later, Hugh Davson and James Danielli proposed a 'protein–lipid–protein sandwich' model in which flat sheets of protein coated both outer surfaces of the bilayer. That sandwich model survived for decades until **freeze-fracture electron microscopy** split frozen membranes right down their hydrophobic midline and revealed scattered globular protein bumps embedded *inside* the core, while L. D. Frye and Michael Edidin (1970) fused fluorescently tagged mouse and human cells and watched membrane proteins drift and intermix within 40 minutes. In **1972**, Jonathan Singer and Garth Nicolson synthesized these discoveries into the **Fluid Mosaic Model** — a triumph of falsification in modern cell biology.",
   },
 };

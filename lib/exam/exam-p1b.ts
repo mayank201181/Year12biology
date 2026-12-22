@@ -2,7 +2,7 @@ import type { ExamPaper } from "../types.ts";
 
 const SVG_OSMOSIS_DATASET1 = `<svg viewBox="0 0 460 272" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Graph of mean percentage mass change of potato cylinders against sucrose concentration from 0.0 to 0.6 mol dm^-3 with plus or minus 1 SD error bars">
   <rect x="0" y="0" width="460" height="272" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <text x="240" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Dataset 1: Potato Tissue Mass Change vs Sucrose Concentration (n = 5)</text>
+  <text x="240" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Dataset 1: Potato Mass Change vs Sucrose Concentration (n = 5)</text>
   <!-- Horizontal gridlines (y=40 is +20%, y=140 is 0%, 5px per 1%) -->
   <line x1="70" y1="40" x2="438" y2="40" stroke="#e2e8f0" stroke-width="1"/>
   <line x1="70" y1="65" x2="438" y2="65" stroke="#e2e8f0" stroke-width="1"/>
@@ -17,7 +17,7 @@ const SVG_OSMOSIS_DATASET1 = `<svg viewBox="0 0 460 272" xmlns="http://www.w3.or
   <line x1="130" y1="40" x2="130" y2="225" stroke="#e2e8f0" stroke-width="1"/>
   <line x1="160" y1="40" x2="160" y2="225" stroke="#f1f5f9" stroke-width="1"/>
   <line x1="190" y1="40" x2="190" y2="225" stroke="#e2e8f0" stroke-width="1"/>
-  <line x1="220" y1="40" x2="220" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="220" y1="40" x2="220" y2="225" stroke="#f1f5f9" stroke-width="1"/>
   <line x1="250" y1="40" x2="250" y2="225" stroke="#e2e8f0" stroke-width="1"/>
   <line x1="280" y1="40" x2="280" y2="225" stroke="#f1f5f9" stroke-width="1"/>
   <line x1="310" y1="40" x2="310" y2="225" stroke="#e2e8f0" stroke-width="1"/>
@@ -184,7 +184,7 @@ export const paper: ExamPaper = {
   level: "SL",
   paperType: "Paper 1B · Data-Based & Experimental",
   calculator: true,
-  minutes: 45,
+  minutes: 55,
   questions: [
     // =============== DATASET 1: POTATO OSMOSIS & WATER POTENTIAL (Q01–Q05) ===============
     {
@@ -198,7 +198,7 @@ export const paper: ExamPaper = {
       strategy: "Percentage change = [(final − initial) / initial] × 100",
       diagram: SVG_OSMOSIS_DATASET1,
       question:
-        "**Dataset 1 (Potato Tissue Osmosis):** Cylinders of *Solanum tuberosum* tuber tissue (`5 mm × 40 mm`) were blotted dry, weighed, immersed for `90 min` at `22 °C` in sucrose solutions (`0.0` to `0.6 mol dm⁻³`, `n = 5` replicates each), blotted dry again, and reweighed.\n\nReplicate Cylinder A in `0.4 mol dm⁻³` sucrose had an initial mass of `2.50 g` and a final mass of `2.28 g`. Calculate the percentage change in mass of Cylinder A, including the `+` or `−` sign, to one decimal place.",
+        "**Dataset 1 (Potato Tissue Osmosis):** Cylinders of *Solanum tuberosum* tuber tissue (diameter `10 mm`, length `30 mm`) were blotted dry, weighed, immersed for `90 min` at `22 °C` in sucrose solutions (`0.0` to `0.6 mol dm⁻³`, `n = 5` replicates each), blotted dry again, and reweighed.\n\nReplicate Cylinder A in `0.4 mol dm⁻³` sucrose had an initial mass of `2.50 g` and a final mass of `2.28 g`. Calculate the percentage change in mass of Cylinder A, including the `+` or `−` sign, to one decimal place.",
       answer: {
         type: "number",
         value: -8.8,
@@ -227,6 +227,7 @@ export const paper: ExamPaper = {
     },
     {
       id: "exam-p1b-q02",
+      diagram: SVG_OSMOSIS_DATASET1,
       kind: "short",
       topicId: "d1-d2-continuity-molecules-cells",
       guideRef: "water-potential-osmosis",
@@ -235,7 +236,7 @@ export const paper: ExamPaper = {
       commandTerm: "Determine",
       strategy: "Read x-intercept where mean percentage mass change equals 0%",
       question:
-        "Using the Dataset 1 osmosis graph above (where the plotted line passes through `+3.0%` at `0.2 mol dm⁻³` and `−3.0%` at `0.3 mol dm⁻³`), determine the estimated isotonic sucrose concentration of the potato tissue in `mol dm⁻³` (to 2 decimal places).",
+        "Using the Dataset 1 osmosis graph below (where the plotted line passes through `+3.0%` at `0.2 mol dm⁻³` and `−3.0%` at `0.3 mol dm⁻³`), determine the estimated isotonic sucrose concentration of the potato tissue in `mol dm⁻³` (to 2 decimal places).",
       answer: {
         type: "number",
         value: 0.25,
@@ -302,6 +303,7 @@ export const paper: ExamPaper = {
     },
     {
       id: "exam-p1b-q04",
+      diagram: SVG_OSMOSIS_DATASET1,
       kind: "written",
       topicId: "b1-b2-form-molecules-cells",
       guideRef: "membranes-transport",
@@ -311,7 +313,7 @@ export const paper: ExamPaper = {
       strategy: "Plasmolysis limit + SD error-bar overlap analysis",
       marks: 3,
       question:
-        "Referring to Dataset 1 above, explain why the mean percentage mass change flattens out between `0.5 mol dm⁻³` (`−12.0 ± 1.7%`) and `0.6 mol dm⁻³` (`−13.0 ± 1.9%`), and state what the overlapping error bars indicate about the difference between these two concentrations.",
+        "Referring to the Dataset 1 graph below, explain why the mean percentage mass change flattens out between `0.5 mol dm⁻³` (`−12.0 ± 1.7%`) and `0.6 mol dm⁻³` (`−13.0 ± 1.9%`), and state what the overlapping error bars indicate about the difference between these two concentrations.",
       hints: [
         "What happens to plant cell membranes and vacuoles once most osmotically available water has already exited in strongly hypertonic solutions?",
         "Compare the vertical span of the `±1 SD` error bars at `0.5` and `0.6 mol dm⁻³`: do they overlap, and what does that imply statistically?",
@@ -320,15 +322,15 @@ export const paper: ExamPaper = {
         "At high hypertonic concentrations (`0.5–0.6 mol dm⁻³`), cells undergo full plasmolysis as the plasma membrane pulls away from the rigid cellulose cell wall and the vacuole loses almost all extractable water, leaving little further free water to exit within 90 minutes (approaching osmotic equilibrium). Because the ±1 SD error bars overlap extensively (`−10.3%` to `−13.7%` versus `−11.1%` to `−14.9%`), the spread among replicates is large relative to the `1.0%` gap between means, indicating that the difference between `0.5` and `0.6 mol dm⁻³` is unlikely to be statistically significant.",
       markScheme: [
         {
-          point: "Cells become fully plasmolysed (membrane detaches from cell wall) / most available free water has already left the vacuole, approaching osmotic equilibrium.",
-          keywords: ["plasmolysis", "plasmolysed", "pulls away", "equilibrium"],
+          point: "Cells are already fully plasmolysed (membrane pulled away from the cell wall) / most of the available water has already left them.",
+          keywords: ["plasmolysis","plasmolysed","pulls away"],
         },
         {
-          point: "Large overlap of the ±1 SD error bars shows high variability among replicates compared with the small difference between means.",
-          keywords: ["variability", "variation", "spread", "replicates"],
+          point: "So little more water can leave in the stronger solution (cells are close to osmotic equilibrium), and the mass falls only slightly further.",
+          keywords: ["little further","little more water","equilibrium"],
         },
         {
-          point: "Concludes that the difference between the two means is unlikely to be statistically significant.",
+          point: "Overlapping error bars: the difference between the two means is unlikely to be statistically significant (accept: the spread of the replicates is larger than the difference between the means).",
           keywords: ["statistically significant", "not significant", "unlikely to be significant"],
         },
       ],
@@ -345,29 +347,29 @@ export const paper: ExamPaper = {
       strategy: "Pair each experimental flaw with its directional error & concrete improvement",
       marks: 4,
       question:
-        "Evaluate two methodological limitations in this potato osmosis investigation (considering blotting technique, tissue variability, or immersion conditions) and propose a specific, practical improvement for each.",
+        "In the Dataset 1 investigation, potato cylinders were blotted dry, weighed, left in sucrose solutions for `90 min` at `22 °C` (`n = 5` at each concentration), blotted again and reweighed.\n\nEvaluate **two** methodological limitations of this investigation (consider the blotting technique, tissue variability or immersion conditions) and propose a specific, practical improvement for each.",
       hints: [
         "Consider how excess surface sucrose remaining on cylinders—or squeezing too hard with paper towels—biases measured final mass.",
         "Consider biological variability across different potatoes or regions (skin vs pith), temperature drift, or whether `90 min` is enough for full equilibrium.",
         "Ensure you give TWO distinct limitations AND one concrete, workable fix matched to each limitation.",
       ],
       modelAnswer:
-        "First, inconsistent blotting with paper towel introduces random and systematic mass errors: under-blotting leaves residual surface sucrose solution that artificially inflates final mass, whereas pressing too firmly squeezes intracellular sap out of damaged outer cells. Improvement: roll each cylinder gently on fresh filter paper for a standardised duration (e.g. `10 s`) under uniform light pressure. Second, cylinders cut from different tubers or depths (cortex versus pith) differ in starch content and internal solute concentration, widening standard deviations; furthermore, open beakers allow water evaporation that gradually raises bath molarity. Improvement: bore all cylinders from the central cortex of a single fresh tuber, remove all epidermis, cover vessels with parafilm, and maintain `22 °C` in a thermostatic water bath.",
+        "First, inconsistent blotting with paper towel introduces random and systematic mass errors: under-blotting leaves residual surface sucrose solution that artificially inflates final mass, whereas pressing too firmly squeezes intracellular sap out of damaged outer cells. Improvement: roll each cylinder gently on fresh filter paper for a standardised duration (e.g. `10 s`) under uniform light pressure. Second, cylinders cut from different tubers or depths (cortex versus pith) differ in starch content and internal solute concentration, widening standard deviations; furthermore, open beakers allow water evaporation that gradually raises bath molarity. Improvement: bore all cylinders from the central cortex of a single fresh tuber, remove all the skin, cover vessels with parafilm, and maintain `22 °C` in a thermostatic water bath.",
       markScheme: [
         {
-          point: "Identifies inconsistent blotting error (residual liquid adds mass OR vigorous squeezing expels cell sap).",
+          point: "Identifies one valid limitation and how it affects the results. Any one of: inconsistent blotting (liquid left on the surface adds mass, squeezing expels cell sap); cylinders from different tubers or tissues; evaporation or temperature change in open tubes; time too short to reach equilibrium.",
           keywords: ["residual", "surface", "expels", "squeezes", "inflates"],
         },
         {
-          point: "Suggests a standardised gentle blotting protocol (e.g. rolling on filter paper for a fixed time).",
+          point: "Proposes a practical improvement that matches the first limitation (e.g. roll every cylinder on filter paper for the same fixed time).",
           keywords: ["filter paper", "standardised", "uniform", "fixed time", "roll"],
         },
         {
-          point: "Identifies biological variation across tubers/regions OR evaporation/temperature drift changing solution concentration or osmosis rate.",
+          point: "Identifies a second, different limitation and how it affects the results (any other from the same list).",
           keywords: ["different tubers", "cortex", "evaporation", "water bath", "molarity"],
         },
         {
-          point: "Proposes a matched improvement (single tuber cortex without skin, covered/sealed tubes, or thermostatic water bath).",
+          point: "Proposes a practical improvement that matches the second limitation (e.g. all cylinders from one peeled tuber, covered tubes, or a thermostatic water bath).",
           keywords: ["single", "parafilm", "seal", "cover", "thermostatic"],
         },
       ],
@@ -380,7 +382,7 @@ export const paper: ExamPaper = {
         {
           band: "1–2",
           marks: [1, 2],
-          descriptor: "Identifies one valid limitation with an improvement, or lists two vague errors (e.g. 'human error') without concrete fixes.",
+          descriptor: "Identifies one valid limitation with a matching improvement, or two valid limitations without workable improvements.",
           indicators: ["Generic phrases like 'be more careful' do not earn improvement marks."],
         },
         {
@@ -442,7 +444,7 @@ export const paper: ExamPaper = {
       strategy: "pH → R-group ionisation → disrupted ionic/H-bonds → active-site denaturation",
       marks: 3,
       question:
-        "Using the Experiment A pH table in Dataset 2, explain why catalase activity falls sharply at `pH 3.0` (`3.2 cm³`) and `pH 11.0` (`4.4 cm³`) compared with `pH 7.0`.",
+        "In Experiment A of Dataset 2, yeast catalase released `26.0 cm³` of oxygen in `40 s` at `pH 7.0`, but only `3.2 cm³` at `pH 3.0` and `4.4 cm³` at `pH 11.0`. Explain why catalase activity falls so sharply at these two extreme pH values.",
       hints: [
         "What does an extreme pH alter on the side chains (R-groups) of acidic and basic amino acids?",
         "Explain the chain: altered side-chain charges → broken tertiary bonds → distorted active site → fewer enzyme–substrate complexes.",
@@ -476,7 +478,7 @@ export const paper: ExamPaper = {
       strategy: "Read apparent K_m as [S] where rate equals ½ V_max (C1.1 HL)",
       diagram: SVG_ENZYME_DATASET2,
       question:
-        "**[HL]** In Experiment B of Dataset 2 (graph above), catalase initial reaction rate was measured across substrate concentrations `[H₂O₂]` without inhibitor (Curve X), with Inhibitor 1 (Curve Y), and with Inhibitor 2 (Curve Z). Both Curve X and Curve Y approach `V_max = 40 cm³ min⁻¹` at saturating `[H₂O₂]`.\n\nDetermine the apparent Michaelis constant (`K_m`) of catalase in the presence of **Inhibitor 1 (Curve Y)** in `mol dm⁻³` (to 2 decimal places).",
+        "**[HL]** In Experiment B of Dataset 2 (graph below), catalase initial reaction rate was measured across substrate concentrations `[H₂O₂]` without inhibitor (Curve X), with Inhibitor 1 (Curve Y), and with Inhibitor 2 (Curve Z). Both Curve X and Curve Y approach `V_max = 40 cm³ min⁻¹` at saturating `[H₂O₂]`.\n\nDetermine the apparent Michaelis constant (`K_m`, the substrate concentration that gives half of `V_max`) of catalase in the presence of **Inhibitor 1 (Curve Y)** in `mol dm⁻³` (to 2 decimal places).",
       answer: {
         type: "number",
         value: 0.6,
@@ -506,6 +508,7 @@ export const paper: ExamPaper = {
     },
     {
       id: "exam-p1b-q09",
+      diagram: SVG_ENZYME_DATASET2,
       kind: "written",
       topicId: "c1-c2-interaction-molecules-cells",
       guideRef: "enzymes-metabolism",
@@ -515,7 +518,7 @@ export const paper: ExamPaper = {
       strategy: "Binding site + effect on V_max + effect on K_m + high-[S] reversibility (C1.1 HL)",
       marks: 4,
       question:
-        "**[HL]** Compare and contrast the binding mechanisms and kinetic effects (`V_max` and `K_m`) of Inhibitor 1 (Curve Y) and Inhibitor 2 (Curve Z) shown in Dataset 2.",
+        "**[HL]** Compare and contrast the binding mechanisms and kinetic effects (`V_max` and `K_m`) of Inhibitor 1 (Curve Y) and Inhibitor 2 (Curve Z) shown in the Dataset 2 graph below.",
       hints: [
         "Start with a similarity: both inhibitors lower the reaction rate at low-to-moderate substrate concentrations.",
         "Identify which curve shows competitive inhibition (same `V_max`, higher apparent `K_m`) versus non-competitive inhibition (lower `V_max`, unchanged `K_m`).",
@@ -529,16 +532,16 @@ export const paper: ExamPaper = {
           keywords: ["both", "reduce", "decrease", "lower rate"],
         },
         {
-          point: "Identifies Inhibitor 1 (Curve Y) as competitive: binds active site, overcome by high [S], unchanged V_max, increased apparent K_m.",
-          keywords: ["competitive", "outcompetes", "overcome", "apparent"],
+          point: "Binding: Inhibitor 1 is competitive (binds to the active site), whereas Inhibitor 2 is non-competitive (binds to an allosteric site, away from the active site, and changes its shape).",
+          keywords: ["allosteric","active site"],
         },
         {
-          point: "Identifies Inhibitor 2 (Curve Z) as non-competitive: binds allosteric site, alters active-site conformation/shape.",
-          keywords: ["non-competitive", "allosteric", "conformation", "distort"],
+          point: "`V_max`: unchanged with Inhibitor 1, because enough substrate outcompetes it, but lower with Inhibitor 2, because extra substrate cannot overcome it.",
+          keywords: ["outcompetes","overcome","cannot restore","drops by half"],
         },
         {
-          point: "Correctly contrasts V_max and K_m for Curve Z: lowers V_max (cannot be overcome by excess substrate) while K_m remains unchanged.",
-          keywords: ["unchanged", "cannot restore", "drops", "half"],
+          point: "`K_m`: the apparent `K_m` is higher with Inhibitor 1 but unchanged with Inhibitor 2.",
+          keywords: ["increases","stays unchanged"],
         },
       ],
       markbands: [
@@ -572,7 +575,7 @@ export const paper: ExamPaper = {
       strategy: "Control variables (temperature, cross-contamination) + boiled-enzyme negative control",
       marks: 4,
       question:
-        "During a trial run of Dataset 2, a student left the reaction boiling tube on an open bench without a water bath and reused the same unwashed syringe between `pH 3.0` and `pH 11.0` buffers. Evaluate how these two flaws affect the validity of the data and design an appropriate negative control for this assay.",
+        "During a trial run of the Dataset 2 experiment (yeast catalase breaking down `H₂O₂` at different pH values), a student left the reaction boiling tube on an open bench without a water bath and reused the same unwashed syringe between `pH 3.0` and `pH 11.0` buffers. Evaluate how these two flaws affect the validity of the data and design an appropriate negative control for this assay.",
       hints: [
         "Hydrogen peroxide decomposition is exothermic and room temperature fluctuates — how does temperature drift confound the effect of pH?",
         "How does residual buffer inside an unwashed syringe distort the actual pH of subsequent trials?",
@@ -705,7 +708,7 @@ export const paper: ExamPaper = {
       strategy: "Expected E = (row total × col total) / grand total; χ² = Σ (O − E)² / E",
       diagram: SVG_ECOLOGY_DATASET3,
       question:
-        "**Dataset 3C (Intertidal Species Association):** Across `100` random `0.5 m × 0.5 m` quadrats on a rocky shore, ecologists recorded presence/absence of barnacles (*Semibalanus balanoides*) and predatory dog whelks (*Nucella lapillus*), summarised in the contingency table above.\n\nCalculate the chi-squared (`χ²`) test statistic to 2 decimal places.",
+        "**Dataset 3C (Intertidal Species Association):** Across `100` random `0.5 m × 0.5 m` quadrats on a rocky shore, ecologists recorded presence/absence of barnacles (*Semibalanus balanoides*) and predatory dog whelks (*Nucella lapillus*), summarised in the contingency table below.\n\nCalculate the chi-squared (`χ²`) test statistic to 2 decimal places.",
       answer: {
         type: "number",
         value: 6.25,
@@ -714,7 +717,7 @@ export const paper: ExamPaper = {
       },
       traps: [
         {
-          spec: { type: "number", value: 1.44, tolerance: 0.05 },
+          spec: {"type":"number","value":15.84,"tolerance":0.05},
           feedback: "Check each expected value `E = (row total × col total) / 100` (`36, 24, 24, 16`) and sum `(O − E)² / E` across all 4 cells.",
         },
         {
@@ -736,6 +739,7 @@ export const paper: ExamPaper = {
     },
     {
       id: "exam-p1b-q14",
+      diagram: SVG_ECOLOGY_DATASET3,
       kind: "written",
       topicId: "c3-c4-interaction-organisms-ecosystems",
       guideRef: "populations-communities-chi",
@@ -745,14 +749,14 @@ export const paper: ExamPaper = {
       strategy: "State H₀, compute df = (r−1)(c−1), compare χ²_calc vs χ²_crit, interpret ecology",
       marks: 4,
       question:
-        "For the rocky-shore survey in Dataset 3C, state the null hypothesis (`H₀`), determine the degrees of freedom (`df`), and — comparing your calculated `χ²` statistic against the relevant `α = 0.05` critical value shown beneath the table — deduce the statistical conclusion and its biological explanation.",
+        "For the rocky-shore survey in Dataset 3C (table below), state the null hypothesis (`H₀`), determine the degrees of freedom (`df`), and — comparing your calculated `χ²` statistic with the correct `α = 0.05` critical value from the row under the table — deduce the statistical conclusion and its biological explanation.",
       hints: [
-        "`H₀` states there is NO statistically significant association (the two species are distributed independently).",
+        "`H₀` states there is NO association (the two species are distributed independently).",
         "For a `2 × 2` contingency table, `df = (rows − 1)(columns − 1)`.",
         "Compare observed co-occurrence (`42` quadrats with both species) to expected (`36`) to decide whether the association is positive or negative, and link to predator–prey feeding.",
       ],
       modelAnswer:
-        "The null hypothesis (`H₀`) is that there is no statistically significant association between the distributions of barnacles and dog whelks (they are distributed independently). For a `2 × 2` table, degrees of freedom `df = (2 − 1)(2 − 1) = 1`, giving a critical value of `3.841` at `α = 0.05`. Because the calculated `χ²` statistic exceeds `3.841`, we reject `H₀` and conclude there is a statistically significant positive association between the two species (both co-occur in `42` quadrats versus `36` expected). Biologically, dog whelks are specialist predators that aggregate on rock surfaces colonised by their sessile barnacle prey (and both share overlapping mid-shore abiotic tolerances).",
+        "The null hypothesis (`H₀`) is that there is no association between the distributions of barnacles and dog whelks (they are distributed independently). For a `2 × 2` table, degrees of freedom `df = (2 − 1)(2 − 1) = 1`, giving a critical value of `3.841` at `α = 0.05`. Because the calculated `χ²` statistic exceeds `3.841`, we reject `H₀` and conclude there is a statistically significant positive association between the two species (both co-occur in `42` quadrats versus `36` expected). Biologically, dog whelks are predators that aggregate on rock surfaces colonised by their sessile barnacle prey (and both share overlapping mid-shore abiotic tolerances).",
       markScheme: [
         {
           point: "States H₀ correctly: no association between the distributions of barnacles and dog whelks (independent distribution).",

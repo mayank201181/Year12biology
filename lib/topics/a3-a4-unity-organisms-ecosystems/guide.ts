@@ -27,7 +27,7 @@ export const guide: TopicGuide = {
       body: `### Variation: Continuous vs Discontinuous
 Individuals within any population differ in measurable traits (**variation**):
 - **Continuous variation** shows a smooth, unbroken range of phenotypes (typically a bell-shaped normal distribution) controlled by **many genes (polygenic)** plus **environmental influence** — e.g. human height, leaf length, or blood pressure.
-- **Discontinuous variation** falls into discrete, non-overlapping categories controlled by **one or a few genes** with minimal environmental effect — e.g. human ABO blood groups (A, B, AB, O) or pea seed coat texture.
+- **Discontinuous variation** falls into discrete, non-overlapping categories controlled by **one or a few genes** with minimal environmental effect — e.g. human ABO blood groups (A, B, AB, O) or pea seed shape (round or wrinkled).
 
 ### The Biological Species Concept & Binomial Nomenclature
 Under Ernst Mayr's **biological species concept**, a **species** is a group of organisms that can interbreed (or potentially interbreed) in nature to produce **fertile offspring**.
@@ -37,8 +37,8 @@ Every recognised species carries a universal two-part Latin name under Linnaeus'
 - Two organisms sharing the same genus name (e.g. *Pan troglodytes* and *Pan paniscus*) are more closely related than organisms in different genera.
 
 **Why the biological species concept has limitations:**
-1. **Asexual organisms** (bacteria, many fungi, parthenogenetic lizards) do not interbreed, so fertility tests cannot apply.
-2. **Horizontal gene transfer (HGT)** in prokaryotes swaps DNA across distantly related bacterial lineages via plasmids.
+1. [HL] **Asexual organisms** (bacteria, many fungi, parthenogenetic lizards) do not interbreed, so fertility tests cannot apply.
+2. [HL] **Horizontal gene transfer (HGT)** in prokaryotes swaps DNA across distantly related bacterial lineages via plasmids.
 3. **Extinct fossil organisms** cannot be tested for interbreeding; palaeontologists rely on morphological species criteria.
 4. **Hybrids & geographically isolated populations**: closely related species occasionally produce viable or partially fertile hybrids (e.g. *Quercus* oak species, grolar bears), and physically separated populations may never meet naturally.
 
@@ -57,17 +57,17 @@ A **genome** is the entire set of genetic information (all DNA base sequences) o
 - **Diversity**: different individuals carry different **alleles** and millions of **single nucleotide polymorphisms (SNPs)** — single-base differences at specific DNA positions.
 - **Genome size** (measured in Mbp or Gbp) varies dramatically across taxa and shows **no simple link to complexity** (the C-value paradox: *E. coli* ≈ 4.6 Mbp; *Homo sapiens* ≈ 3.1 Gbp; the Japanese canopy plant *Paris japonica* ≈ 149 Gbp).
 
-### Dichotomous Keys
+### [HL] Dichotomous Keys
 A **dichotomous key** identifies unknown specimens through a numbered sequence of **paired contrasting observable traits (couplets)**. Each choice branches either to the next couplet or directly to a species name. Good keys use objective, unambiguous, measurable morphological traits rather than vague colours or behaviours.
 
-### [HL] DNA Barcoding, Environmental DNA (eDNA) & Chromosome Fusion
-- **DNA barcoding [HL]**: taxonomists sequence a short, standardised marker gene — typically mitochondrial ***COI*** (cytochrome c oxidase I) in animals or chloroplast ***rbcL*** / ***matK*** in plants — to match unknown specimens against reference databases and uncover morphologically identical **cryptic species**.
+### DNA Barcoding [HL], Environmental DNA (eDNA) [HL] & Human Chromosome 2
+- **DNA barcoding [HL]**: taxonomists sequence a short, standardised marker gene — typically mitochondrial *COI* (cytochrome c oxidase I) in animals or chloroplast *rbcL* / *matK* in plants — to match unknown specimens against reference databases and uncover morphologically identical **cryptic species**.
 - **Environmental DNA (eDNA) [HL]**: organisms shed skin cells, mucus, scales, faeces, and pollen into water, soil, or air. Filtering and sequencing trace eDNA lets ecologists detect rare, nocturnal, or invasive species non-invasively without capturing a single animal.
-- **Chromosome fusion & speciation [HL]**: humans have {{2n = 46}} chromosomes whereas chimpanzees, gorillas, and orangutans all have {{2n = 48}}. Molecular cytogenetics proves that **human chromosome 2** arose from an **end-to-end telomeric fusion** of two ancestral great-ape acrocentric chromosomes (**2A** and **2B**). Three lines of evidence confirm this: (1) matching G-banding patterns along human 2p/2q and ape 2A/2B, (2) **vestigial internal telomere sequences** (head-to-head TTAGGG repeats) at band 2q13, and (3) a **second inactivated centromere** alongside the active centromere.`,
+- **Evidence that human chromosome 2 is a fusion [SL]**: humans have {{2n = 46}} chromosomes whereas chimpanzees, gorillas, and orangutans all have {{2n = 48}}. There is strong evidence for the hypothesis that **human chromosome 2** arose from an **end-to-end telomeric fusion** of two ancestral great-ape acrocentric chromosomes (**2A** and **2B**, which the IB guide numbers **12** and **13**). Three lines of evidence support it: (1) matching G-banding patterns along human 2p/2q and ape 2A/2B, (2) **vestigial internal telomere sequences** (head-to-head TTAGGG repeats) at band 2q13, and (3) a **second inactivated centromere** alongside the active centromere.`,
       diagram: `<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Human karyogram excerpt showing trisomy 21 and XX vs XY sex chromosomes alongside great-ape chromosome 2A and 2B fusion into human chromosome 2">
   <rect x="0" y="0" width="640" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <text x="160" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A. Karyogram Excerpt (SL)</text>
-  <text x="480" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B. Chromosome 2 Fusion (HL)</text>
+  <text x="160" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A. Karyogram Excerpt</text>
+  <text x="480" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B. Chromosome 2 Fusion</text>
   <line x1="320" y1="16" x2="320" y2="254" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"/>
 
   <!-- Pair 1 -->
@@ -106,13 +106,13 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
     <circle cx="7.5" cy="24" r="3.5" fill="#0f172a"/>
     <rect x="22" y="34" width="13" height="28" rx="5" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
     <circle cx="28.5" cy="43" r="3" fill="#0f172a"/>
-    <text x="18" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">XY (Male)</text>
-    <text x="18" y="96" text-anchor="middle" font-size="10" fill="#475569">vs XX (Female)</text>
+    <text x="24" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">XY (Male)</text>
+    <text x="24" y="96" text-anchor="middle" font-size="10" fill="#475569">vs XX (Female)</text>
   </g>
 
   <text x="160" y="190" text-anchor="middle" font-size="10.5" fill="#334155">Arranged by size, centromere position &amp; G-bands</text>
-  <text x="160" y="210" text-anchor="middle" font-size="10.5" fill="#475569">Normal human somatic cell: 2n = 46 (22 autosome pairs + XX/XY)</text>
-  <text x="160" y="230" text-anchor="middle" font-size="10.5" fill="#b91c1c">Non-disjunction in meiosis → n+1 gamete → trisomy (2n+1 = 47)</text>
+  <text x="160" y="210" text-anchor="middle" font-size="10.5" fill="#475569">Normal human cell: 46 (22 autosome pairs + XX or XY)</text>
+  <text x="160" y="230" text-anchor="middle" font-size="10.5" fill="#b91c1c">Non-disjunction → n + 1 gamete → trisomy (2n + 1 = 47)</text>
 
   <!-- Panel B: Chromosome 2 fusion -->
   <g transform="translate(352,48)">
@@ -120,8 +120,8 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
     <rect x="0" y="0" width="22" height="74" rx="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.6"/>
     <rect x="0" y="0" width="22" height="9" rx="4" fill="#f59e0b"/>
     <rect x="0" y="65" width="22" height="9" rx="4" fill="#f59e0b"/>
-    <rect x="0" y="26" width="22" height="10" fill="#4338ca"/>
-    <circle cx="11" cy="20" r="4.5" fill="#0f172a"/>
+    <rect x="0" y="38" width="22" height="10" fill="#4338ca"/>
+    <circle cx="11" cy="54" r="4.5" fill="#0f172a"/>
     <text x="11" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#312e81">Ape 2A</text>
 
     <!-- Ape 2B -->
@@ -132,6 +132,7 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
     <circle cx="55" cy="24" r="4.5" fill="#0f172a"/>
     <text x="55" y="100" text-anchor="middle" font-size="10.5" font-weight="700" fill="#831843">Ape 2B</text>
     <text x="33" y="122" text-anchor="middle" font-size="10" fill="#475569">Chimpanzee 2n = 48</text>
+    <text x="33" y="136" text-anchor="middle" font-size="10" fill="#475569">(chromosomes 12 and 13)</text>
 
     <!-- Arrow -->
     <line x1="80" y1="54" x2="122" y2="54" stroke="#0f172a" stroke-width="2"/>
@@ -145,20 +146,20 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
     <rect x="148" y="-6" width="24" height="8" rx="4" fill="#f59e0b"/>
     <rect x="148" y="59" width="24" height="9" fill="#f59e0b"/>
     <rect x="148" y="138" width="24" height="8" rx="4" fill="#f59e0b"/>
-    <rect x="148" y="20" width="24" height="10" fill="#4338ca"/>
+    <rect x="148" y="26" width="24" height="10" fill="#4338ca"/>
     <rect x="148" y="106" width="24" height="12" fill="#be185d"/>
-    <circle cx="160" cy="14" r="4.5" fill="#0f172a"/>
+    <circle cx="160" cy="42" r="4.5" fill="#0f172a"/>
     <circle cx="160" cy="88" r="4.5" fill="#94a3b8" stroke="#475569" stroke-dasharray="2 1" stroke-width="1.2"/>
 
     <!-- Annotations -->
-    <text x="180" y="18" font-size="10" font-weight="600" fill="#0f172a">Active centromere</text>
+    <text x="180" y="46" font-size="10" font-weight="600" fill="#0f172a">Active centromere</text>
     <text x="180" y="67" font-size="10" font-weight="700" fill="#b45309">Internal telomere</text>
     <text x="180" y="92" font-size="10" fill="#475569">Inactive centromere</text>
     <text x="160" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Human Chr 2 (2n = 46)</text>
   </g>
 </svg>`,
       diagramCaption:
-        "Left: Karyograms sort homologous metaphase chromosomes by length, centromere position, and G-banding to diagnose trisomy 21 and identify XX/XY sex chromosomes. Right [HL]: End-to-end fusion of ancestral ape chromosomes 2A and 2B formed human chromosome 2, leaving internal telomere repeats and a vestigial centromere.",
+        "Left: Karyograms sort homologous metaphase chromosomes by length, centromere position, and G-banding to diagnose trisomy 21 and identify XX/XY sex chromosomes. Right: End-to-end fusion of ancestral ape chromosomes 2A and 2B formed human chromosome 2, leaving internal telomere repeats and a vestigial centromere.",
       workedExamples: [
         {
           title: "Interpreting a Karyogram & Diploid/Haploid Numbers",
@@ -179,19 +180,19 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
           },
         },
         {
-          title: "Using a Dichotomous Key & [HL] Chromosome Fusion",
+          title: "Using a Dichotomous Key [HL] & Human Chromosome 2",
           problem:
             "A student examines an invertebrate with jointed legs, 3 pairs of legs, and two pairs of membranous wings without scales. Use the couplets: 1a. Jointed legs absent → *Lumbricus*; 1b. Jointed legs present → go to 2; 2a. 4 pairs of legs → *Araneus*; 2b. 3 pairs of legs → go to 3; 3a. Wings covered in scales → *Papilio*; 3b. Wings membranous without scales → *Apis*. Identify the genus and write a properly formatted binomial if its species epithet is *mellifera*.",
           steps: [
             "Start at couplet 1: jointed legs are present → follow 1b to couplet 2.",
             "At couplet 2: 3 pairs of legs → follow 2b to couplet 3.",
-            "At couplet 3: membranous wings without scales → **Genus *Apis***.",
-            "Format the binomial with capitalised genus, lowercase species epithet, and italics: ***Apis mellifera***.",
+            "At couplet 3: membranous wings without scales → genus *Apis*.",
+            "Format the binomial with capitalised genus, lowercase species epithet, and italics: *Apis mellifera*.",
           ],
           answer: "*Apis mellifera*",
           yourTurn: {
             question:
-              "[HL] Great apes such as chimpanzees have {{2n = 48}} chromosomes. After the ancestral end-to-end fusion of chromosomes 2A and 2B produced human chromosome 2, how many chromosomes are found in a normal haploid human ovum?",
+              "Great apes such as chimpanzees have {{2n = 48}} chromosomes. After the ancestral end-to-end fusion of chromosomes 2A and 2B produced human chromosome 2, how many chromosomes are found in a normal haploid human ovum?",
             answer: { type: "number", value: 23, display: "23" },
             solution:
               "Fusion of two pairs into one pair reduced diploid count from {{2n = 48}} to {{2n = 46}}, so a haploid human ovum contains {{n = 46 / 2 = 23}} chromosomes.",
@@ -203,10 +204,10 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
         "Binomial names follow *Genus species* (capitalised genus, lowercase species, italicised in print).",
         "The biological species concept fails for asexual organisms, fossils, horizontal gene transfer, and partially fertile hybrids.",
         "Karyograms display metaphase chromosomes ordered by size, centromere position, and G-banding to reveal sex (XX/XY) and aneuploidies (e.g. trisomy 21).",
-        "[HL] DNA barcoding (*COI*, *rbcL*) and eDNA allow rapid, non-invasive species detection; human chromosome 2 carries internal telomere repeats and an inactive centromere proving ancestral fusion of ape 2A + 2B.",
+        "Human chromosome 2 carries internal telomere repeats and an inactive centromere: strong evidence that ape chromosomes 2A and 2B (12 and 13) fused. [HL] DNA barcoding (*COI*, *rbcL*) and eDNA allow rapid, non-invasive species detection.",
       ],
       whyItWorks:
-        "Chromosomes are only tightly condensed and visibly banded during **metaphase** of mitosis, which is why karyograms are prepared by arresting dividing cells in metaphase with colchicine before staining. Similarly, mitochondrial *COI* works as a DNA barcode because it mutates fast enough to distinguish closely related animal species yet slowly enough to stay nearly constant within a single species.",
+        "Chromosomes are at their most condensed, and easiest to band and tell apart, during **metaphase** of mitosis, which is why karyograms are prepared by arresting dividing cells in metaphase with colchicine before staining. Similarly, mitochondrial *COI* works as a DNA barcode because it mutates fast enough to distinguish closely related animal species yet slowly enough to stay nearly constant within a single species.",
       strategies: [
         "When checking a karyogram in Paper 1B/2, ALWAYS check Pair 21 for trisomy AND Pair 23 for XX vs XY before writing your diagnosis.",
         "Never assume a larger chromosome count or larger genome means a more 'advanced' organism — quote *Ophioglossum* fern ({{2n = 1260}}) or *Paris japonica* (149 Gbp) as counterexamples.",
@@ -225,12 +226,12 @@ A **dichotomous key** identifies unknown specimens through a numbered sequence o
       level: "HL",
       discovery: {
         problem:
-          "For over 200 years, botanists placed foxgloves (*Digitalis*), snapdragons (*Antirrhinum*), and mulleins (*Verbascum*) in the same figwort family (Scrophulariaceae) because their flowers looked strikingly alike. When DNA sequencing arrived, over 80% of those genera were moved into completely different plant families. Why did flower morphology deceive botanists — and what evidence overrode it?",
+          "For over 200 years, botanists placed foxgloves (*Digitalis*), snapdragons (*Antirrhinum*), and mulleins (*Verbascum*) in the same figwort family (Scrophulariaceae) because their flowers looked strikingly alike. When DNA sequencing arrived, most of that family's genera were moved into other plant families. Why did flower morphology deceive botanists — and what evidence overrode it?",
         idea:
           "Shared pollinators (such as bees) exerted identical selection pressures on unrelated plant lineages, causing **convergent evolution** of similar tubular flower shapes (**analogous structures**). Chloroplast DNA sequences revealed true evolutionary ancestry instead, allowing taxonomists to split the artificial polyphyletic family into genuine **monophyletic clades**.",
       },
       body: `### Traditional Hierarchy vs Cladistics
-Traditional Linnaean taxonomy sorts organisms into nested ranks (**Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species**). However, traditional morphology-based classification suffers from two major flaws:
+Traditional taxonomy sorts organisms into nested ranks (**Kingdom → Phylum → Class → Order → Family → Genus → Species**; **Domain** was added above kingdom only after Woese's rRNA work, below). However, traditional morphology-based classification suffers from two major flaws:
 1. **Arbitrary ranks**: a "family" of birds and a "family" of beetles do not represent equal evolutionary age or genetic divergence.
 2. **Convergent misgrouping**: grouping organisms by superficial physical traits can unite unrelated taxa that evolved similar adaptations independently (**polyphyletic** groups) or exclude descendants of a common ancestor (**paraphyletic** groups, such as traditional "Reptilia" excluding birds).
 
@@ -244,7 +245,7 @@ Comparison of **ribosomal RNA (16S / 18S rRNA)** base sequences revealed a deep 
 
 | Feature | Bacteria | Archaea | Eukarya |
 |---|---|---|---|
-| Nuclear membrane & organelles | Absent | Absent | Present |
+| Nuclear membrane & membrane-bound organelles | Absent | Absent | Present |
 | Ribosome size | 70S | 70S | 80S (cytoplasmic) |
 | Cell wall peptidoglycan | Present | Absent | Absent (cellulose/chitin if present) |
 | Membrane lipid linkage | Ester-linked unbranched | Ether-linked branched | Ester-linked unbranched |
@@ -254,7 +255,7 @@ Crucially, rRNA and genetic evidence show that **Archaea share a more recent com
 
 ### Reading & Constructing Cladograms
 A **cladogram** is a branching tree diagram showing inferred evolutionary relationships:
-- **Root**: the base representing the earliest common ancestor of all taxa in the diagram.
+- **Root**: the base of the tree, representing the common ancestor of all the taxa in the diagram.
 - **Internal node**: a branching point representing a **speciation event** and the **most recent common ancestor (MRCA)** of all lineages emerging from it. A strictly bifurcating rooted cladogram with {{k}} terminal taxa has {{k - 1}} internal nodes.
 - **Sister taxa**: two lineages sharing an immediate common node (closest living relatives on the tree).
 - **Outgroup**: a distantly related reference taxon included to root the cladogram and distinguish ancestral traits from derived traits.
@@ -262,15 +263,15 @@ A **cladogram** is a branching tree diagram showing inferred evolutionary relati
 - **Principle of parsimony**: when multiple trees are possible, cladists select the tree requiring the **fewest evolutionary changes** (fewest mutations or independent gains/losses of a trait).
 
 ### Molecular Clocks
-Because neutral mutations in DNA (and silent/conservative substitutions in proteins such as cytochrome *c* or haemoglobin) accumulate at an **approximately constant average rate** over long geological timescales, the number of base or amino-acid differences between two species is **proportional to the time elapsed since they diverged from their MRCA**:
+Because neutral mutations in DNA (and amino-acid substitutions in proteins such as cytochrome *c* or haemoglobin) accumulate at an **approximately constant average rate** over long geological timescales, the number of base or amino-acid differences between two species is **proportional to the time elapsed since they diverged from their MRCA**:
 - Pairwise clock formula: {{t = d / r}}, where {{d}} is the number of sequence differences between two species and {{r}} is the **pairwise** divergence rate (substitutions per million years).
 - **Watch the factor of 2!** If a question quotes a **per-lineage** mutation rate {{r_L}} (mutations accumulating independently along *each* of the two diverging branches), then {{d = 2 r_L t}}, so {{t = d / (2 r_L)}}.
-- **Calibration & limitations**: molecular clocks must be calibrated against **radiometrically dated fossils**. Rates can vary across genes (strongly conserved genes tick slowly; non-coding regions tick rapidly), generation times, and lineages under strong natural selection.
+- **Calibration & limitations**: molecular clocks must be calibrated against **radiometrically dated fossils**. Rates vary between genes (strongly conserved genes tick slowly; non-coding regions tick rapidly), and with generation time, population size and the intensity of natural selection.
 
 ### Homology, Analogy & Reclassification (Figworts)
 - **Homologous structures** arise by **divergent evolution** from a shared ancestor (e.g. pentadactyl limbs of mammals, birds, and lizards) — valid evidence for cladistics.
-- **Analogous structures** arise by **convergent evolution** under similar environmental pressures (e.g. wings of bees vs birds; succulent spines of American cacti vs African euphorbias) — **misleading** if used for classification.
-- **Reclassification of *Scrophulariaceae* (Figworts)**: chloroplast DNA sequencing (*rbcL*, *ndhF*, *rps2*) demonstrated that the traditional figwort family was **polyphyletic** — its shared floral morphology was analogous. Over 80% of genera were reassigned (e.g. *Digitalis* foxgloves and *Antirrhinum* snapdragons moved to Plantaginaceae), leaving a much smaller, genuinely monophyletic *Scrophulariaceae*.`,
+- **Analogous structures** arise by **convergent evolution** under similar environmental pressures (e.g. wings of bees vs birds; water-storing stems and spines of American cacti vs African euphorbias) — **misleading** if used for classification.
+- **Reclassification of *Scrophulariaceae* (Figworts)**: chloroplast DNA sequencing (*rbcL*, *ndhF*, *rps2*) demonstrated that the traditional figwort family was **polyphyletic** — its shared floral morphology was analogous. Most of its genera were reassigned (e.g. *Digitalis* foxgloves and *Antirrhinum* snapdragons moved to Plantaginaceae), leaving a much smaller, genuinely monophyletic *Scrophulariaceae*.`,
       diagram: `<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rooted vertebrate cladogram highlighting monophyletic amniote clade and synapomorphies alongside a calibrated molecular clock graph">
   <rect x="0" y="0" width="640" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="175" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A. Rooted Cladogram &amp; Clades</text>
@@ -278,7 +279,7 @@ Because neutral mutations in DNA (and silent/conservative substitutions in prote
   <line x1="352" y1="16" x2="352" y2="254" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"/>
 
   <!-- Monophyletic clade highlight box (Amniotes: Mammal, Lizard, Bird) -->
-  <rect x="170" y="40" width="166" height="140" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-dasharray="5 3" stroke-width="1.6"/>
+  <rect x="160" y="40" width="176" height="140" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-dasharray="5 3" stroke-width="1.6"/>
   <text x="253" y="55" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">Amniote Clade (Monophyletic)</text>
 
   <!-- Cladogram branches -->
@@ -320,7 +321,7 @@ Because neutral mutations in DNA (and silent/conservative substitutions in prote
   <text x="314" y="70" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Bird</text>
 
   <text x="56" y="256" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a8a">Root (MRCA)</text>
-  <text x="230" y="236" text-anchor="middle" font-size="9.8" fill="#334155">Lizard &amp; Bird = sister taxa (node 4)</text>
+  <text x="230" y="236" text-anchor="middle" font-size="9.8" fill="#334155">Lizard &amp; Bird = sister taxa (top node)</text>
   <text x="230" y="251" text-anchor="middle" font-size="9.8" fill="#475569">5 taxa → 4 internal nodes (k − 1)</text>
 
   <!-- Panel B: Molecular clock graph -->
@@ -341,8 +342,8 @@ Because neutral mutations in DNA (and silent/conservative substitutions in prote
 
     <!-- Calibration fossil point: (40 Ma, 20 diffs) -> x=130, y=88 -->
     <circle cx="130" cy="88" r="5" fill="#1d4ed8"/>
-    <text x="136" y="82" font-size="9.5" font-weight="700" fill="#1d4ed8">Fossil cal.</text>
-    <text x="136" y="94" font-size="9" fill="#334155">(40 Ma, 20 bp)</text>
+    <text x="138" y="104" font-size="9.5" font-weight="700" fill="#1d4ed8">Fossil cal.</text>
+    <text x="138" y="116" font-size="9" fill="#334155">(40 Ma, 20 bp)</text>
 
     <!-- Unknown pair interpolation: 14 diffs -> 28 Ma (x=91, y=112) -->
     <line x1="0" y1="112" x2="91" y2="112" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.6"/>
@@ -433,7 +434,7 @@ Because neutral mutations in DNA (and silent/conservative substitutions in prote
         problem:
           "North of the wide Congo River live common chimpanzees (*Pan troglodytes*); immediately south of the river live bonobos (*Pan paniscus*). Neither ape can swim, and their forest habitats look remarkably similar — yet today they differ sharply in skeleton, vocalisations, social structure, and DNA. How could a single river transform one ancestral ape population into two separate species?",
         idea:
-          "When the Congo River carved a permanent barrier ~1–2 million years ago, **gene flow** between the northern and southern ape populations stopped completely. Isolated from one another, the two populations accumulated independent random mutations, genetic drift, and slightly different natural selection pressures until they diverged into distinct species (**allopatric speciation**).",
+          "About 1–2 million years ago one ape population became split between the two banks of the Congo River, and **gene flow** between the northern and southern groups all but stopped. Isolated from one another, the two populations accumulated independent random mutations, genetic drift, and slightly different natural selection pressures until they diverged into distinct species (**allopatric speciation**).",
       },
       body: `### Evolution as Heritable Change Over Generations
 **Evolution** is the cumulative change in the **heritable characteristics** (allele frequencies) of a population over successive generations. Darwin and Wallace independently proposed **natural selection** as the driving mechanism: heritable variation exists within populations, more offspring are born than can survive, and individuals carrying advantageous alleles leave more surviving offspring.
@@ -460,7 +461,7 @@ Speciation can also happen **within the same geographic area** (**sympatric spec
 Interspecific hybrids between two species with different chromosome sets are normally **sterile** because their chromosomes lack homologous partners for synapsis in meiosis I. However, in plants, **non-disjunction** (failure of chromosomes to separate during meiosis or mitosis) can double the entire chromosome complement (**polyploidy**):
 - **Autopolyploidy**: chromosome doubling within a single species ({{2n -> 4n}}).
 - **Allopolyploidy**: two different species hybridise (producing a sterile hybrid with {{n_A + n_B}} chromosomes), and spontaneous genome doubling restores pairs for every chromosome ({{2(n_A + n_B)}}), creating an **instantaneously fertile new species** in a single generation!
-- **Reproductive isolation**: if a tetraploid ({{4n}}) plant crosses back with a diploid ({{2n}}) parent, the offspring is **triploid ({{3n}})** and sterile (odd chromosome set fails meiosis), locking in instant sympatric speciation. Classic IB examples include **bread wheat (*Triticum aestivum*, hexaploid {{6n = 42}})**, ***Allium*** species (onions/leeks/chives), and knotweeds (genus *Persicaria*, the current IB example).`,
+- **Reproductive isolation**: if a tetraploid ({{4n}}) plant crosses back with a diploid ({{2n}}) parent, the offspring is **triploid ({{3n}})** and sterile (odd chromosome set fails meiosis), locking in instant sympatric speciation. Classic IB examples include **bread wheat (*Triticum aestivum*, hexaploid {{6n = 42}})**, *Allium* species (onions/leeks/chives), and knotweeds (genus *Persicaria*, the current IB example).`,
       diagram: `<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of allopatric speciation across a river barrier versus sympatric speciation by allopolyploidy in plants">
   <rect x="0" y="0" width="640" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="158" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A. Allopatric Speciation (SL)</text>
@@ -484,7 +485,7 @@ Interspecific hybrids between two species with different chromosome sets are nor
 
   <!-- River barrier -->
   <path d="M 154 112 Q 164 134 152 152 Q 144 168 158 184" fill="none" stroke="#0284c7" stroke-width="10" stroke-linecap="round"/>
-  <text x="158" y="106" text-anchor="middle" font-size="9" font-weight="700" fill="#0369a1">Barrier</text>
+  <text x="187" y="103" text-anchor="middle" font-size="9" font-weight="700" fill="#0369a1">Barrier</text>
   <text x="158" y="198" text-anchor="middle" font-size="9" font-weight="700" fill="#0369a1">No gene flow</text>
 
   <rect x="184" y="114" width="110" height="54" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
@@ -519,8 +520,8 @@ Interspecific hybrids between two species with different chromosome sets are nor
   <text x="560" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#831843">Species Q (2n = 16)</text>
   <text x="560" y="72" text-anchor="middle" font-size="9.5" fill="#be185d">Gamete: n = 8</text>
 
-  <line x1="400" y1="82" x2="458" y2="112" stroke="#0f172a" stroke-width="1.6"/>
-  <line x1="560" y1="82" x2="502" y2="112" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="400" y1="82" x2="476" y2="111" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="560" y1="82" x2="484" y2="111" stroke="#0f172a" stroke-width="1.6"/>
   <polygon points="475,110 485,110 480,117" fill="#0f172a"/>
 
   <!-- Sterile hybrid -->
@@ -622,10 +623,10 @@ Interspecific hybrids between two species with different chromosome sets are nor
 3. **Genetic diversity**: the variety of alleles and genotypes within populations of a species — essential for evolutionary resilience against novel pathogens and environmental change.
 
 ### The Anthropogenic Biodiversity Crisis
-Over the past ~540 million years, fossil records show biodiversity generally rising despite five natural mass extinctions (such as the End-Cretaceous asteroid impact 66 Ma ago). Today, however, global assessments (IPBES, IUCN Red List) document extinction rates **100 to 1,000 times** higher than natural background rates — driven by human activity:
+Over the past ~540 million years, fossil records show biodiversity generally rising despite five natural mass extinctions (such as the End-Cretaceous asteroid impact 66 Ma ago). Today, however, human activity is driving species extinct far faster than the natural background rate: tens to hundreds of times faster according to IPBES, and **100 to 1,000 times** faster in other widely quoted estimates.
 - **Documented anthropogenic extinctions & ecosystem losses**: the North Island giant moa (*Dinornis novaezealandiae*, overhunted in New Zealand), the Caribbean monk seal (*Neomonachus tropicalis*, overexploited and disturbed), and massive clearance of mixed dipterocarp tropical rainforests in Southeast Asia for agriculture and logging.
 - **Five major drivers** (compare the HIPPO mnemonic, whose second P is human Population growth):
-  1. **Habitat destruction & fragmentation** (deforestation, agriculture, urbanisation — the single largest driver).
+  1. **Habitat destruction & fragmentation** (deforestation, agriculture, urbanisation — the single largest driver on land).
   2. **Invasive alien species** (outcompeting or preying on naive native species, e.g. brown tree snake in Guam, cane toad in Australia).
   3. **Pollution** (eutrophication, plastics, pesticides, oil spills, ocean acidification).
   4. **Overexploitation** (overfishing, illegal wildlife trade/poaching, unsustainable logging).
@@ -823,9 +824,9 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
         level: "SL",
       },
       {
-        front: "What three cytogenetic pieces of evidence show human chromosome 2 formed by fusing ape chromosomes 2A and 2B?",
+        front: "What three pieces of evidence support the hypothesis that human chromosome 2 formed when ape chromosomes 2A and 2B (also numbered 12 and 13) fused?",
         back: "(1) Matching G-banding patterns with ape 2A & 2B, (2) **vestigial internal telomere repeats** (TTAGGG) at band 2q13, and (3) a **second inactivated centromere** alongside the active centromere.",
-        level: "HL",
+        level: "SL",
       },
       {
         front: "Distinguish DNA barcoding from environmental DNA (eDNA).",
@@ -854,7 +855,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
       },
       {
         front: "Why was the figwort family (*Scrophulariaceae*) reclassified?",
-        back: "Chloroplast DNA sequencing showed its traditional floral similarities were **analogous** (convergent evolution); >80% of genera were moved into other families to preserve monophyletic clades.",
+        back: "Chloroplast DNA sequencing showed its traditional floral similarities were **analogous** (convergent evolution); most of its genera were moved into other families to preserve monophyletic clades.",
         level: "HL",
       },
       {
@@ -863,7 +864,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
         level: "SL",
       },
       {
-        front: "Contrast allopatric and sympatric speciation.",
+        front: "What is allopatric speciation, and how does it differ from sympatric speciation [HL]?",
         back: "**Allopatric**: physical/geographical barrier halts gene flow (e.g. Congo River splitting chimpanzees & bonobos). **Sympatric [HL]**: reproductive isolation arises in the same habitat via temporal/behavioural isolation or polyploidy.",
         level: "SL",
       },
@@ -939,20 +940,20 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
     ],
     examMistakes: [
       "Writing binomial names with both words capitalised (*Homo Sapiens*) or neither underlined/italicised — always capitalise ONLY the genus (*Homo sapiens*).",
-      "Inverting Simpson's reciprocal index to get a decimal below 1 (computing {{Σ n(n - 1) / N(N - 1)}}) or forgetting the {{− 1}} in {{N(N - 1)}} and {{n(n - 1)}}.",
+      "Inverting Simpson's reciprocal index to get a decimal below 1 (computing {{(Σ n(n - 1)) / (N(N - 1))}}) or forgetting the {{− 1}} in {{N(N - 1)}} and {{n(n - 1)}}.",
       "Counting a karyogram with trisomy 21 as '46 + 3 = 49 chromosomes' instead of replacing one pair of 2 with a triplet of 3 (**47 total**).",
       "Confusing **homologous** (divergent evolution, shared ancestor) with **analogous** (convergent evolution, similar selection pressure) when discussing marine mammals vs fish or cacti vs euphorbias.",
       "In cladistics [HL], calling a group containing a common ancestor plus only *some* of its descendants a 'clade' — it MUST include **all** descendants to be monophyletic.",
-      "Forgetting to double a **per-lineage** molecular-clock substitution rate when computing time from **pairwise** differences between two species.",
+      "[HL] Forgetting to double a **per-lineage** molecular-clock substitution rate when computing time from **pairwise** differences between two species.",
       "Describing allopatric speciation without explicitly stating that the barrier **halts gene flow** and that populations eventually become **reproductively isolated**.",
       "Conflating species richness (count of species) with biodiversity as a whole — IB mark schemes expect explicit mention of **evenness**, **genetic diversity**, and **ecosystem diversity** where relevant.",
     ],
     mnemonics: [
       {
-        topic: "Linnaean Taxonomic Hierarchy",
+        topic: "Taxonomic Hierarchy (with Domain on top)",
         device: "Dear King Philip Came Over For Good Soup",
         explanation: "**D**omain → **K**ingdom → **P**hylum → **C**lass → **O**rder → **F**amily → **G**enus → **S**pecies.",
-        level: "SL",
+        level: "HL",
       },
       {
         topic: "Five Anthropogenic Biodiversity Drivers",
@@ -963,7 +964,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
       {
         topic: "Three Domains Membrane & Wall Chemistry",
         device: "Bacteria = Ester + Peptidoglycan; Archaea = Ether + Extremophiles",
-        explanation: "Link **A**rchaea with **E**ther-linked branched lipids (no peptidoglycan) and closer ancestry to **E**ukarya.",
+        explanation: "Link **A**rchaea with **E**ther-linked branched lipids (no peptidoglycan) and closer ancestry to **E**ukarya. Many archaea are extremophiles, but not all: others live in soil, sea water and the gut.",
         level: "HL",
       },
       {
@@ -977,7 +978,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
       {
         title: "Bukit Timah Nature Reserve & the Sunda Pangolin (Singapore)",
         detail:
-          "Just 163 hectares of primary dipterocarp rainforest in Singapore's Bukit Timah Nature Reserve contain more native tree species than the entire North American continent. The Eco-Link@BKE wildlife bridge reconnects Bukit Timah with the Central Catchment to restore gene flow for EDGE-listed **Sunda pangolins (*Manis javanica*)**.",
+          "At only 163 hectares, Singapore's Bukit Timah Nature Reserve protects one of the largest patches of primary dipterocarp rainforest left in the country. More than 300 tree species have been counted in a single 2-hectare plot there, several times as many as are native to the whole of Britain. The Eco-Link@BKE wildlife bridge reconnects Bukit Timah with the Central Catchment to restore gene flow for EDGE-listed **Sunda pangolins (*Manis javanica*)**.",
         emoji: "🌳",
       },
       {
@@ -1001,7 +1002,7 @@ Notable EDGE species include the **Sunda pangolin (*Manis javanica*)**, **Chines
       {
         title: "Bread Wheat: Hexaploid Powerhouse (*Triticum aestivum*)",
         detail:
-          "Modern bread wheat ({{6n = 42}}) arose ~8,000–10,000 years ago through two successive natural hybridisations and genome doublings (allopolyploidy) among three diploid wild grass species ({{2n = 14}} each), producing large, nutrient-rich grains that feed billions.",
+          "Modern bread wheat ({{6n = 42}}) is the product of two natural hybridisations and genome doublings (allopolyploidy) among three diploid wild grass species ({{2n = 14}} each), the second only ~8,000–10,000 years ago in early farmers' fields, producing large, nutrient-rich grains that feed billions.",
         emoji: "🌾",
       },
       {

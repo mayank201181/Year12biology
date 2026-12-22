@@ -88,7 +88,7 @@ export const practice: TopicPractice = {
       id: "c1-c2-interaction-molecules-cells-quiz-q04",
       kind: "short",
       difficulty: "warmup",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "cell-respiration-photosynthesis",
       question:
@@ -146,7 +146,7 @@ export const practice: TopicPractice = {
         "State the specific class of transmembrane receptor protein that insulin binds on skeletal muscle cells to trigger autophosphorylation and GLUT4 exocytosis.",
       answer: {
         type: "text",
-        accept: ["receptor tyrosine kinase", "tyrosine kinase receptor", "tyrosine kinase", "rtk"],
+        accept: ["receptor tyrosine kinase","tyrosine kinase receptor","tyrosine kinase","rtk","receptor tyrosine kinase (rtk)","rtk (receptor tyrosine kinase)","receptor with tyrosine kinase activity","transmembrane receptor with tyrosine kinase activity","receptor protein tyrosine kinase","insulin receptor tyrosine kinase","tyrosine kinase linked receptor"],
         display: "receptor tyrosine kinase",
       },
       solution: [
@@ -249,20 +249,7 @@ export const practice: TopicPractice = {
         "Outline three sequential events at a cholinergic synapse between the arrival of a nerve impulse at the presynaptic knob and depolarization of the postsynaptic membrane. [3 marks]",
       modelAnswer:
         "Voltage-gated Ca²⁺ channels open in the presynaptic terminal and calcium ions diffuse inward. Ca²⁺ influx causes synaptic vesicles containing acetylcholine to fuse with the membrane by exocytosis. Acetylcholine diffuses across the synaptic cleft and binds to complementary ligand-gated Na⁺ receptors on the postsynaptic cell, opening them so sodium ions rush inward.",
-      markScheme: [
-        {
-          point: "Voltage-gated Ca²⁺ channels open and Ca²⁺ ions enter the presynaptic terminal",
-          keywords: ["ca2+", "calcium", "channels open"],
-        },
-        {
-          point: "Synaptic vesicles release acetylcholine into the cleft via exocytosis",
-          keywords: ["vesicles", "exocytosis", "fuse", "acetylcholine"],
-        },
-        {
-          point: "Neurotransmitter diffuses across the cleft and binds postsynaptic ligand-gated Na⁺ receptors so Na⁺ enters",
-          keywords: ["diffuses", "cleft", "ligand-gated", "na+", "sodium"],
-        },
-      ],
+      markScheme: [{"point":"Voltage-gated Ca²⁺ channels open and Ca²⁺ ions enter the presynaptic terminal","keywords":["ca2+","calcium","channels open"]},{"point":"Synaptic vesicles fuse with the presynaptic membrane and release acetylcholine (exocytosis)","keywords":["vesicles","exocytosis","fuse"]},{"point":"Acetylcholine (neurotransmitter) diffuses across the synaptic cleft","keywords":["diffuses across","synaptic cleft"]},{"point":"Acetylcholine binds to receptors on the postsynaptic membrane","keywords":["binds","receptors"]},{"point":"Na⁺ channels open and Na⁺ enters the postsynaptic cell","keywords":["na+","sodium"]}],
       hints: [
         "Include the divalent ion that triggers vesicle fusion.",
         "Name the transport mechanism releasing ACh and the ion that enters the postsynaptic neuron.",
@@ -319,20 +306,7 @@ export const practice: TopicPractice = {
             "Distinguish between anabolism and catabolism in living cells, providing one specific biological example of each process. [3 marks]",
           modelAnswer:
             "Anabolism synthesizes complex macromolecules from smaller monomers through condensation reactions and requires an input of ATP energy, whereas catabolism breaks large compounds down into smaller subunits via hydrolysis or oxidation and releases energy. An example of anabolism is assembling polypeptides from amino acids at ribosomes (or synthesizing glycogen from glucose); an example of catabolism is hydrolysing starch into maltose or oxidising glucose during cellular respiration.",
-          markScheme: [
-            {
-              point: "Anabolism builds larger molecules via condensation and consumes energy (ATP)",
-              keywords: ["condensation", "builds", "synthesizes", "monomers", "requires", "input"],
-            },
-            {
-              point: "Catabolism breaks down large molecules via hydrolysis/oxidation and releases energy",
-              keywords: ["hydrolysis", "oxidation", "breaks", "releases energy", "subunits"],
-            },
-            {
-              point: "One valid biological example for each (e.g., protein/glycogen/photosynthesis vs digestion/respiration)",
-              keywords: ["polypeptides", "glycogen", "photosynthesis", "respiration", "starch", "maltose"],
-            },
-          ],
+          markScheme: [{"point":"Anabolism builds larger molecules from smaller ones (condensation), whereas catabolism breaks larger molecules down into smaller ones (hydrolysis or oxidation)","keywords":["condensation","hydrolysis","subunits"]},{"point":"Anabolism needs an input of energy (ATP), whereas catabolism releases energy","keywords":["requires an input","releases energy"]},{"point":"One valid biological example of each (e.g. protein or glycogen synthesis or photosynthesis; digestion or respiration)","keywords":["polypeptides","glycogen","photosynthesis","respiration","starch","maltose"]}],
           hints: [
             "Contrast BOTH chemical direction (condensation vs hydrolysis) and energy flow (requires vs releases energy).",
             "Give one named biochemical example for each branch.",
@@ -374,7 +348,7 @@ export const practice: TopicPractice = {
             "State the name of the bacterial cell-wall enzyme covalently and irreversibly inactivated by penicillin.",
       answer: {
         type: "text",
-        accept: ["transpeptidase", "dd-transpeptidase", "dd-peptidase"],
+        accept: ["transpeptidase","dd-transpeptidase","dd-peptidase","transpeptidase enzyme","bacterial transpeptidase","peptidoglycan transpeptidase","d-alanyl-d-alanine transpeptidase","penicillin-binding protein","pbp"],
         display: "transpeptidase",
       },
           solution: [
@@ -396,7 +370,7 @@ export const practice: TopicPractice = {
           question:
             "Compare and contrast reversible competitive inhibition and reversible non-competitive inhibition, including their binding sites, effects on {{V_max}} and apparent {{K_m}}, and one named biological or clinical example of each. [5 marks]",
           modelAnswer:
-            "Both modes bind enzymes via reversible non-covalent interactions and lower the reaction rate at low substrate levels. However, a competitive inhibitor resembles the substrate and occupies the active site directly, whereas a non-competitive inhibitor attaches to a distinct allosteric site and distorts active-site conformation. Increasing substrate concentration outcompetes a competitive inhibitor so Vmax stays unchanged while apparent Km rises; in contrast, high substrate cannot displace a non-competitive inhibitor, so Vmax drops permanently while Km remains unchanged. Clinical and metabolic examples include statins competitively inhibiting HMG-CoA reductase, and isoleucine acting as an allosteric end-product inhibitor on threonine deaminase.",
+            "Both modes bind enzymes via reversible non-covalent interactions and lower the reaction rate at low substrate levels. However, a competitive inhibitor resembles the substrate and occupies the active site directly, whereas a non-competitive inhibitor attaches to a distinct allosteric site and distorts active-site conformation. Increasing substrate concentration outcompetes a competitive inhibitor so Vmax stays unchanged while apparent Km rises; in contrast, high substrate cannot displace a non-competitive inhibitor, so Vmax drops while Km remains unchanged. Clinical and metabolic examples include statins competitively inhibiting HMG-CoA reductase, and isoleucine acting as an allosteric end-product inhibitor on threonine deaminase.",
           markScheme: [
             {
               point: "Similarity: both bind reversibly via non-covalent bonds / reduce initial reaction rate",
@@ -415,7 +389,7 @@ export const practice: TopicPractice = {
               keywords: ["vmax drops", "decreases", "cannot displace"],
             },
             {
-              point: "Named valid examples: statins (HMG-CoA reductase) and isoleucine (threonine deaminase)",
+              point: "One valid named example of each, e.g. statins on HMG-CoA reductase (competitive) and isoleucine on threonine deaminase (non-competitive); accept any other correct example",
               keywords: ["statins", "hmg-coa", "isoleucine", "threonine deaminase"],
             },
           ],
@@ -503,7 +477,7 @@ export const practice: TopicPractice = {
           guideRef: "cell-respiration-photosynthesis",
           marks: 3,
           question:
-            "Explain why an identical control tube containing dead glass beads and KOH (thermobarometer) is run alongside living seeds in a respirometer experiment. [3 marks]",
+            "Explain why an identical control tube containing glass beads and KOH (thermobarometer) is run alongside living seeds in a respirometer experiment. [3 marks]",
           modelAnswer:
             "Glass beads do not respire and match the displacement volume of the living seeds. Any meniscus shift in the control tube reveals passive expansion or contraction of air caused by ambient temperature or atmospheric pressure fluctuations. Subtracting this control shift from the experimental reading isolates volume change caused strictly by biological oxygen uptake, improving validity.",
           markScheme: [
@@ -702,7 +676,7 @@ export const practice: TopicPractice = {
           question:
             "Explain how ATP is synthesized by chemiosmosis across the inner mitochondrial membrane during oxidative phosphorylation, including the role of molecular oxygen. [6 marks]",
           modelAnswer:
-            "Reduced coenzymes NADH and FADH₂ donate high-energy electrons to carrier proteins embedded in the cristae (inner membrane). As electrons pass down the electron transport chain through redox reactions, released energy pumps H⁺ ions actively from the mitochondrial matrix into the small intermembrane space. This builds a steep electrochemical proton gradient (proton-motive force) with lower pH in the intermembrane space. Protons diffuse back into the matrix exclusively through transmembrane ATP synthase channels. Proton flow drives conformational rotation of ATP synthase, catalysing phosphorylation of ADP plus inorganic phosphate into ATP. At the end of the chain, oxygen serves as the terminal electron acceptor, combining with electrons and matrix protons to form water so electron flow continues uninterrupted.",
+            "Reduced coenzymes NADH and FADH₂ donate high-energy electrons to carrier proteins embedded in the cristae (inner membrane). As electrons pass down the electron transport chain through redox reactions, released energy pumps H⁺ ions actively from the mitochondrial matrix into the small intermembrane space. This builds a steep electrochemical proton gradient (proton-motive force) with lower pH in the intermembrane space. Protons diffuse back into the matrix through transmembrane ATP synthase channels. Proton flow drives conformational rotation of ATP synthase, catalysing phosphorylation of ADP plus inorganic phosphate into ATP. At the end of the chain, oxygen serves as the terminal electron acceptor, combining with electrons and matrix protons to form water so electron flow continues uninterrupted.",
           markScheme: [
             {
               point: "NADH and FADH₂ deliver high-energy electrons to the electron transport chain on cristae",
@@ -855,24 +829,7 @@ export const practice: TopicPractice = {
             "Compare and contrast aerobic and anaerobic pathways of glucose breakdown in human skeletal muscle cells. [4 marks]",
           modelAnswer:
             "Both pathways break down glucose inside muscle cells to phosphorylate ADP into usable ATP while releasing heat. However, aerobic respiration requires oxygen and proceeds across both the cytosol and mitochondria, completely oxidising glucose into carbon dioxide and water with a high yield of roughly 32–36 ATP per glucose. In contrast, anaerobic respiration occurs without oxygen exclusively in the cytosol, partially converting glucose into two molecules of lactate with zero carbon dioxide released and a low yield of only 2 net ATP per glucose.",
-          markScheme: [
-            {
-              point: "Similarity: both oxidise/break down glucose to synthesize ATP (and release heat)",
-              keywords: ["atp", "phosphorylate", "heat"],
-            },
-            {
-              point: "Oxygen & location: aerobic requires oxygen and uses cytosol + mitochondria, whereas anaerobic requires no oxygen and occurs only in the cytosol",
-              keywords: ["mitochondria", "cytosol", "without oxygen"],
-            },
-            {
-              point: "End products: aerobic produces carbon dioxide and water, whereas mammalian anaerobic produces lactate (lactic acid) and no carbon dioxide",
-              keywords: ["lactate", "lactic acid", "carbon dioxide and water"],
-            },
-            {
-              point: "ATP yield: aerobic yields a large amount (~32–36 ATP per glucose) compared with only 2 net ATP per glucose anaerobically",
-              keywords: ["32", "36", "2 net atp", "high yield"],
-            },
-          ],
+          markScheme: [{"point":"Similarity: both break down glucose to make ATP (and release heat)","keywords":["atp","phosphorylate","heat"]},{"point":"Oxygen: aerobic respiration needs oxygen, whereas anaerobic respiration does not","keywords":["requires oxygen","without oxygen"]},{"point":"Location: aerobic respiration uses the cytosol and mitochondria, whereas anaerobic respiration happens only in the cytosol","keywords":["mitochondria","cytosol"]},{"point":"End products: aerobic gives carbon dioxide and water, whereas anaerobic in humans gives lactate (lactic acid) and no carbon dioxide","keywords":["lactate","lactic acid","carbon dioxide and water"]},{"point":"ATP yield: aerobic gives far more ATP per glucose (accept any figure from about 30 to 38) than anaerobic (2 net ATP)","keywords":["32","36","2 net atp","high yield"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant cellular respiration comparison provided." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies oxygen requirement or products only, without location, ATP yield, or a clear similarity." },
@@ -905,7 +862,7 @@ export const practice: TopicPractice = {
             "State the name (or standard abbreviation) of the intracellular second messenger synthesized from ATP by adenylyl cyclase in response to epinephrine binding a GPCR.",
           answer: {
             type: "text",
-            accept: ["camp", "cyclic amp", "cyclic adenosine monophosphate"],
+            accept: ["camp","cyclic amp","cyclic adenosine monophosphate","camp (cyclic amp)","cyclic amp (camp)","3',5'-cyclic amp","3',5'-cyclic adenosine monophosphate"],
             display: "cAMP",
           },
           solution: [
@@ -1010,7 +967,7 @@ export const practice: TopicPractice = {
           question:
             "Explain the molecular mechanism by which insulin stimulates skeletal muscle and adipose cells to take up glucose rapidly from blood plasma. [5 marks]",
           modelAnswer:
-            "Because insulin is a hydrophilic polypeptide, it cannot cross the phospholipid bilayer and instead binds the extracellular domain of a transmembrane receptor tyrosine kinase. Ligand binding activates intracellular tyrosine kinase domains, causing autophosphorylation of tyrosine residues using ATP. This initiates an intracellular phosphorylation cascade that signals cytoplasmic vesicles carrying GLUT4 glucose carrier proteins to migrate to the plasma membrane. The vesicles fuse with the plasma membrane via exocytosis, embedding GLUT4 channels into the surface. Increased GLUT4 density accelerates facilitated diffusion of glucose down its concentration gradient into the cytoplasm.",
+            "Because insulin is a hydrophilic polypeptide, it cannot cross the phospholipid bilayer and instead binds the extracellular domain of a transmembrane receptor tyrosine kinase. Ligand binding activates intracellular tyrosine kinase domains, causing autophosphorylation of tyrosine residues using ATP. This initiates an intracellular phosphorylation cascade that signals cytoplasmic vesicles carrying GLUT4 glucose carrier proteins to migrate to the plasma membrane. The vesicles fuse with the plasma membrane via exocytosis, embedding GLUT4 transporters in the surface. Increased GLUT4 density accelerates facilitated diffusion of glucose down its concentration gradient into the cytoplasm.",
           markScheme: [
             {
               point: "Hydrophilic insulin binds extracellular domain of transmembrane receptor tyrosine kinase",
@@ -1215,7 +1172,7 @@ export const practice: TopicPractice = {
           id: "c1-c2-interaction-molecules-cells-p2-q11",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Outline",
           guideRef: "neural-signaling",
           marks: 5,
@@ -1350,14 +1307,14 @@ export const practice: TopicPractice = {
           id: "c1-c2-interaction-molecules-cells-p2-q15",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Predict",
           guideRef: "neural-signaling",
           marks: 4,
           question:
             "Explain the normal function of acetylcholinesterase (AChE) in a cholinergic synapse, and predict how a neonicotinoid pesticide binding insect ACh receptors permanently disrupts synaptic transmission. [4 marks]",
           modelAnswer:
-            "Acetylcholinesterase resides in the synaptic cleft and rapidly hydrolyses acetylcholine into inactive acetate and choline. This clears neurotransmitter from postsynaptic receptors so ligand-gated Na⁺ channels close, allowing repolarization and preventing continuous firing, while choline is recycled presynaptically. Neonicotinoid insecticides mimic acetylcholine and bind irreversibly to insect nicotinic receptors, yet cannot be broken down by acetylcholinesterase. Consequently, postsynaptic Na⁺ channels remain locked open, causing overstimulation, paralysis, and death in insects.",
+            "Acetylcholinesterase resides in the synaptic cleft and rapidly hydrolyses acetylcholine into inactive acetate and choline. This clears neurotransmitter from postsynaptic receptors so ligand-gated Na⁺ channels close, allowing repolarization and preventing continuous firing, while choline is recycled presynaptically. Neonicotinoid insecticides mimic acetylcholine and bind irreversibly to insect nicotinic receptors, yet cannot be broken down by acetylcholinesterase. Acetylcholine can no longer bind, so after a short burst of overstimulation synaptic transmission is blocked, causing paralysis and death of the insect.",
           markScheme: [
             {
               point: "AChE hydrolyses acetylcholine in the cleft into acetate and choline",
@@ -1372,14 +1329,14 @@ export const practice: TopicPractice = {
               keywords: ["irreversibly", "resist", "cannot be broken down", "mimic"],
             },
             {
-              point: "Postsynaptic Na⁺ channels stay open, causing continuous overstimulation, convulsions, or paralysis",
-              keywords: ["locked open", "overstimulation", "paralysis"],
+              point: "Normal synaptic transmission is blocked (acetylcholine can no longer bind, or the channels are held open and overstimulated), so the insect is paralysed and dies",
+              keywords: ["blocked","overstimulation","paralysis"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant synaptic pharmacology." },
             { band: "1–2", marks: [1, 2], descriptor: "Explains AChE breakdown vaguely or states neonicotinoids harm insects without receptor mechanism." },
-            { band: "3–4", marks: [3, 4], descriptor: "Clear explanation of AChE hydrolysis/reset and neonicotinoid irreversible receptor activation causing paralysis." },
+            { band: "3–4", marks: [3, 4], descriptor: "Clear explanation of AChE hydrolysis/reset and neonicotinoid irreversible receptor binding that blocks transmission and causes paralysis." },
           ],
           hints: [
             "Name the two hydrolysis products of ACh (acetate + choline) and why clearing ACh matters.",
@@ -1496,20 +1453,7 @@ export const practice: TopicPractice = {
             "Explain why a signal can pass in only one direction across a chemical synapse between two neurons. [3 marks]",
           modelAnswer:
             "When an impulse arrives at the presynaptic terminal, calcium ions enter and neurotransmitter is released by exocytosis, and this release happens only from the presynaptic membrane. The neurotransmitter diffuses across the synaptic cleft and binds to receptors on the postsynaptic membrane, so a new impulse can be started only in the postsynaptic neuron. Synaptic vesicles storing neurotransmitter exist only inside the presynaptic terminal while the neurotransmitter receptors sit only on the postsynaptic membrane, so the postsynaptic neuron cannot release neurotransmitter back across the cleft and the presynaptic membrane could not respond to it: the signal cannot pass in the reverse direction.",
-          markScheme: [
-            {
-              point: "Neurotransmitter is released (by exocytosis, after calcium ions enter) only from the presynaptic membrane",
-              keywords: ["exocytosis", "released", "calcium"],
-            },
-            {
-              point: "Neurotransmitter diffuses across the cleft and binds to receptors, so only the postsynaptic neuron is depolarized and the signal cannot pass back",
-              keywords: ["diffuses", "diffusion", "cannot pass back", "reverse direction"],
-            },
-            {
-              point: "At chemical synapses, vesicles containing neurotransmitter are only presynaptic and receptors are only postsynaptic",
-              keywords: ["vesicles", "presynaptic", "receptors", "postsynaptic"],
-            },
-          ],
+          markScheme: [{"point":"Vesicles of neurotransmitter are found only in the presynaptic neuron, so it is released only from the presynaptic membrane","keywords":["vesicles","released","exocytosis"]},{"point":"Receptors for the neurotransmitter are found only on the postsynaptic membrane","keywords":["receptors"]},{"point":"So neurotransmitter diffuses across the cleft and affects only the postsynaptic neuron; no signal can pass back","keywords":["diffuses","diffusion","cannot pass back","reverse direction"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate explanation of one-way transmission across a synapse." },
             { band: "1–2", marks: [1, 2], descriptor: "Gives one or two of: release only from the presynaptic membrane; one-way diffusion to and binding at the postsynaptic membrane; vesicles only presynaptic and receptors only postsynaptic." },
@@ -1566,37 +1510,8 @@ export const practice: TopicPractice = {
       question:
         "A biochemist finds that a new antimicrobial compound, Drug D, slows Enzyme E. Design an experimental protocol to determine whether Drug D is a reversible competitive or reversible non-competitive inhibitor, predict the diagnostic rate-versus-substrate curves for both possibilities, and contrast reversible allosteric feedback regulation with penicillin's irreversible mechanism. [7 marks]",
       modelAnswer:
-        "Measure initial reaction rate of Enzyme E across a wide range of substrate concentrations from low to saturating while holding enzyme concentration, temperature, and buffer pH strictly constant. Repeat the entire [S] series with a fixed concentration of Drug D added and perform at least five replicates per level to calculate means and error bars. Plot initial rate against [S] for control and Drug D curves. If Drug D is competitive, the inhibited curve starts flatter (higher apparent Km) but climbs to reach the exact same Vmax plateau as the control at saturating [S]. If Drug D is non-competitive, the curve levels off at a permanently lower Vmax plateau even at saturating [S] while Km stays unchanged. In metabolic homeostasis, reversible allosteric end-product inhibition (such as isoleucine binding threonine deaminase) uses weak non-covalent bonds so the pathway resumes whenever product levels fall, whereas penicillin forms a permanent covalent bond inside bacterial transpeptidase's active site, irreversibly destroying catalytic function until new enzyme is synthesized.",
-      markScheme: [
-        {
-          point: "Measure initial reaction rate across low-to-saturating substrate concentrations with and without fixed Drug D",
-          keywords: ["initial reaction rate", "saturating", "fixed concentration"],
-        },
-        {
-          point: "Control key variables (temperature, buffer pH, enzyme concentration) and run replicates",
-          keywords: ["temperature", "buffer ph", "replicates"],
-        },
-        {
-          point: "Competitive curve prediction: same Vmax plateau at high [S], higher apparent Km",
-          keywords: ["same vmax", "higher apparent km", "flatter"],
-        },
-        {
-          point: "Non-competitive curve prediction: permanently lower Vmax plateau at saturating [S], unchanged Km",
-          keywords: ["lower vmax", "unchanged", "levels off"],
-        },
-        {
-          point: "Reversible allosteric feedback binds non-covalently to an allosteric site so inhibition lifts when end-product drops",
-          keywords: ["non-covalent", "resumes", "isoleucine", "threonine deaminase"],
-        },
-        {
-          point: "Penicillin acts by mechanism-based irreversible inhibition, forming a covalent bond inside transpeptidase's active site",
-          keywords: ["covalent", "transpeptidase", "permanently", "irreversibly"],
-        },
-        {
-          point: "Cell must synthesize new enzyme molecules to restore activity after irreversible inhibition",
-          keywords: ["new enzyme", "synthesized", "destroying"],
-        },
-      ],
+        "Measure initial reaction rate of Enzyme E across a wide range of substrate concentrations from low to saturating while holding enzyme concentration, temperature, and buffer pH strictly constant. Repeat the entire [S] series with a fixed concentration of Drug D added and perform at least five replicates per level to calculate means and error bars. Plot initial rate against [S] for control and Drug D curves. If Drug D is competitive, the inhibited curve starts flatter (higher apparent Km) but climbs to reach the exact same Vmax plateau as the control at saturating [S]. If Drug D is non-competitive, the curve levels off at a lower Vmax plateau even at saturating [S] while Km stays unchanged. In metabolic homeostasis, reversible allosteric end-product inhibition (such as isoleucine binding threonine deaminase) uses weak non-covalent bonds so the pathway resumes whenever product levels fall, whereas penicillin forms a permanent covalent bond inside bacterial transpeptidase's active site, irreversibly destroying catalytic function until new enzyme is synthesized.",
+      markScheme: [{"point":"Measure initial reaction rate across low-to-saturating substrate concentrations with and without fixed Drug D","keywords":["initial reaction rate","saturating","fixed concentration"]},{"point":"Keep the other variables constant (temperature, pH, enzyme concentration)","keywords":["temperature","buffer ph"]},{"point":"Repeat each measurement (replicates) and calculate means","keywords":["replicates","means"]},{"point":"Competitive prediction: same Vmax plateau at high [S], but more substrate is needed to reach it (higher apparent Km)","keywords":["same vmax","higher apparent km","flatter"]},{"point":"Non-competitive prediction: lower Vmax plateau even at saturating [S] (Km unchanged)","keywords":["lower vmax","unchanged","levels off"]},{"point":"Reversible allosteric feedback binds non-covalently to an allosteric site so inhibition lifts when end-product drops","keywords":["non-covalent","resumes","isoleucine","threonine deaminase"]},{"point":"Penicillin acts by mechanism-based irreversible inhibition, forming a covalent bond inside transpeptidase's active site","keywords":["covalent","transpeptidase","irreversibly"]},{"point":"Cell must synthesize new enzyme molecules to restore activity after irreversible inhibition","keywords":["new enzyme","synthesized","destroying"]}],
       markbands: [
         { band: "0", marks: [0, 0], descriptor: "No coherent experimental design or inhibition analysis." },
         { band: "1–2", marks: [1, 2], descriptor: "Proposes adding Drug D without varying [S] up to saturation or misstates Vmax/Km outcomes." },
@@ -1678,7 +1593,7 @@ export const practice: TopicPractice = {
       question:
         "Compare and contrast chemiosmosis in mitochondria and chloroplasts, and explain the physiological effect of an uncoupling protein (such as thermogenin in hibernating mammals' brown adipose tissue) on ATP output, oxygen consumption, and heat generation. [7 marks]",
       modelAnswer:
-        "In both organelles, high-energy electrons move along membrane electron transport chains to pump protons across an impermeable internal membrane, creating an electrochemical H⁺ gradient that drives ATP synthesis as protons diffuse back through ATP synthase. However, in mitochondria electrons originate from oxidation of organic substrates (NADH and FADH₂), H⁺ ions accumulate in the intermembrane space, and oxygen acts as the terminal electron acceptor forming water. In chloroplasts, light excites chlorophyll electrons replaced by photolysis of water, H⁺ ions accumulate inside the thylakoid lumen, and NADP⁺ acts as the terminal acceptor forming NADPH (used in the Calvin cycle rather than general cellular work). Thermogenin inserts leaky proton channels into the inner mitochondrial membrane, allowing H⁺ ions to return to the matrix while bypassing ATP synthase. Consequently, the proton gradient dissipates and ATP synthesis collapses; with reduced back-pressure on proton pumps, electron transport and oxygen consumption accelerate dramatically, converting the oxidised fuel energy directly into thermal heat to warm the hibernating mammal.",
+        "In both organelles, high-energy electrons move along membrane electron transport chains to pump protons across an impermeable internal membrane, creating an electrochemical H⁺ gradient that drives ATP synthesis as protons diffuse back through ATP synthase. However, in mitochondria electrons originate from oxidation of organic substrates (NADH and FADH₂), H⁺ ions accumulate in the intermembrane space, and oxygen acts as the terminal electron acceptor forming water. In chloroplasts, light excites chlorophyll electrons replaced by photolysis of water, H⁺ ions accumulate inside the thylakoid lumen, and NADP⁺ acts as the terminal acceptor forming NADPH (used in the Calvin cycle rather than general cellular work). Thermogenin is a protein in the inner mitochondrial membrane that lets H⁺ ions leak back into the matrix, bypassing ATP synthase. Consequently, the proton gradient dissipates and ATP synthesis collapses; with reduced back-pressure on proton pumps, electron transport and oxygen consumption accelerate dramatically, converting the oxidised fuel energy directly into thermal heat to warm the hibernating mammal.",
       markScheme: [
         {
           point: "Similarity: both use an ETC to build an electrochemical H⁺ gradient driving phosphorylation via ATP synthase",
@@ -1814,7 +1729,7 @@ export const practice: TopicPractice = {
       question:
         "Evaluate how axonal myelination, voltage-gated ion channels, postsynaptic integration (EPSPs, IPSPs, summation), and local anaesthetics coordinate to regulate pain perception and emergent conscious awareness. [8 marks]",
       modelAnswer:
-        "Nociceptors detect damaging stimuli and trigger action potentials once depolarization exceeds the −55 mV threshold, opening voltage-gated Na⁺ channels for rapid influx (+30 mV) followed by voltage-gated K⁺ efflux for repolarization. Sharp initial pain travels rapidly via myelinated axons using saltatory conduction between nodes of Ranvier, whereas slower dull ache travels along unmyelinated fibres with continuous depolarization. Within spinal cord and brain relay synapses, excitatory neurotransmitters generate Na⁺-driven EPSPs while inhibitory pathways (such as endogenous descending signals or GABA) release Cl⁻/K⁺-driven IPSPs. Spatial and temporal summation at the axon hillock determines whether pain signals cross threshold and ascend to the cerebral cortex, explaining why pain intensity can be modulated or gated rather than acting as a fixed wire. Local anaesthetics such as lidocaine selectively block voltage-gated Na⁺ channels in peripheral sensory axons, halting depolarization and preventing pain impulses from reaching the CNS without suppressing general brain activity. However, local anaesthetics carry limitations such as temporary numbness of non-pain mechanoreceptors and finite duration as the drug clears. Ultimately, subjective pain experience and consciousness are emergent properties arising from integrated activity across billions of interacting cortical and subcortical neurons, impossible to predict from any single ion channel or isolated axon.",
+        "Nociceptors detect damaging stimuli and trigger action potentials once depolarization exceeds the −55 mV threshold, opening voltage-gated Na⁺ channels for rapid influx (+30 mV) followed by voltage-gated K⁺ efflux for repolarization. Sharp initial pain travels rapidly via myelinated axons using saltatory conduction between nodes of Ranvier, whereas slower dull ache travels along unmyelinated fibres with continuous depolarization. Within spinal cord and brain relay synapses, excitatory neurotransmitters generate Na⁺-driven EPSPs while inhibitory pathways (such as endogenous descending signals or GABA) generate Cl⁻/K⁺-driven IPSPs. Spatial and temporal summation at the axon hillock determines whether pain signals cross threshold and ascend to the cerebral cortex, explaining why pain intensity can be modulated or gated rather than acting as a fixed wire. Local anaesthetics such as lidocaine selectively block voltage-gated Na⁺ channels in peripheral sensory axons, halting depolarization and preventing pain impulses from reaching the CNS without suppressing general brain activity. However, local anaesthetics carry limitations such as temporary numbness of non-pain mechanoreceptors and finite duration as the drug clears. Ultimately, subjective pain experience and consciousness are emergent properties arising from integrated activity across billions of interacting cortical and subcortical neurons, impossible to predict from any single ion channel or isolated axon.",
       markScheme: [
         {
           point: "Threshold (−55 mV) triggers all-or-nothing voltage-gated Na⁺ influx (+30 mV) and K⁺ efflux repolarization",

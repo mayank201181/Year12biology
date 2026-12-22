@@ -200,7 +200,7 @@ export const practice: TopicPractice = {
       id: "b1-b2-form-molecules-cells-quiz-q09",
       kind: "written",
       difficulty: "core",
-      level: "SL",
+      level: "HL",
       commandTerm: "Outline",
       guideRef: "organelles-compartmentalization",
       strategy: "Pair each organelle ultrastructural feature with its exact biochemical advantage",
@@ -210,11 +210,11 @@ export const practice: TopicPractice = {
         "The inner membrane is heavily folded into cristae, providing a large surface area for electron transport chains and ATP synthase. The intermembrane space has a very small volume so pumping protons rapidly builds a steep H⁺ concentration gradient for chemiosmosis.",
       markScheme: [
         {
-          point: "Inner membrane folded into cristae to provide a large surface area for electron transport chain / ATP synthase / oxidative phosphorylation.",
+          point: "One adaptation with its advantage: cristae (the folded inner membrane) give a large surface area for electron transport chains and ATP synthase; OR the small intermembrane space lets a steep H⁺ gradient build up quickly; OR the matrix holds the enzymes and substrates of the Krebs cycle at high concentration.",
           keywords: ["cristae", "folded inner membrane"],
         },
         {
-          point: "Small volume of the intermembrane space allows rapid buildup of a steep proton / H⁺ concentration gradient (OR matrix concentrates Krebs cycle enzymes).",
+          point: "A second, different adaptation from the same list, with its advantage.",
           keywords: ["intermembrane space", "proton gradient", "h+ gradient", "matrix"],
         },
       ],
@@ -238,11 +238,11 @@ export const practice: TopicPractice = {
         "Amylose is a polymer of alpha-glucose linked by alpha-1,4 glycosidic bonds, whereas cellulose is a polymer of beta-glucose linked by beta-1,4 glycosidic bonds with alternating monomers inverted 180 degrees. Amylose coils into a compact helix, whereas cellulose forms straight parallel chains cross-linked by hydrogen bonds into microfibrils. Consequently, amylose acts as an osmotically inactive energy store, while cellulose provides high tensile strength in plant cell walls.",
       markScheme: [
         {
-          point: "Monomer & bond: amylose uses α-glucose (α-1,4 glycosidic bonds) whereas cellulose uses β-glucose (β-1,4 bonds with alternate monomers flipped 180°).",
+          point: "Monomer: amylose is made of α-glucose whereas cellulose is made of β-glucose. (Naming the α-1,4 and β-1,4 bonds or the 180° flips is extra detail, not needed for the mark.)",
           keywords: ["alpha-glucose", "α-glucose", "beta-glucose", "β-glucose"],
         },
         {
-          point: "Chain shape: amylose coils into a helix whereas cellulose forms straight parallel chains cross-linked by hydrogen bonds into microfibrils.",
+          point: "Chain arrangement: amylose coils into a helix whereas cellulose forms straight chains lying side by side (held together by hydrogen bonds in microfibrils).",
           keywords: ["helix", "helical", "microfibril", "hydrogen bond"],
         },
         {
@@ -351,7 +351,7 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p1-q04",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Outline",
           guideRef: "organelles-compartmentalization",
           strategy: "Trace the chronological endomembrane secretory route",
@@ -361,7 +361,7 @@ export const practice: TopicPractice = {
             "The polypeptide is synthesized by 80S ribosomes attached to the rough endoplasmic reticulum and folds inside the rER lumen. It is packaged into a transport vesicle that buds off and fuses with the Golgi apparatus, where the enzyme is chemically modified and sorted. Finally, the Golgi packages the enzyme into a secretory vesicle that moves to the plasma membrane and fuses with it to release the enzyme by exocytosis.",
           markScheme: [
             {
-              point: "Translated by 80S ribosomes bound to the rough endoplasmic reticulum (rER) and enters the rER lumen.",
+              point: "Made by ribosomes on the rough endoplasmic reticulum (and passed into its lumen).",
               keywords: ["rough endoplasmic reticulum", "rough er", "rer"],
             },
             {
@@ -411,7 +411,7 @@ export const practice: TopicPractice = {
           guideRef: "carbohydrates-lipids-proteins",
           strategy: "Distinguishing the four levels of protein structure [HL]",
           question: "Name the level of protein structure (primary, secondary, tertiary, or quaternary) that includes α-helices and β-pleated sheets stabilized solely by hydrogen bonds along the polypeptide backbone.",
-          answer: { type: "text", accept: ["secondary", "secondary structure", "2°", "2nd"] },
+          answer: { type: "text", accept: ["secondary","secondary structure","secondary level","secondary protein structure","second","second level","2°","2nd","2nd level","level 2","2"] },
           hints: [
             "Primary is the linear amino-acid sequence; tertiary involves R-group interactions.",
             "Which level sits directly between primary and tertiary?",
@@ -502,7 +502,7 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p1-q09",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Compare and contrast",
           guideRef: "cell-specialization-sav",
           strategy: "Include BOTH similarities and clear structural/functional contrasts",
@@ -512,7 +512,7 @@ export const practice: TopicPractice = {
             "Both Type I and Type II pneumocytes are specialized epithelial cells lining the alveolar wall that together sustain gas exchange. However, Type I pneumocytes are extremely thin, broad, flattened squamous cells covering roughly 95% of the alveolar surface to minimize diffusion distance for O₂ and CO₂. In contrast, Type II pneumocytes are thicker, cuboidal secretory cells packed with lamellar bodies that release pulmonary surfactant by exocytosis to reduce surface tension and prevent alveolar collapse. Additionally, Type II pneumocytes retain the ability to divide by mitosis and differentiate into new Type I pneumocytes to repair lung damage.",
           markScheme: [
             {
-              point: "Similarity: both are specialized epithelial cells lining the alveolar wall that maintain efficient gas exchange.",
+              point: "Similarity: both are cells of the alveolar wall (epithelium), or both are needed for efficient gas exchange.",
               keywords: ["both", "alveolar wall", "epithelial"],
             },
             {
@@ -520,12 +520,12 @@ export const practice: TopicPractice = {
               keywords: ["flattened", "squamous", "thin", "diffusion distance"],
             },
             {
-              point: "Type II structure & surfactant: cuboidal secretory cells (with lamellar bodies) secreting pulmonary surfactant to lower surface tension and prevent alveolar collapse.",
-              keywords: ["cuboidal", "surfactant", "surface tension", "collapse"],
+              point: "Type II: thicker, cuboidal cells with many secretory vesicles (lamellar bodies) that release surfactant.",
+              keywords: ["cuboidal","lamellar bodies","secretory vesicle"],
             },
             {
-              point: "Repair capacity: Type II pneumocytes can divide by mitosis and differentiate to replace damaged Type I pneumocytes.",
-              keywords: ["divide", "mitosis", "repair", "replace"],
+              point: "Function of surfactant or a further contrast: surfactant lowers surface tension so alveoli do not collapse; OR type I cells cover most of the alveolar surface and type II cells only a little; OR type II cells can divide to replace damaged type I cells.",
+              keywords: ["surface tension","collapse","divide","repair","replace"],
             },
           ],
           markbands: [
@@ -538,19 +538,19 @@ export const practice: TopicPractice = {
               band: "1–2",
               marks: [1, 2],
               descriptor: "Identifies thinness of Type I or surfactant secretion of Type II without a full paired comparison.",
-              indicators: ["Missing similarity or missing repair/surface-tension mechanism."],
+              indicators: ["Missing similarity, or missing what surfactant does."],
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Explicitly states a similarity and links Type I geometry, Type II surfactant physics, and tissue-repair capacity.",
+              descriptor: "States a similarity and links Type I thinness to diffusion and Type II secretory vesicles to surfactant and what it does.",
               indicators: ["All four structural–functional points clearly linked."],
             },
           ],
           hints: [
             "For 'Compare and contrast', always start with at least ONE clear similarity.",
             "Contrast shape: flattened squamous sheet (Type I) vs cuboidal secretory cell (Type II).",
-            "Explain how surfactant prevents collapse AND mention Type II cells regenerating Type I cells.",
+            "Explain how surfactant prevents collapse. (That Type II cells can replace damaged Type I cells is one more contrast you could give.)",
           ],
         },
         {
@@ -629,30 +629,30 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p1-q13",
           kind: "written",
           difficulty: "core",
-          level: "HL",
+          level: "SL",
           commandTerm: "Explain",
           guideRef: "organelles-compartmentalization",
-          strategy: "Cover enzyme concentration, incompatible pH/gradients, membrane area, and separated transcription/translation [HL]",
+          strategy: "Cover enzyme concentration, keeping incompatible processes apart, local conditions such as pH, and separated transcription and translation",
           marks: 4,
           question: "Explain FOUR functional advantages of internal membrane compartmentalization in eukaryotic cells.",
           modelAnswer:
-            "First, enclosing enzymes and substrates inside small organelle volumes increases local concentration and collision frequency, accelerating reaction rates. Second, internal membranes isolate incompatible chemical conditions such as acidic lysosomal hydrolases at pH 5 away from neutral cytosol at pH 7.2, preventing self-digestion. Third, extensive folded internal membranes like cristae and thylakoids provide huge surface areas and tiny enclosed spaces to establish steep H⁺ gradients for ATP synthesis. Fourth, the nuclear envelope separates transcription from translation, allowing pre-mRNA intron splicing and post-transcriptional regulation before mature mRNA reaches cytoplasmic 80S ribosomes.",
+            "First, enclosing enzymes and substrates in a small volume raises their local concentration, so they collide more often and reactions go faster. Second, membranes keep harmful or incompatible processes apart: hydrolytic enzymes stay inside lysosomes and phagocytic vacuoles, which prevents self-digestion of the cell. Third, each compartment can keep the conditions that suit its own enzymes, such as pH 5 inside a lysosome and about pH 7.2 in the cytosol. (HL students could instead explain how the folded membranes and tiny spaces of mitochondria and chloroplasts build steep H⁺ gradients for making ATP.) Fourth, the nuclear envelope separates transcription from translation, so mRNA can be modified (post-transcriptional modification) before it meets ribosomes in the cytoplasm.",
           markScheme: [
             {
-              point: "Concentrates enzymes and substrates in small volumes, raising collision rates and metabolic efficiency.",
+              point: "Concentrates enzymes and their substrates in a small volume, so they collide more often and reactions go faster.",
               keywords: ["concentrat", "collision", "local"],
             },
             {
-              point: "Isolates incompatible pH microenvironments or harmful hydrolytic enzymes (e.g. lysosomal pH 5 vs neutral cytosol) preventing cell self-digestion.",
+              point: "Keeps harmful or incompatible processes apart: for example, hydrolytic enzymes stay inside lysosomes or phagocytic vacuoles and do not digest the cell.",
               keywords: ["isolate", "incompatible", "lysosom", "self-digestion"],
             },
             {
-              point: "Provides extensive internal membrane surface area and small compartments (cristae/thylakoids) to maintain proton gradients for chemiosmosis.",
-              keywords: ["surface area", "cristae", "thylakoid", "gradient"],
+              point: "Gives each compartment the conditions it needs, such as pH 5 in lysosomes and about pH 7.2 in the cytosol. (Accept the HL point that cristae or thylakoids give a large membrane area and small spaces that build H⁺ gradients.)",
+              keywords: ["ph 5","conditions","surface area","cristae","thylakoid","gradient"],
             },
             {
-              point: "Nuclear envelope separates transcription from translation, enabling pre-mRNA splicing / post-transcriptional modification before translation.",
-              keywords: ["splicing", "intron", "post-transcriptional", "separates transcription"],
+              point: "The nuclear membrane keeps transcription apart from translation, so mRNA can be modified before it meets ribosomes.",
+              keywords: ["splicing","post-transcriptional","separates transcription","modified"],
             },
           ],
           markbands: [
@@ -670,14 +670,14 @@ export const practice: TopicPractice = {
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Explains 3–4 distinct biochemical advantages including pH isolation, gradient/surface area, and nuclear splicing separation.",
+              descriptor: "Explains three or four different advantages, each linked to a named compartment.",
               indicators: ["Concrete biochemical mechanism given for each point."],
             },
           ],
           hints: [
             "Think about local substrate concentration inside a small compartment.",
-            "Think about lysosomes (pH 5) vs cytosol (pH 7.2), and proton gradients in mitochondria/chloroplasts.",
-            "Include the HL highlight: why eukaryotes separate nuclear transcription from cytoplasmic translation.",
+            "Think about lysosomes (pH 5) vs cytosol (pH 7.2), and (HL) proton gradients in mitochondria/chloroplasts.",
+            "Include the nucleus: why is it useful to keep transcription apart from translation?",
           ],
         },
         {
@@ -711,7 +711,7 @@ export const practice: TopicPractice = {
           guideRef: "cell-specialization-sav",
           strategy: "Define all three potency levels with sources + explain adult stem-cell niche",
           marks: 5,
-          question: "Compare **totipotent**, **pluripotent**, and **multipotent** stem cells in terms of developmental potential and biological source, and explain the role of an adult stem-cell niche.",
+          question: "State what all stem cells have in common, compare **totipotent**, **pluripotent**, and **multipotent** stem cells in terms of developmental potential and biological source, and explain the role of an adult stem-cell niche.",
           modelAnswer:
             "All three classes of stem cells are undifferentiated cells capable of self-renewal by mitosis and differentiation into specialized lineages. Totipotent stem cells, found in the zygote and early morula (up to ~8-cell stage), can differentiate into every embryonic body cell plus extra-embryonic tissues such as the placenta. Pluripotent stem cells, derived from the blastocyst inner cell mass, can form any body tissue cell type across all three germ layers but cannot generate placental tissues. Multipotent stem cells are restricted to a related family of cell types within one organ system, such as haematopoietic stem cells in red bone marrow producing all blood cell types or hair-follicle stem cells regenerating hair and epidermis. An adult stem-cell niche provides a localized microenvironment of chemical signals and anchorage that maintains these multipotent cells in a self-renewing pool for ongoing tissue growth and repair.",
           markScheme: [
@@ -732,7 +732,7 @@ export const practice: TopicPractice = {
               keywords: ["bone marrow", "hair follicle", "limited", "related"],
             },
             {
-              point: "Role of niche: specialized microenvironment supplying signals/anchorage to maintain stem cells for tissue repair and renewal.",
+              point: "Role of niche: a specialized microenvironment whose signals keep stem cells undifferentiated, or make them divide and differentiate when a tissue needs renewal or repair.",
               keywords: ["microenvironment", "signals", "repair", "renewal"],
             },
           ],
@@ -876,7 +876,7 @@ export const practice: TopicPractice = {
           answer: { type: "number", value: 10 },
           traps: [
             { spec: { type: "number", value: 2.5 }, feedback: "Volume scales as r³, not r — dividing volume by 8 divides radius by the cube root of 8 (which is 2)." },
-            { spec: { type: "number", value: 5 }, feedback: "Check the cube root of 8: 2³ = 8, so r_small = 20 / 2 = 10 μm." },
+            { spec: { type: "number", value: 5 }, feedback: "Check the cube root of 8: 2³ = 8, so each new cell has a radius of 20 / 2 = 10 μm." },
           ],
           hints: [
             "Each daughter cell has `1/8` of the parent cell's volume.",
@@ -902,7 +902,7 @@ export const practice: TopicPractice = {
             "Both haemoglobin and collagen are proteins built from amino acids joined by peptide bonds, and both exhibit quaternary structure composed of multiple polypeptide subunits. However, haemoglobin is a compact, spherical globular protein made of four polypeptide chains (two alpha and two beta subunits) each bound to a non-polypeptide iron-containing haem prosthetic group, whereas collagen is an elongated fibrous protein formed from three left-handed helical polypeptides wound into a tight right-handed triple helix with no prosthetic group. Haemoglobin has an irregular amino-acid sequence with hydrophilic R-groups positioned on its exterior and hydrophobic R-groups buried in its core, making it water-soluble for reversible oxygen transport inside red blood cells. Conversely, collagen has a highly repetitive Gly–X–Y sequence with many exposed non-polar residues and covalent cross-links between triple helices, making it insoluble in water with immense tensile strength to reinforce tendons, skin, and blood-vessel walls.",
           markScheme: [
             {
-              point: "Similarity: both are proteins of amino acids linked by peptide bonds AND both possess quaternary structure (multiple polypeptide subunits).",
+              point: "Similarity: both are proteins made of amino acids joined by peptide bonds, or both have quaternary structure (more than one polypeptide).",
               keywords: ["quaternary", "peptide bond", "both"],
             },
             {
@@ -914,7 +914,7 @@ export const practice: TopicPractice = {
               keywords: ["haem", "triple helix", "prosthetic"],
             },
             {
-              point: "Sequence & R-group placement: haemoglobin has irregular sequence with outer hydrophilic / inner hydrophobic R-groups; collagen has repetitive (Gly–X–Y) sequence.",
+              point: "R-groups or sequence: haemoglobin has hydrophilic R-groups on its surface and an irregular sequence, whereas collagen has many exposed non-polar R-groups or a repeating Gly–X–Y sequence. One clear contrast is enough.",
               keywords: ["hydrophilic", "repetitive", "gly"],
             },
             {
@@ -968,15 +968,7 @@ export const practice: TopicPractice = {
           question: "Name the apical membrane transport protein in intestinal epithelial cells that couples downhill Na⁺ influx to uphill glucose absorption.",
           answer: {
             type: "text",
-            accept: [
-              "sglt1",
-              "sglt",
-              "sodium-glucose cotransporter",
-              "sodium glucose cotransporter",
-              "sodium-glucose symporter",
-              "sodium glucose symporter",
-              "na+/glucose cotransporter",
-            ],
+            accept: ["SGLT1","SGLT","sodium-dependent glucose cotransporter","sodium dependent glucose cotransporter","sodium-dependent glucose cotransporters","sodium-dependent glucose cotransporter 1","sodium-dependent glucose transporter","sodium dependent glucose transporter","sodium-glucose cotransporter","sodium glucose cotransporter","sodium-glucose cotransporters","sodium-glucose cotransporter 1","sodium-glucose cotransport protein","sodium-glucose transporter","sodium glucose transporter","sodium-glucose symporter","sodium glucose symporter","sodium-glucose linked transporter","sodium glucose linked transporter","glucose-sodium cotransporter","Na+/glucose cotransporter","Na⁺/glucose cotransporter","Na+/glucose symporter","Na⁺/glucose symporter","Na+-dependent glucose cotransporter","SGLT1 protein","SGLT1 cotransporter","SGLT1 transporter"],
           },
           hints: [
             "It simultaneously moves two solutes in the same direction (a cotransporter / symporter).",
@@ -1000,7 +992,7 @@ export const practice: TopicPractice = {
             "On the basolateral membrane facing blood capillaries, Na⁺/K⁺-ATPase pumps hydrolyse ATP to export 3 Na⁺ ions out and import 2 K⁺ ions into the epithelial cell, maintaining a very low intracellular sodium concentration. This establishes a steep electrochemical Na⁺ gradient across the apical microvilli membrane facing the gut lumen. Sodium ions then flow down their gradient through the apical sodium–glucose cotransporter (SGLT1), providing energy to carry glucose uphill against its concentration gradient into the cell (indirect active transport). Finally, accumulated intracellular glucose exits passively down its concentration gradient across the basolateral membrane into capillaries via GLUT2 facilitated-diffusion carrier proteins.",
           markScheme: [
             {
-              point: "Basolateral Na⁺/K⁺-ATPase actively pumps 3 Na⁺ out (and 2 K⁺ in) using ATP, keeping intracellular [Na⁺] low.",
+              point: "The Na⁺/K⁺ pump in the basolateral membrane uses ATP to move Na⁺ out of the cell (3 Na⁺ out for 2 K⁺ in), keeping the Na⁺ concentration inside low.",
               keywords: ["basolateral", "3 na+", "low intracellular", "atp"],
             },
             {
@@ -1012,7 +1004,7 @@ export const practice: TopicPractice = {
               keywords: ["sglt", "cotransporter", "secondary", "indirect", "uphill"],
             },
             {
-              point: "High intracellular glucose diffuses passively out of the basolateral membrane into blood capillaries via GLUT2 carrier proteins (facilitated diffusion).",
+              point: "Glucose then leaves the cell down its concentration gradient into the blood, by facilitated diffusion through carrier proteins in the basolateral membrane (the name GLUT2 is not needed).",
               keywords: ["glut", "facilitated diffusion", "capillar", "carrier"],
             },
           ],
@@ -1045,7 +1037,7 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p2-q07",
           kind: "short",
           difficulty: "warmup",
-          level: "SL",
+          level: "HL",
           commandTerm: "Identify",
           guideRef: "organelles-compartmentalization",
           strategy: "Chloroplast compartmentalization",
@@ -1081,7 +1073,7 @@ export const practice: TopicPractice = {
               keywords: ["lattice", "basket", "coated pit", "invaginat"],
             },
             {
-              point: "Pit pinches off as a clathrin-coated vesicle and subsequently uncoats to fuse with endosome/lysosome.",
+              point: "The pit pinches off inside the cell as a clathrin-coated vesicle (which then loses its coat and fuses with an endosome).",
               keywords: ["pinches off", "uncoat", "disassemble", "endosome"],
             },
             {
@@ -1099,12 +1091,12 @@ export const practice: TopicPractice = {
               band: "1–2",
               marks: [1, 2],
               descriptor: "Identifies endocytosis generally without detailing the clathrin lattice mechanism or linking to blood LDL buildup.",
-              indicators: ["Missing coated-pit assembly or uncoating."],
+              indicators: ["Missing how the coated pit forms or pinches off."],
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Accurately traces receptor binding, clathrin lattice invagination, vesicle pinching/uncoating, and the pathological effect of defective binding.",
+              descriptor: "Accurately traces receptor binding, clathrin lattice invagination, pinching off of the vesicle, and the harmful effect of defective binding.",
               indicators: ["Clear mechanistic link to elevated plasma LDL."],
             },
           ],
@@ -1142,7 +1134,7 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p2-q10",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Distinguish",
           guideRef: "cell-specialization-sav",
           strategy: "Link size/cytoplasm, motility/mitochondria, and fertilization vesicles (acrosome vs cortical granules)",
@@ -1221,7 +1213,7 @@ export const practice: TopicPractice = {
           id: "b1-b2-form-molecules-cells-p2-q12",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Compare and contrast",
           guideRef: "cell-specialization-sav",
           strategy: "Include shared striation/mitochondria + contrast shape, nuclei, branching, and intercalated discs",
@@ -1231,7 +1223,7 @@ export const practice: TopicPractice = {
             "Both striated skeletal muscle fibres and cardiac muscle cells contain regularly repeating actin–myosin sarcomeres producing visible striations and abundant mitochondria to supply ATP for contraction. However, skeletal muscle fibres are very long, unbranched, cylindrical syncytia containing many peripheral nuclei formed by cell fusion, maximizing linear pulling force along whole voluntary muscles. In contrast, cardiac muscle cells are shorter, branched, and usually uninucleate, interlocking into a three-dimensional myocardial network. Cardiac cells are also connected end-to-end by specialized intercalated discs containing gap junctions and desmosomes so electrical impulses spread rapidly between cells for synchronized, involuntary rhythmic heartbeats.",
           markScheme: [
             {
-              point: "Similarity: both are striated (repeating sarcomeres / myofibrils) and rich in mitochondria for ATP-driven contraction.",
+              point: "Similarity: both are striated, with repeating sarcomeres (contractile myofibrils); or both have many mitochondria to supply ATP.",
               keywords: ["both", "sarcomere", "myofibril", "mitochondria"],
             },
             {
@@ -1243,7 +1235,7 @@ export const practice: TopicPractice = {
               keywords: ["branched", "uninucleate", "single nucleus"],
             },
             {
-              point: "Intercalated discs (with gap junctions) link cardiac cells to conduct electrical impulses rapidly for synchronized contraction.",
+              point: "Impulses spread quickly from cell to cell through the branches or the intercalated discs (gap junctions), so the heart wall contracts together.",
               keywords: ["intercalated disc", "gap junction", "synchronized", "impulse"],
             },
           ],
@@ -1256,13 +1248,13 @@ export const practice: TopicPractice = {
             {
               band: "1–2",
               marks: [1, 2],
-              descriptor: "Mentions voluntary vs involuntary or multinucleated vs branched without linking to intercalated discs or shared striations.",
-              indicators: ["Missing similarity or missing impulse-conduction role of intercalated discs."],
+              descriptor: "Mentions voluntary vs involuntary or multinucleated vs branched without linking structure to function or giving a shared feature.",
+              indicators: ["Missing similarity, or missing how impulses spread between cardiac cells."],
             },
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Clear similarity plus accurate structural and functional contrasts across nuclei, branching, and intercalated discs.",
+              descriptor: "Clear similarity plus accurate structural and functional contrasts across nuclei, branching, and the spread of impulses between cardiac cells.",
               indicators: ["All four points explicitly tied to function."],
             },
           ],
@@ -1487,7 +1479,7 @@ export const practice: TopicPractice = {
         "Replacing hydrophilic glutamate with non-polar valine alters the primary amino-acid sequence of the β-globin polypeptide without destroying its α-helical secondary backbone folds. In normal soluble globular haemoglobin, hydrophilic R-groups occupy the exterior surface to interact with cytosolic water; placing hydrophobic valine on the outside creates an exposed non-polar sticky patch in tertiary structure. When oxygen dissociates in respiring capillaries, deoxy-haemoglobin changes quaternary conformation, exposing a complementary hydrophobic pocket on adjacent tetramers. Driven by hydrophobic exclusion from water, the valine patch docks into neighbouring haemoglobin molecules, polymerizing tetramers into long rigid insoluble fibres. These fibrous polymers distort the flexible biconcave red blood cell into a rigid sickle shape that blocks capillaries and impairs O₂ delivery.",
       markScheme: [
         {
-          point: "Alters primary sequence (Glu → Val) while leaving peptide backbone / secondary α-helices largely intact.",
+          point: "The primary structure changes: one amino acid in the sequence is different (the secondary structure is largely unchanged).",
           keywords: ["primary", "secondary", "backbone", "sequence"],
         },
         {
@@ -1679,7 +1671,7 @@ export const practice: TopicPractice = {
           keywords: ["shorter", "chain length", "van der waals", "intermolecular"],
         },
         {
-          point: "Cholesterol buffering role across temperature regimes (prevents crystallization at 0 °C; restricts motion at 28 °C).",
+          point: "Third difference: more cholesterol in the tropical grouper, which holds tail movement in check at 28 °C. (Accept a correct explanation of what cholesterol does at either temperature.)",
           keywords: ["cholesterol", "crystallization", "restrict"],
         },
         {
@@ -1736,7 +1728,7 @@ export const practice: TopicPractice = {
         "Both cyanobacteria and eukaryotic palisade cells transcribe DNA into mRNA for translation by ribosomes and generate ATP via membrane-embedded electron transport chains pumping H⁺ to drive ATP synthase. However, in the cyanobacterium, circular naked DNA lies freely in the nucleoid with no nuclear envelope, so transcription and translation by 70S ribosomes occur simultaneously (coupled) in the cytoplasm with minimal mRNA processing. In the eukaryotic palisade cell, linear histone-bound chromosomes are enclosed inside a double nuclear envelope, separating nuclear transcription from cytoplasmic 80S translation; this enables post-transcriptional pre-mRNA intron splicing and alternative exon combinations before export through nuclear pores. For chemiosmosis, cyanobacteria use internal thylakoid/plasma infoldings within one shared cytoplasm, whereas palisade cells isolate photosynthesis inside double-membrane chloroplasts (tiny thylakoid lumen vs stroma) and aerobic respiration inside double-membrane mitochondria (folded cristae and tiny intermembrane space), both containing their own 70S ribosomes and circular DNA. This spatial segregation prevents conflicting redox/pH gradients and supports far higher metabolic specialization.",
       markScheme: [
         {
-          point: "Shared features: both transcribe DNA → mRNA → protein at ribosomes AND use membrane H⁺ gradients / ATP synthase for chemiosmosis.",
+          point: "Similarity (either one): both transcribe DNA into mRNA and translate it on ribosomes; or both make ATP using an H⁺ gradient across a membrane and ATP synthase.",
           keywords: ["both", "atp synthase", "chemiosmosis"],
         },
         {
@@ -1752,7 +1744,7 @@ export const practice: TopicPractice = {
           keywords: ["splicing", "intron", "nuclear pore"],
         },
         {
-          point: "Eukaryotic bioenergetic organelles: double-membrane chloroplasts (thylakoids/stroma) AND mitochondria (cristae/intermembrane space) isolate photosynthesis and respiration.",
+          point: "ATP: the cyanobacterium uses its thylakoid or plasma membranes within one shared cytoplasm, whereas the palisade cell uses separate double-membrane chloroplasts and mitochondria.",
           keywords: ["chloroplast", "mitochondri", "cristae", "thylakoid"],
         },
         {

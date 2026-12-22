@@ -66,7 +66,7 @@ function EnzymeKineticsPlotter() {
       ? `No inhibitor present: Vmax stays at ${BASE_VMAX} μmol min⁻¹ and Km is ${BASE_KM} mmol dm⁻³. As [S] increases, active sites fill until enzyme saturation produces the plateau.`
       : mode === "competitive"
         ? `Competitive inhibition (like statins on HMG-CoA reductase): inhibitor competes reversibly for the active site, raising apparent Km to ${appKm.toFixed(1)} mmol dm⁻³ while Vmax stays ${BASE_VMAX} μmol min⁻¹. Push [S] to 120 mmol dm⁻³ and watch % inhibition shrink!`
-        : `Non-competitive inhibition (like isoleucine binding an allosteric site on threonine deaminase): active sites are distorted so Vmax drops permanently to ${appVmax.toFixed(1)} μmol min⁻¹ while Km stays ${BASE_KM} mmol dm⁻³. Even saturating [S] cannot restore the uninhibited ceiling!`;
+        : `Non-competitive inhibition (like isoleucine binding an allosteric site on threonine deaminase): active sites are distorted so Vmax drops to ${appVmax.toFixed(1)} μmol min⁻¹ while Km stays ${BASE_KM} mmol dm⁻³. Even saturating [S] cannot restore the uninhibited ceiling!`;
 
   return (
     <WidgetFrame
@@ -412,14 +412,14 @@ function ActionPotentialOscilloscope() {
     condition === "anaesthetic"
       ? "Local anaesthetic (e.g., lidocaine) plugs voltage-gated Na⁺ channels. Even when stimulus depolarization reaches or passes −55 mV, Na⁺ cannot rush in — so no action potential fires and pain impulses never reach the brain."
       : condition === "ipsp"
-        ? `Spatial summation active: an inhibitory GABA synapse contributes a −10 mV IPSP opposing your +${stimMv} mV EPSP (net ${netInput >= 0 ? "+" : ""}${netInput} mV → ${(-70 + netInput)} mV). Raise EPSP to at least +25 mV to cross −55 mV threshold!`
+        ? `Spatial summation active: an inhibitory GABA synapse contributes a −10 mV IPSP opposing your +${stimMv} mV EPSP (net ${netInput >= 0 ? "+" : ""}${netInput} mV → ${(-70 + netInput)} mV). ${fires ? "That still reaches the −55 mV threshold, so the neuron fires." : "Raise the EPSP to at least +25 mV to reach the −55 mV threshold!"}`
         : fires
           ? `All-or-nothing spike fired! Because net input (+${netInput} mV) pushed the axon hillock past −55 mV, voltage-gated Na⁺ channels snapped open to +30 mV. Notice that raising stimulus further to +35 mV does NOT make the spike any taller!`
           : `Subthreshold stimulus (+${netInput} mV reaches ${-70 + netInput} mV, still below −55 mV): voltage-gated Na⁺ channels remain closed and the small EPSP decays back to −70 mV without firing an action potential.`;
 
   return (
     <WidgetFrame
-      title="Action Potential Oscilloscope & Ion-Channel Simulator [SL/HL]"
+      title="Action Potential Oscilloscope & Ion-Channel Simulator [HL]"
       tryThis={[
         "Slide Excitatory Stimulus from `+10 mV` to `+15 mV` to watch the **all-or-nothing threshold (−55 mV)** snap into a `+30 mV` spike.",
         "Scrub the **Time cursor** from `0.5 ms` to `4.0 ms` to track `Na⁺` and `K⁺` channels through depolarization, repolarization, and the refractory undershoot.",
@@ -577,12 +577,12 @@ export const widgets: WidgetDef[] = [
   {
     id: "enzyme-kinetics-inhibitor-plotter",
     title: "Enzyme Kinetics & Competitive/Non-Competitive Inhibitor Plotter [SL/HL]",
-    blurb: "Vary inhibitor mode, [I], and substrate [S] to see why competitive inhibition preserves Vmax while non-competitive lowers it permanently.",
+    blurb: "Vary inhibitor mode, [I], and substrate [S] to see why competitive inhibition preserves Vmax while non-competitive lowers it at every [S].",
     Component: EnzymeKineticsPlotter,
   },
   {
     id: "action-potential-oscilloscope",
-    title: "Action Potential Oscilloscope & Ion-Channel Simulator [SL/HL]",
+    title: "Action Potential Oscilloscope & Ion-Channel Simulator [HL]",
     blurb: "Test threshold (−55 mV), EPSP/IPSP spatial summation, local anaesthetic Na⁺-channel block, and scrub through ion-channel states in real time.",
     Component: ActionPotentialOscilloscope,
   },

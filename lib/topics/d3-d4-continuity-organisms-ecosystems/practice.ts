@@ -430,19 +430,29 @@ export const practice: TopicPractice = {
             '<text x="228" y="155" text-anchor="middle" font-size="9" fill="#334155">II-3</text>' +
             '</svg>',
           question:
-            "In the pedigree chart above, unaffected parents I-1 and I-2 have an affected son (II-1), an affected daughter (II-2), and an unaffected son (II-3). Using `A` for the dominant allele and `a` for the recessive allele, state the genotype of individual **I-2**.",
-          answer: {
-            type: "text",
-            accept: ["Aa", "aA"],
-            display: "Aa",
-          },
+            "In the pedigree chart below, unaffected parents I-1 and I-2 have an affected son (II-1), an affected daughter (II-2), and an unaffected son (II-3). Let `A` be the dominant allele and `a` the recessive allele. Deduce the genotype of individual **I-2** and give it **in words**: homozygous dominant, heterozygous or homozygous recessive.",
+          answer: {"type":"text","accept":["heterozygous","heterozygote","heterozygous carrier","carrier","heterozygous (Aa)","Aa (heterozygous)","heterozygous Aa","Aa heterozygous"],"display":"Heterozygous (Aa)"},
+          traps: [
+            {
+              spec: { type: "text", accept: ["Aa"] },
+              feedback: "Give it in words: homozygous dominant (`AA`), heterozygous (`Aa`) or homozygous recessive (`aa`).",
+            },
+            {
+              spec: { type: "text", accept: ["homozygous dominant"] },
+              feedback: "An `AA` mother could not pass `a` to her affected children.",
+            },
+            {
+              spec: { type: "text", accept: ["homozygous recessive"] },
+              feedback: "An `aa` person would be affected, but I-2 is not shaded.",
+            },
+          ],
           hints: [
             "Two unaffected parents have affected children — so the condition must be recessive (`aa`).",
             "Individual I-2 is unaffected (must have at least one `A`) yet passed a recessive allele to II-1 and II-2.",
           ],
           solution: [
             "Because unaffected parents produce affected children (`aa`), the allele is recessive (and autosomal because affected daughter II-2 has an unaffected father).",
-            "I-2 is unaffected so has at least one `A`, and must donate `a` to her affected children → genotype is **Aa**.",
+            "I-2 is unaffected so has at least one `A`, and must donate `a` to her affected children → she is `Aa`, which is **heterozygous**.",
           ],
         },
         {
@@ -510,17 +520,13 @@ export const practice: TopicPractice = {
           guideRef: "stability-climate-change",
           question:
             "State the ecological term for a stable grassland or heather moorland community prevented from succeeding to woodland by ongoing sheep grazing or controlled burning.",
-          answer: {
-            type: "text",
-            accept: ["arrested climax", "plagioclimax", "arrested climax community", "deflected succession"],
-            display: "Arrested climax (plagioclimax)",
-          },
+          answer: {"type":"text","accept":["arrested succession","plagioclimax","arrested climax","arrested climax community","plagioclimax community","arrested succession (plagioclimax)","plagioclimax (arrested succession)","deflected succession","deflected climax"],"display":"Arrested succession (plagioclimax)"},
           hints: [
             "Human land management halts or deflects ecological succession before the natural climatic climax.",
             "Both the plain English two-word term and the Greek-root term starting with *plagio-* are accepted.",
           ],
           solution: [
-            "Continuous human management (grazing, mowing, burning) creates an **arrested climax** (also known as a **plagioclimax**).",
+            "Continuous human management (grazing, mowing, burning) causes **arrested succession**. The stable community it leaves is an **arrested climax**, also known as a **plagioclimax**.",
           ],
         },
         {
@@ -637,7 +643,7 @@ export const practice: TopicPractice = {
         {
           id: "d3-d4-continuity-organisms-ecosystems-p1-q13",
           kind: "written",
-          level: "SL",
+          level: "HL",
           commandTerm: "Explain",
           difficulty: "core",
           guideRef: "natural-selection-hardy-weinberg",
@@ -723,7 +729,7 @@ export const practice: TopicPractice = {
           guideRef: "stability-climate-change",
           marks: 6,
           question:
-            "Discuss how enhanced greenhouse warming triggers positive feedback loops in polar regions and causes both phenological mismatch on land and decline of tropical coral reefs.",
+            "Discuss how rising atmospheric CO₂, and the greenhouse warming it causes, trigger positive feedback loops in polar regions and lead to both phenological mismatch on land and the decline of tropical coral reefs.",
           hints: [
             "Explain the greenhouse mechanism briefly (long-wave IR trapped by CO₂/CH₄).",
             "Detail TWO polar positive feedbacks: ice–albedo loss AND permafrost thawing releasing CH₄/CO₂.",
@@ -859,7 +865,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "inheritance-linked-chi",
           question:
-            "A test cross of sweet peas heterozygous for two linked genes (`PR / pr × pr / pr`) yields **800** offspring: 344 purple long, 336 red round, 62 purple round, and 58 red long. Calculate the recombination frequency (`%`).",
+            "A test cross of sweet peas heterozygous for two linked genes (`PL / pl × pl / pl`; `P` purple, `p` red, `L` long pollen, `l` round pollen) yields **800** offspring: 344 purple long, 336 red round, 62 purple round, and 58 red long. Calculate the recombination frequency (`%`).",
           answer: { type: "number", value: 15, display: "15%" },
           traps: [
             {
@@ -1078,7 +1084,7 @@ export const practice: TopicPractice = {
           id: "d3-d4-continuity-organisms-ecosystems-p2-q12",
           kind: "written",
           level: "HL",
-          commandTerm: "Compare and contrast",
+          commandTerm: "Distinguish",
           difficulty: "core",
           guideRef: "reproduction-homeostasis",
           marks: 4,
@@ -1218,7 +1224,7 @@ export const practice: TopicPractice = {
             "State four assumptions required for a population to remain in Hardy–Weinberg equilibrium, and explain what biologists infer when observed genotype counts deviate significantly from `p² : 2pq : q²`.",
           hints: [
             "Recall the 5 assumptions: population size, mating pattern, mutation, migration, selection.",
-            "Explain how Hardy–Weinberg acts as a null model of zero evolution.",
+            "Then say what a significant departure tells you about those assumptions, and so about what may be happening in the population.",
           ],
           modelAnswer:
             "Hardy–Weinberg equilibrium requires a very large population (negligible genetic drift), completely random mating, absence of net mutation, zero immigration or emigration (no gene flow), and no natural selection acting on any genotype. Because these conditions hold allele and genotype frequencies constant across generations, HWE serves as an evolutionary null model. When a χ² test shows observed genotype frequencies differ significantly from `p² : 2pq : q²`, at least one assumption is violated — providing quantitative evidence that evolution (selection, drift, gene flow) or non-random mating is actively operating.",
@@ -1232,18 +1238,18 @@ export const practice: TopicPractice = {
               keywords: ["no mutation", "gene flow", "no natural selection", "migration"],
             },
             {
-              point: "Explains HWE acts as a null baseline of constant allele/genotype frequencies (no evolution)",
-              keywords: ["constant", "null model", "baseline"],
+              point: "At least one of the assumptions is not being met, so the population is not in Hardy–Weinberg equilibrium",
+              keywords: ["violated","not being met","not met","not in equilibrium"],
             },
             {
-              point: "Significant departure indicates at least one assumption is violated — evolution or non-random mating is occurring",
+              point: "So allele frequencies may be changing (evolution by selection, drift, gene flow or mutation) or mating is not random",
               keywords: ["violated", "non-random", "evolution"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid HWE assumptions or evolutionary interpretation." },
             { band: "1–2", marks: [1, 2], descriptor: "Lists 2–3 assumptions without explaining significance of deviation." },
-            { band: "3–4", marks: [3, 4], descriptor: "States four accurate assumptions AND explains HWE as a zero-evolution baseline whose violation signals active evolutionary forces or non-random mating." },
+            { band: "3–4", marks: [3, 4], descriptor: "States four accurate assumptions AND explains that a significant departure means at least one is not met, so evolution or non-random mating is occurring." },
           ],
         },
       ],
@@ -1262,7 +1268,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "inheritance-linked-chi",
       question:
-        "A dihybrid test cross (`GgBb × ggbb`) produces **400** *Drosophila* offspring: **176** grey brown, **164** black ebony, **28** grey ebony, and **32** black brown. Testing against an unlinked 1 : 1 : 1 : 1 null hypothesis (`E = 100` each), calculate `χ²` (to 1 decimal place).",
+        "A dihybrid test cross (`GgLl × ggll`) produces **400** *Drosophila* offspring: **176** grey long-winged, **164** black vestigial-winged, **28** grey vestigial-winged, and **32** black long-winged. Testing against an unlinked 1 : 1 : 1 : 1 null hypothesis (`E = 100` each), calculate `χ²` (to 1 decimal place).",
       answer: { type: "number", value: 196.8, tolerance: 0.1, display: "196.8" },
       hints: [
         "Compute `(O − 100)` for each class: `+76, +64, −72, −68`.",
@@ -1291,7 +1297,7 @@ export const practice: TopicPractice = {
           feedback: "Recessive alleles hide safely inside heterozygous carriers (Aa), so a single generation of complete lethal selection never drops q to 0!",
         },
         {
-          spec: { type: "number", value: 0.125 },
+          spec: {"type":"number","value":0.1875,"tolerance":0.003},
           feedback: "Remember to divide by the TOTAL surviving population (p² + 2pq = 0.9375), not by 1.00!",
         },
       ],
@@ -1418,7 +1424,7 @@ export const practice: TopicPractice = {
       id: "d3-d4-continuity-organisms-ecosystems-ch-q06",
       kind: "written",
       level: "HL",
-      commandTerm: "Evaluate",
+      commandTerm: "Explain",
       difficulty: "challenge",
       guideRef: "inheritance-linked-chi",
       marks: 6,
@@ -1499,11 +1505,11 @@ export const practice: TopicPractice = {
           keywords: ["no-selection", "assumption", "2pq"],
         },
         {
-          point: "In malaria-free regions, `Hb^S` declines via directional selection against homozygotes",
-          keywords: ["malaria-free", "directional"],
+          point: "The frequency of `Hb^S` follows malaria (it is selected against and falls where malaria is absent), so selection, not chance, maintains it",
+          keywords: ["malaria-free","malaria prevalence","directional"],
         },
         {
-          point: "Contrasts adaptive deterministic selection with random non-adaptive genetic drift",
+          point: "Genetic drift is random and non-adaptive (strongest in small populations), unlike this predictable, adaptive response",
           keywords: ["non-adaptive", "random", "adaptive"],
         },
       ],
@@ -1531,7 +1537,7 @@ export const practice: TopicPractice = {
         "Include a critical evaluation/limitation of each mitigation strategy (e.g., monoculture biodiversity loss / wildfire risk for afforestation; agricultural land-use trade-offs / methane release initially for peatlands).",
       ],
       modelAnswer:
-        "Amazon forest stability depends on internal water recycling via dense tree transpiration. Clearing beyond a ~20–25% tipping point reduces regional humidity and rainfall, extending dry seasons and fuelling wildfires that push surviving rainforest into a self-reinforcing dry savanna state — releasing massive stored biomass carbon. Simultaneously, Arctic warming drives two amplifying feedbacks: melting bright high-albedo sea ice exposes dark low-albedo ocean water that absorbs extra solar radiation, while thawing permafrost allows anaerobic methanogens and saprotrophs to oxidise ancient peat into CH₄ and CO₂. Together, these cross-biome positive feedbacks risk pushing global climate past irreversible thresholds.\n\n**Afforestation and reforestation** sequester atmospheric CO₂ because growing trees fix carbon via photosynthesis faster than cellular respiration releases it, locking carbon in wood and soil humus; however, poorly planned monoculture plantations reduce native biodiversity, take decades to mature, and remain vulnerable to drought-driven wildfires. **Peatland restoration** blocks drainage canals to rewet bogs, re-establishing waterlogged, anaerobic, acidic conditions that suppress aerobic saprotrophic decomposition and rapidly halt huge carbon emissions; however, rewetting competes with agricultural land use and can briefly emit small pulses of methane before delivering strong long-term net cooling. Both biological solutions are valuable yet insufficient unless paired with rapid fossil-fuel phase-out.",
+        "Amazon forest stability depends on internal water recycling via dense tree transpiration. Clearing beyond a ~20–25% tipping point reduces regional humidity and rainfall, extending dry seasons and fuelling wildfires that push surviving rainforest into a self-reinforcing dry savanna state — releasing massive stored biomass carbon. Simultaneously, Arctic warming drives two amplifying feedbacks: melting bright high-albedo sea ice exposes dark low-albedo ocean water that absorbs extra solar radiation, while thawing permafrost allows anaerobic methanogens and saprotrophs to break down ancient organic matter into CH₄ and CO₂. Together, these cross-biome positive feedbacks risk pushing global climate past irreversible thresholds.\n\n**Afforestation and reforestation** sequester atmospheric CO₂ because growing trees fix carbon via photosynthesis faster than cellular respiration releases it, locking carbon in wood and soil humus; however, poorly planned monoculture plantations reduce native biodiversity, take decades to mature, and remain vulnerable to drought-driven wildfires. **Peatland restoration** blocks drainage canals to rewet bogs, re-establishing waterlogged, anaerobic, acidic conditions that suppress aerobic saprotrophic decomposition and rapidly halt huge carbon emissions; however, rewetting competes with agricultural land use and can briefly emit small pulses of methane before delivering strong long-term net cooling. Both biological solutions are valuable yet insufficient unless paired with rapid fossil-fuel phase-out.",
       markScheme: [
         {
           point: "Amazon deforestation cuts evapotranspiration/rainfall, driving drought/fire toward an irreversible savanna tipping point",

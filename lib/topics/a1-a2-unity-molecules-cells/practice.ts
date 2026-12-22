@@ -80,7 +80,7 @@ export const practice: TopicPractice = {
       solution: [
         "{{%T = %A = 34%}}, so {{%A + %T = 68%}}.",
         "{{%C + %G = 100% - 68% = 32%}}.",
-        "Since {{%C = %G}}, {{%C = 32% / 2 = 16%}}.",
+        "Since {{%C = %G}}, {{%C = (32%) / 2 = 16%}}.",
       ],
     },
     {
@@ -113,7 +113,7 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "cell-structure-microscopy",
       question:
-        "A white blood cell image measures **48 mm** across on a light micrograph printed at a magnification of **×1200**. Calculate the **actual diameter** of the cell in **micrometres (μm)**.",
+        "A human cheek cell image measures **48 mm** across on a light micrograph printed at a magnification of **×1200**. Calculate the **actual diameter** of the cell in **micrometres (μm)**.",
       answer: { type: "number", value: 40, display: "40 μm" },
       traps: [
         {
@@ -146,16 +146,7 @@ export const practice: TopicPractice = {
       ],
       modelAnswer:
         "DNA contains the pentose sugar deoxyribose whereas RNA contains ribose. In addition, DNA uses the base thymine and forms a double-stranded helix, whereas RNA uses uracil and is typically single-stranded.",
-      markScheme: [
-        {
-          point: "DNA contains deoxyribose sugar whereas RNA contains ribose sugar.",
-          keywords: ["deoxyribose", "ribose"],
-        },
-        {
-          point: "DNA contains thymine (or is double-stranded) whereas RNA contains uracil (or is single-stranded).",
-          keywords: ["uracil", "thymine", "double-stranded", "single-stranded"],
-        },
-      ],
+      markScheme: [{"point":"Sugar: DNA contains deoxyribose whereas RNA contains ribose.","keywords":["deoxyribose","ribose"]},{"point":"Base: DNA contains thymine whereas RNA contains uracil.","keywords":["uracil","thymine"]},{"point":"Strands: DNA is double-stranded whereas RNA is usually single-stranded.","keywords":["double-stranded","single-stranded","double stranded","single stranded","two strands"]}],
     },
     {
       id: "a1-a2-unity-molecules-cells-quiz-q07",
@@ -189,7 +180,7 @@ export const practice: TopicPractice = {
       guideRef: "water-nucleic-acids",
       question:
         "One strand of a DNA molecule has the base sequence **`5'-CGAATC-3'`**. Type the complementary DNA strand in the **`5' → 3'`** direction (enter the 6 capital letters only).",
-      answer: { type: "text", accept: ["GATTCG", "5'-GATTCG-3'", "5-GATTCG-3"], display: "GATTCG" },
+      answer: { type: "text", accept: ["GATTCG","5'-GATTCG-3'","5-GATTCG-3","5' GATTCG 3'","5'GATTCG3'"], display: "GATTCG" },
       traps: [
         {
           spec: { type: "text", accept: ["GCTTAG", "3'-GCTTAG-5'"] },
@@ -238,21 +229,8 @@ export const practice: TopicPractice = {
         "Recall the ribosome size, DNA topology, and division mechanism inside chloroplasts.",
       ],
       modelAnswer:
-        "Chloroplasts are enclosed by a double membrane (an inner bacterial membrane and an outer host-derived vesicle membrane). They contain their own circular naked DNA lacking histone proteins and possess smaller prokaryotic-type 70S ribosomes. They also replicate independently of mitosis by binary fission.",
-      markScheme: [
-        {
-          point: "Surrounded by a double membrane (consistent with engulfment by endocytosis).",
-          keywords: ["double membrane", "two membranes"],
-        },
-        {
-          point: "Contain circular naked DNA (lacking histones) like prokaryotes.",
-          keywords: ["circular", "naked dna"],
-        },
-        {
-          point: "Contain 70S ribosomes (or divide independently by binary fission / bacterial size ~1–10 μm).",
-          keywords: ["70s", "binary fission"],
-        },
-      ],
+        "Chloroplasts are enclosed by a double membrane (an inner bacterial membrane and an outer host-derived vesicle membrane). They contain their own circular naked DNA lacking histone proteins and possess smaller prokaryotic-type 70S ribosomes. They also replicate independently of mitosis by binary fission, are similar in size to bacteria, and have DNA most like that of cyanobacteria. (Any three of these earn full marks.)",
+      markScheme: [{"point":"Surrounded by a double membrane (consistent with engulfment by endocytosis).","keywords":["double membrane","two membranes"]},{"point":"Contain circular naked DNA (no histones), like prokaryotes.","keywords":["circular","naked dna"]},{"point":"Contain 70S ribosomes, like prokaryotes.","keywords":["70s"]},{"point":"Divide independently by binary fission, like prokaryotes.","keywords":["binary fission"]},{"point":"Similar in size to bacteria, or DNA/rRNA sequences closest to those of cyanobacteria.","keywords":["similar in size","same size","bacterial size","cyanobacteri"]}],
     },
   ],
 
@@ -510,7 +488,7 @@ export const practice: TopicPractice = {
             "Water has much higher density and buoyancy than air, supporting the heavy body of the ringed seal effortlessly during diving, whereas air provides minimal buoyancy so the loon relies entirely on its wings for lift in flight, while its dense, relatively solid bones reduce buoyancy when diving. However, water has far greater viscosity than air, generating high drag that both animals overcome with streamlined bodies and flippers or webbed feet. Finally, water has roughly 25 times greater thermal conductivity than air, accelerating heat loss; seals counter this with thick insulating blubber while loons trap warm air inside oil-waterproofed feathers.",
           markScheme: [
             {
-              point: "Higher buoyancy in water supports body weight (seal), whereas low buoyancy in air requires wings generating lift (loon), whose dense bones aid diving.",
+              point: "Higher buoyancy in water supports body weight (seal), whereas air gives very little buoyancy, so the loon's wings must generate the lift.",
               keywords: ["buoyancy"],
             },
             {
@@ -615,25 +593,12 @@ export const practice: TopicPractice = {
           question:
             "Outline how **three** named atypical eukaryotic examples challenge the simplistic idea that every cell is a small compartment containing one nucleus.",
           hints: [
-            "Name striated skeletal muscle fibres, aseptate fungal hyphae, and giant algae (Acetabularia).",
-            "For each, state the exact atypical trait (multinucleated, continuous cytoplasm, or huge single-cell size).",
+            "Choose three from striated skeletal muscle fibres, aseptate fungal hyphae, mature red blood cells and phloem sieve tube elements.",
+            "For each, state the exact atypical trait (many nuclei, continuous cytoplasm with no cross-walls, or no nucleus at all).",
           ],
           modelAnswer:
-            "Striated skeletal muscle fibres are unusually long cells formed by fusion and contain many nuclei within a shared sarcoplasm. Aseptate fungal hyphae lack dividing cross-walls, creating continuous tubular cytoplasm containing numerous nuclei. The giant marine alga Acetabularia grows several centimetres tall with complex body parts yet consists of just one single cell governed by a single nucleus.",
-          markScheme: [
-            {
-              point: "Striated skeletal muscle fibres: very large/long and multinucleated.",
-              keywords: ["muscle", "multinucleated", "many nuclei"],
-            },
-            {
-              point: "Aseptate fungal hyphae: lack cross-walls/septa, forming continuous cytoplasm with many nuclei.",
-              keywords: ["aseptate", "hyphae"],
-            },
-            {
-              point: "Giant algae (Acetabularia): very large (several cm) complex single cell with one nucleus (or anucleate mature mammalian erythrocytes / phloem sieve tubes).",
-              keywords: ["acetabularia", "giant", "erythrocyte"],
-            },
-          ],
+            "Striated skeletal muscle fibres are very long cells formed by fusion, with many nuclei inside one shared plasma membrane. Aseptate fungal hyphae lack dividing cross-walls, so many nuclei share one continuous cytoplasm. Mature mammalian red blood cells lose their nucleus as they develop, and so do phloem sieve tube elements, so some working cells have no nucleus at all. (Any three examples earn full marks. The giant alga Acetabularia, one cell several centimetres tall with a single nucleus, would also count.)",
+          markScheme: [{"point":"Striated (skeletal) muscle fibre: very long cell with many nuclei.","keywords":["muscle"]},{"point":"Aseptate fungal hypha: no cross-walls (septa), so many nuclei share continuous cytoplasm.","keywords":["aseptate","hypha"]},{"point":"Mature mammalian red blood cell: has no nucleus.","keywords":["red blood cell","erythrocyte"]},{"point":"Phloem sieve tube element: has no nucleus.","keywords":["sieve tube"]},{"point":"Giant alga (e.g. Acetabularia): one very large, complex cell with a single nucleus.","keywords":["acetabularia","giant alga"]}],
         },
         {
           id: "a1-a2-unity-molecules-cells-p1-q13",
@@ -720,7 +685,7 @@ export const practice: TopicPractice = {
             "Explain polarity and hydration shells dissolving hydrophilic ions/glucose/amino acids in cytoplasm and plasma.",
             "Contrast hydrophobic lipids requiring lipoprotein carriers.",
             "Explain high specific heat capacity (hydrogen bond network) buffering body and ocean temperatures.",
-            "Mention high latent heat of vaporization (sweating/transpiration cooling) or stable enzyme kinetics.",
+            "Finish the chain: a steadier temperature keeps enzymes working near their optimum and stops them denaturing.",
           ],
           modelAnswer:
             "Because water molecules are polar with partial charges on O (δ−) and H (δ+), they form hydration shells around charged ions (Na⁺, Cl⁻) and polar solutes (glucose, amino acids, urea). This makes aqueous cytoplasm an ideal medium for dissolved enzymes and substrates to collide and catalyse metabolic reactions. In vertebrate blood plasma, hydrophilic solutes dissolve directly for circulatory transport, whereas non-polar hydrophobic lipids like cholesterol and triglycerides are packaged inside amphipathic lipoprotein complexes. Extensive intermolecular hydrogen bonds also give water a very high specific heat capacity (4.18 J g⁻¹ °C⁻¹), because substantial heat energy is absorbed breaking H-bonds before temperature rises. Consequently, aquatic habitats such as oceans and lakes experience gradual seasonal temperature shifts, and water-rich organisms buffer internal body temperature to keep enzyme-catalysed reactions near their optimum without denaturation.",
@@ -777,7 +742,7 @@ export const practice: TopicPractice = {
           guideRef: "water-nucleic-acids",
           question:
             "One strand of a DNA duplex reads **`5'-TTACGAG-3'`**. Deduce the complementary DNA strand written in the **`5' → 3'`** direction (type the 7 capital letters only).",
-          answer: { type: "text", accept: ["CTCGTAA", "5'-CTCGTAA-3'", "5-CTCGTAA-3"], display: "CTCGTAA" },
+          answer: { type: "text", accept: ["CTCGTAA","5'-CTCGTAA-3'","5-CTCGTAA-3","5' CTCGTAA 3'","5'CTCGTAA3'"], display: "CTCGTAA" },
           traps: [
             {
               spec: { type: "text", accept: ["AATGCTC", "3'-AATGCTC-5'"] },
@@ -957,34 +922,17 @@ export const practice: TopicPractice = {
           question:
             "Describe the molecular organization of eukaryotic **nucleosomes** and explain their roles in chromosomal packaging and gene regulation.",
           hints: [
-            "Name the histone octamer (8 core histones), H1 linker histone, and ~146–147 bp wrapped DNA.",
+            "Name the core of eight histones (the octamer), the extra histone H1 and the linker DNA.",
             "Explain the electrostatic attraction between negatively charged phosphate groups and positively charged histones.",
             "Connect tight supercoiling to mitosis and chromatin accessibility to transcription.",
           ],
           modelAnswer:
             "Each eukaryotic nucleosome consists of roughly 146–147 base pairs of DNA wrapped about 1.65 turns around an octamer of eight core histone proteins, stabilized externally by an H1 linker histone. Binding is stabilized by electrostatic attraction between negatively charged DNA phosphate groups and positively charged basic amino acids (lysine/arginine) on histones. Nucleosomes coil chromatin into compact supercoiled chromosomes for safe segregation during mitosis and regulate transcription by physically restricting or exposing promoters to RNA polymerase.",
-          markScheme: [
-            {
-              point: "Octamer of 8 core histone proteins wrapped by ~146–147 bp (~1.65–2 turns) of DNA.",
-              keywords: ["octamer", "146", "147"],
-            },
-            {
-              point: "H1 linker histone stabilizes the wrapped DNA and linker DNA joins adjacent beads.",
-              keywords: ["h1", "linker"],
-            },
-            {
-              point: "Electrostatic attraction between negatively charged phosphate backbone and positively charged histones.",
-              keywords: ["negatively charged", "positively charged", "electrostatic"],
-            },
-            {
-              point: "Enables chromosome supercoiling/compaction (mitosis) and controls promoter accessibility for transcription.",
-              keywords: ["supercoil", "transcription", "compact"],
-            },
-          ],
+          markScheme: [{"point":"DNA is wrapped around a core of eight histone proteins, an octamer (numbers of base pairs or turns not needed).","keywords":["octamer","eight","146","147"]},{"point":"An extra histone (H1) holds the wrapped DNA in place, and linker DNA joins neighbouring nucleosomes (either idea).","keywords":["h1","linker"]},{"point":"Negatively charged DNA (phosphate groups) is attracted to positively charged histones.","keywords":["negatively charged","positively charged","electrostatic"]},{"point":"Packaging: nucleosomes coil up (supercoil), condensing long DNA into compact chromosomes.","keywords":["supercoil","compact","condens"]},{"point":"Gene regulation: tightly wrapped DNA is less accessible, so its genes are not transcribed (loosening it allows transcription).","keywords":["transcri","rna polymerase","promoter"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid structural or functional details of nucleosomes." },
-            { band: "1–2", marks: [1, 2], descriptor: "Mentions DNA wrapped around histones without octamer/H1 detail or charge mechanism." },
-            { band: "3–4", marks: [3, 4], descriptor: "Accurately details histone octamer, H1 linker, electrostatic phosphate–histone attraction, supercoiling, and transcriptional regulation." },
+            { band: "1–2", marks: [1, 2], descriptor: "Says DNA is wrapped around histones, with only one or two correct details." },
+            { band: "3–4", marks: [3, 4], descriptor: "Gives three or four of: core of eight histones, H1 or linker DNA, attraction between negative DNA and positive histones, packaging into compact chromosomes, control of transcription." },
           ],
         },
         {
@@ -1009,22 +957,22 @@ export const practice: TopicPractice = {
               keywords: ["engulfed", "aerobic", "endocytosis", "mutualis"],
             },
             {
-              point: "Double membrane (inner bacterial, outer host vesicle).",
+              point: "First line of evidence, e.g. double membrane (inner from the bacterium, outer from the host's vesicle).",
               keywords: ["double membrane"],
             },
             {
-              point: "Circular naked DNA without histones.",
+              point: "Second, different line of evidence, e.g. circular naked DNA without histones.",
               keywords: ["circular", "naked dna"],
             },
             {
-              point: "70S ribosomes (or division by binary fission / bacterial size / α-proteobacterial DNA homology).",
+              point: "Third, different line of evidence, e.g. 70S ribosomes, division by binary fission, bacterial size, or DNA sequences closest to α-proteobacteria.",
               keywords: ["70s", "binary fission"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate statement of endosymbiosis or supporting evidence." },
             { band: "1–2", marks: [1, 2], descriptor: "States basic engulfment concept or lists 1–2 pieces of evidence without precision." },
-            { band: "3–4", marks: [3, 4], descriptor: "Clearly explains engulfment of an aerobic prokaryote plus three precise prokaryotic hallmarks (double membrane, circular naked DNA, 70S ribosomes / binary fission)." },
+            { band: "3–4", marks: [3, 4], descriptor: "Clearly explains engulfment of an aerobic prokaryote and gives two or three different valid lines of evidence (e.g. double membrane, circular naked DNA, 70S ribosomes, binary fission, similar DNA sequences)." },
           ],
         },
         {
@@ -1217,7 +1165,7 @@ export const practice: TopicPractice = {
               keywords: ["antigenic shift", "reassortment", "segmented"],
             },
             {
-              point: "HIV rapid mutation of gp120 epitopes prevents effective durable vaccines and drives drug resistance.",
+              point: "HIV: rapid mutation changes gp120 epitopes, so no lasting vaccine works, or changes viral enzymes, giving resistance to single drugs (either consequence).",
               keywords: ["gp120", "resistance"],
             },
             {
@@ -1249,7 +1197,7 @@ export const practice: TopicPractice = {
             "Explain alkaline hydrothermal vent advantages: H₂/CO₂, catalytic Fe–S minerals, UV shelter, and natural transmembrane H⁺ gradients across mineral pores.",
           ],
           modelAnswer:
-            "The Last Universal Common Ancestor (LUCA) was the most recent shared cellular ancestor of Bacteria, Archaea, and Eukarya — not the very first protocell, since earlier rival lineages left no surviving descendants. Strong molecular evidence for LUCA includes the universal genetic code shared across all domains, universal reliance on ATP for energy transfer, identical homochirality (L-amino acids and D-sugars), and roughly 355 conserved core genes shared by deeply branching bacteria and archaea. Chronological and geological evidence dates early microbial life and LUCA to approximately 3.8–4.2 billion years ago through fossilized stromatolites (~3.5 Ga), preferential biological enrichment of lighter ¹²C isotopes in ancient graphite (~3.7–4.1 Ga), and molecular clock phylogenies of conserved rRNA genes. Phylogenetic reconstruction indicates LUCA was an anaerobic, heat-loving chemoautotroph utilizing H₂, CO₂, and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents match these traits remarkably well: warm alkaline vent fluid (pH ~10) meeting mildly acidic early seawater (pH ~5–6) created natural proton (H⁺) gradients across thin porous mineral walls — mimicking modern chemiosmosis without light. Meanwhile, Fe–S mineral surfaces catalysed abiotic carbon fixation while overlying deep ocean water shielded fragile protocells from lethal prebiotic UV radiation.",
+            "The Last Universal Common Ancestor (LUCA) was the most recent shared cellular ancestor of Bacteria, Archaea, and Eukarya — not the very first protocell, since earlier rival lineages left no surviving descendants. Strong molecular evidence for LUCA includes the universal genetic code shared across all domains, universal reliance on ATP for energy transfer, identical homochirality (L-amino acids and D-sugars), and roughly 355 conserved core genes shared by deeply branching bacteria and archaea. Geological evidence shows that microbial life existed by about 3.5 billion years ago (fossilized stromatolites) and perhaps by 3.7–4.1 Ga (ancient graphite enriched in the lighter ¹²C isotope, which living enzymes prefer), while molecular clocks based on conserved rRNA genes place LUCA at about 3.8–4.2 Ga. Phylogenetic reconstruction indicates LUCA was an anaerobic, heat-loving chemoautotroph utilizing H₂, CO₂, and iron–sulfur clusters. Deep-sea alkaline hydrothermal vents match these traits remarkably well: warm alkaline vent fluid (pH ~10) meeting mildly acidic early seawater (pH ~5–6) created natural proton (H⁺) gradients across thin porous mineral walls — mimicking modern chemiosmosis without light. Meanwhile, Fe–S mineral surfaces catalysed abiotic carbon fixation while overlying deep ocean water shielded fragile protocells from lethal prebiotic UV radiation.",
           markScheme: [
             {
               point: "Distinguishes LUCA as the last shared ancestor of all surviving life (not the very first protocell).",
@@ -1410,7 +1358,7 @@ export const practice: TopicPractice = {
       guideRef: "water-nucleic-acids",
       marks: 5,
       question:
-        "Virologists isolate genetic material from a newly discovered respiratory pathogen and measure its base composition: **31% A**, **19% U**, **27% C**, and **23% G**. Deduce the **chemical identity** and **strandedness** of this genome, justify both deductions using Chargaff's rules, and predict one evolutionary consequence for vaccine design.",
+        "Virologists isolate genetic material from a newly discovered respiratory pathogen and measure its base composition: **31% A**, **19% U**, **27% C**, and **23% G**. Deduce the **chemical identity** and **strandedness** of this genome, justify both deductions from the data, and predict one evolutionary consequence for vaccine design.",
       hints: [
         "Look at the presence of uracil (U) rather than thymine (T).",
         "Compare %A vs %U and %C vs %G — do they obey Chargaff's equality?",

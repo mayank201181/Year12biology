@@ -59,16 +59,16 @@ const SPECIMENS: SpecimenSpec[] = [
     id: "ribosome",
     label: "Ribosome (25 nm)",
     actualNm: 25,
-    barNm: 20,
-    barLabel: "20 nm",
+    barNm: 10,
+    barLabel: "10 nm",
     note: "70S/80S protein-synthesis complex — far smaller than visible light's 200 nm diffraction wall.",
   },
   {
     id: "virus",
     label: "SARS-CoV-2 (100 nm)",
     actualNm: 100,
-    barNm: 100,
-    barLabel: "100 nm",
+    barNm: 50,
+    barLabel: "50 nm",
     note: "Enveloped +ssRNA virion studded with spike glycoproteins — requires EM or cryo-EM.",
   },
   {
@@ -138,7 +138,10 @@ function MicroscopeScaleLab() {
     const resolved = specimen.actualNm >= scope.resNm;
     const exceedsUseful = magnification > scope.maxUsefulMag;
     const specPx = Math.max(90, Math.min(280, (imageMm / 80) * 280));
-    const barPx = Math.max(24, Math.min(240, (specimen.barNm / specimen.actualNm) * specPx));
+    // Width of the specimen as it is drawn: the ribosome and red cell fill 72% of the space, the virus reaches its spike tips.
+    const drawnPx =
+      specimen.id === "ribosome" || specimen.id === "rbc" ? specPx * 0.72 : specimen.id === "virus" ? specPx * 0.88 + 9 : specPx;
+    const barPx = (specimen.barNm / specimen.actualNm) * drawnPx;
     const useNmUnits = specimen.actualNm < 1000;
     const imageUnitStr = useNmUnits
       ? `${(imageMm * 1_000_000).toLocaleString("en-GB")} nm`
@@ -152,11 +155,12 @@ function MicroscopeScaleLab() {
       resolved,
       exceedsUseful,
       specPx,
+      drawnPx,
       barPx,
       imageUnitStr,
       actualUnitStr,
     };
-  }, [imageMm, scope.maxUsefulMag, scope.resNm, specimen.actualNm, specimen.barNm]);
+  }, [imageMm, scope.maxUsefulMag, scope.resNm, specimen.actualNm, specimen.barNm, specimen.id]);
 
   const statusTone: "brand" | "good" | "bad" | "ink" = !calc.resolved
     ? "bad"
@@ -172,6 +176,7 @@ function MicroscopeScaleLab() {
   const cx = 240;
   const cy = 104;
   const halfW = calc.specPx / 2;
+  const halfI = calc.drawnPx / 2; // half the width of the drawn specimen, for the measuring line
 
   return (
     <WidgetFrame
@@ -405,15 +410,15 @@ function MicroscopeScaleLab() {
 
             {/* Measured caliper line */}
             <line
-              x1={cx - halfW}
+              x1={cx - halfI}
               y1="178"
-              x2={cx + halfW}
+              x2={cx + halfI}
               y2="178"
               stroke={scopeId === "lm" ? "#0f172a" : "#e2e8f0"}
               strokeWidth="1.8"
             />
-            <line x1={cx - halfW} y1="172" x2={cx - halfW} y2="184" stroke={scopeId === "lm" ? "#0f172a" : "#e2e8f0"} strokeWidth="1.8" />
-            <line x1={cx + halfW} y1="172" x2={cx + halfW} y2="184" stroke={scopeId === "lm" ? "#0f172a" : "#e2e8f0"} strokeWidth="1.8" />
+            <line x1={cx - halfI} y1="172" x2={cx - halfI} y2="184" stroke={scopeId === "lm" ? "#0f172a" : "#e2e8f0"} strokeWidth="1.8" />
+            <line x1={cx + halfI} y1="172" x2={cx + halfI} y2="184" stroke={scopeId === "lm" ? "#0f172a" : "#e2e8f0"} strokeWidth="1.8" />
             <text
               x={cx}
               y="196"
@@ -538,7 +543,7 @@ const BASE_COLORS: Record<string, { bg: string; border: string; text: string; is
 
 const SEQ_PRESETS: Array<{ label: string; bases: Base[] }> = [
   { label: "Balanced (50% GC)", bases: ["A", "T", "G", "C", "C", "A", "T", "G"] },
-  { label: "Thermophile (75% GC)", bases: ["G", "C", "G", "G", "C", "A", "C", "T"] },
+  { label: "GC-Rich (75% GC)", bases: ["G", "C", "G", "G", "C", "A", "C", "T"] },
   { label: "AT-Rich Origin (25% GC)", bases: ["A", "T", "A", "A", "T", "G", "T", "C"] },
 ];
 
@@ -598,7 +603,7 @@ function DnaRnaNucleosomeBuilder() {
     <WidgetFrame
       title="DNA/RNA Base-Pairing & Nucleosome Builder [SL/HL]"
       tryThis={[
-        "Switch from **AT-Rich Origin (25% GC)** to **Thermophile (75% GC)** — watch **Total H-Bonds** climb from **18** to **22** (higher thermal stability!).",
+        "Switch from **AT-Rich Origin (25% GC)** to **GC-Rich (75% GC)** — watch **Total H-Bonds** climb from **18** to **22** (higher thermal stability!).",
         "Check the **5′ → 3′ Partner** readout after changing base 1 — notice how antiparallel reading reverses the strand!",
         "Switch to **RNA Strand** and observe why single-stranded RNA can break Chargaff's {{%A = %U}} rule, then open **Nucleosome [HL]** to adjust linker DNA.",
       ]}

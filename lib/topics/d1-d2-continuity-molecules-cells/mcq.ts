@@ -50,10 +50,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Before nucleotides can pair with a template, the two complementary strands must first be zipped apart.",
+          "Before nucleotides can pair with a template, the two complementary strands must first be unzipped.",
         ],
         explanation:
-          "Helicase unwinds the double helix and breaks hydrogen bonds linking complementary bases (A–T, C–G), exposing single-stranded templates. Forming phosphodiester bonds is the role of DNA polymerase, sealing nicks is DNA ligase, and making RNA primers is RNA primase.",
+          "Helicase unwinds the double helix and breaks hydrogen bonds linking complementary bases (A–T, C–G), exposing single-stranded templates. Forming phosphodiester bonds is the role of DNA polymerase, sealing nicks is DNA ligase, and making RNA primers is DNA primase.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m1-q03",
@@ -68,7 +68,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Helicase only unwinds the lagging template in isolated bursts behind the fork",
           "DNA ligase cannot form phosphodiester bonds unless strands are built in fragments",
-          "RNA primase can only bind nucleotides along the 5'→3' template strand direction",
+          "DNA primase can only bind nucleotides along the 5'→3' template strand direction",
           "DNA strands are antiparallel and DNA polymerase III only adds bases to a 3'-OH end",
         ],
         answerIndex: 3,
@@ -92,7 +92,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "DNA polymerase III",
           "DNA polymerase I",
-          "RNA primase",
+          "DNA primase",
           "DNA gyrase",
         ],
         answerIndex: 1,
@@ -160,7 +160,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Electrophoresis charge & size mobility",
         question:
-          "During agarose **gel electrophoresis** of digested STR DNA samples, which statement accurately describes fragment migration?",
+          "During agarose **gel electrophoresis** of PCR-amplified STR DNA samples, which statement accurately describes fragment migration?",
         options: [
           "Positively charged fragments migrate toward the negative cathode; larger pieces move farthest",
           "Negatively charged fragments migrate toward the positive anode; smaller pieces move farthest",
@@ -379,7 +379,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Helicase could no longer separate complementary hydrogen bonds ahead of a 3'→5' polymerase",
           "Removing the mismatched base would leave a 5'-monophosphate end with no triphosphate energy to extend",
-          "RNA primase would be unable to attach complementary uracil nucleotides onto a single-stranded template",
+          "DNA primase would be unable to attach complementary uracil nucleotides onto a single-stranded template",
           "Deoxyribose sugars lack a fifth carbon atom capable of forming covalent bonds along a backbone",
         ],
         answerIndex: 1,
@@ -460,7 +460,7 @@ export const mcqPapers: Paper[] = [
           "Think about the bulky kink formed on one strand that causes DNA polymerase to misread bases during replication.",
         ],
         explanation:
-          "UV light causes adjacent thymine bases on the same DNA strand to form abnormal covalent bonds (thymine dimers), distorting the double helix and causing replication errors if unrepaired. A frequent misconception is equating physical UV mutagenesis with epigenetic cytosine methylation, which does not alter DNA base structure.",
+          "UV light causes adjacent thymine bases on the same DNA strand to form abnormal covalent bonds (thymine dimers), distorting the double helix and causing replication errors if unrepaired. A frequent misconception is equating physical UV mutagenesis with epigenetic cytosine methylation, which does not change the DNA base sequence.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m1-q20",
@@ -693,7 +693,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m2-q01",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "State",
         guideRef: "mutations-division-cancer",
         strategy: "Cell-cycle phase sequence",
@@ -1139,7 +1139,7 @@ export const mcqPapers: Paper[] = [
           "Which enzyme copies the methylation pattern onto the new daughter strand to maintain cell identity?",
         ],
         explanation:
-          "Following semi-conservative replication, maintenance DNA methyltransferases recognize methylated cytosines on the parental template strand and add matching methyl tags to the newly synthesized daughter strand, maintaining hepatocyte identity across mitosis. Somatic cells never delete silent genes, and genome-wide reprogramming occurs in gametes/early embryos rather than mature liver mitosis.",
+          "Following semi-conservative replication, maintenance DNA methyltransferases recognize methylated cytosines on the parental template strand and add matching methyl tags to the newly synthesized daughter strand, maintaining hepatocyte identity across mitosis. Liver cells keep their silent genes, and genome-wide reprogramming occurs in gametes/early embryos rather than mature liver mitosis.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m2-q20",
@@ -1154,7 +1154,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Base substitutions convert the *agouti* exon into a premature stop codon across every body cell",
           "Reduced cytosine methylation opens euchromatin at the *agouti* locus, producing yellow obese mice",
-          "Increased cytosine methylation silences the *agouti* promoter, shifting offspring toward brown lean coats",
+          "Increased cytosine methylation silences the *agouti* promoter, shifting offspring toward brown coats and leaner bodies",
           "Histone deacetylation erases every paternal imprinted gene, arresting embryos before implantation",
         ],
         answerIndex: 2,
@@ -1476,11 +1476,11 @@ export const mcqPapers: Paper[] = [
           "Active pumping of water molecules against their gradient using ATP hydrolysis",
           "Net diffusion of dissolved solute particles from high to low solute concentration",
           "Passive movement of water from high solute concentration to low solute concentration",
-          "Passive net movement of water across a partially permeable membrane from higher to lower water potential",
+          "Passive net movement of water across a partially permeable membrane from lower to higher solute concentration",
         ],
         answerIndex: 3,
         hints: [
-          "Check three essentials: passive (no ATP), partially permeable membrane, and direction of water potential.",
+          "Check three essentials: passive (no ATP), partially permeable membrane, and net movement towards the side with more solute.",
         ],
         explanation:
           "Osmosis is the passive net diffusion of water across a partially permeable membrane from a region of higher (less negative) water potential (lower solute concentration) to a region of lower (more negative) water potential (higher solute concentration).",
@@ -1521,7 +1521,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Aquaporin channels seal permanently the instant water begins entering the central vacuole",
           "Active transport pumps water molecules back out faster than osmosis can bring them in",
-          "The rigid cellulose cell wall resists expansion and exerts an inward positive pressure potential",
+          "The rigid cellulose cell wall resists expansion and pushes back, so turgor pressure builds up",
           "Sucrose diffuses freely out through the plasma membrane until internal solute equals zero",
         ],
         answerIndex: 2,
@@ -1794,7 +1794,7 @@ export const mcqPapers: Paper[] = [
           "Think about how sensitive DNA packaging in nucleosomes is to structural changes in histones.",
         ],
         explanation:
-          "Mutations still occur randomly in histone genes, but because histone H4 plays an indispensable structural role in packaging eukaryotic DNA into nucleosomes, virtually any non-silent mutation is lethal or strongly deleterious and is purged by purifying (stabilizing) selection.",
+          "Mutations still occur randomly in histone genes, but because histone H4 plays an indispensable structural role in packaging eukaryotic DNA into nucleosomes, virtually any non-silent mutation is lethal or strongly deleterious and is purged by purifying (stabilizing) selection. The IB guide's second hypothesis, a slower mutation rate, may also play a part, but no gene is completely shielded from mutation.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m3-q15",
@@ -2272,7 +2272,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "DNA gyrase (topoisomerase), which cuts, relaxes, and rejoins the DNA backbone ahead of helicase",
           "DNA ligase, which hydrolyses phosphodiester bonds to unwind twisted supercoils behind the fork",
-          "RNA primase, which inserts flexible single-stranded RNA loops directly ahead of advancing helicase",
+          "DNA primase, which inserts flexible single-stranded RNA loops directly ahead of advancing helicase",
           "DNA polymerase I, which uses 3'→5' exonuclease digestion to remove supercoiled parental regions",
         ],
         answerIndex: 0,
@@ -2295,7 +2295,7 @@ export const mcqPapers: Paper[] = [
           "At a single DNA replication fork, why does synthesis of the **lagging strand** require many **RNA primers** whereas synthesis of the **leading strand** requires only one?",
         options: [
           "DNA polymerase I destroys leading primers once, whereas helicase destroys lagging primers continually",
-          "RNA primase binds preferentially to adenine-rich lagging templates while skipping leading templates",
+          "DNA primase binds preferentially to adenine-rich lagging templates while skipping leading templates",
           "Each newly exposed lagging segment grows away from the fork and needs its own primer to supply a 3'-OH",
           "The leading strand is built from ribonucleotides without primers, whereas only the lagging strand uses DNA",
         ],
@@ -2305,7 +2305,7 @@ export const mcqPapers: Paper[] = [
           "Every time helicase exposes a fresh stretch of lagging template, can DNA Pol III start a new Okazaki fragment from scratch?",
         ],
         explanation:
-          "Because DNA polymerase III only elongates from a free 3'-OH in the 5'→3' direction, the leading strand extends continuously toward the fork from one initial primer, whereas the lagging strand must repeatedly restart away from the fork as new Okazaki fragments—each initiated by its own RNA primer from RNA primase. Students sometimes mistakenly think the leading strand requires zero RNA primers.",
+          "Because DNA polymerase III only elongates from a free 3'-OH in the 5'→3' direction, the leading strand extends continuously toward the fork from one initial primer, whereas the lagging strand must repeatedly restart away from the fork as new Okazaki fragments—each initiated by its own RNA primer from DNA primase. Students sometimes mistakenly think the leading strand requires zero RNA primers.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m4-q05",
@@ -2431,7 +2431,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m4-q10",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Describe",
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Ribosome A → P → E site cycle",
@@ -2503,7 +2503,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m4-q13",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Distinguish",
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Free vs RER ribosome protein fates",
@@ -2599,7 +2599,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m4-q17",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Calculate",
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Meselson–Stahl strand conservation with N₀ > 1",
@@ -2681,7 +2681,7 @@ export const mcqPapers: Paper[] = [
           "It recruits Cas9 endonuclease and guide RNA to cut out the entire newly built Okazaki fragment",
           "It reverses its polymerase active site to extend the rest of the daughter strand in the 3'→5' direction",
           "It backs up to excise the mismatched base via 3'→5' exonuclease activity, then resumes 5'→3' synthesis",
-          "It leaves the mismatch untouched so RNA primase can overwrite it with uracil during prophase",
+          "It leaves the mismatch untouched so DNA primase can overwrite it with uracil during prophase",
         ],
         answerIndex: 2,
         hints: [
@@ -2818,7 +2818,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Pair mRNA codon with complementary tRNA anticodon using RNA bases (A↔U, C↔G)",
         question:
-          "During translation, a ribosome positions the mRNA codon `GCA` (encoding alanine) inside its decoding site. Which **tRNA anticodon** forms complementary hydrogen bonds with this codon?",
+          "During translation, a ribosome positions the mRNA codon `5'-GCA-3'` (encoding alanine) inside its decoding site. Which **tRNA anticodon**, written 3'→5' so that it lines up with the codon, forms complementary hydrogen bonds with it?",
         options: [
           "CGU",
           "CGT",
@@ -2827,9 +2827,9 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Anticodon bases on tRNA pair complementarily with mRNA codon bases using RNA base-pairing rules (G↔C, C↔G, A↔U). Thus G pairs with C, C pairs with G, and A pairs with U, giving the anticodon CGU (CGT is invalid because RNA contains uracil rather than thymine).",
+          "Anticodon bases on tRNA pair complementarily with mRNA codon bases using RNA base-pairing rules (G↔C, C↔G, A↔U). Thus G pairs with C, C pairs with G, and A pairs with U, giving the anticodon 3'-CGU-5' (CGT is invalid because RNA contains uracil rather than thymine). Written the other way round, 5'→3', the same anticodon would read UGC, so always check which direction a question asks for.",
         hints: [
-          "Apply RNA complementary base pairing (G↔C and A↔U) to the mRNA codon GCA.",
+          "Apply RNA complementary base pairing (G↔C and A↔U) to the mRNA codon GCA, base by base and in the same order: written 3'→5', the anticodon lines up with the 5'→3' codon.",
           "Eliminate any choice containing thymine (T), since tRNA is an RNA molecule.",
         ],
       },
@@ -2921,7 +2921,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m5-q01",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "mutations-division-cancer",
         strategy: "Interphase G₁ and G₂ roles",
@@ -3595,7 +3595,7 @@ export const mcqPapers: Paper[] = [
           "To keep water flowing passively from −2500 kPa seawater into root cells, how negative must root {{Ψ}} become?",
         ],
         explanation:
-          "Because osmosis is strictly passive (aquaporins never pump water with ATP), halophytes actively accumulate ions and organic solutes inside root vacuoles to make {{Ψ_s}} and total {{Ψ}} even more negative than −2500 kPa, preserving a downhill water potential gradient from seawater into the roots. Raising positive {{Ψ_p}} would instead push water *out* of the roots.",
+          "Because osmosis is strictly passive (aquaporins never pump water with ATP), halophytes actively pump ions into root vacuoles (and build up organic solutes in the cytoplasm) to make {{Ψ_s}} and total {{Ψ}} even more negative than −2500 kPa, preserving a downhill water potential gradient from seawater into the roots. Raising positive {{Ψ_p}} would instead push water *out* of the roots.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m6-q09",
@@ -3630,7 +3630,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "water-potential-osmosis",
         strategy: "Negative pressure potential arithmetic in xylem",
         question:
-          "Inside a transpiring conifer's xylem vessel, dilute sap has a solute potential {{Ψ_s = -80}} kPa while transpirational pull generates a negative pressure potential {{Ψ_p = -1420}} kPa. What is the total water potential (**Ψ**) of the xylem sap?",
+          "Inside a xylem vessel of a transpiring oak tree, dilute sap has a solute potential {{Ψ_s = -80}} kPa while transpirational pull generates a negative pressure potential {{Ψ_p = -1420}} kPa. What is the total water potential (**Ψ**) of the xylem sap?",
         options: [
           "−1340 kPa",
           "+1340 kPa",
@@ -3649,7 +3649,7 @@ export const mcqPapers: Paper[] = [
         id: "d1-d2-continuity-molecules-cells-m6-q11",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "dna-replication-protein-synthesis",
         strategy: "Reverse-transcribing mRNA to antisense DNA",
@@ -3783,17 +3783,17 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Do random mutations happen at totally different physical rates in spacers versus *HOX* genes, or does natural selection filter them differently?",
+          "Which mutations are more likely to be passed on for millions of years: those that damage a vital gene product, or those in a spacer with no known job?",
           "Recall how purifying selection preserves essential conserved genes such as histones, rRNA, and *HOX*.",
         ],
         explanation:
-          "Mutations arise randomly across the entire genome, but changes in indispensable sequences like rRNA and *HOX* genes almost always disrupt translation or embryonic body patterning and are removed by purifying selection; neutral mutations in non-coding spacers rarely impair fitness and therefore accumulate over time. Attributing conservation to selective proofreading or mutagen shielding is a common misconception.",
+          "Mutations arise randomly across the entire genome, but changes in indispensable sequences like rRNA and *HOX* genes almost always disrupt translation or embryonic body patterning and are removed by purifying selection; neutral mutations in non-coding spacers rarely impair fitness and therefore accumulate over time. The IB guide also gives a second hypothesis, that conserved sequences mutate at a slower rate, but proofreading is not reserved for vital genes and no gene is immune to mutagens.",
       },
       {
         id: "d1-d2-continuity-molecules-cells-m6-q17",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Calculate",
         guideRef: "water-potential-osmosis",
         strategy: "Linear x-intercept interpolation for osmolarity",

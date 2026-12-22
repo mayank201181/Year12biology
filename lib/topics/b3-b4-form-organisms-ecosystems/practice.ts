@@ -83,7 +83,7 @@ export const practice: TopicPractice = {
       id: "b3-b4-form-organisms-ecosystems-quiz-q04",
       kind: "short",
       difficulty: "core",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "transport-circulation-plants",
       question:
@@ -116,7 +116,7 @@ export const practice: TopicPractice = {
         "Thick muscular tunica media resisting peak left-ventricular systolic surges",
         "Fenestrated single-cell endothelium maximizing tissue ultrafiltration",
         "One-way semilunar pocket valves spaced along the wide venous lumen",
-        "Lignified spiral wall thickenings withstanding negative suction tension",
+        "Lignified spiral wall thickenings withstanding strong tension",
       ],
       answerIndex: 2,
       explanation:
@@ -259,7 +259,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b3-b4-form-organisms-ecosystems-p1",
-      title: "Paper 1B & 2 · SL Core — Gas Exchange, Vascular Transport & Ecology",
+      title: "Paper 1B & 2 · Core — Gas Exchange, Vascular Transport & Ecology [SL/HL]",
       level: "SL",
       questions: [
         {
@@ -304,23 +304,10 @@ export const practice: TopicPractice = {
             "Explain three structural features of mammalian alveoli that maximize the rate of passive gas exchange.",
           modelAnswer:
             "Millions of spherical alveoli create a vast cumulative surface area for diffusion. Their walls consist of a single layer of extremely flat type I pneumocytes fused tightly to capillary endothelium, minimizing the diffusion path to under 1 μm. Type II pneumocytes secrete amphipathic surfactant into the moist lining film, lowering water surface tension to prevent alveolar collapse while gases dissolve readily, and dense surrounding capillary perfusion paired with continuous ventilation preserves steep concentration gradients.",
-          markScheme: [
-            {
-              point: "Huge total surface area created by millions of tiny spherical sacs",
-              keywords: ["surface area", "millions"],
-            },
-            {
-              point: "Extremely short diffusion distance via single-cell-thick flat type I pneumocytes (and capillary wall)",
-              keywords: ["type i", "one cell thick", "short diffusion", "squamous", "minimizing the diffusion"],
-            },
-            {
-              point: "Moist surface with surfactant from type II pneumocytes preventing collapse, and/or dense capillary network maintaining steep concentration gradient",
-              keywords: ["surfactant", "type ii", "concentration gradient", "steep"],
-            },
-          ],
+          markScheme: [{"point":"Huge total surface area created by millions of tiny spherical sacs","keywords":["surface area","millions"]},{"point":"Very short diffusion distance: the alveolar wall (flat type I pneumocytes) and the capillary wall are each one cell thick","keywords":["type i","one cell thick","short diffusion","squamous","minimizing the diffusion"]},{"point":"Moist lining, so gases dissolve before they diffuse, with surfactant (from type II pneumocytes) to stop the alveoli collapsing","keywords":["surfactant","type ii","moist"]},{"point":"Dense network of capillaries around the alveoli, which keeps the concentration gradient steep","keywords":["capillary network","capillary perfusion","concentration gradient","steep"]}],
           hints: [
             "Map each structural feature directly onto Fick's diffusion factors: area, thickness, moisture, and gradient.",
-            "Name both Type I and Type II pneumocytes explicitly for full IB credit.",
+            "Any three features score. Naming type I (thin) and type II (surfactant-secreting) pneumocytes is HL precision, not needed for the marks.",
           ],
         },
         {
@@ -458,7 +445,7 @@ export const practice: TopicPractice = {
           question:
             "Explain how water is transported continuously from soil roots to the canopy of a tall tree inside xylem vessels.",
           modelAnswer:
-            "Evaporation of water from wet spongy mesophyll cell walls into leaf air spaces and diffusion out through stomata (transpiration) generates strong negative pressure (tension) at the top of xylem vessels. Polar water molecules form hydrogen bonds with one another (cohesion), holding an unbroken liquid column inside dead, hollow, continuous xylem vessels lacking end walls. Adhesion between water molecules and hydrophilic cellulose or lignin walls counters gravity, while tough spiral lignin thickenings prevent vessel walls from collapsing inward under negative tension.",
+            "Evaporation of water from wet spongy mesophyll cell walls into leaf air spaces and diffusion out through stomata (transpiration) generates strong negative pressure (tension) at the top of xylem vessels. Polar water molecules form hydrogen bonds with one another (cohesion), holding an unbroken liquid column inside dead, hollow, continuous xylem vessels lacking end walls. Adhesion between water molecules and the hydrophilic cellulose in the vessel walls counters gravity, while tough spiral lignin thickenings prevent vessel walls from collapsing inward under tension.",
           markScheme: [
             {
               point: "Evaporation / transpiration from mesophyll walls generates negative pressure (tension) pulling water upward",
@@ -480,7 +467,7 @@ export const practice: TopicPractice = {
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant transport mechanism described." },
             { band: "1–2", marks: [1, 2], descriptor: "Mentions transpiration or cohesion without linking tension, adhesion, or lignified vessel structure." },
-            { band: "3–4", marks: [3, 4], descriptor: "Coherently explains transpiration-driven negative tension, hydrogen-bond cohesion, wall adhesion, and dead lignified xylem vessel anatomy." },
+            { band: "3–4", marks: [3, 4], descriptor: "Coherently explains transpiration-driven tension (negative pressure), hydrogen-bond cohesion, wall adhesion, and dead lignified xylem vessel anatomy." },
           ],
           hints: [
             "Connect the driving force in the leaf (evaporation/tension) to the two intermolecular forces inside the xylem column.",
@@ -491,7 +478,7 @@ export const practice: TopicPractice = {
           id: "b3-b4-form-organisms-ecosystems-p1-q08",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "transport-circulation-plants",
           question:
@@ -528,7 +515,7 @@ export const practice: TopicPractice = {
           question:
             "Compare and contrast the structural adaptations of mammalian arteries, capillaries, and veins in relation to blood pressure and function.",
           modelAnswer:
-            "All three vessels share an inner endothelial lining that minimizes friction with flowing blood. Arteries withstand high pulsatile pressure leaving the heart via a narrow lumen and a thick tunica media rich in smooth muscle and elastic fibres that stretch and recoil to sustain diastolic flow. Veins return low-pressure blood through a wide lumen with thin muscular walls and one-way semilunar pocket valves preventing backflow. Capillaries specialize in rapid tissue exchange using microscopic lumens and one-cell-thick fenestrated endothelium with no muscle layer to shorten diffusion distance.",
+            "All three vessels share an inner endothelial lining that minimizes friction with flowing blood. Arteries withstand high pulsatile pressure leaving the heart via a narrow lumen and a thick tunica media rich in smooth muscle and elastic fibres that stretch and recoil to sustain diastolic flow. Veins return low-pressure blood through a wide lumen with thin muscular walls and one-way semilunar pocket valves preventing backflow. Capillaries specialize in rapid tissue exchange using microscopic lumens and one-cell-thick endothelium (with pores, or fenestrations, in some tissues) and no muscle layer to shorten diffusion distance.",
           markScheme: [
             {
               point: "Similarity: all lined internally by smooth endothelium (or transport blood in closed vascular network)",
@@ -543,14 +530,14 @@ export const practice: TopicPractice = {
               keywords: ["valve", "backflow", "wide lumen"],
             },
             {
-              point: "Capillaries: one-cell-thick wall with fenestrations/pores for short diffusion distance and exchange",
+              point: "Capillaries: one-cell-thick wall (some also have fenestrations/pores) giving a short diffusion distance for exchange",
               keywords: ["one-cell-thick", "one cell thick", "fenestration", "diffusion distance"],
             },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate structural-functional comparison." },
             { band: "1–2", marks: [1, 2], descriptor: "Describes wall thickness or valves for one or two vessel types without linking to pressure/exchange." },
-            { band: "3–4", marks: [3, 4], descriptor: "Provides a similarity plus clear structure–function contrasts covering arteries (elastic recoil), veins (wide lumen/valves), and capillaries (one-cell-thick fenestrated exchange)." },
+            { band: "3–4", marks: [3, 4], descriptor: "Provides a similarity plus clear structure–function contrasts covering arteries (elastic recoil), veins (wide lumen/valves), and capillaries (one-cell-thick exchange walls)." },
           ],
           hints: [
             "Include one shared feature (like endothelium) before contrasting arteries, veins, and capillaries.",
@@ -561,7 +548,7 @@ export const practice: TopicPractice = {
           id: "b3-b4-form-organisms-ecosystems-p1-q10",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Explain",
           guideRef: "transport-circulation-plants",
           marks: 3,
@@ -620,25 +607,8 @@ export const practice: TopicPractice = {
           question:
             "Explain four adaptations that reduce water loss or enhance water storage in xerophytic plants inhabiting hot deserts or dry coastal sand dunes.",
           modelAnswer:
-            "A thick waxy cuticle covers the epidermis as a hydrophobic barrier minimizing cuticular evaporation. Rolled leaves with sunken stomatal pits and dense epidermal hairs (trichomes) trap a still humid boundary layer around stomata, flattening the water-vapour concentration gradient. Reducing leaves to sharp spines slashes transpiring surface area while deterring herbivores, whereas fleshy succulent stems store water reserves. Many desert succulents also use CAM photosynthesis, opening stomata only during cool humid nights to fix CO₂ and keeping them shut under scorching daytime heat.",
-          markScheme: [
-            {
-              point: "Thick waxy cuticle providing a hydrophobic waterproof barrier reducing cuticular water loss",
-              keywords: ["waxy cuticle", "hydrophobic", "cuticular"],
-            },
-            {
-              point: "Rolled leaves, sunken stomata, or trichomes trapping humid air to reduce water-vapour diffusion gradient",
-              keywords: ["humid", "boundary layer", "sunken", "trichome", "rolled"],
-            },
-            {
-              point: "Reduced leaf surface area (spines/needles) and/or fleshy succulent tissues storing water",
-              keywords: ["spine", "succulent", "surface area"],
-            },
-            {
-              point: "CAM stomatal timing (opening at night, closing by day) or extensive shallow/deep root systems",
-              keywords: ["cam", "night", "deep root", "shallow root"],
-            },
-          ],
+            "A thick waxy cuticle covers the epidermis as a hydrophobic barrier minimizing cuticular evaporation. Rolled leaves with sunken stomatal pits and dense epidermal hairs (trichomes) trap a still humid boundary layer around stomata, flattening the water-vapour concentration gradient. Reducing leaves to sharp spines slashes transpiring surface area while deterring herbivores, whereas fleshy succulent stems store water reserves. Many desert succulents also use CAM photosynthesis, opening stomata only during cool humid nights to fix CO₂ and keeping them shut under scorching daytime heat. Very deep roots, or wide shallow ones, also take up what little water there is.",
+          markScheme: [{"point":"Thick waxy cuticle: a waterproof layer, so less water evaporates through the epidermis","keywords":["waxy cuticle","hydrophobic","cuticular"]},{"point":"Rolled leaves: trap humid air next to the stomata, so the water-vapour gradient is smaller","keywords":["rolled"]},{"point":"Stomata sunken in pits: trap humid air, so the water-vapour gradient is smaller","keywords":["sunken"]},{"point":"Epidermal hairs (trichomes): trap humid air, so the water-vapour gradient is smaller","keywords":["trichome","hairs"]},{"point":"Leaves reduced to spines or needles: less surface area for transpiration","keywords":["spine","needle","surface area"]},{"point":"Succulent stems or leaves: store water","keywords":["succulent","store water"]},{"point":"CAM photosynthesis: stomata open in the cool, humid night and stay shut by day","keywords":["cam","night"]},{"point":"Very deep roots, or wide shallow roots: take up scarce water","keywords":["deep root","shallow root"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid xerophytic adaptations explained." },
             { band: "1–2", marks: [1, 2], descriptor: "Lists 1–2 structural traits without linking them to water-vapour gradients or evaporation." },
@@ -686,20 +656,7 @@ export const practice: TopicPractice = {
             "Outline three abiotic factors that limit the global geographical distribution of reef-building corals, linking each factor to coral biology.",
           modelAnswer:
             "Corals require shallow, clear, low-turbidity water so sufficient sunlight penetrates to power photosynthesis in their mutualistic intracellular zooxanthellae algae. They require warm tropical sea temperatures between roughly 20 °C and 28 °C because excessive heat causes coral bleaching (expulsion of symbionts) while cold slows calcification. Finally, they depend on alkaline seawater (pH ~8.1–8.4) and stable salinity (32–42‰) so ample carbonate ions are available to precipitate calcium carbonate (CaCO₃) skeletons without osmotic stress.",
-          markScheme: [
-            {
-              point: "Shallow, clear water / high light intensity required for photosynthetic zooxanthellae symbionts",
-              keywords: ["zooxanthellae", "light", "photosynthe", "shallow", "clear"],
-            },
-            {
-              point: "Narrow warm temperature range (~20–28 °C); excess heat triggers bleaching / loss of symbionts",
-              keywords: ["20", "28", "bleaching", "temperature", "warm"],
-            },
-            {
-              point: "Alkaline pH (~8.1–8.4) for CaCO₃ skeleton calcification and/or narrow salinity preventing osmotic damage",
-              keywords: ["alkaline", "carbonate", "caco", "salinity", "calcification"],
-            },
-          ],
+          markScheme: [{"point":"Shallow depth: enough light reaches the zooxanthellae for photosynthesis","keywords":["shallow","zooxanthellae"]},{"point":"Clear water (low turbidity): light gets through to the zooxanthellae","keywords":["clear","turbid"]},{"point":"Warm, narrow temperature range (about 20–28 °C): too hot causes bleaching (loss of zooxanthellae), too cold slows calcification","keywords":["20","28","bleaching","temperature","warm"]},{"point":"Alkaline pH (about 8.1–8.4): carbonate ions are available to build CaCO₃ skeletons","keywords":["alkaline","carbonate","caco","calcification"]},{"point":"Stable salinity (about 32–42‰): avoids osmotic stress","keywords":["salinity","osmotic"]}],
           hints: [
             "Think about light/depth, temperature, pH, and salinity on tropical reefs.",
             "Tie light directly to zooxanthellae and pH directly to CaCO₃ skeleton deposition.",
@@ -805,7 +762,7 @@ export const practice: TopicPractice = {
               keywords: ["carbonic anhydrase", "carbonic acid", "h+", "lower", "ph"],
             },
             {
-              point: "H⁺ binding alters haemoglobin conformation, reducing its affinity for O₂",
+              point: "H⁺ (or CO₂) binding to haemoglobin alters its conformation, reducing its affinity for O₂",
               keywords: ["affinity", "conformation", "shape"],
             },
             {
@@ -968,10 +925,10 @@ export const practice: TopicPractice = {
           question:
             "Explain how interstitial tissue fluid is generated from blood at a capillary bed and how the fluid is returned to the bloodstream.",
           modelAnswer:
-            "At the arteriolar end of a capillary, blood hydrostatic pressure generated by ventricular pumping exceeds plasma oncotic (colloid osmotic) pressure, driving ultrafiltration of water, glucose, amino acids, and dissolved gases out through endothelial fenestrations while large plasma proteins like albumin and red blood cells remain inside. Friction along the narrow capillary lowers hydrostatic pressure so that at the venular end hydrostatic pressure falls below constant oncotic pressure; roughly 90% of the water therefore returns into the capillary by osmosis. The remaining ~10% of excess fluid and any leaked proteins drain into blind-ended lymphatic capillaries, travel as lymph through valved lymph vessels, and re-enter venous blood near the vena cava.",
+            "At the arteriolar end of a capillary, blood hydrostatic pressure generated by ventricular pumping exceeds plasma oncotic (colloid osmotic) pressure, driving ultrafiltration of water, glucose, amino acids, and dissolved gases out through gaps and pores in the capillary wall while large plasma proteins like albumin and red blood cells remain inside. Friction along the narrow capillary lowers hydrostatic pressure so that at the venular end hydrostatic pressure falls below constant oncotic pressure; roughly 90% of the water therefore returns into the capillary by osmosis. The remaining ~10% of excess fluid and any leaked proteins drain into blind-ended lymphatic capillaries, travel as lymph through valved lymph vessels, and re-enter venous blood at the subclavian veins, close to the heart.",
           markScheme: [
             {
-              point: "Arteriolar end: hydrostatic pressure exceeds oncotic pressure, forcing water and small solutes out through fenestrations",
+              point: "Arteriolar end: hydrostatic pressure exceeds oncotic pressure, forcing water and small solutes out through gaps/pores in the capillary wall",
               keywords: ["arteriolar", "hydrostatic", "ultrafiltration", "fenestration"],
             },
             {
@@ -1164,15 +1121,15 @@ export const practice: TopicPractice = {
             "Smooth articular (hyaline) cartilage caps bone ends to absorb compressive shock and reduce bone-on-bone friction, while the synovial membrane secretes lubricating synovial fluid that also nourishes cartilage. Tough fibrous ligaments connect bone to bone across the joint capsule to stabilize alignment and prevent dislocation, whereas inelastic collagen tendons anchor muscle to bone to transfer force cleanly. Because contracting muscle fibres can only exert pulling tension and cannot actively push themselves longer, skeletal muscles must act in antagonistic pairs (such as biceps flexing and triceps extending the elbow) so contraction of one muscle stretches its relaxed partner back out.",
           markScheme: [
             {
-              point: "Articular/hyaline cartilage reduces friction and absorbs shock",
+              point: "One named tissue with its role: articular (hyaline) cartilage reduces friction and absorbs shock / synovial membrane secretes lubricating synovial fluid / ligaments join bone to bone and stabilize the joint / tendons join muscle to bone and transmit the pull",
               keywords: ["cartilage", "friction", "shock"],
             },
             {
-              point: "Synovial membrane secretes lubricating synovial fluid (or tendons attach muscle to bone transmitting pulling force)",
+              point: "A second, different tissue with its role: cartilage / synovial membrane (synovial fluid) / ligaments / tendons",
               keywords: ["synovial fluid", "lubricat", "tendon"],
             },
             {
-              point: "Ligaments connect bone to bone stabilizing the joint / limiting excess motion",
+              point: "A third, different tissue with its role: cartilage / synovial membrane (synovial fluid) / ligaments / tendons",
               keywords: ["ligament", "bone to bone", "dislocation"],
             },
             {
@@ -1199,7 +1156,7 @@ export const practice: TopicPractice = {
           guideRef: "muscle-motility-hl",
           question:
             "State the name of the giant elastic sarcomere protein that tethers thick myosin filaments to the Z-lines and prevents mechanical overstretching.",
-          answer: { type: "text", accept: ["titin"], display: "titin" },
+          answer: { type: "text", accept: ["titin","titin protein","the protein titin","connectin"], display: "titin" },
           solution: [
             "**Titin** anchors thick myosin filaments to Z-discs, keeps myosin centred, prevents overstretching, and provides elastic recoil.",
           ],
@@ -1457,7 +1414,7 @@ export const practice: TopicPractice = {
       ],
       hints: [
         "Include one explicit similarity before marching through all five contrasting dimensions.",
-        "Use crisp opposing pairs: dead vs living, negative tension vs positive hydrostatic, unidirectional vs bidirectional, passive vs ATP-dependent.",
+        "Use crisp opposing pairs: dead vs living, tension (negative pressure) vs positive hydrostatic pressure, unidirectional vs bidirectional, passive vs ATP-dependent.",
       ],
     },
     {
@@ -1498,7 +1455,7 @@ export const practice: TopicPractice = {
       guideRef: "muscle-motility-hl",
       marks: 6,
       question:
-        "Analyse why (i) post-mortem ATP depletion (**rigor mortis**) and (ii) a drug that blocks sarcoplasmic-reticulum **{{Ca^(2+)}}-ATPase** pumps both prevent skeletal muscle relaxation, yet stall the cross-bridge cycle via distinct biochemical mechanisms.",
+        "Analyse why (i) post-mortem ATP depletion (**rigor mortis**) and (ii) a drug that blocks sarcoplasmic-reticulum **{{Ca^(2+)}}-ATPase** pumps both prevent skeletal muscle relaxation, but through distinct biochemical mechanisms.",
       modelAnswer:
         "Normal relaxation requires both detachment of myosin heads from actin (driven by fresh ATP binding) and active removal of sarcoplasmic Ca²⁺ back into the sarcoplasmic reticulum so tropomyosin can re-cover actin's binding sites. During post-mortem rigor mortis, aerobic respiration stops and intracellular ATP drops to zero; Ca²⁺ leaks passively out of the degenerating SR, exposing actin sites so myosin heads bind, but with no ATP available to bind myosin, the actomyosin cross-bridges cannot detach and freeze statically without further cycling or power strokes. Conversely, when a selective toxin blocks SR Ca²⁺-ATPase pumps inside a living, respiring fibre, ATP remains plentiful in the sarcoplasm so cross-bridges still bind, pivot, detach, and re-cock rapidly; however, because cytosolic Ca²⁺ cannot be pumped back into the SR, Ca²⁺ stays bound to troponin and tropomyosin cannot move back to block actin, producing continuous active cycling (tetanic spasm/contracture) rather than static ATP-starved locking.",
       markScheme: [

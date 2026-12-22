@@ -7,7 +7,7 @@ export const guide: TopicGuide = {
   icon: "⚡",
   level: "SL",
   summary:
-    "How enzymes lower activation energy to steer metabolism, how respiration and photosynthesis transfer chemical energy through ATP and chemiosmosis, how chemical signals reprogram cells [HL], and how neurons fire all-or-nothing action potentials across synapses.",
+    "How enzymes lower activation energy to steer metabolism, how respiration and photosynthesis transfer chemical energy through ATP and chemiosmosis, how chemical signals reprogram cells [HL], and how neurons fire all-or-nothing action potentials and pass signals across synapses.",
   intro:
     "Living cells are not static bags of molecules — they are tightly coordinated chemical and electrical networks. Every second, globular enzymes accelerate thousands of anabolic and catabolic reactions by millions of times without altering overall energy change. Mitochondria and chloroplasts harvest energy from carbon compounds and sunlight to phosphorylate ADP into ATP, while receptor proteins and excitable neuron membranes convert extracellular cues into rapid cellular and behavioural responses. In Theme C (Levels 1–2), you will connect molecular structure directly to reaction kinetics, bioenergetics, cell signaling [HL], and neural impulse transmission.",
   guide: [
@@ -20,7 +20,7 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Sucrose dissolved in sterile water at 37 °C can sit on a lab bench for years without noticeably breaking down into glucose and fructose, even though hydrolysis releases free energy. Yet the moment you add a trace of the enzyme sucrase, the same solution hydrolyses within seconds. Why does a thermodynamically favourable reaction stall without an enzyme, and why does heating the enzyme to 80 °C permanently stop catalysis?",
+          "Sucrose dissolved in sterile water at 37 °C can sit on a lab bench for years without noticeably breaking down into glucose and fructose, even though hydrolysis releases free energy. Yet the moment you add a trace of the enzyme sucrase, the sucrose starts to hydrolyse within seconds. Why does a thermodynamically favourable reaction stall without an enzyme, and why does heating the enzyme to 80 °C permanently stop catalysis?",
         idea:
           "Every chemical reaction must first pass through an unstable **transition state** whose energy barrier is the **activation energy** ({{E_a}}). At 37 °C, almost no sucrose molecules have enough kinetic energy to cross that barrier spontaneously. Sucrase binds sucrose at its complementary **active site**, straining glycosidic bonds and stabilising the transition state so {{E_a}} drops dramatically — without changing the net energy difference ({{ΔG}}) between reactants and products. Heating to 80 °C disrupts the weak hydrogen, ionic, and hydrophobic bonds maintaining sucrase's 3D tertiary structure, **denaturing** the active site permanently.",
       },
@@ -62,15 +62,15 @@ Enzymes are **globular proteins** (plus rare catalytic RNAs called ribozymes) wi
   <!-- Ea arrows -->
   <line x1="155" y1="145" x2="155" y2="57" stroke="#c2410c" stroke-width="1.5"/>
   <polygon points="155,55 151,63 159,63" fill="#c2410c"/>
-  <text x="163" y="75" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#c2410c">Ea (uncatalysed)</text>
+  <text x="190" y="67" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#c2410c">Ea (uncatalysed)</text>
   <line x1="138" y1="145" x2="138" y2="107" stroke="#16a34a" stroke-width="1.5"/>
   <polygon points="138,105 134,113 142,113" fill="#16a34a"/>
-  <text x="72" y="102" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Ea (enzyme)</text>
+  <text x="118" y="160" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">Ea (enzyme)</text>
   <!-- Delta G arrow -->
   <line x1="255" y1="146" x2="255" y2="198" stroke="#0369a1" stroke-width="1.6"/>
   <polygon points="255,200 251,192 259,192" fill="#0369a1"/>
   <text x="262" y="177" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">ΔG</text>
-  <text x="60" y="138" font-family="system-ui,sans-serif" font-size="10" fill="#334155">Reactants</text>
+  <text x="54" y="160" font-family="system-ui,sans-serif" font-size="10" fill="#334155">Reactants</text>
   <text x="228" y="214" font-family="system-ui,sans-serif" font-size="10" fill="#334155">Products</text>
 
   <!-- Divider -->
@@ -94,12 +94,13 @@ Enzymes are **globular proteins** (plus rare catalytic RNAs called ribozymes) wi
   <!-- Non-competitive inhibitor curve -->
   <path d="M 360 225 C 380 175, 420 148, 485 142 C 535 140, 580 140, 612 140" fill="none" stroke="#c2410c" stroke-width="2.5"/>
   <!-- Labels -->
-  <text x="412" y="88" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">No inhibitor</text>
-  <text x="475" y="112" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">Competitive</text>
+  <text x="366" y="82" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">No</text>
+  <text x="366" y="95" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#15803d">inhibitor</text>
+  <text x="486" y="112" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">Competitive</text>
   <text x="485" y="164" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#c2410c">Non-competitive</text>
 </svg>`,
       diagramCaption:
-        "Left: enzymes lower activation energy (Ea) without altering free-energy change (ΔG). Right [HL]: competitive inhibitors raise apparent Km but reach the same Vmax at high [S], whereas non-competitive inhibitors lower Vmax permanently.",
+        "Left: enzymes lower activation energy (Ea) without altering free-energy change (ΔG). Right [HL]: competitive inhibitors raise apparent Km but reach the same Vmax at high [S], whereas non-competitive inhibitors lower Vmax, however high [S] is.",
       workedExamples: [
         {
           title: "Initial Reaction Rate & Percentage Inhibition [SL/HL]",
@@ -160,9 +161,9 @@ Enzymes are **globular proteins** (plus rare catalytic RNAs called ribozymes) wi
       level: "SL",
       discovery: {
         problem:
-          "Burning one mole of glucose in a calorimeter releases 2870 kJ of heat in a single violent flash, which would cook any cell instantly. Conversely, a living leaf captures diffuse sunlight and builds glucose from atmospheric CO₂ at room temperature. How do cells break glucose down in controlled steps — and run the reverse chemistry in sunlight — without losing all energy as heat?",
+          "Burning one mole of glucose in a calorimeter releases about 2800 kJ of heat in a single violent flash, which would cook any cell instantly. Conversely, a living leaf captures diffuse sunlight and builds glucose from atmospheric CO₂ at room temperature. How do cells break glucose down in controlled steps — and run the reverse chemistry in sunlight — without losing all energy as heat?",
         idea:
-          "Cells couple oxidation and light absorption to **proton gradients** across folded internal membranes (mitochondrial **cristae** and chloroplast **thylakoids**). Instead of releasing 2870 kJ at once, electron transport chains pump {{H^+}} ions into a tiny compartment; as protons flow back down their electrochemical gradient through **ATP synthase** (**chemiosmosis**), energy is packaged into usable **ATP** packets (~30.5 kJ mol⁻¹ each).",
+          "Cells couple oxidation and light absorption to **proton gradients** across folded internal membranes (mitochondrial **cristae** and chloroplast **thylakoids**). Instead of releasing all this energy at once, electron transport chains pump {{H^+}} ions into a tiny compartment; as protons flow back down their electrochemical gradient through **ATP synthase** (**chemiosmosis**), energy is packaged into usable **ATP** packets (~30.5 kJ mol⁻¹ each).",
       },
       body: `### ATP: The Universal Energy Currency
 **Adenosine triphosphate (ATP)** consists of adenine, ribose, and three phosphate groups. Hydrolysis of the terminal phosphate bond ({{ATP + H_2O -> ADP + P_i}}) releases immediate free energy to power active transport (e.g., {{Na^+/K^+}} pump), anabolic macromolecule synthesis, and mechanical movement (e.g., myosin cross-bridges). Because ATP is water-soluble, diffuses rapidly within cells, and is continuously regenerated by **phosphorylation** of ADP, cells turn over their own mass in ATP every day.
@@ -173,7 +174,7 @@ Enzymes are **globular proteins** (plus rare catalytic RNAs called ribozymes) wi
   {{C_6H_12O_6 + 6O_2 -> 6CO_2 + 6H_2O}} (+ ATP + heat).
 - **Anaerobic respiration** (no {{O_2}}, cytosol only, fast but low yield = **2 net ATP** per glucose via glycolysis; restores {{NAD^+}} so glycolysis continues):
   - **Mammals (skeletal muscle):** glucose → **2 lactate** (lactic acid), **no {{CO_2}} released**.
-  - **Yeast & plants:** glucose → **2 ethanol + 2 {{CO_2}}** (used in bread-making and brewing).
+  - **Yeast & plants [HL]:** glucose → **2 ethanol + 2 {{CO_2}}** (used in bread-making and brewing).
 - **Respirometers** measure aerobic respiration rate by enclosing germinating seeds or invertebrates with **potassium hydroxide (KOH)** or soda lime to absorb all respired {{CO_2}}. Any inward movement of the manometer liquid therefore equals the volume of **{{O_2}} consumed**, controlled against a glass-bead thermobarometer for temperature/pressure fluctuations.
 
 ### [HL] Stages of Aerobic Respiration & Substrates
@@ -181,12 +182,12 @@ Enzymes are **globular proteins** (plus rare catalytic RNAs called ribozymes) wi
 2. **Link reaction (mitochondrial matrix):** Each pyruvate (3C) undergoes oxidative decarboxylation → **acetyl-CoA (2C) + 1 {{CO_2}} + 1 NADH** (so **2 {{CO_2}}, 2 NADH, 2 acetyl-CoA** per glucose).
 3. **Krebs cycle (mitochondrial matrix):** Each acetyl-CoA (2C) combines with **oxaloacetate (4C)** to form **citrate (6C)**, then undergoes two decarboxylations and four oxidations back to oxaloacetate. Per turn: **2 {{CO_2}}, 3 NADH, 1 {{FADH_2}}, 1 ATP** (so **4 {{CO_2}}, 6 NADH, 2 {{FADH_2}}, 2 ATP** per glucose).
 4. **Electron transport chain & chemiosmosis (inner mitochondrial membrane / cristae):** NADH and {{FADH_2}} donate high-energy electrons to membrane carriers. Energy released as electrons pass down the chain pumps **{{H^+}}** from the matrix into the tiny **intermembrane space**, building a steep proton-motive force. Protons diffuse back into the matrix through **ATP synthase**, driving **oxidative phosphorylation** of ADP → ATP. **Oxygen** acts as the **terminal electron acceptor** ({{1/2 O_2 + 2e^- + 2H^+ -> H_2O}}). Without {{O_2}}, the ETC backs up, NADH cannot be re-oxidised, and both the link reaction and Krebs cycle stall.
-- **Lipids vs carbohydrates:** Fatty acids undergo β-oxidation into numerous 2C acetyl-CoA units and have far more C–H bonds per gram, yielding **~2× more energy per gram** than carbohydrates, but require strictly **aerobic** oxidation.
+- **Lipids vs carbohydrates:** Fatty acids undergo β-oxidation into numerous 2C acetyl-CoA units and have far more C–H bonds per gram, yielding **about twice as much energy per gram** as carbohydrates, but require strictly **aerobic** oxidation.
 
 ### Photosynthesis (SL)
 Photosynthesis converts light energy into chemical energy stored in carbon compounds ({{6CO_2 + 6H_2O -> C_6H_12O_6 + 6O_2}}).
 - **Photosynthetic pigments & chromatography:** Chlorophyll a and chlorophyll b absorb mainly **blue (~430–450 nm)** and **red (~650–680 nm)** wavelengths while reflecting green (~550 nm); the accessory carotenoids (carotenes and xanthophylls) absorb blue to blue-green light and reflect yellow–orange. Thin-layer/paper chromatography separates pigments by solubility and affinity for the stationary phase, quantified by the retention factor: {{R_f = d_pigment / d_solvent}}.
-- **Absorption vs action spectrum:** The **absorption spectrum** plots % light absorbed by each pigment against wavelength; the **action spectrum** plots overall rate of photosynthesis against wavelength. Their close match proves that absorbed wavelengths drive photosynthesis, while accessory pigments broaden the action spectrum across blue-green wavelengths.
+- **Absorption vs action spectrum:** The **absorption spectrum** plots % light absorbed by each pigment against wavelength; the **action spectrum** plots overall rate of photosynthesis against wavelength. Their close match is strong evidence that the absorbed wavelengths drive photosynthesis, while accessory pigments broaden the action spectrum across blue-green wavelengths.
 - **Limiting factors & FACE experiments:** Light intensity, {{CO_2}} concentration, and temperature each limit photosynthesis when in shortest supply (creating characteristic plateau curves, or a bell-shaped optimum curve for temperature due to enzyme denaturation). **Free-Air {{CO_2}} Enrichment (FACE)** rings pump elevated {{CO_2}} into open forest or crop plots to test long-term ecosystem photosynthesis and carbon sequestration under realistic field conditions.
 
 ### [HL] Light-Dependent Reactions & Calvin Cycle
@@ -198,85 +199,56 @@ Photosynthesis converts light energy into chemical energy stored in carbon compo
   1. **Carbon fixation:** **RuBisCO** catalyses fixation of {{CO_2}} (1C) onto **RuBP (5C)**, forming an unstable 6C intermediate that immediately splits into **2 glycerate 3-phosphate (GP, 3C)**.
   2. **Reduction:** Each GP is reduced to **triose phosphate (TP, 3C)** using **ATP** and **NADPH** from the light-dependent reactions (per 3 {{CO_2}} fixed → 6 GP → 6 TP using **6 ATP** and **6 NADPH**).
   3. **Export & regeneration:** Out of every **6 TP** formed (per 3 {{CO_2}}), **1 TP** exits to synthesize glucose (2 TP = 1 glucose, so 1 glucose requires **6 {{CO_2}}, 18 ATP, 12 NADPH**), while **5 TP (15C)** are rearranged using **3 ATP** to regenerate **3 RuBP (15C)**.`,
-      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Dual diagram comparing mitochondrial chemiosmosis across the inner membrane and the chloroplast Calvin cycle in the stroma">
+      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Two diagrams. A: in mitochondrial chemiosmosis the electron transport chain pumps hydrogen ions from the matrix up into the intermembrane space, and they flow back down through ATP synthase. B: the Calvin cycle runs clockwise from RuBP to GP to triose phosphate and back to RuBP.">
   <rect x="0" y="0" width="640" height="280" fill="#ffffff" rx="8"/>
   <!-- LEFT PANEL: Mitochondrial Chemiosmosis -->
   <text x="160" y="22" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#112416" text-anchor="middle">A. Mitochondrial Chemiosmosis [HL]</text>
-  <!-- Intermembrane space -->
+  <!-- Compartments first, so nothing drawn later is hidden by them -->
   <rect x="18" y="34" width="284" height="58" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2" rx="6"/>
-  <text x="160" y="51" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">Intermembrane Space (High [H⁺], low pH)</text>
-  <text x="80" y="76" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b45309">H⁺   H⁺   H⁺</text>
-  <text x="200" y="76" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b45309">H⁺   H⁺</text>
-  <!-- Inner membrane -->
-  <rect x="18" y="92" width="284" height="52" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
-  <text x="30" y="122" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#334155">Crista</text>
-  <!-- ETC complexes -->
-  <rect x="75" y="86" width="32" height="64" fill="#0284c7" rx="6"/>
-  <text x="91" y="121" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">I</text>
-  <rect x="122" y="86" width="32" height="64" fill="#0284c7" rx="6"/>
-  <text x="138" y="121" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">III</text>
-  <rect x="169" y="86" width="32" height="64" fill="#0284c7" rx="6"/>
-  <text x="185" y="121" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">IV</text>
-  <!-- Electron flow arrow -->
-  <path d="M 91 108 L 138 108 L 185 108" fill="none" stroke="#fde047" stroke-width="2.2" stroke-dasharray="4 2"/>
-  <text x="138" y="102" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#fef08a" text-anchor="middle">e⁻ flow</text>
-  <!-- ATP synthase -->
-  <rect x="234" y="84" width="48" height="68" fill="#16a34a" rx="10"/>
-  <text x="258" y="114" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">ATP</text>
-  <text x="258" y="126" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">Synthase</text>
-  <!-- H+ pump up arrows -->
-  <line x1="91" y1="158" x2="91" y2="78" stroke="#c2410c" stroke-width="1.8"/>
-  <polygon points="91,75 87,83 95,83" fill="#c2410c"/>
-  <line x1="185" y1="158" x2="185" y2="78" stroke="#c2410c" stroke-width="1.8"/>
-  <polygon points="185,75 181,83 189,83" fill="#c2410c"/>
-  <!-- H+ flow down ATP synthase -->
-  <line x1="258" y1="74" x2="258" y2="168" stroke="#15803d" stroke-width="2.4"/>
-  <polygon points="258,172 253,163 263,163" fill="#15803d"/>
-  <!-- Matrix -->
   <rect x="18" y="144" width="284" height="118" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2" rx="6"/>
+  <rect x="18" y="92" width="284" height="52" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="160" y="49" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">Intermembrane Space (High [H⁺], low pH)</text>
   <text x="160" y="252" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle">Mitochondrial Matrix (Low [H⁺])</text>
-  <text x="68" y="178" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">NADH → NAD⁺</text>
-  <text x="68" y="192" font-family="system-ui,sans-serif" font-size="9.5" fill="#0369a1" text-anchor="middle">+ H⁺ + 2e⁻</text>
-  <text x="168" y="182" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#c2410c" text-anchor="middle">½O₂ + 2H⁺ + 2e⁻</text>
-  <text x="168" y="196" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#c2410c" text-anchor="middle">→ H₂O</text>
-  <text x="256" y="192" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">ADP + Pi</text>
-  <text x="256" y="206" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800" fill="#15803d" text-anchor="middle">→ ATP</text>
-
-  <!-- Divider -->
+  <text x="24" y="122" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#334155">Crista</text>
+  <!-- Electron transport chain -->
+  <rect x="66" y="86" width="38" height="64" fill="#0284c7" rx="6"/>
+  <text x="76" y="112" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">I</text>
+  <rect x="114" y="86" width="38" height="64" fill="#0284c7" rx="6"/>
+  <text x="127" y="112" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">III</text>
+  <rect x="162" y="86" width="38" height="64" fill="#0284c7" rx="6"/>
+  <text x="175" y="112" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">IV</text>
+  <path d="M 72 132 L 182 132" fill="none" stroke="#fde047" stroke-width="2.2" stroke-dasharray="4 2"/><polygon points="188,132 180,128 180,136" fill="#fde047"/>
+  <text x="118" y="161" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#854d0e" text-anchor="middle">e⁻ flow</text>
+  <!-- H+ pumped up, matrix to intermembrane space -->
+  <line x1="94" y1="162" x2="94" y2="68" stroke="#c2410c" stroke-width="1.8"/><polygon points="94,62 90,70 98,70" fill="#c2410c"/><text x="80" y="75" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">H⁺</text>
+  <line x1="143" y1="162" x2="143" y2="68" stroke="#c2410c" stroke-width="1.8"/><polygon points="143,62 139,70 147,70" fill="#c2410c"/><text x="129" y="75" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">H⁺</text>
+  <line x1="192" y1="162" x2="192" y2="68" stroke="#c2410c" stroke-width="1.8"/><polygon points="192,62 188,70 196,70" fill="#c2410c"/><text x="178" y="75" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">H⁺</text>
+  <!-- H+ flows back down through ATP synthase -->
+  <rect x="222" y="84" width="72" height="68" fill="#16a34a" rx="10"/>
+  <text x="248" y="115" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">ATP</text><text x="248" y="127" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">synthase</text>
+  <line x1="281" y1="62" x2="281" y2="170" stroke="#14532d" stroke-width="2.4"/><polygon points="281,176 276,168 286,168" fill="#14532d"/><text x="267" y="75" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">H⁺</text>
+  <text x="62" y="182" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">NADH → NAD⁺</text><text x="62" y="195" font-family="system-ui,sans-serif" font-size="9.5" fill="#0369a1" text-anchor="middle">+ H⁺ + 2e⁻</text>
+  <text x="162" y="182" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#c2410c" text-anchor="middle">½O₂ + 2H⁺ + 2e⁻</text><text x="162" y="195" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#c2410c" text-anchor="middle">→ H₂O</text>
+  <text x="254" y="194" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">ADP + Pᵢ → ATP</text>
   <line x1="320" y1="18" x2="320" y2="264" stroke="#e2e8f0" stroke-width="1.5"/>
-
-  <!-- RIGHT PANEL: Calvin Cycle -->
+  <!-- RIGHT PANEL: Calvin Cycle, clockwise -->
   <text x="480" y="22" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#112416" text-anchor="middle">B. Chloroplast Calvin Cycle (Stroma) [HL]</text>
-  <!-- Cycle ring -->
-  <circle cx="480" cy="148" r="72" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="180 18"/>
-  <!-- Top: CO2 + RuBP -->
-  <rect x="432" y="38" width="96" height="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4" rx="6"/>
-  <text x="480" y="56" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">3 CO₂ (1C)</text>
-  <line x1="480" y1="66" x2="480" y2="82" stroke="#0369a1" stroke-width="1.8"/>
-  <polygon points="480,85 476,78 484,78" fill="#0369a1"/>
-  <text x="536" y="83" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed">RuBisCO</text>
-  <!-- Right: 6 GP -->
-  <rect x="526" y="106" width="96" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" rx="6"/>
-  <text x="574" y="122" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle">6 GP (3C)</text>
-  <text x="574" y="135" font-family="system-ui,sans-serif" font-size="9" fill="#15803d" text-anchor="middle">Glycerate 3-P</text>
-  <!-- Bottom: 6 TP -->
-  <rect x="430" y="206" width="100" height="34" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" rx="6"/>
-  <text x="480" y="221" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle">6 TP (3C)</text>
-  <text x="480" y="233" font-family="system-ui,sans-serif" font-size="9" fill="#15803d" text-anchor="middle">Triose phosphate</text>
-  <!-- Reduction input -->
-  <text x="578" y="176" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#c2410c" text-anchor="middle">6 ATP + 6 NADPH</text>
-  <text x="578" y="189" font-family="system-ui,sans-serif" font-size="9" fill="#c2410c" text-anchor="middle">(Reduction)</text>
-  <!-- Left: 3 RuBP -->
-  <rect x="336" y="106" width="96" height="36" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" rx="6"/>
-  <text x="384" y="122" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">3 RuBP (5C)</text>
-  <text x="384" y="135" font-family="system-ui,sans-serif" font-size="9" fill="#b45309" text-anchor="middle">Regenerated</text>
-  <!-- Regeneration input -->
-  <text x="380" y="178" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="middle">5 TP + 3 ATP</text>
-  <text x="380" y="191" font-family="system-ui,sans-serif" font-size="9" fill="#b45309" text-anchor="middle">(Regeneration)</text>
-  <!-- Export -->
-  <line x1="480" y1="240" x2="480" y2="258" stroke="#15803d" stroke-width="2"/>
-  <polygon points="480,261 476,254 484,254" fill="#15803d"/>
-  <text x="480" y="273" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">1 TP net export (2 TP → 1 glucose)</text>
+  <path d="M 421.5 106 A 72 72 0 0 1 536 102" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <path d="M 551.7 142 A 72 72 0 0 1 526 203" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <path d="M 437.3 206 A 72 72 0 0 1 408 146" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <rect x="432" y="33" width="96" height="27" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4" rx="6"/><text x="480" y="51" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">3 CO₂ (1C)</text>
+  <line x1="480" y1="60" x2="480" y2="69" stroke="#0369a1" stroke-width="1.8"/><polygon points="480,75 476,67 484,67" fill="#0369a1"/>
+  <text x="538" y="84" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed">RuBisCO</text>
+  <rect x="526" y="106" width="96" height="36" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" rx="6"/><text x="574" y="122" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle">6 GP (3C)</text><text x="574" y="135" font-family="system-ui,sans-serif" font-size="9" fill="#15803d" text-anchor="middle">Glycerate 3-P</text>
+  <rect x="430" y="206" width="100" height="34" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" rx="6"/><text x="480" y="221" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle">6 TP (3C)</text><text x="480" y="233" font-family="system-ui,sans-serif" font-size="9" fill="#15803d" text-anchor="middle">Triose phosphate</text>
+  <rect x="336" y="106" width="96" height="36" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" rx="6"/><text x="384" y="122" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">3 RuBP (5C)</text><text x="384" y="135" font-family="system-ui,sans-serif" font-size="9" fill="#b45309" text-anchor="middle">Regenerated</text>
+  <!-- Arrowheads -->
+  <polygon points="539,107 528.5,101.8 537.2,95.2" fill="#16a34a"/>
+  <polygon points="522,206 526.6,195.6 533.4,204" fill="#16a34a"/>
+  <polygon points="408.4,142 413.4,152.4 402.8,151.6" fill="#16a34a"/>
+  <text x="560" y="164" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#c2410c">6 ATP +</text><text x="560" y="176" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#c2410c">6 NADPH</text><text x="560" y="189" font-family="system-ui,sans-serif" font-size="9" fill="#c2410c">(Reduction)</text>
+  <text x="400" y="170" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#b45309" text-anchor="end">5 TP + 3 ATP</text><text x="400" y="183" font-family="system-ui,sans-serif" font-size="9" fill="#b45309" text-anchor="end">(Regeneration)</text>
+  <line x1="480" y1="240" x2="480" y2="255" stroke="#15803d" stroke-width="2"/><polygon points="480,261 476,253 484,253" fill="#15803d"/><text x="480" y="273" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">1 TP net export (2 TP → 1 glucose)</text>
 </svg>`,
       diagramCaption:
         "Left [HL]: electron transport pumps H⁺ across the inner mitochondrial membrane to drive ATP synthase while O₂ accepts terminal electrons. Right [HL]: three turns of the Calvin cycle fix 3 CO₂ using 9 ATP and 6 NADPH to export 1 net triose phosphate (TP).",
@@ -311,7 +283,7 @@ Photosynthesis converts light energy into chemical energy stored in carbon compo
         },
       ],
       keyPoints: [
-        "Anaerobic respiration yields 2 net ATP per glucose in the cytosol: lactate (0 CO₂) in mammals vs ethanol + 2 CO₂ in yeast.",
+        "Anaerobic respiration yields 2 net ATP per glucose in the cytosol: lactate (0 CO₂) in mammals vs ethanol + 2 CO₂ in yeast [HL].",
         "Respirometers use KOH / soda lime to absorb CO₂ so manometer volume drop measures O₂ consumption directly.",
         "Chromatography Rf = distance moved by pigment ÷ distance moved by solvent front (always between 0 and 1, unitless).",
         "[HL] Per glucose in aerobic respiration: glycolysis (2 net ATP, 2 NADH), link reaction (2 CO₂, 2 NADH), Krebs cycle (4 CO₂, 2 ATP, 6 NADH, 2 FADH₂).",
@@ -321,8 +293,8 @@ Photosynthesis converts light energy into chemical energy stored in carbon compo
       whyItWorks:
         "Both mitochondria and chloroplasts share Peter Mitchell's chemiosmotic mechanism because both evolved via endosymbiosis from prokaryotes. Pumping protons into a tiny enclosed space (intermembrane space or thylakoid lumen) builds a large concentration gradient rapidly using minimal ions.",
       strategies: [
-        "Always check whether a respiration stoichiometry question asks per **pyruvate** (1 turn) or per **glucose** (2 turns of link reaction & Krebs cycle)!",
-        "Never confuse the site of proton accumulation: intermembrane space in mitochondria vs thylakoid lumen in chloroplasts.",
+        "Always check whether a respiration stoichiometry question asks per **pyruvate** (1 turn) or per **glucose** (2 turns of link reaction & Krebs cycle)! [HL]",
+        "Never confuse the site of proton accumulation: intermembrane space in mitochondria vs thylakoid lumen in chloroplasts. [HL]",
         "When interpreting limiting-factor graphs, the factor on the x-axis is limiting ONLY along the rising slope; once the curve plateaus, a different factor is limiting.",
       ],
       thinkDeeper:
@@ -348,10 +320,10 @@ Chemical signaling requires a **ligand** (signaling molecule) to bind non-covale
 Even unicellular prokaryotes coordinate group behaviour via **quorum sensing**. The marine bacterium *Vibrio fischeri*, living inside the light organ of the Hawaiian bobtail squid, continuously secretes a small autoinducer ligand. At low cell density, autoinducer diffuses away. Once population density crosses a critical threshold, extracellular autoinducer accumulates, diffuses back into cells, binds intracellular receptor proteins, and activates transcription of *lux* genes encoding luciferase — switching on **bioluminescence** synchronously across the colony.
 
 ### Categories of Transmembrane Receptors (Hydrophilic Ligands) [HL]
-Because peptide hormones, catecholamines, and neurotransmitters are polar or charged, they bind extracellular domains of integral membrane proteins:
+Because peptide hormones, catecholamines, and most neurotransmitters are polar or charged, they bind extracellular domains of integral membrane proteins:
 1. **Ligand-gated ion channels (e.g., nicotinic acetylcholine receptor):** Binding of two acetylcholine (ACh) molecules causes a conformational change opening a central transmembrane pore. {{Na^+}} rushes into the postsynaptic cell, rapidly depolarizing the membrane within milliseconds.
 2. **G-protein coupled receptors — GPCRs (e.g., epinephrine / β-adrenergic receptor):** Epinephrine binds the extracellular site of a 7-transmembrane GPCR → activates an intracellular **G-protein** (exchanging GDP for GTP) → the G-protein activates membrane-bound **adenylyl cyclase** → catalyses conversion of **ATP → cyclic AMP (cAMP)**, an intracellular **second messenger** → cAMP activates protein kinase A (PKA), initiating a **phosphorylation cascade** that massively amplifies the signal and activates glycogen phosphorylase (glycogen → glucose-1-phosphate).
-3. **Receptor tyrosine kinases (e.g., insulin receptor):** Insulin binds two transmembrane receptor subunits, triggering **autophosphorylation** of intracellular tyrosine residues. This activates an intracellular signaling cascade causing vesicles carrying **GLUT4 glucose transporter channels** to fuse with the plasma membrane by exocytosis, accelerating facilitated diffusion of glucose into muscle and adipose cells.
+3. **Receptor tyrosine kinases (e.g., insulin receptor):** Insulin binds two transmembrane receptor subunits, triggering **autophosphorylation** of intracellular tyrosine residues. This activates an intracellular signaling cascade causing vesicles carrying **GLUT4 glucose transporters** to fuse with the plasma membrane by exocytosis, accelerating facilitated diffusion of glucose into muscle and adipose cells.
 
 ### Intracellular Receptors (Hydrophobic Steroid Ligands) [HL]
 Lipid-soluble steroid hormones — **oestradiol**, **progesterone**, and **testosterone** — cross the plasma membrane by simple diffusion and bind specific **intracellular receptors** in the cytoplasm or nucleus:
@@ -394,7 +366,7 @@ Lipid-soluble steroid hormones — **oestradiol**, **progesterone**, and **testo
   <line x1="227" y1="108" x2="227" y2="146" stroke="#15803d" stroke-width="1.8"/>
   <polygon points="227,149 223,141 231,141" fill="#15803d"/>
   <text x="262" y="132" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#15803d">ATP</text>
-  <rect x="172" y="150" width="110" height="26" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4" rx="6"/>
+  <rect x="164" y="150" width="126" height="26" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4" rx="6"/>
   <text x="227" y="167" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">cAMP (2nd messenger)</text>
   <!-- Cascade -->
   <line x1="227" y1="176" x2="227" y2="196" stroke="#334155" stroke-width="1.8"/>
@@ -433,7 +405,7 @@ Lipid-soluble steroid hormones — **oestradiol**, **progesterone**, and **testo
   <text x="538" y="204" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#4f46e5" text-anchor="middle">Target gene (DNA)</text>
   <line x1="510" y1="216" x2="510" y2="236" stroke="#15803d" stroke-width="1.8"/>
   <polygon points="510,239 506,232 514,232" fill="#15803d"/>
-  <text x="480" y="253" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">mRNA transcription → new proteins</text>
+  <text x="480" y="253" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">mRNA made → new proteins (in cytoplasm)</text>
 </svg>`,
       diagramCaption:
         "Left [HL]: Polar epinephrine binds a transmembrane GPCR, generating cAMP to trigger a fast phosphorylation cascade. Right [HL]: Non-polar oestradiol diffuses into the cell and binds an intracellular receptor that regulates gene transcription.",
@@ -475,9 +447,9 @@ Lipid-soluble steroid hormones — **oestradiol**, **progesterone**, and **testo
         "[HL] Second-messenger phosphorylation cascades provide rapid, massive signal amplification compared with direct transcriptional control.",
       ],
       whyItWorks:
-        "Why doesn't epinephrine just turn on genes? When a predator appears, transcribing and translating new proteins would take far too long. Phosphorylating pre-existing glycogen phosphorylase via a cAMP cascade amplifies a tiny extracellular signal by 10⁵-fold in under a second.",
+        "Why doesn't epinephrine just turn on genes? When a predator appears, transcribing and translating new proteins would take far too long. Phosphorylating pre-existing glycogen phosphorylase via a cAMP cascade amplifies a tiny extracellular signal up to 10⁵-fold within seconds.",
       strategies: [
-        "Always check solubility first: peptide / amine / neurotransmitter → transmembrane receptor; steroid / lipid-soluble → intracellular receptor.",
+        "Always check solubility first: peptides, epinephrine-type amines and most neurotransmitters → transmembrane receptor; steroids and other lipid-soluble signals → intracellular receptor.",
         "When contrasting epinephrine and oestradiol in IB Paper 2, explicitly link (1) polarity, (2) receptor site, (3) cAMP vs transcription factor, and (4) speed/duration.",
         "Remember insulin's exact mechanism: receptor tyrosine kinase → autophosphorylation → vesicle fusion inserting GLUT4 transporters into the plasma membrane.",
       ],
@@ -504,11 +476,12 @@ Neurons transmit electrical impulses along slender projections called **axons** 
 2. **Selective permeability:** The resting membrane has many open **{{K^+}} leak channels** (allowing {{K^+}} to diffuse out down its concentration gradient, leaving negatively charged intracellular proteins behind) and very few open {{Na^+}} channels.
 3. **Negatively charged intracellular anions** (organic proteins and phosphates) are trapped inside the cytoplasm.
 
-### Action Potential Phases & Unidirectional Propagation
+### [HL] Action Potential Phases & Unidirectional Propagation
 1. **Threshold & Depolarization:** Local currents depolarize the axon membrane from −70 mV to the **threshold potential (−55 mV)** [HL]. This opens **voltage-gated {{Na^+}} channels** rapidly (positive feedback): {{Na^+}} floods into the axon down its electrochemical gradient, reversing polarity to roughly **+30 mV**.
 2. **Repolarization:** At ~+30 mV, voltage-gated {{Na^+}} channels inactivate while **voltage-gated {{K^+}} channels** open. {{K^+}} rushes out of the axon, driving the membrane potential back down past −70 mV.
 3. **Hyperpolarization (undershoot) & Refractory Period:** Because voltage-gated {{K^+}} channels close slowly, the membrane briefly dips to ~−80 mV before the {{Na^+/K^+}} pump and leak channels restore −70 mV. While {{Na^+}} channels remain inactivated during the **refractory period**, that membrane patch cannot fire again — guaranteeing **unidirectional propagation** and setting a maximum impulse frequency.
-- **Saltatory conduction:** In myelinated axons, myelin blocks ion flow across internodes, forcing local currents to jump rapidly from one **node of Ranvier** to the next. Conduction speeds reach **50–120 m s⁻¹** compared with **0.5–2 m s⁻¹** in unmyelinated axons of comparable diameter (squid giant axons achieve high speed without myelin only by evolving a huge diameter that reduces internal resistance).
+- **Saltatory conduction [HL]:** Myelin blocks ion flow across internodes, forcing local currents to jump rapidly from one **node of Ranvier** to the next.
+- **Conduction speed [SL & HL]:** Large myelinated axons conduct at **50–120 m s⁻¹**, compared with **0.5–2 m s⁻¹** in small unmyelinated axons. Squid giant axons are fast without myelin (about 25 m s⁻¹) because their huge diameter reduces internal resistance.
 
 ### Cholinergic Synaptic Transmission
 At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synapse), the electrical impulse converts into a chemical signal across the **synaptic cleft**:
@@ -516,7 +489,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
 2. **{{Ca^(2+)}} ions diffuse into** the presynaptic knob, triggering synaptic vesicles containing **acetylcholine (ACh)** to fuse with the presynaptic membrane (**exocytosis**).
 3. ACh diffuses across the synaptic cleft and binds **ligand-gated {{Na^+}} channel receptors** on the postsynaptic membrane.
 4. Channels open, {{Na^+}} diffuses into the postsynaptic neuron, depolarizing it; if threshold (−55 mV) is reached, a new postsynaptic action potential fires.
-5. **Acetylcholinesterase (AChE)** in the synaptic cleft rapidly hydrolyses ACh into **acetate + choline**, closing postsynaptic channels so stimulation stops cleanly; choline is reabsorbed by the presynaptic neuron to resynthesize ACh. (Neonicotinoid pesticides bind insect ACh receptors irreversibly and resist AChE, causing lethal overstimulation.)
+5. **Acetylcholinesterase (AChE)** in the synaptic cleft rapidly hydrolyses ACh into **acetate + choline**, closing postsynaptic channels so stimulation stops cleanly; choline is reabsorbed by the presynaptic neuron to resynthesize ACh. ([HL] Neonicotinoid pesticides bind insect ACh receptors irreversibly and are not broken down by AChE. This blocks synaptic transmission, so the insect is paralysed and dies.)
 
 ### [HL] Integration, Summation, Pain & Consciousness
 - **Oscilloscope traces & All-or-Nothing Law:** Any stimulus failing to reach **−55 mV** produces no action potential; any stimulus reaching or exceeding −55 mV triggers an identical **+30 mV** spike. Stronger stimuli are encoded by a higher **frequency** of action potentials, not larger amplitude.
@@ -526,7 +499,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Action potential oscilloscope trace from minus 70 to plus 30 millivolts alongside a diagram of a cholinergic synapse">
   <rect x="0" y="0" width="640" height="280" fill="#ffffff" rx="8"/>
   <!-- LEFT PANEL: Action Potential Trace -->
-  <text x="165" y="21" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#112416" text-anchor="middle">A. Action Potential Oscilloscope Trace</text>
+  <text x="165" y="21" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#112416" text-anchor="middle">A. Action Potential Oscilloscope Trace [HL]</text>
   <!-- Axes -->
   <line x1="52" y1="240" x2="305" y2="240" stroke="#334155" stroke-width="2"/>
   <line x1="52" y1="240" x2="52" y2="38" stroke="#334155" stroke-width="2"/>
@@ -545,11 +518,12 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
   <!-- Waveform -->
   <path d="M 54 218 L 96 218 C 108 218, 114 202, 122 194 C 134 148, 144 58, 154 58 C 166 58, 178 158, 194 226 C 204 236, 224 232, 246 218 L 298 218" fill="none" stroke="#16a34a" stroke-width="3"/>
   <!-- Annotations -->
-  <text x="104" y="128" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#0369a1" text-anchor="middle">Depolarization</text>
-  <text x="104" y="140" font-family="system-ui,sans-serif" font-size="9" fill="#0369a1" text-anchor="middle">(Na⁺ influx)</text>
+  <text x="96" y="128" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#0369a1" text-anchor="middle">Depolarization</text>
+  <text x="96" y="140" font-family="system-ui,sans-serif" font-size="9" fill="#0369a1" text-anchor="middle">(Na⁺ influx)</text>
   <text x="218" y="114" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#c2410c" text-anchor="middle">Repolarization</text>
   <text x="218" y="126" font-family="system-ui,sans-serif" font-size="9" fill="#c2410c" text-anchor="middle">(K⁺ efflux)</text>
-  <text x="230" y="236" font-family="system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Refractory / undershoot</text>
+  <text x="251" y="229" font-family="system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed">Undershoot</text>
+  <text x="251" y="238" font-family="system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed">(refractory)</text>
   <text x="76" y="211" font-family="system-ui,sans-serif" font-size="9" fill="#334155" text-anchor="middle">Resting</text>
 
   <!-- Divider -->
@@ -585,7 +559,8 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
   <text x="576" y="167" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#c2410c" text-anchor="middle">down ACh</text>
   <!-- Postsynaptic membrane -->
   <path d="M 386 254 L 386 190 C 386 176, 574 176, 574 190 L 574 254" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-  <text x="480" y="242" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">Postsynaptic neuron (EPSP → Na⁺ influx)</text>
+  <text x="480" y="234" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">Postsynaptic neuron</text>
+  <text x="480" y="247" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#14532d" text-anchor="middle">(Na⁺ influx → EPSP)</text>
   <!-- Ligand-gated Na+ channels -->
   <rect x="442" y="172" width="24" height="22" fill="#7c3aed" rx="4"/>
   <rect x="494" y="172" width="24" height="22" fill="#7c3aed" rx="4"/>
@@ -594,7 +569,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
   <text x="480" y="216" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9" text-anchor="middle">Na⁺ in</text>
 </svg>`,
       diagramCaption:
-        "Left: oscilloscope trace showing resting potential (−70 mV), threshold (−55 mV), depolarization (+30 mV via Na⁺ influx), repolarization (K⁺ efflux), and refractory undershoot. Right: cholinergic synapse driven by Ca²⁺-triggered ACh exocytosis.",
+        "Left [HL]: oscilloscope trace showing resting potential (−70 mV), threshold (−55 mV), depolarization (+30 mV via Na⁺ influx), repolarization (K⁺ efflux), and refractory undershoot. Right: cholinergic synapse driven by Ca²⁺-triggered ACh exocytosis.",
       workedExamples: [
         {
           title: "Myelinated vs Unmyelinated Conduction Time [SL]",
@@ -628,9 +603,9 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       ],
       keyPoints: [
         "Resting potential (−70 mV) depends on the Na⁺/K⁺ pump (3 Na⁺ out, 2 K⁺ in per ATP) and open K⁺ leak channels.",
-        "Depolarization (+30 mV) is caused by rapid Na⁺ influx through voltage-gated Na⁺ channels; repolarization by K⁺ efflux through voltage-gated K⁺ channels.",
-        "The refractory period prevents backward propagation and limits maximum firing frequency.",
-        "Saltatory conduction leaps between nodes of Ranvier, raising velocity dramatically without needing huge axon diameters.",
+        "[HL] Depolarization (+30 mV) is caused by rapid Na⁺ influx through voltage-gated Na⁺ channels; repolarization by K⁺ efflux through voltage-gated K⁺ channels.",
+        "[HL] The refractory period prevents backward propagation and limits maximum firing frequency.",
+        "[HL] Saltatory conduction leaps between nodes of Ranvier, raising velocity dramatically without needing huge axon diameters.",
         "Synaptic sequence: action potential → voltage-gated Ca²⁺ influx → vesicle exocytosis of ACh → diffusion across cleft → ligand-gated Na⁺ channels open → AChE breakdown.",
         "[HL] Postsynaptic neurons integrate EPSPs and IPSPs by spatial and temporal summation; crossing −55 mV triggers an all-or-nothing spike.",
       ],
@@ -658,7 +633,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       },
       {
         front: "Competitive vs non-competitive inhibition on Vmax and Km [HL]",
-        back: "Competitive: binds active site, Vmax unchanged, apparent Km increases (overcome by high [S]). Non-competitive: binds allosteric site, Vmax decreases permanently, Km unchanged.",
+        back: "Competitive: binds active site, Vmax unchanged, apparent Km increases (overcome by high [S]). Non-competitive: binds allosteric site, Vmax decreases at every [S], Km unchanged.",
         level: "HL",
       },
       {
@@ -667,7 +642,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
         level: "HL",
       },
       {
-        front: "Compare anaerobic respiration products in mammals vs yeast (per glucose)",
+        front: "Compare anaerobic respiration products in mammals vs yeast [HL] (per glucose)",
         back: "Both yield 2 net ATP in the cytosol. Mammals produce 2 lactate (0 CO₂); yeast produces 2 ethanol + 2 CO₂.",
       },
       {
@@ -709,7 +684,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
         level: "HL",
       },
       {
-        front: "Ion movements during resting potential, depolarization, and repolarization",
+        front: "Ion movements during resting potential, and during depolarization and repolarization [HL]",
         back: "Resting (−70 mV): Na⁺/K⁺ pump (3 Na⁺ out, 2 K⁺ in) + K⁺ leak out. Depolarization (+30 mV): voltage-gated Na⁺ channels open, Na⁺ rushes IN. Repolarization: voltage-gated K⁺ channels open, K⁺ rushes OUT.",
       },
       {
@@ -725,13 +700,13 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
     mustKnow: [
       "Enzymes lower activation energy (Ea) via induced fit without changing ΔG; denaturation breaks tertiary non-covalent bonds, not peptide bonds.",
       "High substrate concentration [S] overcomes competitive inhibition (Vmax unchanged) but NEVER overcomes non-competitive inhibition (Vmax lowered) [HL].",
-      "Aerobic respiration oxidises glucose completely (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O); anaerobic respiration runs glycolysis alone (2 net ATP; lactate in humans, ethanol + CO₂ in yeast).",
+      "Aerobic respiration oxidises glucose completely (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O); anaerobic respiration runs glycolysis alone (2 net ATP; lactate in humans; ethanol + CO₂ in yeast [HL]).",
       "Absorption spectrum = light absorbed by pigments vs wavelength; action spectrum = rate of photosynthesis vs wavelength (both peak in blue and red, dip in green).",
       "In oxidative phosphorylation [HL], O₂ is the terminal electron acceptor forming H₂O; without O₂, the ETC, Krebs cycle, and link reaction all halt.",
       "In the Calvin cycle [HL], 3 CO₂ → 6 GP → 6 TP (uses 6 ATP + 6 NADPH) → 1 net TP exported + 5 TP regenerated into 3 RuBP (uses 3 ATP).",
       "Hydrophilic ligands (epinephrine, insulin, ACh) bind transmembrane receptors; hydrophobic steroids (oestradiol, testosterone, progesterone) bind intracellular nuclear receptors [HL].",
-      "Action potential voltages: resting −70 mV, threshold −55 mV [HL], peak depolarization +30 mV (Na⁺ influx), repolarization (K⁺ efflux), undershoot ~−80 mV.",
-      "Myelination enables saltatory conduction between nodes of Ranvier, increasing speed by >20× while conserving ATP used by the Na⁺/K⁺ pump.",
+      "Resting potential −70 mV. Action potential voltages [HL]: threshold −55 mV, peak depolarization +30 mV (Na⁺ influx), repolarization (K⁺ efflux), undershoot ~−80 mV.",
+      "Myelinated axons conduct much faster than unmyelinated axons. [HL] The impulse jumps between nodes of Ranvier (saltatory conduction), which also saves ATP at the Na⁺/K⁺ pump.",
       "Synaptic transmission is strictly one-way because neurotransmitter vesicles exist only in the presynaptic knob and receptors exist only on the postsynaptic membrane.",
     ],
     misconceptions: [
@@ -745,7 +720,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
         level: "HL",
       },
       {
-        wrong: "Plants only photosynthesize during the day and only respire at night.",
+        wrong: "Plants respire only at night, because during the day they photosynthesize instead.",
         right: "Plant cells carry out **cell respiration continuously (24 hours a day)** to supply ATP for active transport and biosynthesis; during bright daylight, photosynthesis exceeds respiration so net CO₂ is absorbed.",
       },
       {
@@ -761,6 +736,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       {
         wrong: "The Na⁺/K⁺ pump causes repolarization during an action potential.",
         right: "Repolarization is driven by rapid **passive efflux of K⁺ through voltage-gated K⁺ channels**. The Na⁺/K⁺ pump maintains resting ion gradients over the longer term.",
+        level: "HL",
       },
       {
         wrong: "A stronger stimulus produces a taller action potential (higher than +30 mV).",
@@ -770,9 +746,9 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
     ],
     examMistakes: [
       "Writing that enzymes 'give energy to substrates' instead of 'lower the activation energy Ea'.",
-      "Forgetting to double link-reaction and Krebs-cycle outputs when an exam question asks for yields **per molecule of glucose** (2 pyruvates enter mitochondria!).",
+      "Forgetting to double link-reaction and Krebs-cycle outputs when an exam question asks for yields **per molecule of glucose** (2 pyruvates enter mitochondria!) [HL].",
       "Putting units on a chromatography Rf value — Rf is a dimensionless ratio of two distances.",
-      "Confusing the direction of H⁺ pumping in mitochondria (matrix → intermembrane space) with chloroplasts (stroma → thylakoid lumen).",
+      "Confusing the direction of H⁺ pumping in mitochondria (matrix → intermembrane space) with chloroplasts (stroma → thylakoid lumen) [HL].",
       "Saying acetylcholine 'diffuses into the postsynaptic neuron' — ACh only **binds extracellular receptors** on the postsynaptic membrane; it is **Na⁺** that enters the postsynaptic cell!",
       "Omitting Ca²⁺ influx when explaining synaptic vesicle exocytosis — IB markschemes consistently award a dedicated mark to voltage-gated Ca²⁺ channels opening.",
       "Confusing spatial summation (multiple presynaptic neurons firing simultaneously) with temporal summation (one presynaptic neuron firing repeatedly in rapid succession) [HL].",
@@ -792,7 +768,8 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
         level: "HL",
       },
       {
-        topic: "Action Potential Ion Flow",
+        topic: "Action Potential Ion Flow [HL]",
+        level: "HL",
         device: "Salty Banana → Na⁺ IN to spike, K⁺ OUT to recover",
         explanation: "Like a salty banana (lots of K⁺ inside, Na⁺ outside at rest): depolarization lets Na⁺ rush IN (+30 mV), repolarization lets K⁺ rush OUT (−70 mV).",
       },
@@ -824,9 +801,9 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
         detail: "Dense colonies of Vibrio fischeri inside the squid's ventral light organ activate bioluminescence at night via quorum sensing, camouflaging the squid's shadow from predators below.",
       },
       {
-        title: "Dental Lidocaine & Neonicotinoid Pollinator Decline",
+        title: "Dental Lidocaine & Neonicotinoid Pollinator Decline [HL]",
         emoji: "🐝",
-        detail: "Lidocaine reversibly blocks voltage-gated Na⁺ channels to stop pain signals, whereas neonicotinoid pesticides irreversibly overstimulate insect cholinergic synapses, impairing bee navigation.",
+        detail: "Lidocaine reversibly blocks voltage-gated Na⁺ channels to stop pain signals, whereas neonicotinoid pesticides bind irreversibly to insect acetylcholine receptors and block synaptic transmission. Even small doses impair bee navigation.",
       },
     ],
     videos: [
@@ -875,7 +852,7 @@ At a chemical synapse (such as a neuromuscular junction or cholinergic CNS synap
       },
       {
         name: "Anaerobic respiration (mammals vs yeast)",
-        formula: "Mammals: C₆H₁₂O₆ → 2 C₃H₆O₃ (lactate) + 2 ATP; Yeast: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ + 2 ATP",
+        formula: "Mammals: C₆H₁₂O₆ → 2 C₃H₆O₃ (lactate) + 2 ATP; Yeast [HL]: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ + 2 ATP",
         note: "Cytosol only; regenerates NAD⁺ so glycolysis continues without O₂.",
       },
       {

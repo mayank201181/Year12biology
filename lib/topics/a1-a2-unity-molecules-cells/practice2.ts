@@ -83,23 +83,23 @@ export const morePapers: Paper[] = [
         question:
           "Outline the chemical components of a single **DNA nucleotide** and describe the reaction that links successive nucleotides into one polynucleotide strand.",
         hints: [
-          "Specify the pentose sugar (and its C1' and C5' attachments) plus the four DNA nitrogenous bases.",
+          "Specify the pentose sugar, the phosphate group and the four DNA nitrogenous bases.",
           "Name both the reaction type (releasing water) and the exact covalent bond formed along the backbone.",
         ],
         modelAnswer:
           "Each DNA monomer consists of a five-carbon deoxyribose sugar covalently bonded to a negatively charged phosphate group on carbon 5' and one nitrogenous base (adenine, thymine, cytosine, or guanine) on carbon 1'. Successive monomers join by condensation reactions that remove a water molecule. This builds strong covalent phosphodiester bonds between the 3'-hydroxyl of one sugar and the 5'-phosphate of the next along an alternating sugar–phosphate backbone.",
         markScheme: [
           {
-            point: "Contains deoxyribose pentose sugar, a phosphate group at C5', and a nitrogenous base (A, T, C, or G) at C1'.",
-            keywords: ["deoxyribose", "phosphate", "c5'"],
+            point: "Contains deoxyribose (pentose sugar), a phosphate group and a nitrogenous base (A, T, C or G). Carbon numbers are not needed.",
+            keywords: ["deoxyribose","phosphate group"],
           },
           {
             point: "Successive nucleotides are linked by condensation reactions (removing water).",
             keywords: ["condensation"],
           },
           {
-            point: "Forms strong covalent phosphodiester bonds between the 3'-OH of one sugar and the 5'-phosphate of the next.",
-            keywords: ["phosphodiester", "3'-hydroxyl", "3'-oh"],
+            point: "Forms strong covalent (phosphodiester) bonds between the sugar of one nucleotide and the phosphate of the next. 3' and 5' are not needed.",
+            keywords: ["phosphodiester","covalent"],
           },
         ],
         commonError:
@@ -157,12 +157,12 @@ export const morePapers: Paper[] = [
         guideRef: "cell-structure-microscopy",
         marks: 2,
         question:
-          "State the **four universal cellular structures** present in all prokaryotic and eukaryotic cells, and outline the specific role of one of those structures in polypeptide production.",
+          "State the **four structures common to typical cells** of all living organisms, prokaryotic and eukaryotic, and outline the specific role of one of those structures in polypeptide production.",
         hints: [
           "Exclude organelles found only in eukaryotes (such as nuclei or mitochondria) and walls absent from animal cells.",
         ],
         modelAnswer:
-          "Every living cell contains a plasma membrane, cytoplasm, DNA, and ribosomes. Ribosomes catalyse polypeptide synthesis by translating mRNA codons into specific sequences of amino acids.",
+          "A typical cell of any organism contains a plasma membrane, cytoplasm, DNA, and ribosomes. Ribosomes catalyse polypeptide synthesis by translating mRNA codons into specific sequences of amino acids.",
         markScheme: [
           {
             point: "Lists all four universal features: plasma membrane, cytoplasm, DNA, and ribosomes.",
@@ -232,7 +232,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Think about separating incompatible chemical reactions and maintaining localized optimal pH (e.g. acidic lysosomes).",
           "Consider how enclosing enzymes and substrates in small volumes increases collision rates.",
-          "Include folded internal membranes (mitochondrial cristae or chloroplast thylakoids) providing surface area for chemiosmosis.",
+          "Name a second organelle and say what its membrane achieves, e.g. a phagocytic vacuole, a mitochondrion or a chloroplast.",
         ],
         modelAnswer:
           "Enclosing metabolic pathways inside membrane-bound organelles separates incompatible reactions into specialized microenvironments. For example, lysosomes maintain an acidic interior near pH 4.5 optimal for hydrolytic enzymes while shielding neutral cytoplasmic proteins from accidental digestion. Small enclosed compartments also concentrate enzymes alongside their substrates to accelerate reaction rates. Furthermore, extensively folded membranes such as mitochondrial cristae (or chloroplast thylakoids) provide vast surface area for electron-transport chains and chemiosmotic ATP synthesis.",
@@ -250,14 +250,14 @@ export const morePapers: Paper[] = [
             keywords: ["concentrate", "substrates"],
           },
           {
-            point: "Folded internal membranes (mitochondrial cristae or chloroplast thylakoids) expand surface area for chemiosmotic ATP synthesis.",
-            keywords: ["cristae", "thylakoids", "chemiosmotic"],
+            point: "Second named organelle with the advantage it gives, e.g. a phagocytic vacuole keeps engulfed material apart from the cytoplasm while it is digested, or cristae/thylakoids give a large membrane area for making ATP.",
+            keywords: ["cristae","thylakoids","phagocytic","second organelle"],
           },
         ],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No relevant explanation of membrane compartmentalization." },
           { band: "1–2", marks: [1, 2], descriptor: "Lists organelle functions without explaining how membrane boundaries enhance chemical efficiency." },
-          { band: "3–4", marks: [3, 4], descriptor: "Explains incompatible reaction separation, lysosomal acidic pH protection, enzyme–substrate concentration, and folded cristae/thylakoid surface area." },
+          { band: "3–4", marks: [3, 4], descriptor: "Explains separation of incompatible reactions, the best pH for an organelle's enzymes, and concentration of enzymes with their substrates, using two named organelles." },
         ],
         commonError:
           "Merely naming organelles and their general roles without explaining *why* internal membranes increase reaction rate, pH control, or membrane surface area.",
@@ -344,7 +344,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "challenge",
         level: "SL",
-        commandTerm: "Analyse",
+        commandTerm: "Calculate",
         guideRef: "water-nucleic-acids",
         marks: 5,
         question:
@@ -411,7 +411,7 @@ export const morePapers: Paper[] = [
         hints: [
           "State what the tetranucleotide hypothesis falsely predicted about base proportions across species.",
           "Contrast Chargaff's findings (%A = %T, %C = %G, yet varying (A+T):(C+G) ratios between species).",
-          "Count rings across each rung (two-ring purine + one-ring pyrimidine) and state the resulting helix diameter (~2.0 nm).",
+          "Count rings across each rung (two-ring purine + one-ring pyrimidine) and say what this does to the width of the helix.",
         ],
         modelAnswer:
           "The tetranucleotide hypothesis proposed that DNA was a monotonous repeating unit containing equal 25% proportions of A, T, C, and G, making it too uniform to store complex heredity. Chargaff falsified this model by proving that while %A equals %T and %C equals %G in every species, the (A + T) : (C + G) ratio differs markedly between species, confirming sequence variability. Across the duplex, pairing one double-ring purine (A or G) with one single-ring pyrimidine (T or C) spans three rings at every rung, maintaining a uniform ~2.0 nm helix diameter without bulges or pinches.",
@@ -425,8 +425,8 @@ export const morePapers: Paper[] = [
             keywords: ["varies", "differs", "variability"],
           },
           {
-            point: "Pairing a two-ring purine with a one-ring pyrimidine maintains a uniform ~2.0 nm helix width across the chromosome.",
-            keywords: ["2.0 nm", "double-ring", "uniform"],
+            point: "Pairing a two-ring purine with a one-ring pyrimidine keeps the helix the same width all along (the figure ~2.0 nm is not needed).",
+            keywords: ["2.0 nm","double-ring","uniform","same width","constant width"],
           },
         ],
         commonError:
@@ -514,7 +514,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "core",
         level: "HL",
-        commandTerm: "Evaluate",
+        commandTerm: "Justify",
         guideRef: "cell-structure-microscopy",
         marks: 4,
         question:
@@ -650,7 +650,7 @@ export const morePapers: Paper[] = [
         hints: [
           "State shared traits first (enveloped +ssRNA viruses, protein capsids, surface glycoproteins, obligate intracellular parasites).",
           "Contrast genome copy number/size (~30 kb single +ssRNA vs diploid two copies of ~9.7 kb +ssRNA in conical capsid).",
-          "Contrast host receptors (ACE2 vs CD4⁺ helper T-cells), key viral enzymes (RdRp vs reverse transcriptase), and chromosomal integration (none vs provirus via integrase).",
+          "Contrast surface proteins (spike vs gp120/gp41), key viral enzymes (RdRp vs reverse transcriptase), and chromosomal integration (none vs provirus via integrase).",
         ],
         modelAnswer:
           "Both pathogens are small, enveloped positive-sense +ssRNA viruses wrapped in host-derived phospholipid bilayers with surface glycoproteins, protective protein capsids, and complete dependence on host ribosomes and ATP. Structurally, however, SARS-CoV-2 carries a single ~30 kb +ssRNA strand, whereas HIV is diploid, housing two ~9.7 kb +ssRNA copies inside a conical capsid. For cell entry, SARS-CoV-2 spike (S) glycoproteins bind host ACE2 receptors, whereas HIV gp120/gp41 glycoproteins target CD4⁺ helper T-cells. Inside the cytoplasm, SARS-CoV-2 +ssRNA acts directly as mRNA and replicates via viral RNA-dependent RNA polymerase without entering the chromosome. In contrast, HIV uses reverse transcriptase to synthesize viral cDNA from RNA and integrase to insert that viral DNA permanently into the host nuclear chromosome as a provirus.",
@@ -660,12 +660,12 @@ export const morePapers: Paper[] = [
             keywords: ["enveloped", "phospholipid", "capsids"],
           },
           {
-            point: "Genome organization: single ~30 kb +ssRNA in SARS-CoV-2 vs two diploid ~9.7 kb +ssRNA copies inside a conical capsid in HIV.",
-            keywords: ["30 kb", "diploid", "conical"],
+            point: "Genome: one +ssRNA molecule in SARS-CoV-2 vs two copies of +ssRNA (inside a conical capsid) in HIV. Lengths are not needed.",
+            keywords: ["two copies","two ~9.7 kb","30 kb","diploid","conical"],
           },
           {
-            point: "Host attachment: SARS-CoV-2 spike (S) binds ACE2 receptors vs HIV gp120/gp41 binds CD4⁺ helper T-cells.",
-            keywords: ["ace2", "gp120", "cd4"],
+            point: "Surface proteins: spike (S) glycoproteins on SARS-CoV-2 vs gp120/gp41 on HIV. The receptors they bind (ACE2, CD4) are extra detail.",
+            keywords: ["spike","ace2","gp120","cd4"],
           },
           {
             point: "Replication enzyme: SARS-CoV-2 translates +ssRNA directly and replicates via RNA-dependent RNA polymerase, whereas HIV uses reverse transcriptase to make cDNA.",
@@ -679,8 +679,8 @@ export const morePapers: Paper[] = [
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No accurate structural or replicative comparison of SARS-CoV-2 and HIV." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies both as RNA viruses or names one receptor/enzyme with major omissions." },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurately compares envelopes/+ssRNA and contrasts ACE2 vs CD4/gp120 and RdRp vs reverse transcriptase." },
-          { band: "5", marks: [5, 5], descriptor: "Complete IB HL comparison covering shared traits, diploid conical capsid vs ~30 kb genome, receptors, RdRp vs reverse transcriptase, and integrase-mediated provirus formation." },
+          { band: "3–4", marks: [3, 4], descriptor: "Accurately compares envelopes and +ssRNA genomes, and contrasts surface proteins (spike vs gp120/gp41) and RdRp vs reverse transcriptase." },
+          { band: "5", marks: [5, 5], descriptor: "Complete comparison covering shared traits, one genome copy vs two in a conical capsid, surface proteins, RdRp vs reverse transcriptase, and integration as a provirus in HIV only." },
         ],
         commonError:
           "Confusing coronaviruses with retroviruses by claiming SARS-CoV-2 uses reverse transcriptase or integrates into the human chromosome.",
@@ -733,7 +733,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "challenge",
         level: "HL",
-        commandTerm: "Compare and contrast",
+        commandTerm: "Distinguish",
         guideRef: "viruses-diversity-hl",
         marks: 4,
         question:
@@ -775,11 +775,11 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "challenge",
         level: "HL",
-        commandTerm: "Analyse",
+        commandTerm: "Calculate",
         guideRef: "viruses-diversity-hl",
         marks: 6,
         question:
-          "An untreated patient infected with **HIV** produces approximately {{1.0 * 10^8}} new virions per day. Suppose resistance to any single antiretroviral drug arises by point mutation with probability {{1.0 * 10^(-5)}} per replication cycle. Calculate the expected daily number of resistant virions under (a) **single-drug therapy** and (b) **triple-drug combination therapy (HAART)** blocking three independent viral enzymes, explain the **molecular cause** of HIV's rapid mutation rate, and justify why triple therapy suppresses clinical drug resistance.",
+          "Suppose a patient with a low **HIV** viral load produces {{1.0 * 10^8}} new virions per day, and that resistance to any single antiretroviral drug arises by point mutation with probability {{1.0 * 10^(-5)}} per replication cycle. Calculate the expected daily number of resistant virions under (a) **single-drug therapy** and (b) **triple-drug combination therapy (HAART)** blocking three independent viral enzymes, explain the **molecular cause** of HIV's rapid mutation rate, and justify why triple therapy suppresses clinical drug resistance.",
         hints: [
           "For (a), multiply daily virion output (1.0 × 10⁸) by the single-drug mutation probability (1.0 × 10⁻⁵).",
           "For (b), multiply the three independent probabilities first: (10⁻⁵)³ = 10⁻¹⁵, then multiply by 1.0 × 10⁸.",

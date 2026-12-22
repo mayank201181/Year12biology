@@ -33,7 +33,7 @@ export const guide: TopicGuide = {
         "| Hormone | Source | Primary target & effect | Feedback role |\n" +
         "|---|---|---|---|\n" +
         "| **FSH** | Anterior pituitary | Stimulates ovarian follicle growth and oestrogen secretion | Inhibited by moderate oestrogen and progesterone |\n" +
-        "| **Oestrogen** | Developing ovarian follicle | Repairs and thickens uterine endometrium; stimulates LH receptors | Negative feedback on FSH early; **positive feedback** at peak (Day 12–13) → LH surge |\n" +
+        "| **Oestrogen** (the IB guide names **oestradiol**, the main one) | Developing ovarian follicle | Repairs and thickens uterine endometrium; stimulates LH receptors | Negative feedback on FSH early; **positive feedback** at peak (Day 12–13) → LH surge |\n" +
         "| **LH** | Anterior pituitary | Surge triggers **ovulation** (Day 14) and converts ruptured follicle into **corpus luteum** | Driven by oestrogen positive feedback; later suppressed by progesterone |\n" +
         "| **Progesterone** | Corpus luteum (later placenta) | Maintains vascular, secretory endometrium ready for implantation | Strong **negative feedback** inhibiting FSH and LH so no new follicle develops |\n\n" +
         "If fertilisation does not occur, the corpus luteum degenerates around Day 24–26. Progesterone and oestrogen drop sharply, endometrium breaks down (**menstruation**, Days 1–5), and negative feedback is lifted so FSH rises to start the next cycle.\n\n" +
@@ -46,7 +46,7 @@ export const guide: TopicGuide = {
         "### 4. Homeostasis: Negative Feedback, Blood Glucose & Thermoregulation (D3.3 SL)\n" +
         "**Homeostasis** maintains internal physiological variables within narrow tolerance limits despite external fluctuations using **negative feedback**: a receptor detects deviation from a setpoint, a control centre compares against the setpoint, and effectors reverse the change.\n\n" +
         "- **Blood glucose regulation (islets of Langerhans in the pancreas):**\n" +
-        "  - *High blood glucose (after a meal):* Pancreatic **β cells** secrete **insulin** into the blood → target cells (liver, skeletal muscle, adipose) insert GLUT4 glucose channels and increase uptake → liver and muscle convert glucose into insoluble **glycogen** (**glycogenesis**) and increase respiration → blood glucose falls back toward ~5 mmol dm⁻³.\n" +
+        "  - *High blood glucose (after a meal):* Pancreatic **β cells** secrete **insulin** into the blood → skeletal muscle and adipose cells move GLUT4 glucose transporters into their plasma membranes, so they take up glucose faster → liver and muscle convert glucose into insoluble **glycogen** (**glycogenesis**) and increase respiration → blood glucose falls back toward ~5 mmol dm⁻³.\n" +
         "  - *Low blood glucose (fasting/exercise):* Pancreatic **α cells** secrete **glucagon** → liver cells hydrolyse glycogen back to glucose (**glycogenolysis**) and synthesise glucose from amino acids/glycerol (**gluconeogenesis**) → glucose enters blood.\n" +
         "  - **Type 1 diabetes:** Autoimmune destruction of pancreatic β cells (usually early onset); no insulin produced; treated with monitored insulin injections.\n" +
         "  - **Type 2 diabetes:** Target cells develop **insulin resistance** (downregulated/unresponsive insulin receptors), strongly linked to diet, obesity, and genetics; managed through diet, exercise, and insulin-sensitising medication.\n" +
@@ -54,7 +54,7 @@ export const guide: TopicGuide = {
         "### 5. [HL] Gametogenesis, Fertilisation & Positive Feedback in Birth\n" +
         "- **Spermatogenesis** (in seminiferous tubules of testes): Continuous from puberty; mitosis of spermatogonia → meiosis produces **4 equal haploid spermatozoa** per primary spermatocyte; **Sertoli cells** nourish developing sperm; **Leydig cells** secrete testosterone.\n" +
         "- **Oogenesis** (in ovaries): Begins in fetal life (arrested in prophase I); resumes one follicle per cycle from puberty (arrested in metaphase II until fertilisation); **unequal cytokinesis** concentrates cytoplasm and nutrients into **1 large ovum** plus tiny degenerating polar bodies.\n" +
-        "- **Fertilisation:** Sperm penetrates follicle cells; **acrosome reaction** releases hydrolytic enzymes digesting the **zona pellucida**; sperm and egg plasma membranes fuse; **cortical reaction** releases enzymes from cortical granules that cross-link glycoproteins, hardening the zona pellucida into a fertilisation membrane to **prevent polyspermy**.\n" +
+        "- **Fertilisation** (fusion of the sperm and egg membranes is SL too; the acrosome and cortical reactions are HL): Sperm penetrates follicle cells; **acrosome reaction** releases hydrolytic enzymes digesting the **zona pellucida**; sperm and egg plasma membranes fuse; **cortical reaction** releases enzymes from cortical granules that cross-link glycoproteins, hardening the zona pellucida into a fertilisation membrane to **prevent polyspermy**.\n" +
         "- **Pregnancy & Birth:** The implanting blastocyst secretes **hCG**, preventing degeneration of the corpus luteum so progesterone and oestrogen stay high until the **placenta** takes over hormone production (~weeks 8–12). At term, falling progesterone removes uterine inhibition and rising oestrogen increases **oxytocin** receptors. Fetal head pressure stretches the cervix → nerve impulses to the posterior pituitary → **oxytocin** release → stronger myometrium contractions → greater cervical stretch → more oxytocin (**positive feedback** until birth).\n\n" +
         "### 6. [HL] Kidney Nephron & ADH Osmoregulation\n" +
         "- **Ultrafiltration (Bowman's capsule):** A wider **afferent arteriole** and narrower **efferent arteriole** create high glomerular hydrostatic pressure, forcing water, glucose, amino acids, salts, and urea across capillary **fenestrations**, the negatively charged **basement membrane** (size/charge filter), and **podocyte** filtration slits while retaining plasma proteins and blood cells.\n" +
@@ -86,7 +86,7 @@ export const guide: TopicGuide = {
         '<text x="252" y="274" text-anchor="middle" font-size="9" fill="#334155">21</text>' +
         '<text x="322" y="274" text-anchor="middle" font-size="9" fill="#334155">28</text>' +
         '<text x="182" y="288" text-anchor="middle" font-size="9.5" fill="#475569">Day of Cycle</text>' +
-        '<text x="16" y="150" text-anchor="middle" font-size="9.5" fill="#475569" transform="rotate(-90 16 150)">Relative Concentration</text>' +
+        '<text x="28" y="150" text-anchor="middle" font-size="9.5" fill="#475569" transform="rotate(-90 28 150)">Relative Concentration</text>' +
         '<line x1="30" y1="305" x2="46" y2="305" stroke="#0284c7" stroke-width="2.2"/><text x="50" y="308" font-size="9" fill="#0f172a">FSH</text>' +
         '<line x1="92" y1="305" x2="108" y2="305" stroke="#dc2626" stroke-width="2.4"/><text x="112" y="308" font-size="9" fill="#0f172a">LH surge</text>' +
         '<line x1="170" y1="305" x2="186" y2="305" stroke="#16a34a" stroke-width="2.2"/><text x="190" y="308" font-size="9" fill="#0f172a">Oestrogen</text>' +
@@ -95,16 +95,16 @@ export const guide: TopicGuide = {
         '<text x="510" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Kidney Nephron &amp; ADH Osmoregulation (HL)</text>' +
         '<rect x="362" y="42" width="296" height="108" fill="#fefce8" stroke="#fde68a" rx="4"/>' +
         '<rect x="362" y="150" width="296" height="145" fill="#ffedd5" stroke="#fdba74" rx="4"/>' +
-        '<text x="370" y="56" font-size="9" font-weight="700" fill="#854d0e">Cortex (~300 mOsm)</text>' +
-        '<text x="370" y="165" font-size="9" font-weight="700" fill="#9a3412">Medulla (300 → 1200 mOsm)</text>' +
+        '<text x="370" y="52" font-size="9" font-weight="700" fill="#854d0e">Cortex (~300 mOsm)</text>' +
+        '<text x="370" y="165" font-size="9" font-weight="700" fill="#9a3412">Medulla</text><text x="370" y="177" font-size="9" font-weight="700" fill="#9a3412">(300 → 1200 mOsm)</text>' +
         '<circle cx="408" cy="88" r="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>' +
         '<text x="408" y="91" text-anchor="middle" font-size="8.5" font-weight="700" fill="#991b1b">Glom.</text>' +
         '<path d="M426 88 C448 64 468 64 472 105 L472 268 C472 282 512 282 512 268 L512 105 C512 72 560 72 580 102 L580 282" fill="none" stroke="#0369a1" stroke-width="7" stroke-linecap="round"/>' +
         '<path d="M426 88 C448 64 468 64 472 105 L472 268 C472 282 512 282 512 268 L512 105 C512 72 560 72 580 102 L580 282" fill="none" stroke="#e0f2fe" stroke-width="3.5" stroke-linecap="round"/>' +
         '<text x="454" y="64" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1">PCT (100% gluc.)</text>' +
-        '<text x="424" y="210" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0284c7">H₂O out →</text>' +
+        '<text x="424" y="210" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0284c7">← H₂O out</text>' +
         '<text x="424" y="222" text-anchor="middle" font-size="8" fill="#334155">(Desc. limb)</text>' +
-        '<text x="546" y="205" text-anchor="middle" font-size="8.5" font-weight="700" fill="#c2410c">← Na⁺/Cl⁻</text>' +
+        '<text x="546" y="205" text-anchor="middle" font-size="8.5" font-weight="700" fill="#c2410c">Na⁺/Cl⁻ →</text>' +
         '<text x="546" y="217" text-anchor="middle" font-size="8" fill="#334155">(Asc. ATP)</text>' +
         '<text x="548" y="66" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1">DCT</text>' +
         '<text x="625" y="128" text-anchor="middle" font-size="8.5" font-weight="700" fill="#7c3aed">Collecting</text>' +
@@ -164,7 +164,7 @@ export const guide: TopicGuide = {
       whyItWorks:
         "Homeostatic loops rely on **antagonistic effectors** (insulin vs glucagon, vasodilation vs vasoconstriction) so the body can actively push a variable both up and down rather than waiting passively for drift. Similarly, separating the Loop of Henle's salt-pumping ascending limb from its water-permeable descending limb creates a multiplier effect that lets mammals conserve water on dry land.",
       strategies: [
-        "On menstrual cycle graphs, always locate **Day 14 (the sharp red LH spike)** first — everything before it is follicular (oestrogen rising) and everything after it is luteal (progesterone plateau).",
+        "On menstrual cycle graphs, always locate **Day 14 (the sharp LH spike)** first — everything before it is follicular (oestrogen rising) and everything after it is luteal (progesterone plateau).",
         "Never confuse **glucagon** (the hormone), **glycogen** (the storage polysaccharide), and **glucose** (the monosaccharide) — IB mark schemes penalise spelling mix-ups.",
         "For HL osmoregulation 4–6 mark questions, trace the full 5-step chain: blood solute ↑ → hypothalamus osmoreceptors → posterior pituitary releases ADH → aquaporins inserted in collecting duct → water reabsorbed by osmosis → small volume of hypertonic urine.",
       ],
@@ -204,8 +204,8 @@ export const guide: TopicGuide = {
         "  - An affected mother (`X^h X^h`) passes `X^h` to **100%** of her sons.\n\n" +
         "### 3. Pedigree Chart Deduction Rules (SL)\n" +
         "Always test hypotheses systematically from **trio clues**:\n" +
-        "1. **Two unaffected parents → affected child:** the trait MUST be **recessive** (both parents carry a hidden recessive allele).\n" +
-        "2. **Two affected parents → unaffected child:** the trait MUST be **dominant** (both parents are heterozygous `Aa` and pass `a`).\n" +
+        "1. **Two unaffected parents → affected child:** the trait MUST be **recessive** (an unaffected parent was a hidden carrier: both parents if the gene is autosomal, only the mother if it is X-linked).\n" +
+        "2. **Two affected parents → unaffected child:** the trait MUST be **dominant** (a recessive allele was hidden in an affected parent; if the gene is autosomal, both parents are `Aa`).\n" +
         "3. **Ruling out X-linked recessive:** if an **affected daughter** (`X^h X^h`) has an **unaffected father** (`X^H Y`), or an **affected mother** (`X^h X^h`) has an **unaffected son** (`X^H Y`), X-linked recessive is impossible → must be **autosomal recessive**.\n\n" +
         "### 4. Polygenic Inheritance & Continuous Variation (SL)\n" +
         "Single-gene traits produce **discontinuous variation** (distinct discrete categories such as ABO blood group). Traits controlled by **two or more genes** acting additively (e.g., human skin pigmentation, adult height, wheat kernel colour) produce **continuous variation** forming a bell-shaped normal distribution — further smoothed by **environmental factors** (UV light, nutrition, soil pH).\n\n" +
@@ -241,7 +241,7 @@ export const guide: TopicGuide = {
         '<line x1="192" y1="152" x2="246" y2="152" stroke="#0f172a" stroke-width="1.8"/>' +
         '<circle cx="258" cy="152" r="12" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>' +
         '<text x="78" y="176" text-anchor="middle" font-size="8.5" fill="#475569">II-1 (aa)</text>' +
-        '<text x="180" y="135" text-anchor="middle" font-size="8.5" fill="#15803d" font-weight="700">II-2 (Aa)</text>' +
+        '<text x="207" y="135" text-anchor="middle" font-size="8.5" fill="#15803d" font-weight="700">II-2 (Aa)</text>' +
         '<text x="258" y="135" text-anchor="middle" font-size="8.5" fill="#15803d" font-weight="700">II-3 (Aa)</text>' +
         '<line x1="219" y1="152" x2="219" y2="196" stroke="#0f172a" stroke-width="1.8"/>' +
         '<line x1="175" y1="196" x2="265" y2="196" stroke="#0f172a" stroke-width="1.8"/>' +
@@ -271,7 +271,7 @@ export const guide: TopicGuide = {
         '<circle cx="452" cy="84" r="5" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/><text x="462" y="88" font-size="9.5" font-weight="700" fill="#c2410c">a</text>' +
         '<circle cx="378" cy="162" r="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/><text x="364" y="166" font-size="9.5" font-weight="700" fill="#0369a1">B</text>' +
         '<circle cx="452" cy="162" r="5" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/><text x="462" y="166" font-size="9.5" font-weight="700" fill="#c2410c">b</text>' +
-        '<text x="415" y="198" text-anchor="middle" font-size="8.5" fill="#475569">Exchange between non-sister chromatids</text>' +
+        '<text x="431" y="198" text-anchor="middle" font-size="8" fill="#475569">Exchange between non-sister chromatids</text>' +
         '<text x="580" y="52" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">4 Resulting Gametes</text>' +
         '<rect x="506" y="64" width="148" height="48" fill="#dcfce7" stroke="#16a34a" rx="6"/>' +
         '<text x="580" y="82" text-anchor="middle" font-size="9.5" font-weight="700" fill="#166534">Parental (abundant)</text>' +
@@ -336,7 +336,7 @@ export const guide: TopicGuide = {
         "**[HL]** For a χ² goodness-of-fit test on `n` phenotype classes, `df = n − 1`; `χ² > χ²_crit` rejects `H₀` (significant deviation, NOT 'proves linkage').",
       ],
       whyItWorks:
-        "Mendel's 9 : 3 : 3 : 1 ratio only emerges when chromosomes orient independently along the metaphase I equator. When two genes share the same physical DNA molecule, only a physical break-and-rejoin event (chiasma) between them creates recombinant combinations — and the probability of a random break falling between two loci grows linearly with their physical distance along the chromosome.",
+        "Mendel's 9 : 3 : 3 : 1 ratio only emerges when chromosomes orient independently along the metaphase I equator. When two genes share the same physical DNA molecule, only a physical break-and-rejoin event (chiasma) between them creates recombinant combinations — and the probability of a random break falling between two loci increases with their physical distance along the chromosome.",
       strategies: [
         "Always check whether a genetics question asks for probability among **all offspring** (e.g. 25% chance of an affected son) or **given the child is a boy** (e.g. 50% of sons are affected).",
         "In a `χ²` table, double-check that your expected values `E` sum to the exact same total `N` as your observed values `O` before squaring differences.",
@@ -390,7 +390,7 @@ export const guide: TopicGuide = {
         "3. **No net mutation** (no new alleles introduced).\n" +
         "4. **No migration / gene flow** (closed population).\n" +
         "5. **No natural selection** (all genotypes have equal survival and reproductive fitness).\n\n" +
-        "If observed genotype counts deviate significantly from HWE predictions (tested with `χ²`), at least one assumption is violated — proving the population is **evolving** or mating non-randomly.\n\n" +
+        "If observed genotype counts deviate significantly from HWE predictions (tested with `χ²`), at least one assumption is probably violated — evidence that the population is **evolving** or mating non-randomly.\n\n" +
         "### 5. [HL] Genetic Drift, Bottleneck & Founder Effect\n" +
         "**Genetic drift** is random, non-adaptive change in allele frequencies caused by sampling error in finite populations — its effect is dramatic in **small populations**, where even beneficial alleles can be lost by chance.\n" +
         "- **Population bottleneck:** A catastrophic event (disease, hunting, volcanic eruption) slashes population size; survivors carry only a small random sample of original alleles (e.g., northern elephant seals, cheetahs).\n" +
@@ -442,7 +442,7 @@ export const guide: TopicGuide = {
         '<circle cx="515" cy="155" r="4" fill="#0284c7"/>' +
         '<text x="515" y="144" text-anchor="middle" font-size="8.8" font-weight="700" fill="#0369a1">Max 2pq = 0.50 (q = 0.5)</text>' +
         '<text x="415" y="92" font-size="9.5" font-weight="700" fill="#16a34a">p² (AA)</text>' +
-        '<text x="605" y="92" font-size="9.5" font-weight="700" fill="#ea580c">q² (aa)</text>' +
+        '<text x="578" y="92" font-size="9.5" font-weight="700" fill="#ea580c">q² (aa)</text>' +
         '<text x="390" y="260" text-anchor="middle" font-size="9" fill="#334155">0.0</text>' +
         '<text x="515" y="260" text-anchor="middle" font-size="9" fill="#334155">0.5</text>' +
         '<text x="640" y="260" text-anchor="middle" font-size="9" fill="#334155">1.0</text>' +
@@ -491,7 +491,7 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "Natural selection acts on **phenotypes of individuals**, but **populations evolve** as allele frequencies change over generations.",
-        "Mutations are **random**, never triggered 'so organisms can adapt' or 'because bacteria become immune to antibiotics' (bacteria do not have immune systems!).",
+        "Mutations are **random**, never triggered 'so organisms can adapt' or 'because bacteria become immune to antibiotics' (say *resistant*: *immune* means protected by lymphocytes and antibodies).",
         "**[HL]** Always begin Hardy–Weinberg problems with the homozygous recessive proportion `q²`, then take `sqrt(q²)` to find `q` — NEVER set `q` equal to the recessive phenotype proportion.",
         "**[HL]** Stabilizing selection reduces variance around an unchanged mean; directional shifts the mean; disruptive favours both extremes over the mean.",
         "**[HL]** Genetic drift (bottlenecks & founder effects) shifts allele frequencies **by chance** in small populations, independently of fitness.",
@@ -504,7 +504,7 @@ export const guide: TopicGuide = {
         "If an IB question gives you counts of ALL THREE genotypes (e.g. 120 AA, 60 Aa, 20 aa), compute `p` and `q` directly by counting alleles: `q = (60 + 2×20) / (2×200) = 100/400 = 0.25` — do NOT assume HWE!",
       ],
       thinkDeeper:
-        "In regions with endemic *Plasmodium falciparum* malaria, sickle-cell heterozygotes (`Hb^A Hb^S`) survive malaria better than `Hb^A Hb^A` homozygotes while avoiding severe sickle-cell disease (`Hb^S Hb^S`). This **heterozygote advantage** (balancing selection) keeps the `Hb^S` allele at an equilibrium frequency far above HWE predictions for a deleterious recessive allele.",
+        "In regions with endemic *Plasmodium falciparum* malaria, sickle-cell heterozygotes (`Hb^A Hb^S`) survive malaria better than `Hb^A Hb^A` homozygotes while avoiding severe sickle-cell disease (`Hb^S Hb^S`). This **heterozygote advantage** (balancing selection) keeps the `Hb^S` allele at a steady frequency far higher than a harmful recessive allele would otherwise reach.",
     },
 
     // =========================================================================
@@ -522,17 +522,17 @@ export const guide: TopicGuide = {
       },
       body:
         "### 1. Ecosystem Sustainability, Keystone Species & Tipping Points (D4.2 SL)\n" +
-        "- **Requirements for ecosystem stability:** (1) continuous external **energy supply** (sunlight), (2) closed **nutrient cycling** by saprotrophic bacteria and fungi, (3) **biodiversity & functional redundancy** (multiple species performing similar roles buffer disturbances), and (4) relative climatic stability. Sealed **mesocosms** test self-sustainability experimentally.\n" +
+        "- **Requirements for ecosystem stability:** (1) continuous external **energy supply** (sunlight), (2) closed **nutrient cycling** by saprotrophic bacteria and fungi, (3) **genetic diversity** (so populations can adapt) and biodiversity with **functional redundancy** (multiple species performing similar roles buffer disturbances), and (4) **climatic variables that stay within tolerance levels**. Sealed **mesocosms** test self-sustainability experimentally.\n" +
         "- **Keystone species** exert a disproportionately large controlling effect on community structure relative to their abundance or biomass. Classic example: **sea otters** prey on sea urchins along the Pacific coast; removing otters causes sea urchin explosions that overgraze giant **kelp forests** into barren reefs (a **trophic cascade**).\n" +
         "- **Ecosystem tipping points:** beyond a critical disturbance threshold, positive feedbacks lock an ecosystem into an alternative state (e.g., Amazon rainforest → savanna; clear coral reef → algae-dominated reef).\n\n" +
         "### 2. Eutrophication & Biomagnification (D4.2 SL)\n" +
         "- **Eutrophication sequence:** Excess agricultural **nitrates and phosphates** leach into lakes/estuaries → rapid **algal bloom** blocks sunlight to deeper water → submerged aquatic plants die → **aerobic saprotrophic bacteria** multiply decomposing dead algae and plants → **biochemical oxygen demand (BOD)** surges → dissolved O₂ collapses (**hypoxia/anoxia**) → fish and aquatic invertebrates suffocate.\n" +
-        "- **Bioaccumulation** is the progressive buildup of persistent, non-biodegradable, lipophilic (fat-soluble) toxins — such as **DDT**, **methylmercury**, PCBs, or **microplastics** — inside a **single organism** over its lifetime because uptake exceeds excretion/metabolism.\n" +
-        "- **Biomagnification** is the exponential increase in toxin concentration at **successively higher trophic levels** across a food chain: because ~90% of biomass/energy is lost as respiratory heat at each trophic transfer, a top predator must consume huge total biomass of prey while retaining nearly 100% of the persistent toxin. {{BMF = C_predator / C_prey}}.\n\n" +
+        "- **Bioaccumulation** is the progressive buildup of persistent, non-biodegradable substances — such as **DDT** and PCBs (fat-soluble, stored in fat), **methylmercury** (bound to muscle protein) or **microplastics** (particles that lodge in the gut and can carry fat-soluble toxins) — inside a **single organism** over its lifetime because uptake exceeds excretion/metabolism.\n" +
+        "- **Biomagnification** is the exponential increase in toxin concentration at **successively higher trophic levels** across a food chain: because ~90% of biomass/energy is lost at each trophic transfer (respiration, uneaten parts, faeces and excretion), a top predator must consume huge total biomass of prey while retaining nearly 100% of the persistent toxin. {{BMF = C_predator / C_prey}}.\n\n" +
         "### 3. [HL] Ecological Succession (D4.2)\n" +
         "- **Primary succession** begins on lifeless mineral substrate with **no soil** (cooled volcanic lava, retreating glacial moraine, bare sand dunes). **Pioneer species** (lichens, mosses) tolerate extreme abiotic stress, weather rock, trap dust, and add organic humus when they die. Soil deepens, water retention improves, and herbaceous plants → shrubs → fast-growing trees → stable **climax community** succeed one another. Across succession, **soil organic matter, gross primary productivity, total biomass, species richness, and food-web complexity all increase**.\n" +
         "- **Secondary succession** occurs where an existing community is cleared (wildfire, storm, abandoned farmland) but **soil and a seed bank remain**, so recovery is far faster.\n" +
-        "- **Arrested climax (plagioclimax):** Human intervention — livestock grazing, mowing, or controlled heather burning — halts succession before woodland establishes.\n\n" +
+        "- **Arrested succession** (the stable community it leaves is an **arrested climax**, or **plagioclimax**): Human intervention — livestock grazing, mowing, or controlled heather burning — halts succession before woodland establishes.\n\n" +
         "### 4. Anthropogenic Climate Change & Positive Feedback Loops (D4.3 SL)\n" +
         "- **Greenhouse effect:** Short-wave solar radiation passes through the atmosphere and warms Earth's surface; Earth re-emits **long-wave infrared (IR) radiation**, which greenhouse gases (**CO₂, CH₄, H₂O vapour, N₂O**) absorb and re-radiate in all directions, warming the troposphere. Burning fossil fuels, deforestation, and ruminant livestock amplify this into the **enhanced greenhouse effect**.\n" +
         "- **Positive climate feedback loops** amplify initial warming:\n" +
@@ -542,7 +542,7 @@ export const guide: TopicGuide = {
         "### 5. Ecological Impacts & Carbon Sequestration (D4.3 SL)\n" +
         "- **Range shifts:** Warming pushes terrestrial and marine species **poleward** (higher latitudes) and **upslope** (higher altitudes). High-altitude montane species face a 'summit trap' as suitable cool habitat shrinks.\n" +
         "- **Ocean warming & acidification:** Higher sea-surface temperatures stress reef-building corals, triggering expulsion of mutualistic *Symbiodinium* zooxanthellae (**coral bleaching**). Dissolved atmospheric CO₂ forms carbonic acid ({{CO_2 + H_2O -> H_2CO_3 -> H^+ + HCO_3^-}}), lowering ocean pH and reducing carbonate ions (`CO₃²⁻`) needed for **CaCO₃** calcification in corals and molluscs.\n" +
-        "- **[HL] Phenological mismatch:** Biological timing (**phenology**) shifts differently across trophic levels because temperature cues plants/insects while **photoperiod (day length)** cues many migratory birds and mammals. Earlier springs shift winter moth caterpillar peaks earlier; great tit (*Parus major*) chicks then hatch after the caterpillar peak, and migratory caribou arrive after the peak of plant growth, reducing offspring survival.\n" +
+        "- **[HL] Phenological mismatch:** Biological timing (**phenology**) shifts differently across trophic levels because temperature cues plants/insects while **photoperiod (day length)** cues many migratory birds and mammals. Earlier springs shift winter moth caterpillar peaks earlier; great tits (*Parus major*, resident birds whose egg-laying has not moved forward as fast) then hatch their chicks after the caterpillar peak, and migratory caribou arrive after the peak of plant growth, reducing offspring survival.\n" +
         "- **Carbon sequestration:** **Afforestation/reforestation** locks atmospheric CO₂ into woody biomass and soil organic carbon; **peatland restoration** (blocking drainage ditches to rewet bogs) restores waterlogged, anaerobic, acidic conditions that inhibit saprotrophic decomposers and preserve millennia of accumulated carbon.",
       diagram:
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="Dual ecological diagram showing ice-albedo and permafrost positive climate feedback loops on the left and trophic biomagnification plus eutrophication cascade on the right">' +
@@ -630,21 +630,21 @@ export const guide: TopicGuide = {
         },
       ],
       keyPoints: [
-        "Ecosystem stability requires solar energy input, nutrient cycling by saprotrophs, and biodiversity/functional redundancy; removing a **keystone species** triggers a trophic cascade.",
+        "Ecosystem stability requires solar energy input, nutrient cycling by saprotrophs, genetic diversity, biodiversity/functional redundancy and climatic variables within tolerance levels; removing a **keystone species** triggers a trophic cascade.",
         "Eutrophication kills aquatic animals indirectly via **aerobic bacterial decomposition** raising BOD and depleting dissolved O₂ — not because algae directly poison all fish.",
         "**Bioaccumulation** happens within one organism over time; **biomagnification** increases toxin concentration up trophic levels.",
-        "**[HL]** Primary succession starts on bare rock (no soil; slow); secondary succession starts on intact soil/seed bank (fast); grazing/burning creates an **arrested climax**.",
+        "**[HL]** Primary succession starts on bare rock (no soil; slow); secondary succession starts on intact soil/seed bank (fast); grazing/burning causes **arrested succession** (a plagioclimax).",
         "Greenhouse gases absorb **long-wave infrared** re-emitted by Earth (not incoming short-wave sunlight); ice-albedo loss and permafrost CH₄ release are **positive feedback loops**.",
       ],
       whyItWorks:
-        "Both biomagnification and ecological tipping points stem from **non-linear amplification**. In food webs, losing 90% of carbon as CO₂ at each trophic step while retaining 100% of persistent lipophilic toxins multiplies concentration ~10× per step; in climate systems, positive feedbacks amplify small temperature forcings until threshold shifts occur.",
+        "Both biomagnification and ecological tipping points stem from **non-linear amplification**. In food webs, losing about 90% of biomass at each trophic step while retaining nearly all of a persistent toxin multiplies its concentration ~10× per step; in climate systems, positive feedbacks amplify small temperature forcings until threshold shifts occur.",
       strategies: [
-        "Always distinguish **bioaccumulation** (within 1 organism's lifetime) from **biomagnification** (across trophic levels) — IB Paper 2 frequently awards separate marks for both.",
+        "Always distinguish **bioaccumulation** (within 1 organism's lifetime) from **biomagnification** (across trophic levels): they are different ideas, so define each one separately.",
         "**[HL]** In **phenological mismatch** answers, explicitly state the **two different cues**: temperature (shifting plants/insects earlier) vs **photoperiod / day length** (unchanged by climate warming, keeping migration timing fixed).",
         "In **coral acidification** answers, connect CO₂ → carbonic acid → more H⁺ (lower pH) → fewer carbonate ions (`CO₃²⁻`) → reduced CaCO₃ skeleton deposition.",
       ],
       thinkDeeper:
-        "Why is rewetting drained tropical or temperate peatlands one of the highest-impact per-hectare climate mitigations? Drained peat exposes ancient organic matter to oxygen, allowing aerobic saprotrophs to oxidise thousands of years of stored carbon into CO₂ in decades; rewetting instantly suppresses aerobic decay and halts massive carbon emissions.",
+        "Why is rewetting drained tropical or temperate peatlands one of the highest-impact per-hectare climate mitigations? Drained peat exposes ancient organic matter to oxygen, allowing aerobic saprotrophs to oxidise thousands of years of stored carbon into CO₂ in decades; rewetting soon cuts aerobic decay and most of those CO₂ emissions (although some CH₄ is released at first).",
     },
   ],
   learn: {
@@ -749,15 +749,15 @@ export const guide: TopicGuide = {
       "Natural selection acts on **pre-existing random variation**; differential survival and reproduction shift **allele frequencies** over generations (never say organisms 'adapt because they need to').",
       "**[HL]** Hardy–Weinberg: {{p + q = 1}} and {{p^2 + 2pq + q^2 = 1}}; ALWAYS start from recessive phenotype proportion `q²`, take `sqrt(q²)` for `q`, then compute `p = 1 − q` and `2pq`.",
       "Eutrophication kills fish via **saprotrophic bacterial decomposition** raising BOD and depleting dissolved O₂.",
-      "**Bioaccumulation** occurs within an individual; **biomagnification** multiplies persistent lipophilic toxins (DDT, methylmercury) across trophic levels.",
-      "**[HL]** Primary succession starts on bare rock (no soil); secondary succession starts on intact soil and seed bank; grazing/fire maintains an **arrested climax**.",
+      "**Bioaccumulation** occurs within an individual; **biomagnification** multiplies the concentration of persistent toxins (DDT, methylmercury) across trophic levels.",
+      "**[HL]** Primary succession starts on bare rock (no soil); secondary succession starts on intact soil and seed bank; grazing/fire causes **arrested succession** (a plagioclimax).",
       "Greenhouse gases trap **long-wave infrared** re-emitted by Earth; ice-albedo loss and permafrost CH₄ release are **positive feedback loops**.",
       "Ocean CO₂ absorption lowers pH and depletes carbonate ions (`CO₃²⁻`) needed for coral calcification, while warming causes **coral bleaching** (expulsion of zooxanthellae).",
     ],
     misconceptions: [
       {
         wrong: "Antibiotics cause bacteria to mutate and become immune to the drug.",
-        right: "Mutations occur **randomly before exposure**; antibiotics act as a **selection pressure** killing susceptible bacteria so pre-existing resistant bacteria survive and reproduce (bacteria do not have immune systems).",
+        right: "Mutations occur **randomly before exposure**; antibiotics act as a **selection pressure** killing susceptible bacteria so pre-existing resistant bacteria survive and reproduce (so they are *resistant*, not *immune*: immunity means lymphocytes and antibodies).",
         level: "SL",
       },
       {
@@ -799,8 +799,8 @@ export const guide: TopicGuide = {
     examMistakes: [
       "Writing **glucagon** instead of **glycogen** (or vice versa) in blood glucose answers — double-check every spelling before moving on.",
       "Omitting `X` and `Y` chromosome symbols in sex-linked Punnett squares (writing `Hh × h` instead of `X^H X^h × X^h Y`), which immediately forfeits IB genotype marks.",
-      "Forgetting to take `sqrt(q²)` in Hardy–Weinberg questions or omitting the factor of `2` in `2pq` when calculating heterozygous carriers.",
-      "Using `df = n` instead of `df = n − 1` in a genetic `χ²` goodness-of-fit test (4 dihybrid classes have `df = 3`, critical value `7.815`, not `df = 4`).",
+      "**[HL]** Forgetting to take `sqrt(q²)` in Hardy–Weinberg questions or omitting the factor of `2` in `2pq` when calculating heterozygous carriers.",
+      "**[HL]** Using `df = n` instead of `df = n − 1` in a genetic `χ²` goodness-of-fit test (4 dihybrid classes have `df = 3`, critical value `7.815`, not `df = 4`).",
       "Saying 'positive feedback is good for the body and negative feedback is bad' — in biology, **positive** means *amplifying* a deviation (e.g., oxytocin, ice-albedo warming) and **negative** means *reversing* a deviation toward a setpoint.",
       "Confusing **ozone layer depletion** (CFCs and UV radiation) with the **enhanced greenhouse effect** (CO₂/CH₄ trapping long-wave IR).",
       "Describing natural selection in Lamarckian terms ('giraffes stretched their necks so their offspring inherited longer necks') instead of heritable variation → differential reproductive success → allele frequency shift.",
@@ -840,7 +840,7 @@ export const guide: TopicGuide = {
       {
         title: "Singapore's NEWater & Glomerular Ultrafiltration",
         detail:
-          "Singapore's NEWater plants force reclaimed water under high pressure across semi-permeable microfiltration and reverse-osmosis membranes — an engineering mirror of the kidney's glomerular basement membrane retaining large molecules while letting pure filtrate pass.",
+          "Singapore's NEWater plants force reclaimed water under high pressure across semi-permeable microfiltration and reverse-osmosis membranes — an engineering mirror of the kidney's glomerular basement membrane retaining large molecules while letting water and small solutes pass (reverse osmosis is far finer: it also holds back the salts, glucose and urea that glomerular filtrate still contains).",
         emoji: "💧",
       },
       {

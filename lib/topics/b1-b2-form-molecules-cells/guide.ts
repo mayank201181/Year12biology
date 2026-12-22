@@ -15,7 +15,7 @@ export const guide: TopicGuide = {
   summary:
     "How carbon-based molecular geometry builds carbohydrates, lipids, proteins, fluid mosaic membranes, compartmentalized organelles, and SA:V-optimized specialized cells.",
   intro:
-    "In IB Biology Theme B, **form dictates function** across every scale. Flip a single hydroxyl group on carbon-1 of glucose and digestible starch transforms into structural cellulose. Arrange amphipathic phospholipids in water and a self-sealing, selectively permeable bilayer appears spontaneously. Divide a eukaryotic cell into membrane-bound compartments and incompatible metabolic reactions can proceed side by side. Finally, geometry imposes a strict surface-area-to-volume limit that drives stem cells to differentiate into flattened pneumocytes, microvilli-lined enterocytes, and contractile muscle fibres.",
+    "In IB Biology Theme B, **form dictates function** across every scale. Flip a single hydroxyl group on carbon-1 of glucose and digestible starch transforms into structural cellulose. Arrange amphipathic phospholipids in water and a self-sealing, selectively permeable bilayer appears spontaneously. Divide a eukaryotic cell into membrane-bound compartments and incompatible metabolic reactions can proceed side by side. Finally, geometry sets a surface-area-to-volume limit on how large a cell can be, and stem cells differentiate into cells whose shape suits their job: flattened pneumocytes, microvilli-lined enterocytes, and contractile muscle fibres.",
   guide: [
     // =========================================================================
     // SECTION 1: B1.1–B1.2 Carbohydrates, Lipids & Protein Structure
@@ -26,7 +26,7 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Starch (found in rice) and cellulose (found in wood and cotton) are both unbranched or branched polymers built from the exact same chemical formula, C₆H₁₂O₆. Yet humans digest starch rapidly for energy while cellulose passes through the gut untouched and can support a 100-metre redwood tree. Before reading further, predict what tiny structural difference between two glucose monomers could produce such opposite properties.",
+          "Starch (found in rice) and cellulose (found in wood and cotton) are both polymers of glucose, C₆H₁₂O₆. Yet humans digest starch rapidly for energy, while none of our own enzymes can digest cellulose, which is strong enough to hold up a 100-metre redwood tree. Before reading further, predict what tiny structural difference between two glucose monomers could produce such opposite properties.",
         idea:
           "On carbon-1 of the glucose ring, the **−OH group points below the ring plane in α-glucose** and **above the ring plane in β-glucose**. Linking α-glucose monomers curves the chain into a compact helix (starch) whose α-1,4 bonds match human amylase. Linking β-glucose monomers forces every alternate glucose to flip 180°, producing rigid, straight chains (cellulose) that pack side-by-side via dense hydrogen bonds into high-tensile microfibrils that human enzymes cannot fit.",
       },
@@ -36,7 +36,7 @@ export const guide: TopicGuide = {
         "- **Condensation (anabolic):** joins two monomers by forming a covalent bond and **releasing one H₂O molecule** per bond formed. Forming a linear polymer of `n` monomers releases `n − 1` water molecules.\n" +
         "- **Hydrolysis (catabolic):** breaks a covalent bond by **adding one H₂O molecule**, splitting polymers back into monomers (e.g. during enzymatic digestion).\n\n" +
         "### Carbohydrates (B1.1)\n\n" +
-        "Monosaccharides have the general formula `(CH₂O)_n` and are polar, water-soluble, and readily transported in blood or phloem. **Ribose** (`C₅H₁₀O₅`) is a pentose sugar in RNA and ATP; **glucose** (`C₆H₁₂O₆`) is a hexose energy substrate existing as **α-D-glucose** (C1 −OH down) and **β-D-glucose** (C1 −OH up).\n\n" +
+        "Most monosaccharides have the general formula (CH₂O)ₙ. They are polar, water-soluble, and readily transported in blood plasma (plants transport the disaccharide sucrose in phloem). **Ribose** (`C₅H₁₀O₅`) is a pentose sugar in RNA and ATP; **glucose** (`C₆H₁₂O₆`) is a hexose energy substrate existing as **α-D-glucose** (C1 −OH down) and **β-D-glucose** (C1 −OH up).\n\n" +
         "| Polysaccharide | Monomer | Glycosidic bonds | 3D shape | Biological function |\n" +
         "|---|---|---|---|---|\n" +
         "| **Amylose** (starch) | α-glucose | α-1,4 only | Unbranched helix | Compact, osmotically inactive plant energy store |\n" +
@@ -50,81 +50,17 @@ export const guide: TopicGuide = {
         "- **Phospholipids:** 1 glycerol + 2 fatty acids + 1 polar phosphate group. They are **amphipathic** (hydrophilic phosphate head + hydrophobic fatty-acid tails), so they spontaneously self-assemble into bilayers in aqueous environments.\n" +
         "- **Steroids:** four fused carbon rings (e.g. cholesterol, oestradiol, testosterone). Their hydrophobic nature allows steroid hormones to diffuse directly through phospholipid bilayers to bind intracellular receptors.\n\n" +
         "### Proteins & Amino Acids (B1.2)\n\n" +
-        "All **20 genetically encoded amino acids** share a central α-carbon bonded to an **amine group (−NH₂)**, a **carboxyl group (−COOH)**, a hydrogen atom (−H), and a variable **R-group (side chain)**. Condensation between the −COOH of one amino acid and the −NH₂ of the next forms a **peptide bond (−CO−NH−)** and releases H₂O. Humans synthesize non-essential amino acids but must obtain **essential amino acids** from diet (vegan diets combine complementary plant proteins such as legumes and grains). A chain of length `n` has `20^n` possible sequences; an organism's entire complement of expressed proteins is its **proteome** (unique to each individual and cell type).\n\n" +
-        "**Denaturation** occurs when extremes of **temperature** or **pH** disrupt weak intramolecular interactions (hydrogen bonds, ionic bonds, hydrophobic interactions), causing the protein to lose its native 3D conformation and biological function **without breaking covalent peptide bonds**.\n\n" +
+        "All **20 genetically encoded amino acids** share a central α-carbon bonded to an **amine group (−NH₂)**, a **carboxyl group (−COOH)**, a hydrogen atom (−H), and a variable **R-group (side chain)**. Condensation between the −COOH of one amino acid and the −NH₂ of the next forms a **peptide bond (−CO−NH−)** and releases H₂O. Humans synthesize non-essential amino acids but must obtain **essential amino acids** from diet (vegan diets combine complementary plant proteins such as legumes and grains). A chain of length `n` has `20ⁿ` possible sequences; an organism's entire complement of expressed proteins is its **proteome** (unique to each individual and cell type).\n\n" +
+        "**Denaturation** occurs when **high temperature** or an extreme of **pH** disrupts weak intramolecular interactions (hydrogen bonds, ionic bonds, hydrophobic interactions), causing the protein to lose its native 3D conformation and biological function **without breaking covalent peptide bonds**.\n\n" +
         "### [HL] R-Group Chemistry & Four Levels of Protein Structure\n\n" +
         "1. **Primary (1°) structure:** exact linear sequence of amino acids linked by **peptide bonds**, encoded by DNA; determines every higher folding level.\n" +
         "2. **Secondary (2°) structure:** local regular folding into **α-helices** or **β-pleated sheets**, stabilized strictly by **hydrogen bonds between backbone C=O and N–H groups** (independent of R-groups).\n" +
         "3. **Tertiary (3°) structure:** overall 3D conformation of a single polypeptide, stabilized by **R-group interactions**: hydrogen bonds (polar R-groups), ionic bonds (positively and negatively charged R-groups), covalent **disulfide bridges** (between cysteine thiol groups), and **hydrophobic interactions** clustering non-polar R-groups into the interior away from water (or facing lipid tails in integral membrane proteins).\n" +
-        "4. **Quaternary (4°) structure:** assembly of **two or more polypeptide subunits** (and optionally non-polypeptide prosthetic groups), such as **haemoglobin** (2 α-chains + 2 β-chains + 4 Fe²⁺-containing haem groups) or **collagen** (three left-handed helices wound into a right-handed rope).\n\n" +
+        "4. **Quaternary (4°) structure:** assembly of **two or more polypeptide subunits**. A **conjugated** protein also has a non-polypeptide part, such as **haemoglobin** (2 α-chains + 2 β-chains + 4 Fe²⁺-containing haem groups). **Non-conjugated** proteins have polypeptides only, such as **insulin** (2 chains) and **collagen** (three left-handed helices wound into a right-handed rope).\n\n" +
         "- **Globular proteins** (e.g. **insulin**, **haemoglobin**, enzymes): compact, rounded, hydrophilic R-groups on the outer surface → **water-soluble**, metabolic/transport/signalling roles, relatively sensitive to pH/temperature denaturation.\n" +
         "- **Fibrous proteins** (e.g. **collagen**, keratin): elongated, repetitive amino-acid sequences (Gly–X–Y in collagen), many exposed non-polar R-groups → **insoluble in water**, high tensile strength, structural roles.",
       diagram:
-        '<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alpha and beta glucose ring isomers beside peptide bond condensation between two amino acids">' +
-        '<rect x="0" y="0" width="640" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
-        '<text x="160" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">α-Glucose vs β-Glucose (C1 −OH flip)</text>' +
-        '<text x="480" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Peptide Bond Condensation</text>' +
-        '<line x1="316" y1="16" x2="316" y2="254" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>' +
-        // Alpha glucose hexagon
-        '<g transform="translate(22,52)">' +
-        '<text x="58" y="0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">α-D-Glucose (Starch/Glycogen)</text>' +
-        '<polygon points="34,42 74,42 94,72 74,102 34,102 14,72" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>' +
-        '<circle cx="74" cy="42" r="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>' +
-        '<text x="74" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">O</text>' +
-        '<text x="94" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">C1</text>' +
-        '<line x1="94" y1="72" x2="94" y2="48" stroke="#334155" stroke-width="1.5"/>' +
-        '<text x="94" y="44" text-anchor="middle" font-size="10" fill="#334155">H</text>' +
-        '<line x1="94" y1="72" x2="94" y2="98" stroke="#dc2626" stroke-width="2.2"/>' +
-        '<rect x="78" y="99" width="32" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>' +
-        '<text x="94" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">OH ↓</text>' +
-        '<text x="54" y="138" text-anchor="middle" font-size="10" fill="#475569">α-1,4 → helical starch</text>' +
-        '</g>' +
-        // Beta glucose hexagon
-        '<g transform="translate(174,52)">' +
-        '<text x="58" y="0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#047857">β-D-Glucose (Cellulose)</text>' +
-        '<polygon points="34,42 74,42 94,72 74,102 34,102 14,72" fill="#d1fae5" stroke="#059669" stroke-width="2"/>' +
-        '<circle cx="74" cy="42" r="9" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>' +
-        '<text x="74" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">O</text>' +
-        '<text x="94" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">C1</text>' +
-        '<line x1="94" y1="72" x2="94" y2="46" stroke="#dc2626" stroke-width="2.2"/>' +
-        '<rect x="78" y="29" width="32" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>' +
-        '<text x="94" y="41" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">OH ↑</text>' +
-        '<line x1="94" y1="72" x2="94" y2="98" stroke="#334155" stroke-width="1.5"/>' +
-        '<text x="94" y="110" text-anchor="middle" font-size="10" fill="#334155">H</text>' +
-        '<text x="54" y="138" text-anchor="middle" font-size="10" fill="#475569">β-1,4 → straight microfibrils</text>' +
-        '</g>' +
-        // Bottom left summary pill
-        '<rect x="20" y="210" width="280" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>' +
-        '<text x="160" y="228" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Same formula C₆H₁₂O₆, opposite geometry</text>' +
-        '<text x="160" y="244" text-anchor="middle" font-size="10" fill="#475569">Every condensation removes H₂O: n monomers → n − 1 bonds</text>' +
-        // Right side: Peptide condensation
-        '<g transform="translate(334,48)">' +
-        // Reactants row
-        '<rect x="2" y="10" width="128" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>' +
-        '<text x="66" y="27" text-anchor="middle" font-size="10" font-weight="700" fill="#5b21b6">Amino Acid 1</text>' +
-        '<text x="66" y="46" text-anchor="middle" font-size="11" fill="#1e293b">H₂N−CH(R₁)−C=O</text>' +
-        '<text x="106" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">−OH</text>' +
-        '<text x="143" y="46" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">+</text>' +
-        '<rect x="156" y="10" width="132" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>' +
-        '<text x="222" y="27" text-anchor="middle" font-size="10" font-weight="700" fill="#5b21b6">Amino Acid 2</text>' +
-        '<text x="176" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">H−</text>' +
-        '<text x="231" y="46" text-anchor="middle" font-size="11" fill="#1e293b">HN−CH(R₂)−COOH</text>' +
-        // Highlight ellipse for H2O removal
-        '<rect x="92" y="51" width="96" height="17" rx="8" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3 2"/>' +
-        // Down arrow
-        '<line x1="145" y1="80" x2="145" y2="114" stroke="#0f172a" stroke-width="2"/>' +
-        '<polygon points="139,108 151,108 145,118" fill="#0f172a"/>' +
-        '<text x="156" y="102" font-size="10.5" font-weight="700" fill="#0369a1">Condensation (−H₂O)</text>' +
-        // Dipeptide product
-        '<rect x="4" y="124" width="218" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>' +
-        '<text x="113" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">Dipeptide (Peptide Bond Highlighted)</text>' +
-        '<text x="113" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">H₂N−CH(R₁)−<tspan fill="#dc2626">CO−NH</tspan>−CH(R₂)−COOH</text>' +
-        '<text x="234" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">+</text>' +
-        '<rect x="246" y="135" width="44" height="36" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>' +
-        '<text x="268" y="157" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">H₂O</text>' +
-        '<text x="145" y="204" text-anchor="middle" font-size="10" fill="#475569">Reverse reaction = Hydrolysis (+H₂O breaks −CO−NH−)</text>' +
-        '</g>' +
-        '</svg>',
+        '<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alpha and beta glucose ring isomers beside peptide bond condensation between two amino acids"><rect x="0" y="0" width="640" height="270" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/><text x="160" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">α-Glucose vs β-Glucose (C1 −OH flip)</text><text x="480" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Peptide Bond Condensation</text><line x1="316" y1="16" x2="316" y2="254" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/><g transform="translate(22,52)"><text x="58" y="0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1">α-D-Glucose (Starch/Glycogen)</text><polygon points="34,42 74,42 94,72 74,102 34,102 14,72" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/><circle cx="74" cy="42" r="9" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/><text x="74" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">O</text><text x="81" y="76" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">C1</text><line x1="94" y1="72" x2="94" y2="48" stroke="#334155" stroke-width="1.5"/><text x="94" y="44" text-anchor="middle" font-size="10" fill="#334155">H</text><line x1="94" y1="72" x2="94" y2="98" stroke="#dc2626" stroke-width="2.2"/><rect x="78" y="99" width="32" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/><text x="94" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">OH ↓</text><text x="54" y="138" text-anchor="middle" font-size="10" fill="#475569">α-1,4 → helical starch</text></g><g transform="translate(174,52)"><text x="58" y="0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">β-D-Glucose (Cellulose)</text><polygon points="34,42 74,42 94,72 74,102 34,102 14,72" fill="#d1fae5" stroke="#059669" stroke-width="2"/><circle cx="74" cy="42" r="9" fill="#ffffff" stroke="#059669" stroke-width="1.8"/><text x="74" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">O</text><text x="81" y="76" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">C1</text><line x1="94" y1="72" x2="94" y2="27" stroke="#dc2626" stroke-width="2.2"/><rect x="78" y="11" width="32" height="16" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/><text x="94" y="23" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">OH ↑</text><line x1="94" y1="72" x2="94" y2="98" stroke="#334155" stroke-width="1.5"/><text x="94" y="110" text-anchor="middle" font-size="10" fill="#334155">H</text><text x="54" y="138" text-anchor="middle" font-size="10" fill="#475569">β-1,4 → straight microfibrils</text></g><rect x="20" y="210" width="280" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/><text x="160" y="228" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Same formula C₆H₁₂O₆, different only at C1</text><text x="160" y="244" text-anchor="middle" font-size="9.3" fill="#475569">Every condensation removes H₂O: n monomers → n − 1 bonds</text><g transform="translate(334,48)"><rect x="2" y="10" width="128" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/><text x="66" y="27" text-anchor="middle" font-size="10" font-weight="700" fill="#5b21b6">Amino Acid 1</text><text x="66" y="46" text-anchor="middle" font-size="11" fill="#1e293b">H₂N−CH(R₁)−C=O</text><text x="106" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">−OH</text><text x="143" y="46" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">+</text><rect x="156" y="10" width="132" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/><text x="222" y="27" text-anchor="middle" font-size="10" font-weight="700" fill="#5b21b6">Amino Acid 2</text><text x="176" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">H−</text><text x="231" y="46" text-anchor="middle" font-size="11" fill="#1e293b">HN−CH(R₂)−COOH</text><rect x="92" y="51" width="96" height="17" rx="8" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3 2"/><line x1="145" y1="80" x2="145" y2="114" stroke="#0f172a" stroke-width="2"/><polygon points="139,108 151,108 145,118" fill="#0f172a"/><text x="156" y="102" font-size="10.5" font-weight="700" fill="#0369a1">Condensation (−H₂O)</text><rect x="4" y="124" width="218" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/><text x="113" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">Dipeptide (Peptide Bond Highlighted)</text><text x="113" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">H₂N−CH(R₁)−<tspan fill="#dc2626">CO−NH</tspan>−CH(R₂)−COOH</text><text x="234" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">+</text><rect x="246" y="135" width="44" height="36" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/><text x="268" y="157" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">H₂O</text><text x="145" y="204" text-anchor="middle" font-size="10" fill="#475569">Reverse reaction = Hydrolysis (+H₂O breaks −CO−NH−)</text></g></svg>',
       diagramCaption:
         "Left: C1 −OH orientation distinguishes α-glucose (helical starch/glycogen) from β-glucose (straight cellulose microfibrils). Right: Peptide bond formation links −COOH and −NH₂ via condensation, eliminating H₂O.",
       workedExamples: [
@@ -154,7 +90,7 @@ export const guide: TopicGuide = {
           steps: [
             "Calculate total energy stored in lipid: {{12.0 * 38 = 456}} kJ.",
             "Divide by carbohydrate energy density: {{456 / 17 = 26.8235}} g.",
-            "Round to 3 significant figures: **26.8 g** (plus carbohydrates attract water of hydration, making glycogen ~6× heavier in vivo than dry lipid for the same energy!).",
+            "Round to 3 significant figures: **26.8 g** (plus carbohydrates attract water of hydration, making stored glycogen about 6.7× heavier than lipid for the same energy!).",
           ],
           answer: "26.8 g of carbohydrate",
           yourTurn: {
@@ -203,16 +139,16 @@ export const guide: TopicGuide = {
         "- **Phospholipids:** amphipathic molecules oriented with hydrophilic phosphate heads facing the extracellular fluid and cytoplasm, and hydrophobic fatty-acid tails tucked inside the core.\n" +
         "- **Integral proteins:** amphipathic proteins embedded in or spanning the bilayer (transmembrane channels, carriers, pumps, receptors); non-polar R-groups anchor them among fatty-acid tails.\n" +
         "- **Peripheral proteins:** loosely bound to the hydrophilic surface of the bilayer or to integral proteins (cytoskeletal anchors, surface enzymes).\n" +
-        "- **Glycoproteins & glycolipids:** carbohydrate-tagged molecules on the exterior face enabling cell recognition, immune identification, and hormone reception.\n\n" +
+        "- **Glycoproteins & glycolipids:** carbohydrate-tagged molecules on the exterior face enabling cell recognition, cell adhesion, immune identification, and hormone reception.\n\n" +
         "### Core Membrane Transport Mechanisms (SL)\n\n" +
         "| Mechanism | Gradient direction | Membrane protein? | ATP required? | Typical examples |\n" +
         "|---|---|---|---|---|\n" +
         "| **Simple diffusion** | High → Low (down) | No (through lipid core) | No (passive) | O₂, CO₂, N₂, hydrophobic steroids |\n" +
         "| **Facilitated diffusion** | High → Low (down) | Yes (channel or carrier) | No (passive) | Glucose (GLUT), polar solutes, ions (K⁺, Cl⁻) |\n" +
-        "| **Osmosis** | Higher → Lower water potential | Accelerated by **aquaporins** | No (passive) | Water across kidney collecting duct & RBCs |\n" +
+        "| **Osmosis** | Lower → higher solute concentration (HL: higher → lower water potential) | Accelerated by **aquaporins** | No (passive) | Water across kidney collecting duct & RBCs |\n" +
         "| **Active transport** | Low → High (against) | Yes (protein pump) | **Yes (ATP)** | Mineral uptake in roots, Na⁺/K⁺ pump |\n" +
-        "| **Endo- / Exocytosis** | Bulk vesicle transport | Membrane fusion machinery | **Yes (ATP)** | Phagocytosis, neurotransmitter / insulin secretion |\n\n" +
-        "Membrane **fluidity** allows the bilayer to bend, pinch off inward (**endocytosis**), and fuse outward (**exocytosis**) without rupturing.\n\n" +
+        "| **Endo- / Exocytosis** [HL] | Bulk vesicle transport | Membrane fusion machinery | **Yes (ATP)** | Phagocytosis, neurotransmitter / insulin secretion |\n\n" +
+        "[HL] Membrane **fluidity** allows the bilayer to bend, pinch off inward (**endocytosis**), and fuse outward (**exocytosis**) without rupturing.\n\n" +
         "### [HL] Membrane Fluidity, Cholesterol, Gated Channels, Pumps & CAMs\n\n" +
         "- **Fatty-acid composition & temperature:** **Unsaturated fatty acids** (with cis-C=C kinks) prevent tight hydrophobic packing and **increase fluidity** (cold-adapted fish and plants increase unsaturated tails so membranes stay fluid at low temperatures). **Saturated fatty acids** pack tightly and **decrease fluidity** (beneficial at high temperatures).\n" +
         "- **Cholesterol as a fluidity buffer (in animal membranes):** amphipathic cholesterol sits with its −OH group beside phospholipid heads and its rigid steroid rings among tails. At **high temperatures**, it restricts excessive phospholipid movement (reduces fluidity/leakiness); at **low temperatures**, it disrupts regular packing and prevents crystallization (maintains fluidity).\n" +
@@ -221,107 +157,7 @@ export const guide: TopicGuide = {
         "- **Sodium–glucose cotransporter (SGLT1):** an example of **indirect (secondary) active transport** in intestinal epithelial and kidney proximal tubule cells. The Na⁺/K⁺ pump on the basolateral membrane keeps intracellular [Na⁺] low; Na⁺ then flows down its steep electrochemical gradient through apical SGLT1, providing the free energy to pull **glucose uphill against its concentration gradient** into the cell.\n" +
         "- **Cell Adhesion Molecules (CAMs):** transmembrane glycoproteins (such as cadherins and integrins) that bind cells to neighbouring cells or the extracellular matrix, forming stable tissues and preventing uncontrolled cell detachment (loss of CAMs promotes cancer metastasis).",
       diagram:
-        '<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluid mosaic phospholipid bilayer showing unsaturated kinked tails, cholesterol, aquaporin channel, and sodium potassium ATPase pump">' +
-        '<rect x="0" y="0" width="640" height="280" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
-        '<rect x="12" y="12" width="616" height="72" rx="8" fill="#e0f2fe"/>' +
-        '<text x="26" y="32" font-size="11.5" font-weight="700" fill="#0369a1">Extracellular Fluid (High Na⁺, Low K⁺)</text>' +
-        '<rect x="12" y="196" width="616" height="72" rx="8" fill="#fef9c3"/>' +
-        '<text x="26" y="256" font-size="11.5" font-weight="700" fill="#854d0e">Cytoplasm (Low Na⁺, High K⁺)</text>' +
-        // Hydrophobic core band
-        '<rect x="12" y="84" width="616" height="112" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>' +
-        // Left phospholipids (saturated & unsaturated kinked + cholesterol)
-        '<g stroke="#b45309" stroke-width="1.8" fill="none">' +
-        '<circle cx="42" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M38,106 L38,136 M46,106 L46,120 L52,135"/>' +
-        '<circle cx="70" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M66,106 L66,136 M74,106 L74,136"/>' +
-        '<circle cx="112" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M108,106 L108,121 L101,136 M116,106 L116,136"/>' +
-        '<circle cx="140" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M136,106 L136,136 M144,106 L144,136"/>' +
-        // Bottom leaflet left
-        '<circle cx="42" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M38,174 L38,144 M46,174 L46,158 L52,144"/>' +
-        '<circle cx="70" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M66,174 L66,144 M74,174 L74,144"/>' +
-        '<circle cx="112" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M108,174 L108,144 M116,174 L116,158 L122,144"/>' +
-        '<circle cx="140" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M136,174 L136,144 M144,174 L144,144"/>' +
-        '</g>' +
-        // Cholesterol wedge
-        '<rect x="86" y="102" width="12" height="34" rx="4" fill="#f59e0b" stroke="#92400e" stroke-width="1.4"/>' +
-        '<text x="92" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">Cholesterol</text>' +
-        '<text x="42" y="75" text-anchor="middle" font-size="9.5" fill="#0369a1">cis-kink</text>' +
-        // Glycoprotein chain
-        '<path d="M140,86 L140,68 L152,58 L140,48" fill="none" stroke="#16a34a" stroke-width="2"/>' +
-        '<circle cx="140" cy="68" r="4" fill="#22c55e"/><circle cx="152" cy="58" r="4" fill="#22c55e"/><circle cx="140" cy="48" r="4" fill="#22c55e"/>' +
-        '<text x="164" y="54" font-size="9.5" font-weight="700" fill="#15803d">Glycolipid</text>' +
-        // Integral Channel / Aquaporin
-        '<rect x="178" y="74" width="24" height="132" rx="10" fill="#6366f1" stroke="#4338ca" stroke-width="1.8"/>' +
-        '<rect x="218" y="74" width="24" height="132" rx="10" fill="#6366f1" stroke="#4338ca" stroke-width="1.8"/>' +
-        '<rect x="202" y="76" width="16" height="128" fill="#eef2ff"/>' +
-        '<line x1="210" y1="54" x2="210" y2="218" stroke="#4338ca" stroke-width="2"/>' +
-        '<polygon points="205,212 215,212 210,222" fill="#4338ca"/>' +
-        '<text x="210" y="47" text-anchor="middle" font-size="10" font-weight="700" fill="#3730a3">Facilitated Channel</text>' +
-        '<text x="210" y="236" text-anchor="middle" font-size="9.5" fill="#3730a3">Passive (down gradient)</text>' +
-        // Middle phospholipids
-        '<g stroke="#b45309" stroke-width="1.8" fill="none">' +
-        '<circle cx="272" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M268,106 L268,136 M276,106 L276,136"/>' +
-        '<circle cx="300" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M296,106 L296,120 L302,135 M304,106 L304,136"/>' +
-        '<circle cx="328" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M324,106 L324,136 M332,106 L332,136"/>' +
-        '<circle cx="272" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M268,174 L268,144 M276,174 L276,144"/>' +
-        '<circle cx="300" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M296,174 L296,144 M304,174 L304,158 L310,144"/>' +
-        '<circle cx="328" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M324,174 L324,144 M332,174 L332,144"/>' +
-        '</g>' +
-        // Simple diffusion arrow (O2/CO2)
-        '<line x1="300" y1="48" x2="300" y2="216" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 3"/>' +
-        '<polygon points="295,210 305,210 300,220" fill="#0f766e"/>' +
-        '<text x="300" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">O₂ / CO₂</text>' +
-        '<text x="300" y="236" text-anchor="middle" font-size="9.5" fill="#0f766e">Simple diffusion</text>' +
-        // Na+/K+ ATPase Pump [HL]
-        '<rect x="372" y="70" width="116" height="140" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>' +
-        '<text x="430" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Na⁺/K⁺-ATPase</text>' +
-        '<text x="430" y="151" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">Active Pump [HL]</text>' +
-        // 3 Na+ out arrow
-        '<line x1="402" y1="214" x2="402" y2="54" stroke="#dc2626" stroke-width="2.4"/>' +
-        '<polygon points="396,60 408,60 402,48" fill="#dc2626"/>' +
-        '<text x="402" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">3 Na⁺ OUT</text>' +
-        // 2 K+ in arrow
-        '<line x1="458" y1="54" x2="458" y2="214" stroke="#2563eb" stroke-width="2.4"/>' +
-        '<polygon points="452,208 464,208 458,220" fill="#2563eb"/>' +
-        '<text x="458" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">2 K⁺ IN</text>' +
-        // ATP hydrolysis pill
-        '<rect x="364" y="242" width="132" height="20" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>' +
-        '<text x="430" y="256" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">ATP → ADP + Pᵢ</text>' +
-        // Right phospholipids + peripheral protein
-        '<g stroke="#b45309" stroke-width="1.8" fill="none">' +
-        '<circle cx="520" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M516,106 L516,136 M524,106 L524,136"/>' +
-        '<circle cx="548" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M544,106 L544,120 L550,135 M552,106 L552,136"/>' +
-        '<circle cx="576" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M572,106 L572,136 M580,106 L580,136"/>' +
-        '<circle cx="604" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M600,106 L600,136 M608,106 L608,136"/>' +
-        '<circle cx="520" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M516,174 L516,144 M524,174 L524,144"/>' +
-        '<circle cx="548" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M544,174 L544,144 M552,174 L552,144"/>' +
-        '<circle cx="576" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M572,174 L572,144 M580,174 L580,144"/>' +
-        '<circle cx="604" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>' +
-        '<path d="M600,174 L600,144 M608,174 L608,144"/>' +
-        '</g>' +
-        '<ellipse cx="562" cy="212" rx="44" ry="15" fill="#d8b4fe" stroke="#7e22ce" stroke-width="1.5"/>' +
-        '<text x="562" y="216" text-anchor="middle" font-size="9.5" font-weight="700" fill="#581c87">Peripheral protein</text>' +
-        '</svg>',
+        '<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluid mosaic phospholipid bilayer showing unsaturated kinked tails, cholesterol, a channel protein, and sodium potassium ATPase pump"><rect x="0" y="0" width="640" height="280" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/><rect x="12" y="12" width="616" height="72" rx="8" fill="#e0f2fe"/><text x="26" y="32" font-size="11.5" font-weight="700" fill="#0369a1">Extracellular Fluid (High Na⁺, Low K⁺)</text><rect x="12" y="196" width="616" height="72" rx="8" fill="#fef9c3"/><text x="26" y="256" font-size="11.5" font-weight="700" fill="#854d0e">Cytoplasm (Low Na⁺, High K⁺)</text><rect x="12" y="84" width="616" height="112" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/><g stroke="#b45309" stroke-width="1.8" fill="none"><circle cx="42" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M38,106 L38,136 M46,106 L46,120 L52,135"/><circle cx="70" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M66,106 L66,136 M74,106 L74,136"/><circle cx="112" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M108,106 L108,121 L101,136 M116,106 L116,136"/><circle cx="140" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M136,106 L136,136 M144,106 L144,136"/><circle cx="42" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M38,174 L38,144 M46,174 L46,158 L52,144"/><circle cx="70" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M66,174 L66,144 M74,174 L74,144"/><circle cx="112" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M108,174 L108,144 M116,174 L116,158 L122,144"/><circle cx="140" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M136,174 L136,144 M144,174 L144,144"/></g><rect x="86" y="102" width="12" height="34" rx="4" fill="#f59e0b" stroke="#92400e" stroke-width="1.4"/><line x1="92" y1="204" x2="92" y2="139" stroke="#92400e" stroke-width="1"/><text x="92" y="215" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">Cholesterol</text><text x="44" y="77" text-anchor="middle" font-size="9.5" fill="#0369a1">cis-kink</text><path d="M56,80 L56,121 L50,125" fill="none" stroke="#0369a1" stroke-width="1"/><path d="M140,86 L140,68 L152,58 L140,48" fill="none" stroke="#16a34a" stroke-width="2"/><circle cx="140" cy="68" r="4" fill="#22c55e"/><circle cx="152" cy="58" r="4" fill="#22c55e"/><circle cx="140" cy="48" r="4" fill="#22c55e"/><text x="131" y="62" text-anchor="end" font-size="9.5" font-weight="700" fill="#15803d">Glycolipid</text><rect x="178" y="74" width="24" height="132" rx="10" fill="#6366f1" stroke="#4338ca" stroke-width="1.8"/><rect x="218" y="74" width="24" height="132" rx="10" fill="#6366f1" stroke="#4338ca" stroke-width="1.8"/><rect x="202" y="76" width="16" height="128" fill="#eef2ff"/><line x1="210" y1="54" x2="210" y2="218" stroke="#4338ca" stroke-width="2"/><polygon points="205,212 215,212 210,222" fill="#4338ca"/><text x="210" y="47" text-anchor="middle" font-size="10" font-weight="700" fill="#3730a3">Channel protein</text><text x="210" y="236" text-anchor="middle" font-size="9.5" fill="#3730a3">Facilitated diffusion</text><g stroke="#b45309" stroke-width="1.8" fill="none"><circle cx="272" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M268,106 L268,136 M276,106 L276,136"/><circle cx="300" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M296,106 L296,120 L302,135 M304,106 L304,136"/><circle cx="328" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M324,106 L324,136 M332,106 L332,136"/><circle cx="272" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M268,174 L268,144 M276,174 L276,144"/><circle cx="300" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M296,174 L296,144 M304,174 L304,158 L310,144"/><circle cx="328" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M324,174 L324,144 M332,174 L332,144"/></g><line x1="300" y1="48" x2="300" y2="216" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 3"/><polygon points="295,210 305,210 300,220" fill="#0f766e"/><text x="300" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">O₂ / CO₂</text><text x="300" y="236" text-anchor="middle" font-size="9.5" fill="#0f766e">Simple diffusion</text><rect x="372" y="70" width="116" height="140" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="430" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">Na⁺/K⁺-ATPase</text><text x="430" y="151" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">Active Pump [HL]</text><line x1="382" y1="214" x2="382" y2="54" stroke="#dc2626" stroke-width="2.4"/><polygon points="376,60 388,60 382,48" fill="#dc2626"/><text x="386" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">3 Na⁺ OUT</text><line x1="478" y1="54" x2="478" y2="214" stroke="#2563eb" stroke-width="2.4"/><polygon points="472,208 484,208 478,220" fill="#2563eb"/><text x="476" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">2 K⁺ IN</text><rect x="364" y="242" width="132" height="20" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/><text x="430" y="256" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">ATP → ADP + Pᵢ</text><g stroke="#b45309" stroke-width="1.8" fill="none"><circle cx="520" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M516,106 L516,136 M524,106 L524,136"/><circle cx="548" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M544,106 L544,120 L550,135 M552,106 L552,136"/><circle cx="576" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M572,106 L572,136 M580,106 L580,136"/><circle cx="604" cy="96" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M600,106 L600,136 M608,106 L608,136"/><circle cx="520" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M516,174 L516,144 M524,174 L524,144"/><circle cx="548" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M544,174 L544,144 M552,174 L552,144"/><circle cx="576" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M572,174 L572,144 M580,174 L580,144"/><circle cx="604" cy="184" r="10" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/><path d="M600,174 L600,144 M608,174 L608,144"/></g><ellipse cx="562" cy="212" rx="44" ry="15" fill="#d8b4fe" stroke="#7e22ce" stroke-width="1.5"/><text x="562" y="216" text-anchor="middle" font-size="9.5" font-weight="700" fill="#581c87">Peripheral protein</text></svg>',
       diagramCaption:
         "Fluid mosaic bilayer showing cis-unsaturated kinks and cholesterol buffering fluidity, alongside simple diffusion (O₂/CO₂), passive facilitated channel transport, and the HL electrogenic Na⁺/K⁺-ATPase pump (3 Na⁺ out : 2 K⁺ in per ATP).",
       workedExamples: [
@@ -372,13 +208,13 @@ export const guide: TopicGuide = {
         "[HL] Cell adhesion molecules (CAMs) anchor cells together to form coherent tissues.",
       ],
       whyItWorks:
-        "A membrane must live in a narrow **Goldilocks fluidity window**: too solid and carrier proteins freeze and vesicles cannot fuse; too fluid and ions leak uncontrollably across the bilayer. Tuning cis-unsaturated tail percentages and wedging rigid cholesterol rings among the tails stabilizes viscosity across fluctuating temperatures.",
+        "[HL] A membrane must live in a narrow **Goldilocks fluidity window**: too solid and carrier proteins freeze and vesicles cannot fuse; too fluid and ions leak uncontrollably across the bilayer. Tuning cis-unsaturated tail percentages and wedging rigid cholesterol rings among the tails stabilizes viscosity across fluctuating temperatures.",
       strategies: [
-        "When classifying transport from a graph: a **linear** rate-vs-concentration line = simple diffusion; a **hyperbolic plateau (V_max)** without ATP sensitivity = facilitated diffusion; movement **against gradient** or blocked by respiratory inhibitors = active transport.",
+        "When classifying transport from a graph: a **linear** rate-vs-concentration line = simple diffusion; a **hyperbolic plateau ({{V_max}})** without ATP sensitivity = facilitated diffusion; movement **against gradient** or blocked by respiratory inhibitors = active transport.",
         "[HL] Never say cholesterol simply 'increases' or 'decreases' fluidity — IB examiners award full marks only when you state its **dual temperature-dependent buffering role**.",
       ],
       thinkDeeper:
-        "Oral rehydration therapy (ORT) saves millions of lives from cholera dehydration by giving patients a solution of **both glucose and NaCl** rather than pure water. How does the apical SGLT1 cotransporter explain why sodium and glucose together accelerate water absorption across the intestinal wall?",
+        "[HL] Oral rehydration therapy (ORT) saves millions of lives from cholera dehydration by giving patients a solution of **both glucose and NaCl** rather than pure water. How does the apical SGLT1 cotransporter explain why sodium and glucose together accelerate water absorption across the intestinal wall?",
     },
 
     // =========================================================================
@@ -395,23 +231,7 @@ export const guide: TopicGuide = {
           "Without internal membranes, hydrolytic enzymes would digest the cell itself and metabolic pathways requiring conflicting pH or ion gradients (like oxidative phosphorylation in mitochondria) could never operate. Because lysosomes are membrane-bound, their acidic interior stays isolated; even if one ruptures, its enzymes are poorly active at neutral cytosolic pH 7.2.",
       },
       body:
-        "### Organelle Structure–Function Adaptations (B2.2 SL)\n\n" +
-        "Eukaryotic organelles are specialized membrane-bound (or macromolecular) structures whose ultrastructure directly boosts biochemical efficiency:\n\n" +
-        "- **Nucleus:** enclosed by a **double nuclear membrane** perforated by **nuclear pores** that regulate entry of transcription factors/nucleotides and export of mRNA and ribosomal subunits. During mitosis, the nuclear envelope disassembles into vesicles so spindle fibres can attach to chromosomes, then reassembles around each daughter nucleus.\n" +
-        "- **Mitochondrion:** bounded by a double membrane. The inner membrane folds into **cristae**, massively expanding surface area for electron transport chains and ATP synthase. The **intermembrane space** has a tiny volume so pumping H⁺ ions rapidly builds a steep proton gradient for chemiosmosis. The **matrix** concentrates Krebs cycle enzymes, circular DNA, and 70S ribosomes.\n" +
-        "- **Chloroplast:** double membrane enclosing a fluid **stroma** (rich in RuBisCO and Calvin-cycle enzymes, circular DNA, 70S ribosomes, starch grains) and flattened **thylakoid discs** stacked into **grana**. Thylakoid membranes maximize light-harvesting area for photosystems and ATP synthase; their tiny **thylakoid lumen** lets H⁺ accumulate rapidly.\n" +
-        "- **Free vs Bound Ribosomes (80S):** **free cytoplasmic ribosomes** synthesize proteins that function within the cytosol (e.g. glycolytic enzymes); **rough ER (rER)-bound ribosomes** synthesize proteins destined for secretion (e.g. insulin, digestive enzymes), insertion into membranes, or lysosomes.\n" +
-        "- **Smooth ER (sER):** lacks ribosomes; synthesizes phospholipids and steroid hormones, detoxifies drugs in liver hepatocytes, and stores Ca²⁺ ions (sarcoplasmic reticulum in muscle).\n" +
-        "- **Golgi apparatus:** curved stack of flattened membrane sacs (**cisternae**). Receives transport vesicles from the rER at its *cis* face, chemically modifies proteins (e.g. glycosylation, cleavage), sorts and packages them at the *trans* face into **secretory vesicles** (for exocytosis) or **lysosomes**.\n" +
-        "- **Lysosomes:** single-membrane vesicles filled with hydrolytic enzymes (proteases, lipases, nucleases) at acidic pH ~5 that digest phagocytosed pathogens and recycle worn-out organelles (autophagy).\n\n" +
-        "### [HL] Advantages of Compartmentalization, Separated Gene Expression & Clathrin Vesicles\n\n" +
-        "- **Advantages of compartmentalization:**\n" +
-        "  1. **Concentrated enzymes & substrates** in small volumes accelerate collision frequency and reaction rates.\n" +
-        "  2. **Isolated microenvironments** maintain distinct optimal pH (lysosome pH 5 vs cytosol pH 7.2) and ion gradients (H⁺ gradients in mitochondria/chloroplasts) without interference.\n" +
-        "  3. **Sequestration of toxic or lytic substances** protects the rest of the cell from self-digestion.\n" +
-        "  4. **Extensive internal membrane surfaces** anchor ordered multi-enzyme complexes (cristae, thylakoids, rER).\n" +
-        "- **Separation of transcription and translation in eukaryotes:** In prokaryotes (no nucleus), ribosomes translate an mRNA strand *while* RNA polymerase is still transcribing it (coupled). In eukaryotes, the **nuclear envelope** separates **transcription** (inside the nucleus) from **translation** (in the cytoplasm). This crucial delay enables **post-transcriptional modification** of pre-mRNA — **intron removal and alternative exon splicing**, 5' capping, and poly-A tail addition — allowing a single gene to generate multiple protein isoforms before reaching an 80S ribosome.\n" +
-        "- **Clathrin-coated vesicles:** During receptor-mediated endocytosis (e.g. uptake of LDL cholesterol), membrane receptors bind specific cargo ligands. On the cytosolic face, **clathrin** triskelion proteins assemble into a geodesic basket-like lattice that pulls the plasma membrane inward into a **coated pit** until it pinches off as a **clathrin-coated vesicle**. Once inside, the clathrin coat disassembles and recycles back to the membrane so the bare vesicle can fuse with an endosome.",
+        "### [HL] Organelle Structure–Function Adaptations (B2.2.4–B2.2.9)\n\nSL students need only the name and basic job of each organelle (A2.2), plus lysosomes as an example of compartmentalization. Eukaryotic organelles are specialized membrane-bound (or macromolecular) structures whose ultrastructure directly boosts biochemical efficiency:\n\n- **Nucleus:** enclosed by a **double nuclear membrane** perforated by **nuclear pores** that regulate entry of transcription factors/nucleotides and export of mRNA and ribosomal subunits. During mitosis, the nuclear envelope disassembles into vesicles so spindle fibres can attach to chromosomes, then reassembles around each daughter nucleus.\n- **Mitochondrion:** bounded by a double membrane. The inner membrane folds into **cristae**, massively expanding surface area for electron transport chains and ATP synthase. The **intermembrane space** has a tiny volume so pumping H⁺ ions rapidly builds a steep proton gradient for chemiosmosis. The **matrix** concentrates Krebs cycle enzymes, circular DNA, and 70S ribosomes.\n- **Chloroplast:** double membrane enclosing a fluid **stroma** (rich in RuBisCO and Calvin-cycle enzymes, circular DNA, 70S ribosomes, starch grains) and flattened **thylakoid discs** stacked into **grana**. Thylakoid membranes maximize light-harvesting area for photosystems and ATP synthase; their tiny **thylakoid lumen** lets H⁺ accumulate rapidly.\n- **Free vs Bound Ribosomes (80S):** **free cytoplasmic ribosomes** synthesize proteins that function within the cytosol (e.g. glycolytic enzymes); **rough ER (rER)-bound ribosomes** synthesize proteins destined for secretion (e.g. insulin, digestive enzymes), insertion into membranes, or lysosomes.\n- **Smooth ER (sER):** lacks ribosomes; synthesizes phospholipids and steroid hormones, detoxifies drugs in liver hepatocytes, and stores Ca²⁺ ions (sarcoplasmic reticulum in muscle).\n- **Golgi apparatus:** curved stack of flattened membrane sacs (**cisternae**). Receives transport vesicles from the rER at its *cis* face, chemically modifies proteins (e.g. glycosylation, cleavage), sorts and packages them at the *trans* face into **secretory vesicles** (for exocytosis) or **lysosomes**.\n- **Lysosomes:** single-membrane vesicles filled with hydrolytic enzymes (proteases, lipases, nucleases) at acidic pH ~5 that digest phagocytosed pathogens and recycle worn-out organelles (autophagy).\n\n### Advantages of Compartmentalization & Separated Gene Expression (B2.2.2–B2.2.3, SL & HL)\n\n- **Advantages of compartmentalization:**\n  1. **Concentrated enzymes & substrates** in small volumes accelerate collision frequency and reaction rates.\n  2. **Isolated microenvironments** maintain distinct optimal pH (lysosome pH 5 vs cytosol pH 7.2) and ion gradients (H⁺ gradients in mitochondria/chloroplasts) without interference.\n  3. **Sequestration of toxic or lytic substances** protects the rest of the cell from self-digestion: hydrolytic enzymes stay inside lysosomes and phagocytic vacuoles.\n  4. **Extensive internal membrane surfaces** anchor ordered multi-enzyme complexes (cristae, thylakoids, rER).\n- **Separation of transcription and translation in eukaryotes:** In prokaryotes (no nucleus), ribosomes translate an mRNA strand *while* RNA polymerase is still transcribing it (coupled). In eukaryotes, the **nuclear envelope** separates **transcription** (inside the nucleus) from **translation** (in the cytoplasm). This crucial delay enables **post-transcriptional modification**: the mRNA can be changed before it meets an 80S ribosome. (HL detail: **intron removal and alternative exon splicing**, 5' capping, and poly-A tail addition, so a single gene can give several protein isoforms.)\n- [HL] **Clathrin-coated vesicles:** During receptor-mediated endocytosis (e.g. uptake of LDL cholesterol), membrane receptors bind specific cargo ligands. On the cytosolic face, **clathrin** triskelion proteins assemble into a geodesic basket-like lattice that pulls the plasma membrane inward into a **coated pit** until it pinches off as a **clathrin-coated vesicle**. Once inside, the clathrin coat disassembles and recycles back to the membrane so the bare vesicle can fuse with an endosome.",
       diagram:
         '<svg viewBox="0 0 640 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eukaryotic cell compartmentalization map showing secretory pathway from nucleus to rough ER, Golgi, vesicle, lysosome, plus mitochondrion and chloroplast insets">' +
         '<rect x="0" y="0" width="640" height="285" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
@@ -441,7 +261,7 @@ export const guide: TopicGuide = {
         '<path d="M236,88 Q254,126 236,164" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>' +
         '<path d="M250,92 Q266,126 250,160" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>' +
         '<text x="242" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">Golgi Apparatus</text>' +
-        '<text x="242" y="178" text-anchor="middle" font-size="8.8" fill="#475569">Modify &amp; package</text>' +
+        '<text x="235" y="178" text-anchor="middle" font-size="8.8" fill="#475569">Modify &amp; package</text>' +
         // Secretory vesicle to plasma membrane
         '<line x1="268" y1="115" x2="342" y2="104" stroke="#334155" stroke-width="1.6"/>' +
         '<polygon points="336,100 345,103 338,108" fill="#334155"/>' +
@@ -451,13 +271,13 @@ export const guide: TopicGuide = {
         '<line x1="358" y1="62" x2="358" y2="256" stroke="#0f172a" stroke-width="3" stroke-dasharray="6 3"/>' +
         '<text x="378" y="152" text-anchor="middle" font-size="9" font-weight="700" fill="#334155" transform="rotate(-90 378 152)">Plasma Membrane</text>' +
         // Lysosome branch
-        '<line x1="264" y1="150" x2="296" y2="206" stroke="#dc2626" stroke-width="1.6"/>' +
-        '<circle cx="306" cy="222" r="20" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>' +
+        '<line x1="264" y1="150" x2="289" y2="193" stroke="#dc2626" stroke-width="1.6"/><polygon points="292.4,191.1 285.5,195.1 293,200" fill="#dc2626"/>' +
+        '<circle cx="306" cy="222" r="24" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>' +
         '<text x="306" y="220" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">Lysosome</text>' +
         '<text x="306" y="232" text-anchor="middle" font-size="8.5" fill="#991b1b">pH ~5</text>' +
         // Clathrin pit [HL]
         '<path d="M358,200 C340,204 340,228 358,232" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2" stroke-dasharray="3 2"/>' +
-        '<text x="348" y="252" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4338ca">Clathrin pit [HL]</text>' +
+        '<text x="352" y="267" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4338ca">Clathrin pit [HL]</text>' +
         // Cytosol pH label
         '<rect x="26" y="224" width="208" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>' +
         '<text x="130" y="240" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Cytosol pH ~7.2 · Free 80S ribosomes</text>' +
@@ -466,12 +286,12 @@ export const guide: TopicGuide = {
         '<rect x="412" y="34" width="214" height="114" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>' +
         '<text x="519" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">Mitochondrion (ATP)</text>' +
         '<ellipse cx="519" cy="96" rx="76" ry="32" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>' +
-        '<path d="M456,96 Q470,74 480,96 Q490,116 502,94 Q514,72 526,96 Q538,116 550,94 Q562,74 576,96" fill="none" stroke="#9a3412" stroke-width="2.5"/>' +
+        '<path d="M449,96 L455.4,84.9 L461.8,80.7 L468.2,77.8 L474.6,75.5 L481.0,73.7 L481.0,103 Q484,107 487.0,103 L487.0,72.4 L492.8,71.4 L498.6,70.7 L504.4,70.1 L510.2,69.7 L516.0,69.5 L516.0,103 Q519,107 522.0,103 L522.0,69.5 L527.8,69.7 L533.6,70.1 L539.4,70.7 L545.2,71.4 L551.0,72.4 L551.0,103 Q554,107 557.0,103 L557.0,73.7 L563.4,75.5 L569.8,77.8 L576.2,80.7 L582.6,84.9 L589.0,96.0 L586.0,103.7 L583.0,106.7 L580.0,109.0 L577.0,110.8 L574.0,112.4 L574.0,95 Q571,91 568.0,95 L568.0,114.9 L562.3,116.8 L556.6,118.4 L550.9,119.6 L545.2,120.6 L539.5,121.3 L539.5,89 Q536.5,85 533.5,89 L533.5,121.9 L527.7,122.3 L521.9,122.5 L516.1,122.5 L510.3,122.3 L504.5,121.9 L504.5,89 Q501.5,85 498.5,89 L498.5,121.3 L492.8,120.6 L487.1,119.6 L481.4,118.4 L475.7,116.8 L470.0,114.9 L470.0,95 Q467,91 464.0,95 L464.0,112.4 L461.0,110.8 L458.0,109.0 L455.0,106.7 L452.0,103.7 L449.0,96.0 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="1.8" stroke-linejoin="round"/>' +
         '<text x="519" y="140" text-anchor="middle" font-size="9" fill="#7c2d12">Cristae (high SA) · tiny intermembrane space</text>' +
         // Right bottom: Chloroplast inset
         '<rect x="412" y="158" width="214" height="114" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>' +
         '<text x="519" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#065f46">Chloroplast (Photosynthesis)</text>' +
-        '<ellipse cx="519" cy="218" rx="76" ry="30" fill="#a7f3d0" stroke="#047857" stroke-width="2"/>' +
+        '<ellipse cx="519" cy="218" rx="76" ry="30" fill="#a7f3d0" stroke="#047857" stroke-width="2"/><ellipse cx="519" cy="218" rx="71" ry="25.5" fill="none" stroke="#047857" stroke-width="1.4"/>' +
         '<rect x="470" y="206" width="26" height="6" rx="2" fill="#047857"/><rect x="470" y="214" width="26" height="6" rx="2" fill="#047857"/><rect x="470" y="222" width="26" height="6" rx="2" fill="#047857"/>' +
         '<line x1="496" y1="217" x2="524" y2="217" stroke="#047857" stroke-width="2"/>' +
         '<rect x="524" y="204" width="26" height="6" rx="2" fill="#047857"/><rect x="524" y="212" width="26" height="6" rx="2" fill="#047857"/><rect x="524" y="220" width="26" height="6" rx="2" fill="#047857"/>' +
@@ -481,7 +301,7 @@ export const guide: TopicGuide = {
         "Left: Secretory pathway linking nuclear envelope, rER (80S bound ribosomes), Golgi cisternae, exocytic vesicles, lysosomes (pH 5), and HL clathrin-coated pits. Right: Double-membrane bioenergetic organelles adapted for proton-gradient generation.",
       workedExamples: [
         {
-          title: "Deducing Cell Function from Organelle Abundance",
+          title: "[HL] Deducing Cell Function from Organelle Abundance",
           problem:
             "Electron micrographs of a mammalian exocrine pancreatic acinar cell reveal unusually dense stacks of rough ER, an enlarged Golgi apparatus, numerous secretory vesicles near the apical membrane, and abundant mitochondria. Explain how these four organelles cooperate to perform the cell's specialized role.",
           steps: [
@@ -521,19 +341,19 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "Double-membrane organelles are the **nucleus**, **mitochondria**, and **chloroplasts**; ER, Golgi, lysosomes, and vesicles have single membranes; ribosomes have **no membrane**.",
-        "Mitochondrial cristae and chloroplast thylakoids both maximize surface area while trapping tiny internal spaces (intermembrane space / thylakoid lumen) for rapid H⁺ gradient buildup.",
-        "Free 80S ribosomes make cytosolic proteins; rER-bound 80S ribosomes make secreted, membrane, or lysosomal proteins.",
-        "[HL] Separating transcription (nucleus) from translation (cytoplasm) enables pre-mRNA splicing and post-transcriptional gene regulation before translation.",
+        "[HL] Mitochondrial cristae and chloroplast thylakoids both maximize surface area while trapping tiny internal spaces (intermembrane space / thylakoid lumen) for rapid H⁺ gradient buildup.",
+        "[HL] Free 80S ribosomes make cytosolic proteins; rER-bound 80S ribosomes make secreted, membrane, or lysosomal proteins.",
+        "Separating transcription (nucleus) from translation (cytoplasm) lets mRNA be modified before it meets a ribosome (HL: for example by splicing out introns).",
         "[HL] Clathrin-coated vesicles mediate targeted endocytosis by forming a temporary curved protein coat that buds off from the plasma membrane.",
       ],
       whyItWorks:
         "Biochemical efficiency scales with collision rate and gradient steepness. Confining enzymes inside small compartments raises local substrate concentration dramatically, while shrinking the mitochondrial intermembrane space or thylakoid lumen means pumping only a small number of H⁺ ions creates a steep chemiosmotic potential.",
       strategies: [
         "When an IB question asks 'how structure adapts organelle X for function Y', pair **every named structural feature** (e.g. cristae, small intermembrane space, nuclear pores) with its **direct functional consequence**.",
-        "Trace protein export strictly in order: **DNA (nucleus) → mRNA (nuclear pore) → rER ribosome → rER lumen → transport vesicle → Golgi (cis → trans) → secretory vesicle → exocytosis**.",
+        "[HL] Trace protein export strictly in order: **DNA (nucleus) → mRNA (nuclear pore) → rER ribosome → rER lumen → transport vesicle → Golgi (cis → trans) → secretory vesicle → exocytosis**.",
       ],
       thinkDeeper:
-        "Why do mitochondria and chloroplasts contain **70S ribosomes and circular naked DNA** (just like bacteria), whereas the eukaryotic cytoplasm outside them contains **80S ribosomes**?",
+        "[HL] Why do mitochondria and chloroplasts contain **70S ribosomes and circular naked DNA** (just like bacteria), whereas the eukaryotic cytoplasm outside them contains **80S ribosomes**?",
     },
 
     // =========================================================================
@@ -555,9 +375,9 @@ export const guide: TopicGuide = {
         "- For a **cube** of side length `L`: `SA = 6L²`, `V = L³`, so `SA:V = 6 / L`.\n" +
         "- For a **sphere** of radius `r`: `SA = 4πr²`, `V = (4/3)πr³`, so `SA:V = 3 / r`.\n\n" +
         "As `L` or `r` increases, **SA:V falls inversely** (`∝ 1/L`) and **internal diffusion distance increases**. Because passive diffusion is only fast over micrometre distances, cells remain microscopic or evolve structural adaptations to boost SA:V:\n\n" +
-        "- **Flattening:** squamous cells and **Type I pneumocytes** become wafer-thin (~0.1–0.2 μm), minimizing diffusion distance.\n" +
-        "- **Biconcave disc shape:** mammalian **erythrocytes (red blood cells)** dent inward on both faces (raising SA:V and shortening O₂ diffusion distance to haemoglobin) and eject their nucleus/mitochondria to maximize haemoglobin packing.\n" +
-        "- **Membrane folding:** **microvilli** (brush border) on intestinal enterocytes and kidney proximal tubule cells multiply apical absorptive surface area without significantly adding volume.\n" +
+        "- [HL] **Flattening:** squamous cells and **Type I pneumocytes** become wafer-thin (~0.1–0.2 μm), minimizing diffusion distance.\n" +
+        "- [HL] **Biconcave disc shape:** mammalian **erythrocytes (red blood cells)** dent inward on both faces (raising SA:V and shortening O₂ diffusion distance to haemoglobin) and eject their nucleus/mitochondria to maximize haemoglobin packing.\n" +
+        "- [HL] **Membrane folding:** **microvilli** (brush border) on intestinal enterocytes and kidney proximal tubule cells multiply apical absorptive surface area without significantly adding volume.\n" +
         "- **Elongation & branching:** root hair cells, neurons, and phloem sieve tubes stay thin along one or two dimensions while extending far along another.\n\n" +
         "### Stem Cells, Potency & Niches (B2.3)\n\n" +
         "Multicellular organisms arise from a single fertilized egg (**zygote**) through cell division and **differentiation** — the selective expression of different subsets of the same genome. **Stem cells** remain undifferentiated and retain the ability to divide repeatedly (self-renewal) and differentiate along specialized pathways:\n\n" +
@@ -567,7 +387,7 @@ export const guide: TopicGuide = {
         "| **Pluripotent** | Can form **any body tissue cell type** (all three germ layers), but *not* a whole organism/placenta | Inner cell mass (embryonic stem cells) of blastocyst; induced pluripotent stem cells (iPSCs) |\n" +
         "| **Multipotent** | Restricted to differentiating into a **limited family of related cell types** | Adult stem-cell niches: **bone marrow** (haematopoietic stem cells → RBCs, WBCs, platelets) and **hair follicles** (hair shaft & epidermis repair) |\n\n" +
         "A **stem-cell niche** (such as red bone marrow or the hair follicle bulge) is a specialized tissue microenvironment providing chemical signals and physical anchorage that maintain stem cells in an undifferentiated, dividing reservoir until needed for growth or tissue repair.\n\n" +
-        "### Specialized Cell Structure–Function Adaptations (B2.3)\n\n" +
+        "### [HL] Specialized Cell Structure–Function Adaptations (B2.3.8–B2.3.10)\n\n" +
         "- **Alveolar Pneumocytes:**\n" +
         "  - **Type I pneumocytes:** extremely thin (~0.15 μm), broad, flattened squamous cells covering ~95% of alveolar surface area to minimize gas diffusion distance for O₂ and CO₂.\n" +
         "  - **Type II pneumocytes:** rounded, cuboidal secretory cells rich in rER, Golgi, and **lamellar bodies** that secrete **pulmonary surfactant** (a phospholipid–protein film) by exocytosis, lowering alveolar surface tension to prevent alveoli from collapsing during exhalation; they can also divide and differentiate into Type I cells to repair lung injury.\n" +
@@ -581,7 +401,7 @@ export const guide: TopicGuide = {
         '<svg viewBox="0 0 640 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Surface area to volume ratio cube scaling from 1 to 3 micrometres alongside alveolar Type I and Type II pneumocytes">' +
         '<rect x="0" y="0" width="640" height="275" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
         '<text x="172" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Cube Scaling: SA:V = 6 / L</text>' +
-        '<text x="488" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Alveolus: Type I vs Type II Pneumocytes</text>' +
+        '<text x="490" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Alveolus: Type I vs Type II Pneumocytes [HL]</text>' +
         '<line x1="344" y1="16" x2="344" y2="260" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 4"/>' +
         // 1x1x1 cube
         '<g transform="translate(26,118)">' +
@@ -611,7 +431,7 @@ export const guide: TopicGuide = {
         '<text x="52" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">SA:V = 2.0</text>' +
         '</g>' +
         '<rect x="20" y="228" width="306" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1"/>' +
-        '<text x="173" y="249" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">Doubling size halves SA:V → cells divide or flatten</text>' +
+        '<text x="173" y="249" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">Doubling side length halves SA:V → cells divide or flatten</text>' +
         // Right panel: Alveolus cross section
         '<circle cx="490" cy="144" r="76" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>' +
         '<circle cx="490" cy="144" r="70" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>' +
@@ -623,7 +443,7 @@ export const guide: TopicGuide = {
         '<ellipse cx="480" cy="238" rx="10" ry="6" fill="#ef4444"/><ellipse cx="504" cy="238" rx="10" ry="6" fill="#ef4444"/>' +
         '<text x="490" y="264" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">Capillary + Biconcave RBCs (O₂ ↔ CO₂)</text>' +
         '<line x1="420" y1="205" x2="450" y2="216" stroke="#b45309" stroke-width="1.4"/>' +
-        '<text x="394" y="202" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">Type I (~0.15 μm)</text>' +
+        '<text x="387" y="202" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Type I (~0.15 μm)</text>' +
         // Type II pneumocyte (cuboidal secretory cell)
         '<rect x="536" y="76" width="38" height="34" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="2"/>' +
         '<circle cx="555" cy="91" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1"/>' +
@@ -657,7 +477,7 @@ export const guide: TopicGuide = {
           },
         },
         {
-          title: "Evaluating Stem-Cell Potency & Specialized Cell Adaptations",
+          title: "[HL] Type II Pneumocytes & Surfactant",
           problem:
             "A premature infant born at 27 weeks' gestation develops Neonatal Respiratory Distress Syndrome (NRDS) in which alveoli collapse at the end of each breath. Identify which specialized alveolar cell type has not yet matured sufficiently and explain how its product prevents collapse.",
           steps: [
@@ -672,14 +492,7 @@ export const guide: TopicGuide = {
               "Which type of alveolar epithelial cell secretes pulmonary surfactant to reduce surface tension?",
             answer: {
               type: "text",
-              accept: [
-                "type ii pneumocyte",
-                "type 2 pneumocyte",
-                "type ii pneumocytes",
-                "type 2 pneumocytes",
-                "type ii alveolar cell",
-                "type 2 alveolar cell",
-              ],
+              accept: ["type II pneumocyte","type 2 pneumocyte","type II pneumocytes","type 2 pneumocytes","type II","type 2","type II cell","type 2 cell","type II cells","type 2 cells","type II alveolar cell","type 2 alveolar cell","type II alveolar cells","type 2 alveolar cells","type II alveolar epithelial cell","type 2 alveolar epithelial cell","type II alveolar epithelial cells","type 2 alveolar epithelial cells","type II epithelial cell","type 2 epithelial cell","pneumocyte type II","pneumocyte type 2","type two pneumocyte"],
             },
             solution:
               "**Type II pneumocytes** are cuboidal secretory cells that synthesize and release pulmonary surfactant by exocytosis.",
@@ -688,16 +501,16 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "For cubes `SA:V = 6 / L` and for spheres `SA:V = 3 / r`; as cell size rises, volume (metabolic demand) outpaces surface area (exchange capacity).",
-        "Cells overcome SA:V limits by staying small, flattening (Type I pneumocytes), adopting biconcave discs (RBCs), or folding membranes (microvilli).",
+        "Cells stay small because of the SA:V limit. [HL] Some also raise SA:V by flattening (Type I pneumocytes), forming biconcave discs (RBCs), or folding membranes (microvilli).",
         "Potency hierarchy: **totipotent** (zygote/morula — whole organism + placenta) > **pluripotent** (embryonic ICM — any body cell) > **multipotent** (adult niches like bone marrow & hair follicle — limited lineages).",
-        "Type I pneumocytes minimize diffusion distance; Type II pneumocytes secrete surfactant to cut surface tension and can regenerate Type I cells.",
-        "Skeletal muscle fibres are multinucleated cylindrical syncytia; cardiac muscle cells are branched, uninucleate, and linked by intercalated discs for synchronized beating.",
+        "[HL] Type I pneumocytes minimize diffusion distance; Type II pneumocytes secrete surfactant to cut surface tension and can regenerate Type I cells.",
+        "[HL] Skeletal muscle fibres are multinucleated cylindrical syncytia; cardiac muscle cells are branched, uninucleate, and linked by intercalated discs for synchronized beating.",
       ],
       whyItWorks:
         "Diffusion time scales with the **square of distance** (`t ∝ d²`). Doubling a cell's radius not only halves its membrane surface area per unit volume, it also quadruples the time required for an oxygen molecule to diffuse to the cell's core — making large unspecialized spheres metabolically impossible.",
       strategies: [
         "Always check whether a question asks for **SA:V as a decimal/rate (`6/L`)** or **as a simplified ratio (`6 : 1`)**, and keep units consistent (`μm` vs `mm` vs `cm`) before substituting.",
-        "Never confuse **Type I** (thin gas-exchange sheet, '1 = thin') with **Type II** (cuboidal surfactant-secreting cell, '2 = two jobs: surfactant + repair').",
+        "[HL] Never confuse **Type I** (thin gas-exchange sheet, '1 = thin') with **Type II** (cuboidal surfactant-secreting cell, '2 = two jobs: surfactant + repair').",
       ],
       thinkDeeper:
         "If an embryonic zygote divides three times by cleavage without growing in overall volume (forming an 8-cell morula of the same total volume as the original egg), how does the **total surface area** and **SA:V ratio** of the embryo change?",
@@ -757,19 +570,19 @@ export const guide: TopicGuide = {
         level: "HL",
       },
       {
-        front: "How are mitochondrial and chloroplast ultrastructures adapted for chemiosmosis?",
+        front: "[HL] How are mitochondrial and chloroplast ultrastructures adapted for chemiosmosis?",
         back: "Both have **extensive internal membranes** (cristae / thylakoids) holding electron transport chains and ATP synthase, enclosing a **tiny internal volume** (intermembrane space / thylakoid lumen) so H⁺ pumping rapidly builds a steep proton gradient.",
-        level: "SL",
-      },
-      {
-        front: "Distinguish the roles of free cytoplasmic 80S ribosomes vs rough ER-bound 80S ribosomes.",
-        back: "**Free ribosomes** synthesize proteins that stay inside the cytosol (e.g. glycolytic enzymes); **rER-bound ribosomes** synthesize proteins for secretion, insertion into membranes, or packaging into lysosomes via the Golgi apparatus.",
-        level: "SL",
-      },
-      {
-        front: "[HL] Why is separating transcription from translation advantageous in eukaryotes?",
-        back: "The nuclear envelope lets eukaryotes perform **post-transcriptional modification** of pre-mRNA (removing introns and splicing exons into alternative isoforms) before mature mRNA exits through nuclear pores to 80S ribosomes.",
         level: "HL",
+      },
+      {
+        front: "[HL] Distinguish the roles of free cytoplasmic 80S ribosomes vs rough ER-bound 80S ribosomes.",
+        back: "**Free ribosomes** synthesize proteins that stay inside the cytosol (e.g. glycolytic enzymes); **rER-bound ribosomes** synthesize proteins for secretion, insertion into membranes, or packaging into lysosomes via the Golgi apparatus.",
+        level: "HL",
+      },
+      {
+        front: "Why is separating transcription from translation advantageous in eukaryotes?",
+        back: "The nuclear envelope keeps ribosomes away from mRNA while it is being made, so eukaryotes can carry out **post-transcriptional modification** before the mRNA leaves through nuclear pores and meets 80S ribosomes. (HL detail: removing introns and splicing exons in different ways to give different proteins.)",
+        level: "SL",
       },
       {
         front: "[HL] Describe the role of clathrin in endocytosis.",
@@ -782,9 +595,9 @@ export const guide: TopicGuide = {
         level: "SL",
       },
       {
-        front: "Contrast Type I and Type II pneumocytes in the mammalian alveolus.",
+        front: "[HL] Contrast Type I and Type II pneumocytes in the mammalian alveolus.",
         back: "**Type I:** extremely thin (~0.15 μm) flattened squamous cells minimizing gas diffusion distance. **Type II:** cuboidal secretory cells producing **pulmonary surfactant** (lowers surface tension, prevents collapse) and capable of dividing to replace damaged Type I cells.",
-        level: "SL",
+        level: "HL",
       },
     ],
     mustKnow: [
@@ -793,11 +606,11 @@ export const guide: TopicGuide = {
       "α-glucose forms energy stores (amylose, amylopectin, glycogen); β-glucose forms structural cellulose microfibrils via alternating 180° flips and inter-chain H-bonds.",
       "Triglycerides contain 1 glycerol + 3 fatty acids (3 ester bonds, 3 H₂O released) and store ~38 kJ g⁻¹ vs ~17 kJ g⁻¹ for carbohydrates.",
       "Phospholipids are amphipathic; membrane fluidity rises with cis-unsaturated fatty-acid kinks and is buffered across temperatures by cholesterol [HL].",
-      "Simple and facilitated diffusion (channels/carriers/aquaporins) are passive and down-gradient; active transport (Na⁺/K⁺ pump: 3 Na⁺ out, 2 K⁺ in per ATP [HL]) and endo-/exocytosis require ATP.",
-      "Eukaryotic compartmentalization isolates incompatible pH/enzymes (lysosome pH 5 vs cytosol pH 7.2), maximizes reaction surfaces (cristae, thylakoids, rER), and separates nuclear transcription/splicing from cytoplasmic translation [HL].",
-      "SA:V = 6/L (cube) and 3/r (sphere); as cell size increases, volume outpaces surface area, limiting cell size and driving adaptations like flattening, biconcave erythrocytes, and microvilli.",
+      "Simple and facilitated diffusion (channels/carriers/aquaporins) are passive and down-gradient; active transport (Na⁺/K⁺ pump: 3 Na⁺ out, 2 K⁺ in per ATP [HL]) and endo-/exocytosis [HL] require ATP.",
+      "Eukaryotic compartmentalization isolates incompatible pH/enzymes (lysosome pH 5 vs cytosol pH 7.2), maximizes reaction surfaces (cristae and thylakoids [HL]), and separates nuclear transcription from cytoplasmic translation, so mRNA can be modified first.",
+      "SA:V = 6/L (cube) and 3/r (sphere); as cell size increases, volume outpaces surface area, limiting cell size. [HL] Flattening, the biconcave shape of erythrocytes, and microvilli all raise SA:V.",
       "Stem-cell potency declines from totipotent (zygote) → pluripotent (embryonic ICM) → multipotent (adult bone marrow & hair follicle niches).",
-      "Specialized structure reflects function: Type I vs Type II pneumocytes, multinucleated skeletal vs branched intercalated-disc cardiac muscle, and streamlined flagellated sperm vs nutrient-rich cortical-granule ova.",
+      "[HL] Specialized structure reflects function: Type I vs Type II pneumocytes, multinucleated skeletal vs branched intercalated-disc cardiac muscle, and streamlined flagellated sperm vs nutrient-rich cortical-granule ova.",
     ],
     misconceptions: [
       {
@@ -838,8 +651,8 @@ export const guide: TopicGuide = {
     ],
     examMistakes: [
       "Counting `n` water molecules instead of `n − 1` for a linear chain of `n` monomers (or forgetting to subtract `c` for a multi-chain protein of `c` polypeptides).",
-      "Writing that a triglyceride releases 1 water molecule instead of **3 water molecules** (one for each of the 3 ester bonds).",
-      "Reversing the Na⁺/K⁺ pump stoichiometry — always verify **3 Na⁺ OUT** and **2 K⁺ IN** per ATP hydrolysed.",
+      "Writing that making one triglyceride releases 1 water molecule instead of **3 water molecules** (one for each of the 3 ester bonds).",
+      "[HL] Reversing the Na⁺/K⁺ pump stoichiometry — always verify **3 Na⁺ OUT** and **2 K⁺ IN** per ATP hydrolysed.",
       "Describing membrane proteins as 'pumps' during facilitated diffusion or saying active transport moves 'down' a gradient.",
       "Confusing **cis** (kinked, lower melting point, more fluid) and **trans** (straighter, higher melting point) unsaturated fatty acids.",
       "Listing organelles without linking each structural feature to its functional advantage (e.g. stating 'mitochondria have cristae' without adding 'to increase surface area for ETC / ATP synthase').",
@@ -866,32 +679,32 @@ export const guide: TopicGuide = {
         level: "SL",
       },
       {
-        topic: "Pneumocyte Roles",
+        topic: "Pneumocyte Roles [HL]",
         device: "Type I = thin sheet (1 layer thin) · Type II = Two jobs (Surfactant + Repair)",
         explanation: "Type I covers ~95% of alveolar area for rapid gas exchange; Type II secretes surfactant and divides to replace damaged Type I cells.",
-        level: "SL",
+        level: "HL",
       },
     ],
     realWorld: [
       {
         emoji: "🐟",
-        title: "Cold-Water Fish & Omega-3 Membrane Fluidity",
+        title: "Cold-Water Fish & Omega-3 Membrane Fluidity [HL]",
         detail: "Antarctic icefish living at −1.8 °C enrich their cell membranes with polyunsaturated cis-fatty acids (EPA/DHA) so their lipid bilayers remain fluid enough for nerve conduction and enzyme transport without freezing solid.",
       },
       {
         emoji: "💧",
-        title: "Oral Rehydration Therapy (ORT) & SGLT1 Cotransport",
+        title: "Oral Rehydration Therapy (ORT) & SGLT1 Cotransport [HL]",
         detail: "WHO oral rehydration packets combine glucose and sodium chloride because intestinal SGLT1 cotransporters couple Na⁺ influx to active glucose uptake, raising tissue osmolarity so water follows rapidly by osmosis through aquaporins.",
       },
       {
         emoji: "🏥",
-        title: "Surfactant Therapy in Premature Infants (NRDS)",
+        title: "Surfactant Therapy in Premature Infants (NRDS) [HL]",
         detail: "In Singapore's NICUs (such as KK Women's and Children's Hospital), preterm babies born before Type II pneumocytes mature receive intratracheal pulmonary surfactant to slash alveolar surface tension and prevent lung collapse.",
       },
       {
         emoji: "🩸",
         title: "Bone Marrow Transplants & Multipotent Niches",
-        detail: "Leukaemia patients undergo chemotherapy followed by haematopoietic stem-cell transplantation; these multipotent adult stem cells home to the bone-marrow niche and regenerate every red blood cell, white blood cell, and platelet lineage.",
+        detail: "Some leukaemia patients have chemotherapy followed by a haematopoietic stem-cell transplant; these multipotent adult stem cells home to the bone-marrow niche and regenerate every red blood cell, white blood cell, and platelet lineage.",
       },
       {
         emoji: "🧬",

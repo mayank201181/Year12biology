@@ -42,7 +42,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="chip border-0 bg-bad-soft text-bad">❌→✅ {totalTraps} Mark-Scheme Swaps</span>
-            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Examiner Warnings</span>
+            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Common Mistakes</span>
             <span className="chip border-0 bg-brand-soft text-brand">
               {SUBJECT.vaultIcon} {totalFormulas} Key Equations &amp; Rules ({ibLevel})
             </span>
@@ -221,7 +221,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
 
                 {showTraps && mistakes.length > 0 ? (
                   <div>
-                    <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Examiner Report Warnings</h3>
+                    <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Common Exam Mistakes</h3>
                     <ul className="mt-2 grid gap-2 sm:grid-cols-2">
                       {mistakes.map((x, idx) => (
                         <li key={idx} className="flex gap-2.5 rounded-xl border border-line bg-surface-2 p-3 text-sm">

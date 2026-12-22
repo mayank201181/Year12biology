@@ -7,14 +7,14 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m1",
-    title: "Paper 1A · SL Core — Gas Exchange, Transport, Biomes & Niches",
+    title: "Paper 1A · Core — Gas Exchange, Transport, Biomes & Niches [SL/HL]",
     level: "SL",
     questions: [
       {
         id: "b3-b4-form-organisms-ecosystems-m1-q01",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "gas-exchange-haemoglobin",
         question: "Which statement correctly links a mammalian alveolar cell type to its primary role in gas exchange?",
@@ -146,7 +146,7 @@ export const mcqPapers: Paper[] = [
         id: "b3-b4-form-organisms-ecosystems-m1-q07",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "transport-circulation-plants",
         question: "Why does mammalian **double circulation** sustain higher metabolic rates than the **single circulation** of bony fish?",
@@ -395,7 +395,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "transport-circulation-plants",
         question: "How do **spiral lignin thickenings** and **bordered pits** specifically adapt dead xylem vessels for water transport?",
         options: [
-          "Lignin resists inward vessel collapse under negative tension while pits permit lateral water movement",
+          "Lignin resists inward vessel collapse under tension while pits permit lateral water movement",
           "Lignin actively pumps mineral ions upward while pits allow companion cells to load dissolved sucrose",
           "Lignin traps water vapour inside leaf air spaces while pits open and close like stomatal guard cells",
           "Lignin stores osmotic starch reserves while pits generate positive hydrostatic pressure at leaf tips",
@@ -561,7 +561,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "transport-circulation-plants",
         question: "In the Münch pressure-flow model of phloem translocation, what directly builds the high hydrostatic pressure inside sieve tubes at a leaf source?",
         options: [
-          "Evaporation of water through sieve-plate pores creating strong negative tension along the stem",
+          "Evaporation of water through sieve-plate pores creating strong tension along the stem",
           "Active sucrose loading lowers sieve-tube water potential, drawing water in by osmosis from xylem",
           "Contraction of muscular companion cells squeezing sucrose solution downward through plasmodesmata",
           "Conversion of insoluble starch into glucose inside xylem tracheids pushing fluid into phloem",
@@ -722,7 +722,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "When unrelated lineages inhabit the same biome type on different continents, identical abiotic selection pressures (extreme aridity, intense sunlight, herbivory) select for analogous adaptations—**convergent evolution**.",
+          "When unrelated lineages inhabit the same biome type on different continents, similar selection pressures (extreme aridity, intense sunlight, herbivory) select for analogous adaptations—**convergent evolution**.",
         hints: [
           "Are shared adaptations in unrelated lineages homologous or analogous?",
           "Connect identical biome climates on separate continents to the matching evolutionary term.",
@@ -799,7 +799,7 @@ export const mcqPapers: Paper[] = [
         id: "b3-b4-form-organisms-ecosystems-m2-q16",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "transport-circulation-plants",
         question:
@@ -1012,7 +1012,7 @@ export const mcqPapers: Paper[] = [
           "A wide lumen lowers flow resistance, thin walls allow compression by skeletal muscles, and pocket valves prevent backflow",
           "A very narrow lumen raises hydrostatic pressure while thick elastic fibres recoil rhythmically after each heart contraction",
           "A single-cell fenestrated endothelium permits rapid filtration while lacking any outer fibrous connective tissue layer",
-          "Thick rings of waterproof lignin reinforce the vessel walls so veins never collapse under high negative tension",
+          "Thick rings of waterproof lignin reinforce the vessel walls so veins never collapse under high tension",
         ],
         answerIndex: 0,
         hints: [
@@ -1034,16 +1034,16 @@ export const mcqPapers: Paper[] = [
         options: [
           "A thick muscular tunica media to propel blood at high speed and one-way pocket valves to stop diffusion backwards",
           "Impermeable suberized walls to stop water loss and wide central lumens allowing five red blood cells to travel abreast",
-          "A one-cell-thick endothelium minimizing diffusion distance and tiny fenestrations permitting fluid and small-solute passage",
+          "A one-cell-thick endothelium minimizing diffusion distance and, in some tissues, tiny fenestrations permitting fluid and small-solute passage",
           "A double smooth-muscle coat preventing white blood cells from leaving and heavy elastic lamellae absorbing systolic surges",
         ],
         answerIndex: 2,
         hints: [
           "Recall how thick a capillary wall is compared with an artery or vein wall.",
-          "Think about the microscopic pores (fenestrations) found in capillary endothelium and how wall thickness governs diffusion speed.",
+          "Think about the microscopic pores (fenestrations) found in some capillary walls and how wall thickness governs diffusion speed.",
         ],
         explanation:
-          "**Capillaries** have walls just **one endothelial cell thick** (plus a thin basement membrane) to minimize diffusion distance, a narrow ~7–8 μm lumen that slows erythrocytes in single file, and **fenestrations (pores)** that allow water and dissolved nutrients to move freely between blood and tissues.",
+          "**Capillaries** have walls just **one endothelial cell thick** (plus a thin basement membrane) to minimize diffusion distance, a narrow ~7–8 μm lumen that slows erythrocytes in single file, and, where exchange must be especially rapid (as in the kidney and small intestine), **fenestrations (pores)** that let water and small solutes through quickly.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m2-q27",
@@ -1066,7 +1066,7 @@ export const mcqPapers: Paper[] = [
           "Recall that xylem transport is completely passive and relies on intermolecular hydrogen bonding.",
         ],
         explanation:
-          "Inside xylem vessels, **cohesion** (hydrogen bonds between neighbouring water molecules) prevents the water column from snapping under negative tension, while **adhesion** (hydrogen bonds between polar water molecules and hydrophilic cellulose in xylem walls) helps support the vertical water column against gravity.",
+          "Inside xylem vessels, **cohesion** (hydrogen bonds between neighbouring water molecules) prevents the water column from snapping under tension, while **adhesion** (hydrogen bonds between polar water molecules and hydrophilic cellulose in xylem walls) helps support the vertical water column against gravity.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m2-q28",
@@ -1245,11 +1245,11 @@ export const mcqPapers: Paper[] = [
   <!-- Vertical guide at 4.0 kPa -->
   <line x1="134" y1="64" x2="134" y2="172" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3,3"/>
   <circle cx="134" cy="64" r="4" fill="#16a34a"/>
-  <text x="142" y="62" font-size="9.5" font-weight="700" fill="#16a34a">72% (pH 7.4)</text>
+  <text x="126" y="60" text-anchor="end" font-size="9.5" font-weight="700" fill="#16a34a">72% (pH 7.4)</text>
   <circle cx="134" cy="100" r="4" fill="#dc2626"/>
   <text x="142" y="104" font-size="9.5" font-weight="700" fill="#dc2626">48% (pH 7.2)</text>
   <circle cx="328" cy="25" r="4" fill="#0284c7"/>
-  <text x="322" y="42" text-anchor="end" font-size="9.5" font-weight="700" fill="#0284c7">98% (Lungs)</text>
+  <text x="322" y="49" text-anchor="end" font-size="9.5" font-weight="700" fill="#0284c7">98% (Lungs)</text>
 </svg>`,
         question:
           "Using the dissociation curves shown, blood leaves the lungs at 98% saturation ({{13.0 kPa}}). How many **additional percentage points** of haemoglobin's O₂ load are released in an active muscle at {{4.0 kPa}} when blood pH drops from 7.4 to 7.2?",
@@ -1390,14 +1390,14 @@ export const mcqPapers: Paper[] = [
         question:
           "Aphid stylets inserted into a woody stem exude sucrose-rich sap continuously for hours after the aphid's body is severed. What feature of phloem transport does this directly demonstrate?",
         options: [
-          "Phloem sap moves under strong negative tension generated by leaf stomatal evaporation",
+          "Phloem sap moves under strong tension generated by leaf stomatal evaporation",
           "Phloem sieve tubes are dead hollow conduits lacking cell membranes or osmotic gradients",
           "Phloem sap flows under positive hydrostatic pressure maintained by active loading at sources",
           "Aphid salivary enzymes actively pull water out of adjacent xylem tracheids after stylet severing",
         ],
         answerIndex: 2,
         explanation:
-          "Continuous outward exudation of sap from a severed stylet proves that phloem contents are under **positive hydrostatic pressure** (unlike xylem, which would suck air inward if punctured under negative tension).",
+          "Continuous outward exudation of sap from a severed stylet proves that phloem contents are under **positive hydrostatic pressure** (unlike xylem, which would suck air inward if punctured under tension).",
         hints: [
           "What would happen if you poked a tiny hole into a pipe under negative suction (tension) versus positive pressure?",
           "Continuous outward bleeding of sap requires higher hydrostatic pressure inside the sieve tube than outside.",
@@ -1546,7 +1546,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "gas-exchange-haemoglobin",
         question:
-          "Bar-headed geese migrate over the Himalayas at 8000 m altitude where ambient {{pO_2}} is only about one-third of sea level. Which haemoglobin adaptation best supports oxygen uptake during such high-altitude flight?",
+          "Bar-headed geese cross the Himalayas at altitudes that can exceed 6000 m, where ambient {{pO_2}} is less than half that at sea level. Which haemoglobin adaptation best supports oxygen uptake during such high-altitude flight?",
         options: [
           "A right-shifted dissociation curve with higher P₅₀ so lungs reject excess oxygen at low altitude",
           "A left-shifted dissociation curve with lower P₅₀, enhancing O₂ loading in hypoxic mountain air",
@@ -1557,7 +1557,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "In severely hypoxic high-altitude air, loading O₂ in the lungs is the primary bottleneck. Amino-acid substitutions in bar-headed goose haemoglobin shift its dissociation curve to the **left** (lower P₅₀, higher O₂ affinity), allowing high saturation even at low alveolar pO₂.",
         hints: [
-          "At 8000 m altitude, is the biggest challenge loading O₂ in the lungs or keeping O₂ out of tissues?",
+          "At such high altitude, is the biggest challenge loading O₂ in the lungs or keeping O₂ out of tissues?",
           "Which curve shift increases % saturation at a low pO₂?",
         ],
       },
@@ -1569,7 +1569,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "muscle-motility-hl",
         question:
-          "During a rapid dive, a bottlenose dolphin (*Tursiops truncatus*) minimizes swimming energy expenditure. Which combination of musculoskeletal and morphological traits directly reduces viscous drag and generates propulsion?",
+          "During a rapid dive, a bottlenose dolphin (*Tursiops truncatus*) minimizes swimming energy expenditure. Which combination of musculoskeletal and morphological traits directly reduces drag and generates propulsion?",
         options: [
           "Rigid external chitin exoskeleton paired with wide flat dorsal fins creating maximum turbulent eddies",
           "Dense heavy bone marrow cavities eliminating buoyancy and antagonistic intercostals driving tail kicks",
@@ -1659,7 +1659,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         commandTerm: "Identify",
         guideRef: "muscle-motility-hl",
-        question: "During isometric-to-isotonic shortening of a striated sarcomere, which ultrastructural dimension **increases** in width?",
+        question: "As a striated sarcomere shortens during contraction, which ultrastructural dimension **increases** in width?",
         options: [
           "The dark A-band spanning the full length of thick myosin filaments",
           "The regions of actin–myosin filament overlap flanking the central H-zone",
@@ -1884,7 +1884,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Branching into millions of ~7–8 μm capillaries dramatically increases total cross-sectional area (slowing blood velocity for ample diffusion time) while squeezing red blood cells close to the one-cell-thick fenestrated endothelium to minimize diffusion distance. Students often mistakenly think narrow individual capillaries speed up blood flow, overlooking the vast parallel cross-sectional area of a capillary bed.",
+          "Branching into millions of ~7–8 μm capillaries dramatically increases total cross-sectional area (slowing blood velocity for ample diffusion time) while squeezing red blood cells close to the one-cell-thick endothelium to minimize diffusion distance. Students often mistakenly think narrow individual capillaries speed up blood flow, overlooking the vast parallel cross-sectional area of a capillary bed.",
         hints: [
           "Does exchange improve when blood rushes rapidly past cells or when it moves slowly in close contact with the wall?",
           "Capillaries lack smooth muscle and operate at low pressure to protect their fragile one-cell-thick walls.",
@@ -1917,7 +1917,7 @@ export const mcqPapers: Paper[] = [
         id: "b3-b4-form-organisms-ecosystems-m4-q10",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Predict",
         guideRef: "transport-circulation-plants",
         question:
@@ -1953,7 +1953,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Xylem sap moves upward as an unbroken hydrogen-bonded column under negative tension. Cutting the stem in air pulls air bubbles into open xylem conduits (cavitation/embolism), breaking cohesion and blocking water uptake; cutting obliquely under water keeps the column continuous and maximizes exposed xylem surface area. A common student mistake is linking underwater cutting to leaf stomata rather than xylem cohesion.",
+          "Xylem sap moves upward as an unbroken hydrogen-bonded column under tension. Cutting the stem in air pulls air bubbles into open xylem conduits (cavitation/embolism), breaking cohesion and blocking water uptake; cutting obliquely under water keeps the column continuous and maximizes exposed xylem surface area. A common student mistake is linking underwater cutting to leaf stomata rather than xylem cohesion.",
         hints: [
           "What happens to a continuous water column under tension if air is sucked into the cut xylem tubes?",
           "Think about the cohesion–tension mechanism inside dead hollow xylem vessels.",
@@ -2104,7 +2104,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "adaptation-biomes-niches",
         question:
-          "In **savanna and temperate grassland** biomes (warm to hot temperatures, 300–1000 mm seasonal rainfall), how do deep fibrous grass root systems enable grasses to outcompete tall woody trees?",
+          "In **savanna and temperate grassland** biomes (warm to hot summers, 300–1000 mm seasonal rainfall), how do deep fibrous grass root systems enable grasses to outcompete tall woody trees?",
         options: [
           "They secrete toxic alkaloids into permafrost layers to block tree germination",
           "They survive periodic dry-season fires and heavy grazing, regenerating shoots rapidly once rain returns",
@@ -2302,7 +2302,7 @@ export const mcqPapers: Paper[] = [
           "A mechanical vacuum suction pump on Earth cannot lift water higher than ~10.3 metres, yet coastal redwoods (*Sequoia sempervirens*) lift xylem sap over 110 metres straight up. How do redwoods surpass the atmospheric suction limit?",
         options: [
           "Living xylem companion cells pump water upward in 10-metre stages using ATP-driven proton gradients",
-          "Continuous hydrogen-bonded water columns inside microscopic lignified xylem sustain strong negative tension without snapping",
+          "Continuous hydrogen-bonded water columns inside microscopic lignified xylem sustain strong tension without snapping",
           "Root pressure generated by soil osmosis exceeds 1100 kPa every afternoon to push water above the canopy",
           "Curved stomata in the trunk bark admit compressed atmospheric air beneath xylem sap to lift droplets upward",
         ],
@@ -2813,10 +2813,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Think about why mature xylem vessels must be empty pipes without cytoplasm or end cross-walls.",
-          "Remember what waterproof polymer reinforces xylem walls so they resist collapsing inward under negative tension.",
+          "Remember what waterproof polymer reinforces xylem walls so they resist collapsing inward under tension.",
         ],
         explanation:
-          "Mature **xylem vessels** are **dead, hollow continuous tubes** devoid of cytoplasm and end cross-walls (minimizing flow resistance), strengthened by waterproof **lignin** rings or spirals to resist inward collapse under negative tension, and perforated by **pits** permitting lateral water flow around blockages.",
+          "Mature **xylem vessels** are **dead, hollow continuous tubes** devoid of cytoplasm and end cross-walls (minimizing flow resistance), strengthened by waterproof **lignin** rings or spirals to resist inward collapse under tension, and perforated by **pits** permitting lateral water flow around blockages.",
       },
       {
         id: "b3-b4-form-organisms-ecosystems-m5-q29",
@@ -2921,11 +2921,11 @@ export const mcqPapers: Paper[] = [
   <path d="M48 168 C90 166, 114 134, 136 102 C178 52, 246 31, 344 27" fill="none" stroke="#dc2626" stroke-width="2.5"/>
   <line x1="136" y1="66" x2="136" y2="168" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3,3"/>
   <circle cx="136" cy="66" r="4" fill="#16a34a"/>
-  <text x="144" y="64" font-size="9.5" font-weight="700" fill="#16a34a">70% (pH 7.4)</text>
+  <text x="128" y="62" text-anchor="end" font-size="9.5" font-weight="700" fill="#16a34a">70% (pH 7.4)</text>
   <circle cx="136" cy="102" r="4" fill="#dc2626"/>
   <text x="144" y="106" font-size="9.5" font-weight="700" fill="#dc2626">45% (pH 7.2)</text>
   <circle cx="328" cy="25" r="4" fill="#0284c7"/>
-  <text x="322" y="42" text-anchor="end" font-size="9.5" font-weight="700" fill="#0284c7">98% (Lungs)</text>
+  <text x="322" y="49" text-anchor="end" font-size="9.5" font-weight="700" fill="#0284c7">98% (Lungs)</text>
 </svg>`,
         question:
           "At 100% saturation, {{1 dm^3}} of arterial blood carries {{200 cm^3}} of {{O_2}}. Using the curves shown, how many **extra {{cm^3}} of {{O_2}}** are unloaded per {{dm^3}} of blood at {{4.0 kPa}} specifically because blood pH drops from 7.4 to 7.2?",
@@ -3183,7 +3183,7 @@ export const mcqPapers: Paper[] = [
         question:
           "A single mature leaf midway up a flowering plant is briefly exposed to radioactive ¹⁴CO₂ in sunlight. Hours later, autoradiography detects ¹⁴C-labelled sucrose both in developing flowers above the leaf and in growing root tips below it. What does this demonstrate?",
         options: [
-          "Phloem sap moves passively under negative tension solely from deep roots toward illuminated leaves",
+          "Phloem sap moves passively under tension solely from deep roots toward illuminated leaves",
           "Xylem vessels transport dissolved organic sugars upward while companion cells push glucose downward",
           "Phloem translocates photosynthetic products bidirectionally from a source leaf simultaneously to upper and lower sinks",
           "Carbon dioxide gas diffuses directly through dead sieve plates to be fixed into starch inside dark roots",

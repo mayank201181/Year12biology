@@ -227,7 +227,7 @@ export const paper: ExamPaper = {
       guideRef: "origins-of-cells-hl",
       level: "HL",
       difficulty: "challenge",
-      commandTerm: "Evaluate",
+      commandTerm: "Explain",
       strategy: "RNA dual role (ribozymes + template) + vesicle compartmentalization + RNA virus mutation rates (A2.1 & A2.3 HL)",
       marks: 6,
       question:
@@ -238,7 +238,7 @@ export const paper: ExamPaper = {
         "Explain why RNA-dependent RNA polymerase / reverse transcriptase lack proofreading exonuclease activity, driving rapid **antigenic drift** and **antigenic shift**.",
       ],
       modelAnswer:
-        "Modern cells rely on DNA for information storage and protein enzymes for catalysis, raising a paradox about which arose first. The **RNA world hypothesis** resolves this because RNA can perform both roles: single-stranded RNA stores hereditary sequences through complementary base pairing and folds into three-dimensional catalytic **ribozymes** capable of self-replication and catalysing peptide-bond formation (as still preserved in the ribosomal RNA core of modern ribosomes). Prebiotic catalysis was compartmentalised when amphipathic fatty acids spontaneously self-assembled into lipid-bilayer **vesicles**, trapping replicating RNA molecules near alkaline **hydrothermal vents** where proton gradients provided free energy; comparative genomics of conserved metabolic genes and the universal genetic code trace all modern domains back to the Last Universal Common Ancestor (**LUCA**), before more chemically stable double-stranded DNA eventually replaced RNA as the primary genome.\n\nConversely, modern RNA viruses such as influenza and HIV retain RNA genomes replicated by error-prone RNA polymerases or **reverse transcriptase** that lack `3' → 5'` proofreading capability. Resulting rapid mutations continuously alter viral surface glycoproteins (such as haemagglutinin/neuraminidase or gp120) through **antigenic drift** (and segmented-genome reassortment causing **antigenic shift** in influenza), allowing new variants to evade pre-existing memory B-cell antibodies and requiring frequently reformulated vaccines or multi-target strategies.",
+        "Modern cells rely on DNA for information storage and protein enzymes for catalysis, raising a paradox about which arose first. The **RNA world hypothesis** resolves this because RNA can perform both roles: single-stranded RNA stores hereditary sequences through complementary base pairing and folds into three-dimensional catalytic **ribozymes** capable of self-replication and catalysing peptide-bond formation (as still preserved in the ribosomal RNA core of modern ribosomes). Prebiotic catalysis was compartmentalised when amphipathic fatty acids spontaneously self-assembled into lipid-bilayer **vesicles**, trapping replicating RNA molecules near alkaline **hydrothermal vents** where proton gradients provided free energy; comparative genomics of conserved metabolic genes and the universal genetic code trace all modern domains back to the Last Universal Common Ancestor (**LUCA**). By the time of LUCA, more chemically stable double-stranded DNA had probably already replaced RNA as the genome.\n\nConversely, modern RNA viruses such as influenza and HIV retain RNA genomes replicated by error-prone RNA polymerases or **reverse transcriptase** that lack `3' → 5'` proofreading capability. Resulting rapid mutations continuously alter viral surface glycoproteins (such as haemagglutinin/neuraminidase or gp120) through **antigenic drift** (and segmented-genome reassortment causing **antigenic shift** in influenza), allowing new variants to evade pre-existing memory B-cell antibodies and requiring frequently reformulated vaccines or multi-target strategies.",
       markScheme: [
         {
           point: "Explains dual capacity of RNA: stores genetic information (base-pairing template) AND acts as a biological catalyst (ribozyme).",
@@ -302,7 +302,7 @@ export const paper: ExamPaper = {
       strategy: "Molecular clock rate = substitutions / calibration time; t = diff / rate (A3.2 HL)",
       diagram: SVG_MOLECULAR_CLOCK_Q03,
       question:
-        "**[HL]** In the hominid cladogram above, fossil calibration establishes that the Orangutan and Human lineages diverged `14.0 million years ago` (`Ma`), accumulating `28` nucleotide substitutions in a conserved mitochondrial gene. If Human and Gorilla differ by `16` substitutions in the exact same gene, estimate the divergence time (in `Ma`, as a whole number only) between the Human and Gorilla lineages assuming a constant molecular clock.",
+        "**[HL]** In the hominid cladogram below, fossil calibration establishes that the Orangutan and Human lineages diverged `14.0 million years ago` (`Ma`), accumulating `28` nucleotide substitutions in a conserved mitochondrial gene. If Human and Gorilla differ by `16` substitutions in the exact same gene, estimate the divergence time (in `Ma`, as a whole number only) between the Human and Gorilla lineages assuming a constant molecular clock.",
       answer: {
         type: "number",
         value: 8,
@@ -339,14 +339,14 @@ export const paper: ExamPaper = {
       strategy: "Cladistics (monophyletic clades, rRNA 3 domains, homologous vs analogous, Scrophulariaceae reclassification) (A3.2 HL)",
       marks: 5,
       question:
-        "**[HL]** Explain why molecular cladistics using ribosomal RNA (`rRNA`) and DNA base sequences superseded traditional morphological classification in establishing the three-domain system and in reclassifying plant families such as the figworts (*Scrophulariaceae*).",
+        "**[HL]** Explain, with reference to clades, why molecular cladistics using ribosomal RNA (`rRNA`) and DNA base sequences superseded traditional morphological classification in establishing the three-domain system and in reclassifying plant families such as the figworts (*Scrophulariaceae*).",
       hints: [
         "Explain why convergent evolution creates misleading **analogous** morphological traits that falsely group unrelated taxa together.",
         "Explain how cladistics defines a **monophyletic clade** (single common ancestor + all descendants) using shared derived molecular sequences.",
         "Include BOTH Woese's rRNA split of prokaryotes into **Bacteria** and **Archaea** (plus **Eukarya**) AND how DNA sequencing split the paraphyletic/polyphyletic figwort family (*Scrophulariaceae*).",
       ],
       modelAnswer:
-        "Traditional morphological classification relied on visible anatomical features, which can be misleading because convergent evolution produces similar **analogous** structures in distantly related lineages experiencing comparable selection pressures (while adaptive radiation can mask closely related **homologous** lineages). Cladistics instead groups organisms strictly into **monophyletic clades**—each containing a single common ancestor and all of its descendants—using objective DNA, amino-acid, and ribosomal RNA (`rRNA`) sequence homologies whose mutation differences track divergence time. Comparing conserved `16S/18S rRNA` sequences revealed that prokaryotes actually comprise two deeply distinct evolutionary lineages, prompting reclassification from five kingdoms into three domains: **Bacteria**, **Archaea** (which share key transcription/histone similarities with eukaryotes), and **Eukarya**. Similarly, chloroplast DNA sequencing of the figwort family (*Scrophulariaceae*) showed its traditional flower morphology had evolved convergently across multiple clades, leading taxonomists to transfer over half its genera into separate monophyletic families such as *Plantaginaceae* and *Orobanchaceae*.",
+        "Traditional morphological classification relied on visible anatomical features, which can be misleading because convergent evolution produces similar **analogous** structures in distantly related lineages experiencing comparable selection pressures (while adaptive radiation can mask closely related **homologous** lineages). Cladistics instead groups organisms strictly into **monophyletic clades**—each containing a single common ancestor and all of its descendants—using objective DNA, amino-acid, and ribosomal RNA (`rRNA`) sequence homologies whose mutation differences track divergence time. Comparing conserved `16S/18S rRNA` sequences revealed that prokaryotes actually comprise two deeply distinct evolutionary lineages, prompting reclassification from five kingdoms into three domains: **Bacteria**, **Archaea** (which share key transcription/histone similarities with eukaryotes), and **Eukarya**. Similarly, chloroplast DNA sequencing of the figwort family (*Scrophulariaceae*) showed that plants grouped together by their similar flowers (a similarity due to convergent evolution rather than common ancestry) belonged to several separate clades, not one, leading taxonomists to transfer over half its genera into other families such as *Plantaginaceae* and *Orobanchaceae*.",
       markScheme: [
         {
           point: "Explains flaw of morphology: convergent evolution produces analogous traits in unrelated species, obscuring true ancestry.",
@@ -365,7 +365,7 @@ export const paper: ExamPaper = {
           keywords: ["bacteria", "archaea", "eukarya"],
         },
         {
-          point: "Explains figwort (Scrophulariaceae) reclassification: chloroplast DNA proved shared floral traits were convergent, so genera were redistributed into true clades.",
+          point: "Explains figwort (Scrophulariaceae) reclassification: chloroplast DNA showed that the family was not a single clade / that its similar flowers were due to convergent evolution, not common ancestry, so many of its genera were moved to other families (e.g. Plantaginaceae).",
           keywords: ["chloroplast", "genera", "redistributed", "transfer", "plantaginaceae"],
         },
       ],
@@ -443,7 +443,7 @@ export const paper: ExamPaper = {
       guideRef: "carbohydrates-lipids-proteins",
       level: "HL",
       difficulty: "challenge",
-      commandTerm: "Compare and contrast",
+      commandTerm: "Explain",
       strategy: "Four structural levels + globular haemoglobin vs fibrous collagen + ATP conformational pump cycle (B1.2 & B2.1 HL)",
       marks: 6,
       question:
@@ -518,7 +518,7 @@ export const paper: ExamPaper = {
       strategy: "Compare percentage saturation drop at identical tissue pO₂ across pH curves (B3.1 HL)",
       diagram: SVG_BOHR_SHIFT_Q07,
       question:
-        "**[HL]** Using the oxygen–haemoglobin dissociation curves above, arterial blood leaves the lungs at `98%` oxygen saturation. At an actively respiring skeletal muscle (`pO₂ = 4.0 kPa`), adult haemoglobin saturation is `58%` at resting blood `pH 7.4` versus `38%` at exercising tissue `pH 7.2`.\n\nCalculate the **percentage-point increase** in oxygen unloaded to the muscle caused by the Bohr shift from `pH 7.4` to `pH 7.2` at `pO₂ = 4.0 kPa`.",
+        "**[HL]** Using the oxygen–haemoglobin dissociation curves below, arterial blood leaves the lungs at `98%` oxygen saturation. At an actively respiring skeletal muscle (`pO₂ = 4.0 kPa`), adult haemoglobin saturation is `58%` at resting blood `pH 7.4` versus `38%` at exercising tissue `pH 7.2`.\n\nCalculate the **percentage-point increase** in oxygen unloaded to the muscle caused by the Bohr shift from `pH 7.4` to `pH 7.2` at `pO₂ = 4.0 kPa`.",
       answer: {
         type: "number",
         value: 20,
@@ -676,7 +676,7 @@ export const paper: ExamPaper = {
         "Calvin cycle link: `RuBisCO` fixes `CO₂` to `RuBP` forming `GP`; light-dependent **`ATP`** and **`NADPH`** reduce `GP → TP`, and extra **`ATP`** regenerates `RuBP` from five-sixths of the `TP`.",
       ],
       modelAnswer:
-        "**Similarities in chemiosmosis:** In both mitochondria and chloroplasts, high-energy electrons flow through a series of redox carriers in an internal **electron transport chain (ETC)**, releasing energy to actively pump **`H⁺` (protons)** across an impermeable membrane into a small enclosed space. The resulting electrochemical proton gradient diffuses back passively through transmembrane **ATP synthase** channels, driving rotary phosphorylation of `ADP + P_i` into **ATP**.\n\n**Contrasts in chemiosmosis:**\n- *Membrane & proton reservoir:* Mitochondria pump `H⁺` from the **matrix** across the **inner mitochondrial membrane (cristae)** into the narrow **intermembrane space**; chloroplasts pump `H⁺` from the **stroma** across the **thylakoid membrane** into the tiny **thylakoid lumen**.\n- *Electron donors & energy source:* Mitochondrial oxidative phosphorylation harvests chemical energy from **NADH** and **FADH₂** oxidised at the ETC—produced primarily during oxidative decarboxylation in the link reaction and **Krebs cycle** in the matrix. Chloroplast photophosphorylation uses light energy absorbed by **Photosystems II and I** to excite electrons replaced by **photolysis of water** (`2H₂O → 4H⁺ + 4e⁻ + O₂`).\n- *Terminal electron acceptor:* In mitochondria, **`O₂`** is the terminal electron acceptor, combining with electrons and protons to form metabolic water (`H₂O`). In non-cyclic photophosphorylation, **`NADP⁺`** is the terminal acceptor, reduced to **NADPH** in the stroma.\n\n**Driving the Calvin cycle:** In the chloroplast stroma, the enzyme **RuBisCO** catalyses carboxylation of 5-carbon **RuBP** with `CO₂`, producing two 3-carbon **glycerate-3-phosphate (GP)** molecules. Light-dependent **ATP** and **NADPH** then supply energy and reducing power to convert `GP` into **triose phosphate (TP)**. One-sixth of the `TP` exits to synthesise glucose and other organic compounds, while the remaining five-sixths are rearranged using additional light-dependent **ATP** to **regenerate RuBP**, keeping the cycle continuous.",
+        "**Similarities in chemiosmosis:** In both mitochondria and chloroplasts, high-energy electrons flow through a series of redox carriers in an internal **electron transport chain (ETC)**, releasing energy to actively pump **`H⁺` (protons)** across an impermeable membrane into a small enclosed space. The protons then diffuse back down the resulting electrochemical gradient through transmembrane **ATP synthase**, driving rotary phosphorylation of `ADP + P_i` into **ATP**.\n\n**Contrasts in chemiosmosis:**\n- *Membrane & proton reservoir:* Mitochondria pump `H⁺` from the **matrix** across the **inner mitochondrial membrane (cristae)** into the narrow **intermembrane space**; chloroplasts pump `H⁺` from the **stroma** across the **thylakoid membrane** into the tiny **thylakoid lumen**.\n- *Electron donors & energy source:* Mitochondrial oxidative phosphorylation harvests chemical energy from **NADH** and **FADH₂** oxidised at the ETC—produced primarily during oxidative decarboxylation in the link reaction and **Krebs cycle** in the matrix. Chloroplast photophosphorylation uses light energy absorbed by **Photosystems II and I** to excite electrons replaced by **photolysis of water** (`2H₂O → 4H⁺ + 4e⁻ + O₂`).\n- *Terminal electron acceptor:* In mitochondria, **`O₂`** is the terminal electron acceptor, combining with electrons and protons to form metabolic water (`H₂O`). In non-cyclic photophosphorylation, **`NADP⁺`** is the terminal acceptor, reduced to **NADPH** in the stroma.\n\n**Driving the Calvin cycle:** In the chloroplast stroma, the enzyme **RuBisCO** catalyses carboxylation of 5-carbon **RuBP** with `CO₂`, producing two 3-carbon **glycerate-3-phosphate (GP)** molecules. Light-dependent **ATP** and **NADPH** then supply energy and reducing power to convert `GP` into **triose phosphate (TP)**. One-sixth of the `TP` exits to synthesise glucose and other organic compounds, while the remaining five-sixths are rearranged using additional light-dependent **ATP** to **regenerate RuBP**, keeping the cycle continuous.",
       markScheme: [
         {
           point: "Similarity: both use an ETC to pump H⁺ protons creating an electrochemical gradient that flows through ATP synthase to phosphorylate ADP into ATP.",
@@ -902,15 +902,15 @@ export const paper: ExamPaper = {
         "**Leading vs lagging strand replication:** After **DNA helicase** unwinds the double helix by breaking hydrogen bonds (with gyrase/topoisomerase relieving supercoiling and single-strand binding proteins keeping strands apart), **DNA polymerase III** can only catalyse phosphodiester bond formation by adding deoxynucleoside triphosphates to a free `3'-OH` end, meaning all new DNA is synthesised strictly in the **`5' → 3'`** direction. Because the two parental template strands are **antiparallel**, the **leading strand** is synthesised continuously toward the advancing replication fork from a single RNA primer laid down by **DNA primase**. On the opposite **lagging strand**, DNA polymerase III must move *away* from the opening replication fork, requiring **primase** to lay down repeated short **RNA primers** so DNA polymerase III synthesises short discontinuous **`5' → 3'` Okazaki fragments**. **DNA polymerase I** then removes the RNA primers and replaces them with DNA nucleotides, and **DNA ligase** seals the remaining sugar–phosphate backbone nicks with covalent phosphodiester bonds.\n\n**Epigenetic divergence in monozygotic twins:** Monozygotic twins begin life with identical DNA base sequences, yet differing lifetime environments (nutrition, stress, smoking, infections) modify heritable **epigenetic tags** on chromatin without changing the nucleotide sequence. Adding methyl groups to cytosine bases in gene promoters (**DNA methylation**) recruits chromatin-condensing factors and represses transcription, whereas adding acetyl groups to positively charged lysine residues on **histone tails (histone acetylation)** weakens DNA–histone attraction, loosening chromatin into accessible euchromatin and enhancing transcription. Over decades, divergent epigenomes alter gene-expression profiles between twins, causing differing disease susceptibilities or physical traits.",
       markScheme: [
         {
-          point: "Helicase unwinds DNA/breaks H-bonds, and DNA polymerase III adds nucleotides only to the 3'-OH end (strictly 5' → 3' synthesis).",
-          keywords: ["helicase", "5' -> 3'", "5' → 3'", "3'-oh", "5' to 3'"],
+          point: "DNA polymerase III can add nucleotides only to a free 3'-OH end, so every new strand is made in the 5' → 3' direction. (Helicase unwinding the DNA is useful detail, not required.)",
+          keywords: ["5' -> 3'","5' → 3'","3'-oh","5' to 3'"],
         },
         {
           point: "Antiparallel template strands allow continuous leading-strand synthesis toward the fork vs discontinuous lagging-strand synthesis away from the fork.",
           keywords: ["antiparallel", "toward", "away from"],
         },
         {
-          point: "RNA primase lays down repeated RNA primers on the lagging strand for DNA polymerase III to extend Okazaki fragments.",
+          point: "DNA primase lays down repeated RNA primers on the lagging strand, which DNA polymerase III extends into Okazaki fragments.",
           keywords: ["primase", "rna primer", "dna polymerase iii"],
         },
         {
@@ -926,7 +926,7 @@ export const paper: ExamPaper = {
           keywords: ["methylation", "silenc", "repress"],
         },
         {
-          point: "Histone tail acetylation neutralises positive charges / loosens chromatin (euchromatin), increasing transcription.",
+          point: "A second epigenetic tag and its effect: histone acetylation loosens chromatin (euchromatin) and increases transcription, or methylation of histones, which can repress or activate transcription.",
           keywords: ["acetylation", "histone", "loosens", "euchromatin"],
         },
       ],
@@ -1041,7 +1041,7 @@ export const paper: ExamPaper = {
       strategy: "Recombination frequency (%) = (sum of recombinant phenotypes / total offspring) × 100 (D3.2 HL)",
       diagram: SVG_LINKED_CROSS_Q16,
       question:
-        "**[HL]** In *Drosophila melanogaster*, grey body (`B`) is dominant to black body (`b`) and normal wings (`V`) is dominant to vestigial wings (`v`). A dihybrid test cross (`BbVv × bbvv`, `n = 1000`) yielded the progeny counts shown in the diagram above (`415` grey/normal, `425` black/vestigial, `78` grey/vestigial, `82` black/normal).\n\nCalculate the **percentage recombination frequency** between the body-colour and wing-length loci.",
+        "**[HL]** In *Drosophila melanogaster*, grey body (`B`) is dominant to black body (`b`) and normal wings (`V`) is dominant to vestigial wings (`v`). A dihybrid test cross (`BbVv × bbvv`, `n = 1000`) yielded the progeny counts shown in the diagram below (`415` grey/normal, `425` black/vestigial, `78` grey/vestigial, `82` black/normal).\n\nCalculate the **percentage recombination frequency** between the body-colour and wing-length loci.",
       answer: {
         type: "number",
         value: 16,
@@ -1102,7 +1102,7 @@ export const paper: ExamPaper = {
       solution: [
         "Expected count per class under `1 : 1 : 1 : 1`: `E = 400 / 4 = 100`.",
         "`χ² =` {{60^2/100}} `+` {{40^2/100}} `+` {{(-50)^2/100}} `+` {{(-50)^2/100}} `= 36 + 16 + 25 + 25 = 102`.",
-        "Note: With `df = 4 − 1 = 3` and `χ²_crit = 7.815` (`α = 0.05`), `102 > 7.815`, decisively rejecting independent assortment and confirming autosomal linkage.",
+        "Note: With `df = 4 − 1 = 3` and `χ²_crit = 7.815` (`α = 0.05`), `102 > 7.815`, so `H₀` (independent assortment) is rejected. This is strong evidence that the two genes are linked, but a test does not prove it.",
       ],
       commonError: "Using `9 : 3 : 3 : 1` expected ratios for a test cross (`AaBb × aabb` expects `1 : 1 : 1 : 1`, whereas `AaBb × AaBb` expects `9 : 3 : 3 : 1`).",
     },
@@ -1155,16 +1155,16 @@ export const paper: ExamPaper = {
       guideRef: "natural-selection-hardy-weinberg",
       level: "HL",
       difficulty: "challenge",
-      commandTerm: "Evaluate",
-      strategy: "Identify all 3 selection modes (A=stabilizing, B=directional, C=disruptive) with biological examples + evaluate 2+ violated Hardy–Weinberg assumptions (D4.1 HL)",
+      commandTerm: "Distinguish",
+      strategy: "Identify all 3 selection modes (A=stabilizing, B=directional, C=disruptive) with biological examples + explain 3 violated Hardy–Weinberg assumptions (D4.1 HL)",
       diagram: SVG_SELECTION_MODES_Q19,
       marks: 6,
       question:
-        "**[HL]** Using the three phenotype distribution curves above (Modes A, B, and C), identify and distinguish **stabilizing**, **directional**, and **disruptive** selection with a named biological example of each, and explain why wild populations rarely satisfy **Hardy–Weinberg equilibrium** (discussing at least two specific assumptions).",
+        "**[HL]** Using the three phenotype distribution curves below (Modes A, B, and C), identify and distinguish **stabilizing**, **directional**, and **disruptive** selection with a named biological example of each, and explain why wild populations rarely satisfy **Hardy–Weinberg equilibrium** (discussing three specific assumptions).",
       hints: [
         "Match each panel: Mode A narrows around the mean (**stabilizing**), Mode B shifts the mean toward one extreme (**directional**), and Mode C selects against intermediates to create two bimodal peaks (**disruptive**).",
         "Give a crisp example for each: e.g. human birth weight / clutch size (stabilizing), peppered moths / bacterial antibiotic resistance (directional), African seedcracker beak sizes / salmon body sizes (disruptive).",
-        "List and evaluate two concrete Hardy–Weinberg assumptions violated in nature (no natural selection, infinitely large population / no genetic drift, random mating, no migration/gene flow, no mutation).",
+        "List and explain three concrete Hardy–Weinberg assumptions violated in nature (no natural selection, infinitely large population / no genetic drift, random mating, no migration/gene flow, no mutation).",
       ],
       modelAnswer:
         "**Three modes of selection:**\n- **Mode A — Stabilizing selection:** Favours intermediate phenotypes and selects against both extremes, narrowing variance around an unchanged mean (e.g. human birth weight, where very low birth weight increases neonatal mortality and very high weight causes obstetric complications).\n- **Mode B — Directional selection:** Favours one extreme phenotype when environmental conditions change, shifting the population mean toward that extreme (e.g. dark melanic peppered moths *Biston betularia* increasing in soot-darkened industrial woodlands, or evolving antibiotic resistance in bacteria).\n- **Mode C — Disruptive (diversifying) selection:** Selects against intermediate phenotypes and favours both opposite extremes simultaneously, creating a bimodal distribution that can drive sympatric speciation (e.g. African black-bellied seedcrackers having either large bills for hard sedge seeds or small bills for soft seeds, with intermediate bills inefficient at both).\n\n**Why wild populations violate Hardy–Weinberg equilibrium:** Hardy–Weinberg equilibrium requires five idealised conditions (no natural selection, no mutation, no gene flow/migration, infinitely large population size without genetic drift, and strictly random mating). In real wild populations, **natural selection** continuously changes allele frequencies whenever phenotypes differ in survival or fertility, and **non-random mating** (such as sexual selection, territoriality, or mate choice by plumage/song) alters genotype proportions. Additionally, finite or fragmented populations experience random **genetic drift** (such as bottlenecks or founder effects), and ongoing **migration (gene flow)** or spontaneous **mutations** continually introduce or remove alleles, preventing static equilibrium.",
@@ -1190,7 +1190,7 @@ export const paper: ExamPaper = {
           keywords: ["non-random", "sexual selection", "genetic drift", "founder", "bottleneck"],
         },
         {
-          point: "Notes a third assumption (migration/gene flow or ongoing mutation) or evaluates that Hardy–Weinberg serves as a null baseline to detect evolution.",
+          point: "Names and explains a third violated assumption (e.g. migration/gene flow or ongoing mutation), or explains that Hardy–Weinberg serves as a null baseline to detect evolution.",
           keywords: ["migration", "gene flow", "mutation", "baseline", "null"],
         },
       ],

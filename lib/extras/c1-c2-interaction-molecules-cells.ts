@@ -2,14 +2,14 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "Inside your body right now, catalase enzymes are tearing apart up to 40 million hydrogen peroxide molecules every second, trillions of rotary ATP synthase turbines are spinning at roughly 9,000 rpm across your mitochondrial cristae, and myelinated axons are firing all-or-nothing electrical spikes at over 100 metres per second. Theme C (1–2) reveals the molecular machinery that turns raw chemistry into instant cellular coordination.",
+    "Inside your body right now, each catalase enzyme can tear apart up to 40 million hydrogen peroxide molecules every second, trillions of rotary ATP synthase turbines are spinning at roughly 9,000 rpm across your mitochondrial cristae, and myelinated axons are firing all-or-nothing electrical spikes at over 100 metres per second. Theme C (1–2) reveals the molecular machinery that turns raw chemistry into instant cellular coordination.",
   didYouKnow: [
     "Every day, an average adult human synthesizes and hydrolyses roughly their own body mass (50–70 kg) in ATP — recycling each individual ATP molecule over 1,000 times per day.",
     "RuBisCO is the most abundant protein on Earth (making up up to 50% of soluble leaf protein) precisely because it is relatively slow (~3–10 CO₂ fixed per second) and plants must pack chloroplasts with enormous quantities of it.",
     "The Hawaiian bobtail squid (Euprymna scolopes) expels ~95% of its glowing Vibrio fischeri bacteria every dawn; by dusk, the remaining cells multiply back above the quorum-sensing threshold so the squid glows again for night hunting.",
     "Squid such as Loligo (not the giant squid Architeuthis) evolved unmyelinated giant motor axons up to 1 mm wide — thick enough to see with the naked eye — to lower internal electrical resistance and trigger jet-propulsion escapes rapidly; Alan Hodgkin and Andrew Huxley used them to crack the action potential.",
-    "Brown adipose tissue in newborn babies and hibernating bears expresses thermogenin (UCP1), an intentional proton leak in the inner mitochondrial membrane that uncouples chemiosmosis so fuel oxidation produces life-saving warmth instead of ATP.",
-    "A single puff of pufferfish tetrodotoxin (TTX) selectively plugs voltage-gated Na⁺ channels just like an ultra-potent local anaesthetic — demonstrating how dependent human breathing and consciousness are on sodium influx.",
+    "Brown adipose tissue in newborn babies and small hibernating mammals (such as hedgehogs and ground squirrels) expresses thermogenin (UCP1), an intentional proton leak in the inner mitochondrial membrane that uncouples chemiosmosis so fuel oxidation produces life-saving warmth instead of ATP.",
+    "A tiny dose of pufferfish tetrodotoxin (TTX) selectively plugs voltage-gated Na⁺ channels just like an ultra-potent local anaesthetic — demonstrating how dependent human breathing is on sodium influx (victims are often paralysed but still conscious, because TTX hardly enters the brain).",
   ],
   activities: [
     {
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
         "Pre-equilibrate 10 cm³ of 3% H₂O₂ and equal-mass potato cubes (e.g., 2.0 g cut identically) at each target temperature for 5 minutes.",
         "Drop the potato into the peroxide, seal immediately, and record the volume of O₂ gas evolved every 10 seconds for 60 seconds.",
         "Plot volume of O₂ against time for each temperature and measure the steepest tangent gradient over the first 20–30 s (initial rate, before substrate depletes).",
-        "Repeat with a boiled potato control (80 °C for 5 min) to verify irreversible thermal denaturation.",
+        "Repeat with a boiled potato control (100 °C for 5 min) to verify irreversible thermal denaturation.",
       ],
       maths:
         "Calculate initial rate {{v = ΔV / Δt}} in {{cm^3 min^(-1)}} and plot initial rate vs temperature to identify the optimum and denaturation drop-off.",
@@ -35,9 +35,9 @@ export const extras: TopicExtras = {
       emoji: "🍃",
       materials: [
         "Fresh spinach or dark green leaves + mortar & pestle",
-        "Propanone (acetone) or ethanol extraction solvent (well-ventilated area)",
+        "Propanone (acetone) or ethanol extraction solvent. School laboratory only, with a teacher: very flammable, so no flames or hot plates; wear eye protection and use a fume cupboard",
         "Chromatography paper strip or TLC silica plate + pencil & ruler",
-        "Sealed glass jar with chromatography mobile phase (e.g., petroleum ether : propanone 9:1)",
+        "Glass jar with a lid and the chromatography mobile phase (e.g., petroleum ether : propanone 9:1, handled only by or with a teacher)",
       ],
       steps: [
         "Draw a light pencil origin line 1.5 cm from the bottom of the paper strip (never use ink, which dissolves!).",
@@ -83,7 +83,7 @@ export const extras: TopicExtras = {
   <ellipse cx="132" cy="127" rx="11" ry="7" fill="#15803d"/>
   <text x="108" y="108" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#14532d" text-anchor="middle">Germinating seeds</text>
   <!-- KOH pellets -->
-  <rect x="64" y="156" width="88" height="28" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" rx="6"/>
+  <rect x="54" y="156" width="108" height="28" fill="#fef3c7" stroke="#d97706" stroke-width="1.2" rx="6"/>
   <text x="108" y="174" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#92400e" text-anchor="middle">KOH (absorbs CO₂)</text>
 
   <!-- Control tube -->
@@ -109,14 +109,14 @@ export const extras: TopicExtras = {
   <polygon points="257,98 253,105 261,105" fill="#c2410c"/>
   <text x="300" y="114" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#c2410c" text-anchor="middle">Fluid rises</text>
   <text x="300" y="128" font-family="system-ui,sans-serif" font-size="9.5" fill="#0369a1" text-anchor="middle">toward seeds</text>
-  <text x="300" y="142" font-family="system-ui,sans-serif" font-size="9.5" fill="#0369a1" text-anchor="middle">(O₂ uptake = ΔV)</text>
+  <text x="306" y="142" font-family="system-ui,sans-serif" font-size="9.5" fill="#0369a1" text-anchor="middle">(O₂ uptake = ΔV)</text>
   <text x="300" y="214" font-family="system-ui,sans-serif" font-size="10" fill="#475569" text-anchor="middle">Both tubes immersed in a constant-temperature water bath</text>
 </svg>`,
       caption:
         "KOH absorbs all respired CO₂ so reduced pressure in the experimental tube pulls manometer fluid upward by a volume equal to O₂ consumed, while the glass-bead control cancels temperature/pressure drift.",
     },
     {
-      title: "Saltatory Conduction Along a Myelinated Axon (SL)",
+      title: "Saltatory Conduction Along a Myelinated Axon (HL)",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" role="img" aria-label="Myelinated axon diagram showing Schwann cell myelin internodes, nodes of Ranvier with voltage-gated sodium influx, and leaping saltatory local currents">
   <rect x="0" y="0" width="600" height="200" fill="#ffffff" rx="8"/>
   <text x="300" y="21" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#112416" text-anchor="middle">Saltatory Conduction Between Nodes of Ranvier (C2.2)</text>
@@ -146,7 +146,7 @@ export const extras: TopicExtras = {
   <!-- Leaping saltatory arc -->
   <path d="M 218 86 Q 300 32 380 86" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-dasharray="6 3"/>
   <polygon points="384,88 375,86 380,79" fill="#16a34a"/>
-  <text x="300" y="48" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">Fast saltatory jump (50–120 m s⁻¹)</text>
+  <text x="300" y="39" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">Fast saltatory jump (50–120 m s⁻¹)</text>
 </svg>`,
       caption:
         "Lipid myelin prevents transmembrane ion flow along internodes, concentrating voltage-gated Na⁺ and K⁺ channels at nodes of Ranvier so depolarization leaps rapidly forward.",

@@ -119,11 +119,11 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "number", value: 4 },
-          feedback: "Check the formula: you used {{N^2 / Σ n^2}} instead of {{N(N - 1) / Σ n(n - 1)}}.",
+          feedback: "Check the formula: you used {{N^2 / (Σ n^2)}} instead of {{(N(N - 1)) / (Σ n(n - 1))}}.",
         },
         {
           spec: { type: "number", value: 0.2, tolerance: 0.01 },
-          feedback: "You calculated the inverted probability {{Σ n(n - 1) / N(N - 1)}} instead of the reciprocal index {{D}} (which is always ≥ 1).",
+          feedback: "You calculated the inverted probability {{(Σ n(n - 1)) / (N(N - 1))}} instead of the reciprocal index {{D}} (which is always ≥ 1).",
         },
       ],
       solution: [
@@ -152,7 +152,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 3,
       explanation:
-        "Woese's rRNA tree shows Bacteria diverging first from LUCA, while **Archaea** and **Eukarya** form sister domains sharing histone-like proteins, introns in some genes, and homologous RNA polymerase subunits.",
+        "Woese's rRNA tree shows Bacteria diverging first from LUCA, while **Archaea** and **Eukarya** form sister domains sharing histones, introns in some genes, and homologous RNA polymerase subunits.",
       hints: [
         "Do NOT assume 'prokaryotes' (Bacteria + Archaea) form a clade.",
         "Which prokaryotic domain shares histones and transcriptional enzymes most similar to eukaryotes?",
@@ -204,7 +204,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 1,
       explanation:
-        "Because the populations share the same geographic area within dispersal range, speciation is **sympatric**. Non-overlapping flowering seasons create **temporal isolation**.",
+        "Because the populations share the same geographic area within dispersal range, speciation is **sympatric**. Flowering peaks about six weeks apart create **temporal isolation**.",
       hints: [
         "Same island within pollination range means no geographic barrier → sympatric.",
         "Non-overlapping breeding or flowering times represent temporal isolation.",
@@ -223,11 +223,11 @@ export const practice: TopicPractice = {
         "First, the biological species concept cannot be applied to asexual organisms such as bacteria or parthenogenetic lineages because they do not interbreed sexually (and prokaryotes also exchange DNA via horizontal gene transfer). Second, it cannot be tested directly on extinct fossil organisms or geographically separated populations, and some distinct species occasionally produce viable or partially fertile hybrids.",
       markScheme: [
         {
-          point: "Cannot classify asexual organisms (e.g. bacteria) or prokaryotes undergoing horizontal gene transfer.",
+          point: "First valid limitation. Any one of: it cannot be applied to organisms that reproduce asexually (e.g. bacteria) / horizontal gene transfer blurs the limits of prokaryote species / interbreeding cannot be tested in extinct (fossil) organisms / geographically separated populations never get the chance to interbreed / some distinct species produce fertile hybrids.",
           keywords: ["asexual", "binary fission", "horizontal gene transfer", "do not interbreed"],
         },
         {
-          point: "Cannot test interbreeding in extinct fossils (or geographically separated populations / partially fertile hybrids).",
+          point: "Second, different limitation from the same list.",
           keywords: ["fossil", "extinct", "hybrid", "geographically separated"],
         },
       ],
@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
           id: "a3-a4-unity-organisms-ecosystems-p1-q03",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Identify",
           guideRef: "diversity-genomes-karyograms",
           question:
@@ -349,7 +349,7 @@ export const practice: TopicPractice = {
           solution: [
             "1b (jointed legs present) → go to 2.",
             "2b (four pairs of walking legs, no antennae) → go to 4.",
-            "4b (silk spinnerets present) → ***Araneus***.",
+            "4b (silk spinnerets present) → *Araneus*.",
           ],
           hints: [
             "Follow couplet 1 → 2 using the number of walking leg pairs.",
@@ -480,9 +480,9 @@ export const practice: TopicPractice = {
           guideRef: "evolution-speciation",
           marks: 4,
           question:
-            "Explain the sequence of evolutionary events by which the formation of the Congo River caused one ancestral ape population to split into common chimpanzees (*Pan troglodytes*) and bonobos (*Pan paniscus*).",
+            "Explain the sequence of evolutionary events by which separation on opposite banks of the Congo River caused one ancestral ape population to split into common chimpanzees (*Pan troglodytes*) and bonobos (*Pan paniscus*).",
           modelAnswer:
-            "Because neither ape species can swim across the wide Congo River, its formation created a physical barrier dividing one ancestral population into northern and southern subpopulations, halting gene flow between them. Independent random mutations arose in each isolated gene pool, and genetic drift together with slightly different local food resources and predator selection pressures favoured different heritable alleles on opposite banks. Over hundreds of thousands of generations, allele frequencies and behavioural, anatomical, and genetic traits diverged sufficiently that reproductive isolation became established, preventing the two lineages from interbreeding to produce fertile offspring even if reunited (allopatric speciation).",
+            "Because neither ape species can swim across the wide Congo River, it was a physical barrier between northern and southern subpopulations of one ancestral population, halting gene flow between them. Independent random mutations arose in each isolated gene pool, and genetic drift together with slightly different local food resources and predator selection pressures favoured different heritable alleles on opposite banks. Over tens of thousands of generations, allele frequencies and behavioural, anatomical, and genetic traits diverged sufficiently that reproductive isolation became established and the two are now separate species that do not interbreed in the wild (allopatric speciation).",
           markScheme: [
             {
               point: "Physical barrier (non-swimmable river) divides ancestral population and halts gene flow.",
@@ -542,7 +542,7 @@ export const practice: TopicPractice = {
             },
             {
               spec: { type: "number", value: 3.81, tolerance: 0.02 },
-              feedback: "You computed {{N^2 / Σ n^2}} — remember to subtract 1 from N and from every species count n.",
+              feedback: "You computed {{N^2 / (Σ n^2)}} — remember to subtract 1 from N and from every species count n.",
             },
           ],
           solution: [
@@ -624,15 +624,15 @@ export const practice: TopicPractice = {
             "First, habitat destruction and fragmentation (such as clearing tropical forests for agriculture or urban expansion) reduces carrying capacity and isolates small populations. Second, overexploitation through overfishing, poaching, and unsustainable timber harvesting removes individuals faster than populations can reproduce. Third, introducing invasive alien species disrupts food webs as non-native predators or competitors displace native fauna (additional valid drivers include pollution such as eutrophication/plastics and anthropogenic climate change causing coral bleaching and range shifts).",
           markScheme: [
             {
-              point: "Habitat loss / deforestation / fragmentation reducing living area and isolating populations.",
+              point: "First cause, with how it reduces species. Any one of: habitat loss or fragmentation (deforestation, farming, urbanisation) / overexploitation (overfishing, hunting, poaching, over-logging) / invasive alien species, pests or diseases spread by global transport / pollution / climate change.",
               keywords: ["habitat", "deforestation", "fragmentation", "land-use"],
             },
             {
-              point: "Overexploitation (overfishing, poaching, illegal trade, unsustainable harvesting).",
+              point: "Second, different cause from the same list, with how it reduces species.",
               keywords: ["overexploitation", "overfishing", "poaching", "overhunting", "harvesting"],
             },
             {
-              point: "Invasive alien species, pollution, or anthropogenic climate change with a clear biological impact.",
+              point: "Third, different cause from the same list, with how it reduces species.",
               keywords: ["invasive", "pollution", "eutrophication", "climate change", "bleaching"],
             },
           ],
@@ -652,7 +652,7 @@ export const practice: TopicPractice = {
           question:
             "Explain the two criteria used by the EDGE conservation programme, and justify why conserving a Critically Endangered Sunda pangolin (*Manis javanica*) may be prioritised over a vulnerable rodent that has thirty close living relatives.",
           modelAnswer:
-            "The EDGE programme scores species by combining Evolutionary Distinctiveness (how isolated a species is on the phylogenetic tree, with few or no close living relatives) and Global Endangerment (its extinction risk category on the IUCN Red List). Pangolins are the only surviving members of order Pholidota, meaning they represent tens of millions of years of unique evolutionary traits and genetic history, and *Manis javanica* is Critically Endangered. If the Sunda pangolin disappears, an entire deep evolutionary branch is permanently erased, whereas losing one rodent out of thirty closely related congeners retains much of that lineage's shared evolutionary heritage.",
+            "The EDGE programme scores species by combining Evolutionary Distinctiveness (how isolated a species is on the phylogenetic tree, with few or no close living relatives) and Global Endangerment (its extinction risk category on the IUCN Red List). Pangolins are the only surviving members of order Pholidota, meaning they represent tens of millions of years of unique evolutionary traits and genetic history, and *Manis javanica* is Critically Endangered. With only about eight pangolin species alive, losing the Sunda pangolin removes a large share of that deep evolutionary branch for good, whereas losing one rodent out of thirty closely related congeners retains much of that lineage's shared evolutionary heritage.",
           markScheme: [
             {
               point: "Defines Evolutionary Distinctiveness: few/no close living relatives on an isolated phylogenetic branch.",
@@ -667,7 +667,7 @@ export const practice: TopicPractice = {
               keywords: ["pholidota", "unique", "critically endangered", "millions of years"],
             },
             {
-              point: "Contrasts evolutionary loss: losing the pangolin erases an irreplaceable branch, whereas the rodent's relatives preserve shared ancestry.",
+              point: "Contrasts the evolutionary loss: losing the pangolin loses far more unique (irreplaceable) evolutionary history, whereas the rodent's many relatives keep most of its shared ancestry.",
               keywords: ["irreplaceable", "erased", "branch", "shared", "relatives"],
             },
           ],
@@ -713,7 +713,7 @@ export const practice: TopicPractice = {
               keywords: ["food web", "intact", "natural behaviour", "mutualism", "ecosystem"],
             },
             {
-              point: "In-situ strength 2: wildlife corridors/rewilding maintain large populations, gene flow, and recalcitrant tropical plants.",
+              point: "In-situ strength 2. Any one of: corridors or rewilding restore gene flow / keep populations large / protect tropical trees whose recalcitrant seeds cannot be stored.",
               keywords: ["corridor", "rewilding", "gene flow", "recalcitrant"],
             },
             {
@@ -775,24 +775,7 @@ export const practice: TopicPractice = {
             "Compare and contrast selective breeding (artificial selection) and natural selection as processes changing heritable traits in populations.",
           modelAnswer:
             "Both selective breeding and natural selection act on pre-existing heritable genetic variation within populations and cause allele frequencies and mean phenotypes to shift over successive generations through differential reproduction. However, in natural selection, environmental abiotic and biotic pressures determine which individuals survive and reproduce best (increasing adaptive fitness in nature), whereas in selective breeding, humans intentionally choose parents displaying desired traits (such as higher milk yield or larger broccoli heads in *Brassica oleracea*). Furthermore, selective breeding usually operates much more rapidly over tens to hundreds of generations, often reduces genetic diversity via inbreeding, and can favour traits that would lower survival in the wild.",
-          markScheme: [
-            {
-              point: "Similarity: both rely on pre-existing heritable genetic variation and shift allele frequencies across generations.",
-              keywords: ["heritable", "allele frequenc", "generations", "genetic variation"],
-            },
-            {
-              point: "Difference in selecting agent: environmental survival/fitness pressures vs deliberate human choice.",
-              keywords: ["human", "environmental", "fitness", "intentionally", "desired"],
-            },
-            {
-              point: "Difference in timescale or outcome: selective breeding acts faster (shorter timescale) and may produce traits maladaptive in the wild.",
-              keywords: ["rapid", "faster", "wild", "maladaptive", "lower survival"],
-            },
-            {
-              point: "Genetic consequence or named example (e.g. inbreeding/reduced genetic diversity in domesticated crops/breeds like *Brassica oleracea*).",
-              keywords: ["inbreeding", "reduced genetic diversity", "brassica", "domesticated"],
-            },
-          ],
+          markScheme: [{"point":"Similarity 1: both act on heritable genetic variation that is already in the population.","keywords":["heritable","genetic variation"]},{"point":"Similarity 2: both change allele frequencies (and so the typical phenotype) over generations, because some individuals reproduce more than others.","keywords":["allele frequenc","generations","differential reproduction"]},{"point":"Difference in the selecting agent: the environment (survival and reproduction) in natural selection, but deliberate human choice of parents in selective breeding.","keywords":["human","environmental","fitness","intentionally","desired"]},{"point":"One more valid difference, e.g. selective breeding is usually faster / can give traits that lower survival in the wild / often reduces genetic diversity through inbreeding.","keywords":["rapid","faster","lower survival","inbreeding","reduces genetic diversity"]}],
           markbands: [
             {
               band: "0",
@@ -832,7 +815,7 @@ export const practice: TopicPractice = {
           id: "a3-a4-unity-organisms-ecosystems-p2-q01",
           kind: "short",
           difficulty: "core",
-          level: "HL",
+          level: "SL",
           commandTerm: "State",
           guideRef: "diversity-genomes-karyograms",
           question:
@@ -861,12 +844,12 @@ export const practice: TopicPractice = {
           id: "a3-a4-unity-organisms-ecosystems-p2-q02",
           kind: "written",
           difficulty: "core",
-          level: "HL",
+          level: "SL",
           commandTerm: "Outline",
           guideRef: "diversity-genomes-karyograms",
           marks: 3,
           question:
-            "Outline three cytogenetic or molecular lines of evidence confirming that human chromosome 2 formed by end-to-end fusion of two ancestral ape chromosomes (2A and 2B).",
+            "Outline three cytogenetic or molecular lines of evidence for the hypothesis that human chromosome 2 formed by end-to-end fusion of two ancestral ape chromosomes (2A and 2B, also numbered 12 and 13).",
           modelAnswer:
             "First, G-banding patterns along the short and long arms of human chromosome 2 match the banding sequences of chimpanzee chromosomes 2A and 2B aligned end-to-end. Second, DNA sequencing reveals vestigial head-to-head internal telomere repeat sequences (TTAGGG) deep inside chromosome 2 at band 2q13 where the tips fused. Third, human chromosome 2 contains a second inactivated vestigial centromere sequence in addition to its single functional centromere.",
           markScheme: [
@@ -1052,7 +1035,7 @@ export const practice: TopicPractice = {
   <text x="364" y="32" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Rose</text>
 </svg>`,
           question:
-            "Examine the rooted plant cladogram above. Identify the single plant group that serves as the **outgroup** lacking all three derived traits marked on the tree.",
+            "Examine the rooted plant cladogram below. Identify the single plant group that serves as the **outgroup** lacking all three derived traits marked on the tree.",
           answer: {
             type: "text",
             accept: ["Moss", "moss", "mosses"],
@@ -1137,7 +1120,7 @@ export const practice: TopicPractice = {
           question:
             "Explain why molecular evidence forced taxonomists to reclassify the figwort family (*Scrophulariaceae*), referring to clades, convergent evolution, and analogous structures.",
           modelAnswer:
-            "Traditionally, botanists grouped over 275 genera into the figwort family based on shared tubular flower shapes adapted to similar insect pollinators. When taxonomists sequenced conserved chloroplast DNA genes (such as *rbcL* and *ndhF*), they discovered that these genera actually belonged to at least five separate evolutionary lineages, making the old family polyphyletic rather than a true monophyletic clade (one ancestor plus all descendants). The shared floral structures were analogous traits shaped independently by convergent evolution rather than homologous inheritance. Over 80% of genera (including foxgloves and snapdragons) were therefore moved into other families such as Plantaginaceae so every family represents a genuine clade.",
+            "Traditionally, botanists grouped about 275 genera into the figwort family based on shared tubular flower shapes adapted to similar insect pollinators. When taxonomists sequenced conserved chloroplast DNA genes (such as *rbcL* and *ndhF*), they discovered that these genera actually belonged to at least five separate evolutionary lineages, making the old family polyphyletic rather than a true monophyletic clade (one ancestor plus all descendants). The shared floral structures were analogous traits shaped independently by convergent evolution rather than homologous inheritance. Most of the genera (including foxgloves and snapdragons) were therefore moved into other families such as Plantaginaceae so every family represents a genuine clade.",
           markScheme: [
             {
               point: "Traditional grouping relied on floral morphology, which proved misleading.",
@@ -1153,7 +1136,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Majority of genera (e.g. foxgloves/snapdragons) were reassigned into other families (e.g. Plantaginaceae) to restore true clades.",
-              keywords: ["reassigned", "moved", "plantaginaceae", "foxglove", "snapdragon", "80%"],
+              keywords: ["reassigned","moved","plantaginaceae","foxglove","snapdragon"],
             },
           ],
           markbands: [
@@ -1402,7 +1385,7 @@ export const practice: TopicPractice = {
               keywords: ["objective", "quantitative", "rrna", "domains", "comparable anatomy"],
             },
             {
-              point: "Advantage 2: exposes convergent evolution / analogous morphology (e.g. figwort reclassification) and resolves cryptic species.",
+              point: "Advantage 2: exposes convergent evolution / analogous morphology (e.g. figwort reclassification), or separates cryptic species.",
               keywords: ["convergent", "analogous", "figwort", "scrophulariaceae", "cryptic"],
             },
             {
@@ -1410,7 +1393,7 @@ export const practice: TopicPractice = {
               keywords: ["divergence", "fossil", "estimate", "sparse", "incomplete"],
             },
             {
-              point: "Limitation 1: molecular clocks are non-uniform (mutation rates vary across genes, generation times, or selection) and need fossil calibration.",
+              point: "Limitation 1: molecular clocks give only estimates, because mutation rates vary (with the gene, generation time, population size or intensity of selection), so they need fossil calibration.",
               keywords: ["vary", "generation time", "calibrat", "approximation", "selection"],
             },
             {
@@ -1669,15 +1652,15 @@ export const practice: TopicPractice = {
           keywords: ["analogous", "convergent", "mimicry", "plasticity"],
         },
         {
-          point: "Cladistic method: applies parsimony across independent loci to identify true monophyletic clades (with example such as figworts).",
+          point: "A further reason, method or example, e.g. parsimony applied to several independent genes picks out true (monophyletic) clades / the figwort family was reclassified this way / sequences can be compared between organisms with no anatomy in common.",
           keywords: ["parsimony", "monophyletic", "clade", "scrophulariaceae", "figwort"],
         },
         {
-          point: "Molecular pitfall 1: mutational saturation (multiple substitutions at the same site) in fast-evolving genes like COI.",
+          point: "First scenario in which sequences alone mislead, explained. Any one of: mutational saturation (repeated changes at one site) / horizontal gene transfer / hybridisation or introgression / unequal substitution rates between lineages / a single gene's tree not matching the species tree.",
           keywords: ["saturation", "multiple hits", "multiple mutations", "underestimat"],
         },
         {
-          point: "Molecular pitfall 2: horizontal gene transfer, hybridisation/introgression, unequal substitution rates, or single-gene discordance.",
+          point: "Second, different scenario from the same list, explained.",
           keywords: ["horizontal gene transfer", "introgression", "hybridisation", "unequal", "single gene"],
         },
         {

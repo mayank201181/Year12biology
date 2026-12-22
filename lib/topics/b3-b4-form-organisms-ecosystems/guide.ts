@@ -20,7 +20,7 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "At rest, a human adult needs roughly {{250 cm^3}} of oxygen every minute—yet dissolved {{O_2}} in pure water at 37 °C is only about {{3 cm^3}} per {{dm^3}} of plasma. Meanwhile, a leaf must pull {{CO_2}} out of air that is just 0.04% {{CO_2}} without drying to a crisp. Before reading on, think: what **three physical variables** must both lungs and leaves maximize or minimize to keep diffusion fast, and why would plasma alone force your heart to pump over {{80 dm^3}} of blood every minute?",
+          "At rest, a human adult needs roughly {{250 cm^3}} of oxygen every minute—yet at 37 °C only about {{3 cm^3}} of {{O_2}} dissolves in each {{dm^3}} of blood plasma. Meanwhile, a leaf must pull {{CO_2}} out of air that is just 0.04% {{CO_2}} without drying to a crisp. Before reading on, think: what **three physical variables** must both lungs and leaves maximize or minimize to keep diffusion fast, and why would plasma alone force your heart to pump over {{80 dm^3}} of blood every minute?",
         idea:
           "Diffusion rate scales with surface area and concentration gradient, and inversely with membrane thickness (Fick's principle). Both alveoli (~70 m² packed into your chest, walls ~0.5 μm thick) and spongy leaf mesophyll maximize surface area and moist thin barriers while constantly renewing the concentration gradient. And because plasma carries barely {{3 cm^3}} {{O_2}} per {{dm^3}}, red blood cells pack ~270 million haemoglobin molecules per cell, multiplying blood's {{O_2}} capacity ~65-fold—and using cooperative binding plus the **Bohr shift** [HL] to unload extra oxygen exactly where tissues respire hardest.",
       },
@@ -42,7 +42,7 @@ Lungs contain no skeletal muscle of their own; air moves purely down pressure gr
 
 A **spirometer** records lung volumes over time:
 - **Tidal volume ({{V_T}})**: volume of air inhaled or exhaled in one normal resting breath (~{{0.5 dm^3}}).
-- **Ventilation rate (minute ventilation)**: total air moved per minute, {{V_E = V_T * f}}, where {{f}} is breathing frequency in {{breaths min^(-1)}}.
+- **Pulmonary ventilation rate (minute ventilation)**: total volume of air moved per minute, {{V_E = V_T * f}}, where {{f}} is the breathing rate in {{breaths min^(-1)}}. (On its own, "ventilation rate" in IB questions usually means {{f}}, the number of breaths per minute, so check the units.)
 - **Vital capacity (VC)**: maximum air forcibly exhaled after a maximum inhalation, {{VC = V_T + IRV + ERV}} (typically {{3.5}}–{{5.0 dm^3}}).
 - **Residual volume (RV)**: air that always remains trapped in alveoli (~{{1.2 dm^3}}) so lungs never fully collapse; cannot be measured directly by a simple spirometer.
 
@@ -73,12 +73,12 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
   <text x="46" y="156" text-anchor="end" font-size="10" fill="var(--ink-2)">3.0</text>
   <text x="46" y="212" text-anchor="end" font-size="10" fill="var(--ink-2)">1.2</text>
   <!-- Spirometer waveform -->
-  <path d="M58 156 Q72 132 86 156 Q100 180 114 156 Q128 132 142 156 Q156 180 170 144 Q188 54 202 58 Q218 62 234 206 Q244 210 256 156 Q270 132 284 156 Q298 180 314 156" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M58 156 Q72 140 86 156 Q100 172 114 156 Q128 140 142 156 Q156 172 170 144 Q188 54 202 58 Q218 62 234 206 Q244 210 256 156 Q270 140 284 156 Q298 172 314 156" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round"/>
   <!-- Tidal volume bracket -->
-  <line x1="114" y1="142" x2="114" y2="170" stroke="#0284c7" stroke-width="1.6"/>
-  <line x1="109" y1="142" x2="119" y2="142" stroke="#0284c7" stroke-width="1.6"/>
-  <line x1="109" y1="170" x2="119" y2="170" stroke="#0284c7" stroke-width="1.6"/>
-  <text x="86" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#0284c7">Tidal Vol (V_T)</text>
+  <line x1="114" y1="148" x2="114" y2="164" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="109" y1="148" x2="119" y2="148" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="109" y1="164" x2="119" y2="164" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="98" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="#0284c7">Tidal Vol (V_T)</text>
   <!-- Vital Capacity bracket -->
   <line x1="252" y1="58" x2="252" y2="206" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="3,2"/>
   <line x1="246" y1="58" x2="258" y2="58" stroke="#ea580c" stroke-width="1.8"/>
@@ -113,13 +113,17 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
   <!-- Bohr shift arrow -->
   <line x1="484" y1="138" x2="522" y2="138" stroke="#dc2626" stroke-width="2"/>
   <polygon points="522,134 530,138 522,142" fill="#dc2626"/>
-  <text x="572" y="136" font-size="10" font-weight="700" fill="#dc2626">Bohr shift</text>
-  <text x="572" y="148" font-size="9.5" fill="#dc2626">(↑CO₂ / ↓pH)</text>
+  <text x="572" y="126" font-size="10" font-weight="700" fill="#dc2626">Bohr shift</text>
+  <text x="572" y="138" font-size="9.5" fill="#dc2626">(↑CO₂ / ↓pH)</text>
   <!-- Legend -->
-  <text x="424" y="69" font-size="9.5" font-weight="700" fill="#7c3aed">Myoglobin</text>
-  <text x="448" y="88" font-size="9.5" font-weight="700" fill="#0284c7">Fetal Hb</text>
-  <text x="515" y="80" font-size="9.5" font-weight="700" fill="#16a34a">Adult Hb (pH 7.4)</text>
-  <text x="536" y="176" font-size="9.5" font-weight="700" fill="#dc2626">Adult Hb (pH 7.2)</text>
+  <line x1="562" y1="173" x2="580" y2="173" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="586" y="176" font-size="9.5" font-weight="700" fill="#7c3aed">Myoglobin</text>
+  <line x1="562" y1="188" x2="580" y2="188" stroke="#0284c7" stroke-width="2.4"/>
+  <text x="586" y="191" font-size="9.5" font-weight="700" fill="#0284c7">Fetal Hb</text>
+  <line x1="562" y1="203" x2="580" y2="203" stroke="#16a34a" stroke-width="2.6"/>
+  <text x="586" y="206" font-size="9.5" font-weight="700" fill="#16a34a">Adult Hb (pH 7.4)</text>
+  <line x1="562" y1="218" x2="580" y2="218" stroke="#dc2626" stroke-width="2.6"/>
+  <text x="586" y="221" font-size="9.5" font-weight="700" fill="#dc2626">Adult Hb (pH 7.2)</text>
 </svg>`,
       diagramCaption:
         "Left: Spirometer trace distinguishing tidal volume (V_T), vital capacity (VC), and unmeasurable residual volume (RV). Right [HL]: Monomeric myoglobin (hyperbolic), fetal haemoglobin (left-shifted, higher affinity), adult HbA (sigmoidal), and the Bohr right-shift under elevated CO₂ / low pH.",
@@ -161,14 +165,14 @@ Adult haemoglobin (**HbA**, α₂β₂) is a quaternary tetramer with **four pol
         "[HL] Cooperative binding gives haemoglobin a **sigmoidal** curve; **fetal Hb** shifts **left** (higher affinity for placental uptake); high {{CO_2}} / low pH triggers a **rightward Bohr shift** (lower affinity, greater unloading in active tissues).",
       ],
       whyItWorks:
-        "Why does haemoglobin need a **sigmoidal** curve instead of a linear or hyperbolic one like myoglobin? Because a steep middle slope between 2 kPa and 6 kPa acts like an automatic delivery valve: at 13 kPa in the lungs it saturates completely (~98%), yet even a modest drop in tissue {{pO_2}} releases huge volumes of {{O_2}}—and coupling histidine protonation to {{CO_2}}-derived {{H^+}} ions guarantees that hard-working muscles automatically receive priority oxygen delivery.",
+        "[HL] Why does haemoglobin need a **sigmoidal** curve instead of a linear or hyperbolic one like myoglobin? Because a steep middle slope between 2 kPa and 6 kPa acts like an automatic delivery valve: at 13 kPa in the lungs it is almost completely saturated (~98%), yet even a modest drop in tissue {{pO_2}} releases huge volumes of {{O_2}}—and coupling histidine protonation to {{CO_2}}-derived {{H^+}} ions guarantees that hard-working muscles automatically receive priority oxygen delivery.",
       strategies: [
         "Always check **units** on spirometer questions: convert {{cm^3}} to {{dm^3}} (divide by 1000) and scale breathing counts from 15 s or 30 s traces to **per minute**.",
         "Never write that 'the lungs inflate so they suck air in'—examiners require the causal chain: **muscle contraction → thoracic volume increases → alveolar pressure falls below atmospheric pressure → air moves down the pressure gradient**.",
         "[HL] For any dissociation-curve question, draw a **vertical line at a fixed {{pO_2}}** (e.g. 4 kPa) to compare % saturation: **Left = higher affinity (holds {{O_2}} tighter); Right = lower affinity (releases {{O_2}} more readily)**.",
       ],
       thinkDeeper:
-        "High-altitude birds like the bar-headed goose fly over Mount Everest where atmospheric {{pO_2}} is one-third of sea level. Predict whether their haemoglobin dissociation curve sits to the left or right of sea-level geese, and explain the trade-off that high affinity creates when unloading {{O_2}} in flight muscles.",
+        "[HL] Bar-headed geese cross the Himalayas at altitudes that can exceed 6000 m, where atmospheric {{pO_2}} is less than half that at sea level. Predict whether their haemoglobin dissociation curve sits to the left or right of sea-level geese, and explain the trade-off that high affinity creates when unloading {{O_2}} in flight muscles.",
     },
 
     // =========================================================================
@@ -190,16 +194,16 @@ Each blood vessel class matches its structural form precisely to local blood pre
 | Vessel | Lumen & Wall Structure | Functional Adaptation |
 |---|---|---|
 | **Arteries** | Narrow lumen; thick **tunica media** rich in **smooth muscle** and **elastic fibres** | Withstand high systolic pressure (~16 kPa); elastic fibres stretch during systole and **recoil** during diastole to maintain continuous flow; smooth muscle regulates vasoconstriction/vasodilation |
-| **Capillaries** | Extremely narrow lumen (~7–8 μm, single-file erythrocytes); **one-cell-thick endothelium** with **fenestrations** (pores) and basement membrane | Minimizes diffusion distance; slows blood velocity for maximal nutrient/gas exchange; fenestrations permit fluid filtration |
+| **Capillaries** | Extremely narrow lumen (~7–8 μm, single-file erythrocytes); **one-cell-thick endothelium** on a basement membrane; **fenestrations** (pores) in *some* capillaries, e.g. in the kidney and small intestine | Minimizes diffusion distance; slows blood velocity for maximal nutrient/gas exchange; where present, fenestrations make exchange especially rapid |
 | **Veins** | Wide lumen; thin smooth muscle/elastic layer; **semilunar (pocket) valves** | Low pressure (~1–2 kPa); wide lumen cuts resistance; valves prevent backflow when surrounding skeletal muscles squeeze veins |
 
-- **Single circulation (bony fish)**: Blood passes through the two-chambered heart **once** per circuit (heart → gill capillaries → systemic capillaries → heart). Passage through gill capillaries drops blood pressure sharply, limiting systemic flow rate.
-- **Double circulation (mammals & birds)**: A four-chambered heart with a complete **septum** drives two separate loops: the low-pressure **pulmonary circuit** (right ventricle → lungs → left atrium, protecting delicate alveoli from oedema) and the high-pressure **systemic circuit** (left ventricle with a much thicker myocardium → body → right atrium).
+- [HL] **Single circulation (bony fish)**: Blood passes through the two-chambered heart **once** per circuit (heart → gill capillaries → systemic capillaries → heart). Passage through gill capillaries drops blood pressure sharply, limiting systemic flow rate.
+- [HL] **Double circulation (mammals & birds)**: A four-chambered heart with a complete **septum** drives two separate loops: the low-pressure **pulmonary circuit** (right ventricle → lungs → left atrium, protecting delicate alveoli from oedema) and the high-pressure **systemic circuit** (left ventricle with a much thicker myocardium → body → right atrium).
 - **Coronary occlusion**: Heart muscle is supplied by **coronary arteries** branching off the aorta. Deposition of cholesterol-rich **atherosclerotic plaques** narrows the lumen; plaque rupture triggers **thrombus** (blood clot) formation, cutting off {{O_2}} and glucose to downstream myocardium and causing a **myocardial infarction** (heart attack).
 
 ### Xylem & Cohesion–Tension Water Transport
 - **Xylem vessels** are dead, hollow, continuous pipes with no end walls or cytoplasm, reinforced by **lignin** rings/spirals that resist inward collapse under tension, and perforated by **pits** for lateral flow.
-- **Cohesion–tension mechanism**: Water evaporates from wet spongy mesophyll cell walls into air spaces and diffuses out through open stomata (**transpiration**). Curved menisci in cell-wall nanopores generate strong **negative pressure (tension)** that pulls water out of leaf xylem. **Hydrogen bonds** provide **cohesion** (water-to-water pulling an unbroken column) and **adhesion** (water-to-hydrophilic cellulose/lignin walls opposing gravity).
+- **Cohesion–tension mechanism**: Water evaporates from wet spongy mesophyll cell walls into air spaces and diffuses out through open stomata (**transpiration**). Curved menisci in cell-wall nanopores generate strong **negative pressure (tension)** that pulls water out of leaf xylem. **Hydrogen bonds** provide **cohesion** (water-to-water pulling an unbroken column) and **adhesion** (water to the hydrophilic cellulose in the vessel walls, opposing gravity).
 - **Potometers** measure the rate of **water uptake** by a leafy shoot (a close proxy for transpiration rate, since >95% of absorbed water transpires and <5% is used in photosynthesis/turgor). Increasing **light intensity** (opens stomata), **temperature** (raises kinetic energy/evaporation), or **wind speed** (sweeps away the humid boundary layer) increases transpiration rate; increasing **humidity** reduces the water-vapour concentration gradient and lowers transpiration rate.
 
 ### [HL] Cardiac Cycle, Tissue Fluid & Phloem Translocation
@@ -208,7 +212,7 @@ Each blood vessel class matches its structural form precisely to local blood pre
   2. **Ventricular systole (~0.3 s)**: Ventricular pressure spikes above atrial pressure → **AV valves slam shut ("lub" / S1)**. Pressure climbs until it exceeds aortic/pulmonary pressure → **semilunar valves open** and blood is ejected.
   3. **Diastole (~0.4 s)**: Ventricles relax; ventricular pressure falls below aortic pressure → **semilunar valves snap shut ("dub" / S2)** (producing the **dicrotic notch** on the aortic trace). When ventricular pressure falls below atrial pressure, AV valves reopen and passive filling resumes.
   - **Cardiac output**: {{CO = HR * SV}} (heart rate × stroke volume).
-- **Tissue fluid & lymph**: At the **arteriolar end** of a capillary bed, blood **hydrostatic pressure** (~4.3 kPa) exceeds plasma **oncotic (colloid osmotic) pressure** (~3.3 kPa from large plasma proteins like albumin), driving ultrafiltration of water, glucose, amino acids, and {{O_2}} out through fenestrations. At the **venular end**, hydrostatic pressure drops (~1.6 kPa) below oncotic pressure (~3.3 kPa), so ~90% of fluid returns by osmosis; the remaining ~10% (plus leaked proteins) drains into blind-ended **lymphatic capillaries** and re-enters the blood at the subclavian veins, mainly via the thoracic duct.
+- **Tissue fluid & lymph**: At the **arteriolar end** of a capillary bed, blood **hydrostatic pressure** (~4.3 kPa) exceeds plasma **oncotic (colloid osmotic) pressure** (~3.3 kPa from large plasma proteins like albumin), driving ultrafiltration of water, glucose, amino acids, and {{O_2}} out through gaps and pores in the capillary wall. At the **venular end**, hydrostatic pressure drops (~1.6 kPa) below oncotic pressure (~3.3 kPa), so ~90% of fluid returns by osmosis; the remaining ~10% (plus leaked proteins) drains into blind-ended **lymphatic capillaries** and re-enters the blood at the subclavian veins, mainly via the thoracic duct.
 - **Phloem pressure-flow (Münch) translocation**: Living **sieve tube elements** (perforated **sieve plates**, reduced cytoplasm, no nucleus) are metabolically supported via plasmodesmata by mitochondria-rich **companion cells**. At a **source** (photosynthesizing leaf or mobilized storage root), companion cells actively pump {{H^+}} ions out using ATP and cotransport **sucrose** into sieve tubes. High solute concentration lowers water potential, drawing water from adjacent xylem by osmosis and creating high **hydrostatic pressure**. At a **sink** (growing shoot tip, fruit, root), sucrose is actively or passively unloaded and respired or polymerized into insoluble **starch**, raising water potential so water exits back into xylem, sustaining bidirectional bulk mass flow along the pressure gradient.`,
       diagram: `<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left heart Wiggers cardiac cycle pressure graph on the left and phloem source to sink pressure-flow translocation beside xylem on the right">
   <rect x="0" y="0" width="720" height="300" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
@@ -219,9 +223,9 @@ Each blood vessel class matches its structural form precisely to local blood pre
   <text x="199" y="274" text-anchor="middle" font-size="11" fill="var(--ink-2)">Time (s) — one cycle = 0.8 s</text>
   <text x="18" y="146" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 18 146)">Pressure (kPa)</text>
   <!-- Y ticks -->
-  <text x="46" y="66" text-anchor="end" font-size="9.5" fill="var(--ink-2)">16</text>
-  <text x="46" y="128" text-anchor="end" font-size="9.5" fill="var(--ink-2)">10</text>
-  <text x="46" y="206" text-anchor="end" font-size="9.5" fill="var(--ink-2)">2</text>
+  <text x="46" y="78" text-anchor="end" font-size="9.5" fill="var(--ink-2)">16</text>
+  <text x="46" y="141" text-anchor="end" font-size="9.5" fill="var(--ink-2)">10</text>
+  <text x="46" y="224" text-anchor="end" font-size="9.5" fill="var(--ink-2)">2</text>
   <text x="46" y="244" text-anchor="end" font-size="9.5" fill="var(--ink-2)">0</text>
   <!-- X ticks -->
   <text x="52" y="256" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0</text>
@@ -230,18 +234,18 @@ Each blood vessel class matches its structural form precisely to local blood pre
   <text x="272" y="256" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0.6</text>
   <text x="342" y="256" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0.8</text>
   <!-- Aorta pressure curve -->
-  <path d="M52 122 L114 134 C132 76, 162 60, 198 100 L204 108 L212 99 C244 108, 294 118, 342 126" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <path d="M52 122 L108 134 C126 76, 161 60, 198 100 L204 108 L212 99 C244 108, 294 117, 342 122" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-dasharray="5,3"/>
   <!-- Left Ventricle pressure curve -->
-  <path d="M52 232 L82 224 L94 230 L108 134 C124 72, 160 56, 198 100 L216 232 C254 236, 300 234, 342 230" fill="none" stroke="#dc2626" stroke-width="2.7"/>
+  <path d="M52 233 L82 227 L94 230 L108 134 C124 72, 160 56, 198 100 L216 232 C254 236, 300 234, 342 233" fill="none" stroke="#dc2626" stroke-width="2.7"/>
   <!-- Left Atrium pressure curve -->
-  <path d="M52 226 Q72 204 94 224 Q146 228 214 212 Q256 224 342 224" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+  <path d="M52 229 Q72 217 94 227 Q146 231 214 224 Q256 230 342 229" fill="none" stroke="#0284c7" stroke-width="2.2"/>
   <!-- Valve closure dots -->
-  <circle cx="94" cy="224" r="4" fill="#16a34a"/>
-  <text x="94" y="198" text-anchor="middle" font-size="9" font-weight="700" fill="#16a34a">AV close (S1)</text>
-  <circle cx="114" cy="134" r="4" fill="#7c3aed"/>
-  <text x="147" y="142" font-size="9" font-weight="700" fill="#7c3aed">SL open</text>
+  <circle cx="94" cy="228" r="4" fill="#16a34a"/>
+  <text x="106" y="212" font-size="9" font-weight="700" fill="#16a34a">AV close (S1)</text>
+  <circle cx="108" cy="134" r="4" fill="#7c3aed"/>
+  <text x="117" y="139" font-size="9" font-weight="700" fill="#7c3aed">SL open</text>
   <circle cx="204" cy="106" r="4" fill="#ea580c"/>
-  <text x="255" y="92" font-size="9" font-weight="700" fill="#ea580c">SL close (S2)</text>
+  <text x="214" y="90" font-size="9" font-weight="700" fill="#ea580c">SL close (S2)</text>
   <!-- Legend -->
   <text x="64" y="54" font-size="9.5" font-weight="700" fill="#dc2626">─ L. Ventricle</text>
   <text x="152" y="54" font-size="9.5" font-weight="700" fill="#ea580c">--- Aorta</text>
@@ -253,19 +257,19 @@ Each blood vessel class matches its structural form precisely to local blood pre
   <!-- Xylem column -->
   <rect x="404" y="52" width="44" height="214" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
   <text x="426" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">Xylem</text>
-  <line x1="426" y1="244" x2="426" y2="76" stroke="#0284c7" stroke-width="2.2"/>
-  <polygon points="421,80 426,68 431,80" fill="#0284c7"/>
-  <text x="426" y="164" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1" transform="rotate(-90 426 164)">Tension (H₂O up)</text>
+  <line x1="438" y1="244" x2="438" y2="76" stroke="#0284c7" stroke-width="2.2"/>
+  <polygon points="433,80 438,68 443,80" fill="#0284c7"/>
+  <text x="420" y="164" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1" transform="rotate(-90 420 164)">Tension (H₂O up)</text>
   <!-- Phloem sieve tube -->
   <rect x="498" y="52" width="54" height="214" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
   <text x="525" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">Phloem</text>
   <!-- Sieve plates -->
   <line x1="498" y1="124" x2="552" y2="124" stroke="#15803d" stroke-width="2" stroke-dasharray="5,4"/>
   <line x1="498" y1="194" x2="552" y2="194" stroke="#15803d" stroke-width="2" stroke-dasharray="5,4"/>
-  <line x1="525" y1="74" x2="525" y2="236" stroke="#15803d" stroke-width="2.4"/>
-  <polygon points="520,232 525,246 530,232" fill="#15803d"/>
-  <text x="525" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">High P</text>
-  <text x="525" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">Low P</text>
+  <line x1="542" y1="74" x2="542" y2="236" stroke="#15803d" stroke-width="2.4"/>
+  <polygon points="537,232 542,246 547,232" fill="#15803d"/>
+  <text x="517" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">High P</text>
+  <text x="517" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">Low P</text>
   <!-- Source box -->
   <rect x="598" y="58" width="102" height="58" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
   <text x="649" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">SOURCE (Leaf)</text>
@@ -324,21 +328,21 @@ Each blood vessel class matches its structural form precisely to local blood pre
         },
       ],
       keyPoints: [
-        "Arteries have thick elastic and muscular walls to smooth high pulsatile pressure; capillaries have a one-cell-thick fenestrated endothelium for exchange; veins have wide lumens and valves for low-pressure return.",
-        "Double circulation keeps pulmonary pressure low (preventing alveolar fluid leakage) while generating high systemic pressure from the thick-walled left ventricle.",
+        "Arteries have thick elastic and muscular walls to smooth high pulsatile pressure; capillaries have a one-cell-thick endothelium for exchange (with fenestrations in some tissues); veins have wide lumens and valves for low-pressure return.",
+        "[HL] Double circulation keeps pulmonary pressure low (preventing alveolar fluid leakage) while generating high systemic pressure from the thick-walled left ventricle.",
         "Xylem transport is passive and unidirectional (roots → leaves), driven by evaporation-induced **tension**, water **cohesion**, and wall **adhesion** inside dead lignified tubes.",
         "[HL] Heart valves open and close purely passively whenever pressure on one side exceeds the other: **AV closure = S1 ('lub')**, **semilunar closure = S2 ('dub')**.",
         "[HL] Phloem translocation is **active and bidirectional** (source → sink): active sucrose loading lowers water potential, drawing xylem water in by osmosis to build hydrostatic pressure.",
       ],
       whyItWorks:
-        "Why does phloem transport **sucrose** instead of glucose? Glucose is a reactive reducing sugar that would quickly enter cellular respiration or alter osmotic balance during long-distance travel. Sucrose is a chemically non-reducing disaccharide—metabolically inert in transit—so sieve tubes can safely pack it to >0.5 mol dm⁻³, creating huge osmotic turgor gradients without losing carbon along the stem.",
+        "[HL] Why does phloem transport **sucrose** instead of glucose? Glucose is a reactive reducing sugar that would quickly enter cellular respiration or alter osmotic balance during long-distance travel. Sucrose is a chemically non-reducing disaccharide—metabolically inert in transit—so sieve tubes can safely pack it to >0.5 mol dm⁻³, creating huge osmotic turgor gradients without losing carbon along the stem.",
       strategies: [
-        "On a Wiggers pressure curve, locate **where two curves cross**: every intersection between atrial & ventricular pressure marks an **AV valve** event; every intersection between ventricular & aortic pressure marks a **semilunar valve** event.",
+        "[HL] On a Wiggers pressure curve, locate **where two curves cross**: every intersection between atrial & ventricular pressure marks an **AV valve** event; every intersection between ventricular & aortic pressure marks a **semilunar valve** event.",
         "Remember the potometer caveat for IB Paper 1B/Paper 2: a potometer measures **rate of water uptake**, not directly transpiration, because a small fraction of water is consumed in photosynthesis and cell expansion.",
-        "Contrast **xylem vs phloem** across four dimensions: dead vs living cells, tension (negative pressure) vs positive hydrostatic pressure, unidirectional vs bidirectional, passive vs ATP-dependent loading.",
+        "[HL] Contrast **xylem vs phloem** across four dimensions: dead vs living cells, tension (negative pressure) vs positive hydrostatic pressure, unidirectional vs bidirectional, passive vs ATP-dependent loading.",
       ],
       thinkDeeper:
-        "Why does kwashiorkor (severe protein deficiency in diet) cause fluid accumulation (**oedema**) in the abdomen and tissues? Trace the effect of reduced plasma albumin on capillary oncotic pressure at the venular end.",
+        "[HL] Why does kwashiorkor (severe protein deficiency in diet) cause fluid accumulation (**oedema**) in the abdomen and tissues? Trace the effect of reduced plasma albumin on capillary oncotic pressure at the venular end.",
     },
 
     // =========================================================================
@@ -350,12 +354,12 @@ Each blood vessel class matches its structural form precisely to local blood pre
       level: "HL",
       discovery: {
         problem:
-          "Under an electron microscope, a contracting skeletal muscle visibly shortens by up to 40%—yet when researchers measured the lengths of individual **actin** and **myosin** protein filaments inside contracted vs relaxed muscle, **neither filament had shortened by even a single nanometre**! How can a whole muscle shorten dramatically if its molecular rods remain completely fixed in length?",
+          "A contracting skeletal muscle can shorten by up to 40%—yet when researchers used microscopes to compare the **actin** and **myosin** protein filaments in contracted and relaxed muscle, **neither filament had measurably changed in length**! How can a whole muscle shorten dramatically if its molecular rods remain completely fixed in length?",
         idea:
           "Just like an extension telescope or interlocking combs, the thin **actin** filaments slide deeper between the thick **myosin** filaments! Consequently, the **A-band** (the full length of myosin) stays completely constant, whereas the **I-band** (actin-only region), the **H-zone** (myosin-only gap), and the distance between **Z-lines** all shrink by the exact same amount.",
       },
       body: `### Striated Muscle Fibre & Sarcomere Architecture
-A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cells enclosed by a **sarcolemma** with deep invaginations called **T-tubules**, wrapped by a Ca²⁺-storing **sarcoplasmic reticulum**, and packed with mitochondria for ATP synthesis). Inside each fibre run cylindrical **myofibrils**, segmented into repeating contractile units called **sarcomeres** stretching from one **Z-line (Z-disc)** to the next:
+A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cells enclosed by a **sarcolemma** with deep invaginations called **T-tubules**, and packed with mitochondria for ATP synthesis). Inside each fibre run cylindrical **myofibrils**, each wrapped in Ca²⁺-storing **sarcoplasmic reticulum** and segmented into repeating contractile units called **sarcomeres** stretching from one **Z-line (Z-disc)** to the next:
 
 - **Thin filaments (actin)**: Anchored to each Z-line, wrapped with regulatory proteins **tropomyosin** (a filamentous strand physically covering myosin-binding sites at rest) and **troponin** (a Ca²⁺-sensing switch complex).
 - **Thick filaments (myosin)**: Centred at the **M-line** with flexible, protruding **myosin heads** that have both an actin-binding site and an **ATPase** catalytic site.
@@ -373,7 +377,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
 2. **Exposing binding sites**: {{Ca^(2+)}} binds to **troponin**, causing a conformational change that pulls **tropomyosin** off the myosin-binding sites on **actin**.
 3. **Cross-bridge formation**: Pre-energized ("cocked") myosin heads—already holding hydrolysed **ADP + {{P_i}}**—bind to the exposed actin sites, forming **actomyosin cross-bridges**.
 4. **Power stroke**: Release of {{P_i}} and ADP causes the myosin head to pivot ~45°, pulling the thin actin filament inward toward the **M-line** and shortening the sarcomere.
-5. **ATP-driven detachment**: A **fresh ATP molecule** binds to the myosin head, reducing its affinity for actin so the cross-bridge **detaches**. *(Without ATP after death, cross-bridges stay permanently locked—**rigor mortis**!)*
+5. **ATP-driven detachment**: A **fresh ATP molecule** binds to the myosin head, reducing its affinity for actin so the cross-bridge **detaches**. *(Without ATP after death, cross-bridges stay locked for a day or more—**rigor mortis**!)*
 6. **Re-cocking**: Myosin **ATPase** hydrolyses {{ATP -> ADP + P_i}}, storing energy to swing the myosin head back into its cocked high-energy position ready to grab a further site along actin.
 7. **Relaxation**: Once motor-neuron firing stops, {{Ca^(2+)}}-ATPase pumps actively return {{Ca^(2+)}} into the SR; troponin releases {{Ca^(2+)}}, tropomyosin slides back over actin's binding sites, and an antagonistic muscle stretches the sarcomere back out.
 
@@ -384,7 +388,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
   - **Synovial membrane & synovial fluid**: lubricates cartilage and supplies nutrients.
   - **Joint capsule & ligaments**: tough fibrous collagen bands connecting **bone to bone** to prevent dislocation while permitting controlled range of motion.
   - **Tendons**: inelastic collagen cords connecting **muscle to bone**, transmitting force without wasting energy in stretching.
-- **Locomotion adaptations**: Aquatic swimmers (dolphins, tuna) evolve fusiform **streamlined bodies** to cut viscous drag, broad flippers/flukes for thrust, and buoyancy control (swim bladders or low-density blubber/lipids); terrestrial vertebrates use rigid endoskeletal levers anchored at limb girdles; **sessile organisms** (plants, reef corals, barnacles) conserve locomotion energy and instead disperse via wind/water-borne seeds, spores, or planktonic larvae.`,
+- **Locomotion adaptations**: Aquatic swimmers (dolphins, tuna) evolve fusiform **streamlined bodies** to cut drag, tail flukes or fins for thrust, flippers for steering, and buoyancy control (swim bladders or low-density blubber/lipids); terrestrial vertebrates use rigid endoskeletal levers anchored at limb girdles; **sessile organisms** (plants, reef corals, barnacles) conserve locomotion energy and instead disperse via wind/water-borne seeds, spores, or planktonic larvae.`,
       diagram: `<svg viewBox="0 0 720 305" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of a relaxed sarcomere above and a contracted sarcomere below showing constant A-band and shortening I-band and H-zone">
   <rect x="0" y="0" width="720" height="305" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <!-- Top: Relaxed Sarcomere -->
@@ -395,7 +399,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
   <text x="80" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Z-line</text>
   <text x="640" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Z-line</text>
   <!-- M-line -->
-  <line x1="360" y1="42" x2="360" y2="114" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="360" y1="42" x2="360" y2="104" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="3,2"/>
   <text x="360" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink-2)">M-line</text>
   <!-- Thin actin filaments (relaxed: length 210 from each Z-line -> ends at 290 and 430) -->
   <line x1="80" y1="50" x2="290" y2="50" stroke="#0284c7" stroke-width="3.2"/>
@@ -423,7 +427,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
   <line x1="200" y1="132" x2="200" y2="274" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,4"/>
   <line x1="520" y1="132" x2="520" y2="274" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,4"/>
   <!-- Bottom: Contracted Sarcomere -->
-  <text x="360" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Contracted Sarcomere (e.g. 2.2 μm) — Z-lines Pulled Inward</text>
+  <text x="360" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Contracted Sarcomere (e.g. 2.2 μm)</text>
   <!-- Z-lines moved inward by 60 px each -> x=140 and x=580 -->
   <line x1="140" y1="184" x2="140" y2="266" stroke="#112416" stroke-width="4.5"/>
   <line x1="580" y1="184" x2="580" y2="266" stroke="#112416" stroke-width="4.5"/>
@@ -457,7 +461,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
   <text x="648" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d97706">Gold = Titin</text>
 </svg>`,
       diagramCaption:
-        "Dashed red guide lines confirm that the A-band (myosin length) never changes during contraction, while actin slides inward to narrow both the I-band and the central H-zone as titin compresses.",
+        "Dashed red guide lines confirm that the A-band (myosin length) never changes during contraction, while actin slides inward to narrow both the I-band and the central H-zone as titin recoils.",
       workedExamples: [
         {
           title: "[HL] Predicting Band Widths During Sarcomere Contraction",
@@ -505,7 +509,7 @@ A skeletal muscle is built from bundles of multinucleated **muscle fibres** (cel
       level: "SL",
       discovery: {
         problem:
-          "Joseph Connell pried away the heavy barnacle *Semibalanus balanoides* from the lower intertidal zone of Scottish rocky shores. Within months, the delicate upper-shore barnacle *Chthamalus stellatus* colonized all the way down to low tide—even though it is **never** naturally found there! Meanwhile, *Semibalanus* transplanted up to the hot upper shore quickly dried out and died. What two very different forces—one **abiotic**, one **biotic**—control the upper vs lower boundaries of a species' distribution?",
+          "Joseph Connell pried away the heavy barnacle *Semibalanus balanoides* from the lower intertidal zone of Scottish rocky shores. Within months, the delicate upper-shore barnacle *Chthamalus stellatus* colonized all the way down to low tide—even though adults are hardly ever found there naturally! Meanwhile, *Semibalanus* transplanted up to the hot upper shore quickly dried out and died. What two very different forces—one **abiotic**, one **biotic**—control the upper vs lower boundaries of a species' distribution?",
         idea:
           "The upper limit of *Semibalanus* is enforced by **abiotic tolerance** (desiccation and heat), whereas the lower limit of *Chthamalus* is enforced by **interspecific competition** from faster-growing *Semibalanus*. Thus *Chthamalus* has a broad **fundamental niche** spanning the whole shore, but competition squeezes it into a narrower **realized niche** at the top!",
       },
@@ -527,12 +531,12 @@ A **biome** is a large geographical community defined primarily by two climate v
 
 | Biome | Climate Profile | Hallmark Plant & Animal Adaptations |
 |---|---|---|
-| **Tropical rainforest** | Hot (25–30 °C), very wet (>2000 mm yr⁻¹) | Emergent/canopy stratification, **drip tips** shedding heavy rain, shallow **buttress roots**, epiphytes climbing for light |
+| **Tropical rainforest** | Hot (25–30 °C), very wet (>2000 mm yr⁻¹) | Emergent/canopy stratification, **drip tips** shedding heavy rain, shallow **buttress roots**, epiphytes perched on high branches for light |
 | **Hot desert** | Very hot days / cold nights, arid (<250 mm yr⁻¹) | Xerophytes (spines, deep/shallow roots, CAM), nocturnal/burrowing animals, concentrated urine (long Loops of Henle) |
 | **Temperate deciduous forest** | Moderate temp, seasonal 750–1500 mm rain | Broadleaf trees shed leaves in autumn to cut winter water loss and frost damage; hibernation / migration |
 | **Taiga (boreal forest)** | Cold long winters, moderate 400–800 mm precip. | Evergreen conifers with waxy needle leaves, conical snow-shedding canopies, thick fur/insulating fat |
 | **Tundra** | Freezing (<0 °C mean), low precip. (<250 mm) | **Permafrost** prevents deep roots; low cushion plants resisting wind chill; white seasonal camouflage |
-| **Grassland / Savanna** | Warm–hot, seasonal dry periods (300–1000 mm) | Deep fibrous grass roots surviving grazing & fire; fast cursorial grazers and herding behaviour |
+| **Grassland / Savanna** | Warm–hot summers (temperate grasslands have cold winters), seasonal dry periods (300–1000 mm) | Deep fibrous grass roots surviving grazing & fire; fast cursorial grazers and herding behaviour |
 
 Unrelated lineages evolving in the same biome on separate continents develop strikingly similar traits via **convergent evolution** (e.g. American cacti vs African *Euphorbia* both evolving leafless succulent stems and spines).
 
@@ -553,26 +557,30 @@ An **ecological niche** is a species' complete functional role—combining its a
   <text x="19" y="148" text-anchor="middle" font-size="11" fill="var(--ink-2)" transform="rotate(-90 19 148)">Annual Precipitation (mm)</text>
   <!-- Biome Polygons -->
   <!-- Tundra (cold, dry) -->
-  <polygon points="62,250 112,250 118,214 62,226" fill="#cbd5e1" stroke="#64748b" stroke-width="1.3"/>
-  <text x="88" y="240" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">Tundra</text>
+  <polygon points="62,250 148,250 148,234 118,232 112,214 62,226" fill="#cbd5e1" stroke="#64748b" stroke-width="1.3"/>
+  <text x="98" y="244" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e293b">Tundra</text>
   <!-- Taiga / Boreal (cool, moderate) -->
-  <polygon points="112,250 176,250 184,166 118,180 112,214" fill="#99f6e4" stroke="#0d9488" stroke-width="1.3"/>
-  <text x="148" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="#115e59">Taiga</text>
-  <text x="148" y="228" text-anchor="middle" font-size="8.5" fill="#115e59">(Boreal)</text>
+  <polygon points="112,214 118,180 186,166 186,216 184,232 148,234 118,232" fill="#99f6e4" stroke="#0d9488" stroke-width="1.3"/>
+  <text x="150" y="202" text-anchor="middle" font-size="10" font-weight="700" fill="#115e59">Taiga</text>
+  <text x="150" y="214" text-anchor="middle" font-size="8.5" fill="#115e59">(Boreal)</text>
   <!-- Temperate Deciduous Forest -->
-  <polygon points="184,166 262,150 264,200 176,214" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
-  <text x="222" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="#14532d">Temperate</text>
-  <text x="222" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#14532d">Forest</text>
+  <polygon points="186,166 292,145 292,216 186,216" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.3"/>
+  <text x="239" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="#14532d">Temperate</text>
+  <text x="239" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#14532d">Forest</text>
   <!-- Grassland / Savanna -->
-  <polygon points="176,214 264,200 318,220 318,250 176,250" fill="#fef08a" stroke="#ca8a04" stroke-width="1.3"/>
-  <text x="246" y="232" text-anchor="middle" font-size="9.5" font-weight="700" fill="#713f12">Grassland / Savanna</text>
+  <polygon points="148,250 148,234 184,232 186,216 292,216 292,203 374,203 374,237 290,237 290,250" fill="#fef08a" stroke="#ca8a04" stroke-width="1.3"/>
+  <text x="262" y="230" text-anchor="middle" font-size="9.5" font-weight="700" fill="#713f12">Grassland / Savanna</text>
   <!-- Hot Desert (hot, dry) -->
-  <polygon points="318,220 374,218 374,250 318,250" fill="#fed7aa" stroke="#ea580c" stroke-width="1.3"/>
-  <text x="346" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9a3412">Hot Desert</text>
+  <polygon points="290,237 374,237 374,250 290,250" fill="#fed7aa" stroke="#ea580c" stroke-width="1.3"/>
+  <text x="332" y="247" text-anchor="middle" font-size="9" font-weight="700" fill="#9a3412">Hot Desert</text>
+  <!-- Tropical seasonal forest (hot, wet and dry seasons) -->
+  <polygon points="292,203 292,157 374,157 374,203" fill="#86efac" stroke="#15803d" stroke-width="1.3"/>
+  <text x="333" y="178" text-anchor="middle" font-size="8.5" font-weight="700" fill="#14532d">Tropical</text>
+  <text x="333" y="189" text-anchor="middle" font-size="8.5" font-weight="700" fill="#14532d">seasonal forest</text>
   <!-- Tropical Rainforest (hot, very wet) -->
-  <polygon points="262,150 278,56 374,56 374,218 318,220 264,200" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
-  <text x="322" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#052e16">Tropical</text>
-  <text x="322" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#052e16">Rainforest</text>
+  <polygon points="292,157 298,56 374,56 374,157" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+  <text x="335" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#052e16">Tropical</text>
+  <text x="335" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#052e16">Rainforest</text>
   <!-- Axis tick labels -->
   <text x="72" y="264" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">−10</text>
   <text x="148" y="264" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">0</text>
@@ -592,19 +600,19 @@ An **ecological niche** is a species' complete functional role—combining its a
   <line x1="422" y1="244" x2="698" y2="244" stroke="#0284c7" stroke-width="1.5"/>
   <text x="696" y="258" text-anchor="end" font-size="9.5" font-weight="700" fill="#0284c7">Low Tide (Submerged)</text>
   <!-- Chthamalus fundamental -->
-  <rect x="434" y="66" width="52" height="174" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3"/>
+  <rect x="427" y="66" width="66" height="174" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3"/>
   <text x="460" y="148" text-anchor="middle" font-size="9.5" font-weight="700" fill="#15803d">Fundamental</text>
   <text x="460" y="160" text-anchor="middle" font-size="9" fill="#15803d">Chthamalus</text>
   <!-- Chthamalus realized -->
-  <rect x="514" y="66" width="52" height="68" rx="6" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+  <rect x="509" y="66" width="62" height="68" rx="6" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
   <text x="540" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Realized</text>
   <text x="540" y="109" text-anchor="middle" font-size="8.8" fill="#ffffff">Chthamalus</text>
   <!-- Competitive exclusion arrow -->
-  <rect x="514" y="140" width="52" height="100" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <rect x="509" y="140" width="62" height="100" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="3,2"/>
   <text x="540" y="185" text-anchor="middle" font-size="8.8" font-weight="700" fill="#9a3412">Excluded by</text>
   <text x="540" y="197" text-anchor="middle" font-size="8.8" font-weight="700" fill="#9a3412">competition</text>
   <!-- Semibalanus realized -->
-  <rect x="594" y="140" width="58" height="100" rx="6" fill="#0284c7" stroke="#0369a1" stroke-width="1.8"/>
+  <rect x="589" y="140" width="68" height="100" rx="6" fill="#0284c7" stroke="#0369a1" stroke-width="1.8"/>
   <text x="623" y="186" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">Semibalanus</text>
   <text x="623" y="199" text-anchor="middle" font-size="8.5" fill="#ffffff">(Lower shore)</text>
   <!-- Abiotic limit note -->
@@ -657,7 +665,7 @@ An **ecological niche** is a species' complete functional role—combining its a
       {
         front: "Contrast the functions of Type I and Type II pneumocytes in mammalian alveoli.",
         back: "**Type I pneumocytes** are extremely thin squamous epithelial cells minimizing the gas diffusion path (~0.5 μm). **Type II pneumocytes** are cuboidal secretory cells producing amphipathic **pulmonary surfactant**, which lowers water surface tension and prevents alveolar collapse.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Which muscles contract during **forced expiration** (beyond quiet passive exhalation)?",
@@ -701,7 +709,7 @@ An **ecological niche** is a species' complete functional role—combining its a
       },
       {
         front: "How is **tissue fluid** formed at the arteriolar end of a capillary and mostly recovered at the venular end?",
-        back: "At the arteriolar end, **hydrostatic pressure > oncotic pressure**, forcing water and small solutes out through fenestrations. At the venular end, hydrostatic pressure falls **below oncotic pressure**, so ~90% of water returns by osmosis while ~10% drains into **lymphatic capillaries**.",
+        back: "At the arteriolar end, **hydrostatic pressure > oncotic pressure**, forcing water and small solutes out through gaps and pores in the capillary wall. At the venular end, hydrostatic pressure falls **below oncotic pressure**, so ~90% of water returns by osmosis while ~10% drains into **lymphatic capillaries**.",
         level: "HL",
       },
       {
@@ -738,7 +746,7 @@ An **ecological niche** is a species' complete functional role—combining its a
     mustKnow: [
       "Fick's gas-exchange design rules: **large surface area, thin diffusion barrier, moist membrane, steep concentration gradient** (maintained by ventilation + perfusion).",
       "Ventilation is driven by **antagonistic muscles** changing thoracic volume and pressure (Boyle's law): diaphragm + external intercostals for inspiration; passive recoil (or internal intercostals + abdominals in forced expiration) for exhalation.",
-      "Double circulation separates low-pressure pulmonary perfusion from high-pressure systemic pumping; vessel wall thickness and valves match local pressure.",
+      "Vessel wall thickness and valves match local blood pressure; [HL] double circulation separates low-pressure pulmonary flow from high-pressure systemic flow.",
       "Xylem water columns move passively under **negative pressure (tension)** via **cohesion** and **adhesion** driven by leaf **transpiration**.",
       "[HL] Sigmoidal haemoglobin binding reflects **cooperativity**; **fetal Hb** shifts **left** (higher affinity); elevated {{CO_2}} / low pH drives the **rightward Bohr shift** (enhanced unloading).",
       "[HL] Cardiac valve opening/closing is purely passive, governed by **pressure crossover points** across atrial systole, ventricular systole, and diastole.",
@@ -786,10 +794,10 @@ An **ecological niche** is a species' complete functional role—combining its a
     ],
     examMistakes: [
       "Forgetting to convert **{{cm^3}} to {{dm^3}}** (÷ 1000) or scaling a 15 s / 30 s spirometer trace to **per minute** when computing ventilation rate or cardiac output.",
-      "Writing 'intercostal muscles contract' without specifying **external** (inspiration) vs **internal** (forced expiration)—IB mark schemes explicitly penalize omitting the qualifier!",
-      "Confusing **type I pneumocytes** (thin squamous gas-exchange barrier) with **type II pneumocytes** (cuboidal surfactant-secreting cells).",
-      "Saying heart valves 'actively open/close using muscles' instead of stating that they snap shut **passively due to a reversal in the pressure gradient** across them.",
-      "Writing that **{{Ca^(2+)}} binds directly to tropomyosin** instead of stating that {{Ca^(2+)}} binds **troponin**, which shifts **tropomyosin** off actin's myosin-binding sites.",
+      "Writing 'intercostal muscles contract' without specifying **external** (inspiration) vs **internal** (forced expiration)—IB mark schemes only credit the answer with the qualifier!",
+      "[HL] Confusing **type I pneumocytes** (thin squamous gas-exchange barrier) with **type II pneumocytes** (cuboidal surfactant-secreting cells).",
+      "[HL] Saying heart valves 'actively open/close using muscles' instead of stating that they snap shut **passively due to a reversal in the pressure gradient** across them.",
+      "[HL] Writing that **{{Ca^(2+)}} binds directly to tropomyosin** instead of stating that {{Ca^(2+)}} binds **troponin**, which shifts **tropomyosin** off actin's myosin-binding sites.",
       "Calling **xylem** transport 'active' or saying **phloem** sieve tubes are 'dead hollow cells'—xylem vessels are dead/passive while phloem sieve tubes are living with active companion-cell loading.",
       "Describing a species' **niche** as merely its physical location ('where it lives') instead of its **functional role, abiotic limits, resources, and biotic interactions**.",
       "Claiming two competitors with overlapping niches must always cause extinction, forgetting **resource partitioning** (niche differentiation) as an alternative evolutionary outcome.",
@@ -811,7 +819,7 @@ An **ecological niche** is a species' complete functional role—combining its a
       },
       {
         topic: "Sarcomere Contraction Bands [HL]",
-        device: "A = Always the same; I & H = Inwardly Halving",
+        device: "A = Always the same; I & H = Inward Heading (both narrow)",
         explanation:
           "During sliding-filament contraction, the **A-band** width never changes, whereas both the **I-band** and the **H-zone** shrink as Z-lines slide inward.",
         level: "HL",
@@ -835,19 +843,19 @@ An **ecological niche** is a species' complete functional role—combining its a
         title: "Aphid Stylets & Phloem Sap Sampling",
         emoji: "🪲",
         detail:
-          "Biologists anaesthetize sap-feeding aphids with CO₂ and sever their needle-like stylets with a laser while embedded in a single phloem sieve tube. Positive hydrostatic pressure pushes pure phloem sap straight out of the cut stylet—proving Münch pressure flow directly.",
+          "Biologists anaesthetize sap-feeding aphids with CO₂ and sever their needle-like stylets with a laser while embedded in a single phloem sieve tube. Positive hydrostatic pressure pushes pure phloem sap straight out of the cut stylet: strong evidence that phloem sap is under positive pressure, as the Münch pressure-flow model predicts.",
       },
       {
         title: "Sungei Buloh Mangroves in Singapore",
         emoji: "🌿",
         detail:
-          "Singapore's coastal mangroves (*Avicennia* and *Sonneratia*) showcase classic B4.1 halophyte form-function engineering: vertical pencil-like pneumatophores pierce anoxic tidal mud for oxygen, salt-excreting leaves glitter with salt crystals at noon, and buoyant viviparous propagules germinate on the parent tree before dropping into tidal currents.",
+          "Singapore's coastal mangroves showcase classic B4.1 halophyte form-function engineering: the pencil-like pneumatophores of *Avicennia* and *Sonneratia* pierce anoxic tidal mud for oxygen, *Avicennia* leaves glitter with excreted salt crystals, and the buoyant seedlings of *Rhizophora* germinate on the parent tree before dropping into tidal currents.",
       },
       {
         title: "Coronary Stents & Bypass Surgery",
         emoji: "🩺",
         detail:
-          "When atherosclerotic plaques narrow coronary arteries and starve myocardium of oxygen, cardiologists inflate balloon angioplasty catheters to deploy wire-mesh **stents** that reopen the lumen, or graft a saphenous vein / internal mammary artery around the blockage.",
+          "When atherosclerotic plaques narrow coronary arteries and starve myocardium of oxygen, cardiologists inflate balloon angioplasty catheters to deploy wire-mesh **stents** that reopen the lumen, or heart surgeons graft a saphenous vein / internal mammary artery around the blockage.",
       },
       {
         title: "Botulinum Toxin & Sarcomere Paralysis",

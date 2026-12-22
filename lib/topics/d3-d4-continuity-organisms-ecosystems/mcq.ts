@@ -246,7 +246,7 @@ export const mcqPapers: Paper[] = [
           '<text x="224" y="152" text-anchor="middle" font-size="9" fill="#334155">II-3</text>' +
           '</svg>',
         question:
-          "Based on the pedigree chart above (squares = males, circles = females, shaded = affected), what is the ONLY consistent mode of inheritance?",
+          "Based on the pedigree chart below (squares = males, circles = females, shaded = affected), what is the ONLY consistent mode of inheritance?",
         options: [
           "Autosomal recessive, because unaffected parents have an affected daughter",
           "X-linked recessive, because only female offspring can inherit two X chromosomes",
@@ -305,7 +305,7 @@ export const mcqPapers: Paper[] = [
           "Check for Lamarckian phrasing ('intentionally' or 'become immune').",
         ],
         explanation:
-          "Resistance alleles arise through **random mutation** (or pre-existing plasmid transfer) *before* antibiotic exposure. The antibiotic acts as a **selection pressure** killing susceptible cells while resistant variants survive, divide, and increase the resistance allele frequency. Bacteria lack immune systems.",
+          "Resistance alleles arise through **random mutation** (or pre-existing plasmid transfer) *before* antibiotic exposure. The antibiotic acts as a **selection pressure** killing susceptible cells while resistant variants survive, divide, and increase the resistance allele frequency. They are *resistant*, not *immune*: immunity means lymphocytes and antibodies.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m1-q13",
@@ -364,17 +364,17 @@ export const mcqPapers: Paper[] = [
           "Why does methylmercury reach much higher concentrations (ppm) in apex predators like tuna than in phytoplankton at the base of the marine food web?",
         options: [
           "Apex predators absorb mercury directly through their gills at faster rates than algae",
-          "Persistent fat-soluble toxins are not excreted and concentrate as biomass drops up trophic levels",
+          "The persistent toxin is hardly excreted, so it concentrates as biomass falls at each trophic level",
           "Phytoplankton metabolise methylmercury into harmless carbon dioxide within minutes of uptake",
           "Energy transfer efficiency increases to 90% at top trophic levels, amplifying chemical synthesis",
         ],
         answerIndex: 1,
         hints: [
           "Recall the ~10% energy/biomass transfer rule between trophic levels.",
-          "If a tuna eats 10 kg of small fish to build 1 kg of tuna, what happens to a non-excretable fat-soluble toxin?",
+          "If a tuna eats 10 kg of small fish to build 1 kg of tuna, what happens to a toxin that is hardly excreted?",
         ],
         explanation:
-          "Because methylmercury is persistent, non-biodegradable, and lipophilic, it is retained in tissues while ~90% of consumed biomass is respired away at each trophic step. Predators therefore concentrate the toxin from large masses of prey — **biomagnification**.",
+          "Methylmercury is persistent and binds to muscle protein, so it stays in the tissues while ~90% of the biomass eaten is lost at each trophic step (respiration, egestion and excretion). Predators therefore concentrate the toxin from large masses of prey — **biomagnification**.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m1-q16",
@@ -637,7 +637,7 @@ export const mcqPapers: Paper[] = [
           '<text x="234" y="42" font-size="9" font-weight="700" fill="#15803d">— After</text>' +
           '</svg>',
         question:
-          "The graph above compares a trait distribution before (dashed) and after (solid) several generations of selection. Which mode of selection is shown?",
+          "The graph below compares a trait distribution before (dashed) and after (solid) several generations of selection. Which mode of selection is shown?",
         options: [
           "Directional selection shifting the population mean toward one extreme",
           "Stabilizing selection removing both extremes and narrowing trait variance",
@@ -733,7 +733,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Primary pioneer stage maintained by glacial retreat and rock weathering",
           "Natural climatic climax community determined solely by regional rainfall",
-          "Arrested climax (plagioclimax) halted by ongoing human management",
+          "Arrested succession (plagioclimax) maintained by ongoing human management",
           "Eutrophic dead zone driven by excessive agricultural nitrate leaching",
         ],
         answerIndex: 2,
@@ -742,7 +742,7 @@ export const mcqPapers: Paper[] = [
           "Recall the IB term for succession deflected or halted by human activity.",
         ],
         explanation:
-          "When human activities such as grazing, mowing, or controlled burning repeatedly remove tree seedlings and halt succession before the natural climatic climax, the resulting stable community is an **arrested climax (plagioclimax)**.",
+          "When human activities such as grazing, mowing, or controlled burning repeatedly remove tree seedlings and stop succession before the natural climatic climax, this is **arrested succession**. The stable community it leaves is called a **plagioclimax** (or arrested climax).",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m2-q11",
@@ -923,7 +923,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Did the population shrink catastrophically in place, or did a small subset disperse to a brand-new isolated habitat?",
-          "Recall the two named forms of genetic drift covered in IB Biology HL.",
+          "Recall the two named forms of genetic drift.",
         ],
         explanation:
           "A **population bottleneck** occurs when a catastrophic event (overhunting, disease, volcanic eruption) slashes population size so survivors retain only a tiny random sample of the original gene pool. A classic student trap is confusing a bottleneck (drastic decline in situ) with the **founder effect** (colonisation of a new isolated habitat).",
@@ -1128,7 +1128,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "**Bioaccumulation** tracks the progressive concentration increase of a persistent lipophilic substance within an **individual organism** over time when uptake outpaces excretion. **Biomagnification** describes the sharp multiplication of toxin concentration across **higher trophic levels** in a food chain because each consumer eats many times its own mass of food, most of which is lost through respiration and egestion while the persistent toxin is retained.",
+          "**Bioaccumulation** tracks the progressive concentration increase of a persistent substance within an **individual organism** over time when uptake outpaces excretion. **Biomagnification** describes the sharp multiplication of toxin concentration across **higher trophic levels** in a food chain because each consumer eats many times its own mass of food, most of which is lost through respiration and egestion while the persistent toxin is retained.",
         hints: [
           "Contrast 'within ONE individual over time' versus 'across MULTIPLE trophic levels up a food chain'.",
         ],
@@ -1571,7 +1571,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "10.5%, calculated using only the double-dominant recombinant class divided by 1,000",
           "20.0%, because `AB` and `ab` are the rare recombinants totalling 200 out of 1,000",
-          "40.0%, because `Ab` and `AB` represent all offspring carrying the dominant `A` allele",
+          "51.5%, because `Ab` and `AB` represent all offspring carrying the dominant `A` allele",
           "80.0%, because `Ab` and `aB` are always treated as recombinant classes in every cross",
         ],
         answerIndex: 1,
@@ -1613,7 +1613,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "natural-selection-hardy-weinberg",
         question:
-          "In West African regions with endemic *Plasmodium falciparum* malaria, the sickle-cell allele (`Hb^S`) stays near 10–15% despite high mortality in `Hb^S Hb^S` homozygotes. Why does this allele persist far above Hardy–Weinberg expectations for a lethal recessive?",
+          "In West African regions with endemic *Plasmodium falciparum* malaria, the sickle-cell allele (`Hb^S`) stays near 10–15% despite high mortality in `Hb^S Hb^S` homozygotes. Why does this allele stay so much more common than other harmful recessive alleles?",
         options: [
           "Malaria parasites induce directed mutations converting `Hb^A` into `Hb^S` inside human gametes",
           "Complete genetic drift in large urban populations fixes `Hb^S` independently of malaria survival",
@@ -1901,7 +1901,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "natural-selection-hardy-weinberg",
         question:
-          "Male red deer stags expend huge metabolic energy growing heavy antlers each autumn to battle rival males for control of breeding harems. Which specific mechanism of selection drives antler size?",
+          "Male red deer stags expend huge metabolic energy growing heavy antlers every spring and summer to battle rival males for control of breeding harems in the autumn rut. Which specific mechanism of selection drives antler size?",
         options: [
           "Artificial selection imposed by human hunters selecting smaller stags for breeding",
           "Intersexual mate choice based solely on female preference for symmetrical fur patterns",
@@ -1965,7 +1965,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "d3-d4-continuity-organisms-ecosystems-m4-q15",
         kind: "mcq",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         difficulty: "warmup",
         guideRef: "natural-selection-hardy-weinberg",
@@ -2376,7 +2376,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "{{χ^2 = 2.00}}; fail to reject `H₀` because deviations fall within random sampling chance",
           "{{χ^2 = 3.00}}; fail to reject `H₀` because `3.00` is less than the critical value `3.841`",
-          "{{χ^2 = 15.00}}; reject `H₀` by summing `|O − E|` without dividing by expected counts",
+          "{{χ^2 = 30.00}}; reject `H₀` by summing `|O − E|` without dividing by expected counts",
           "{{χ^2 = 6.00}}; reject `H₀` because `6.00 > 3.841` indicates significant deviation from 3 : 1",
         ],
         answerIndex: 3,
@@ -2615,7 +2615,7 @@ export const mcqPapers: Paper[] = [
           "What happens to a water-soluble biodegradable substance inside an animal's kidneys and liver?",
         ],
         explanation:
-          "Compounds such as **DDT, PCBs, and methylmercury** biomagnify because they are **persistent (non-biodegradable)** and **lipophilic (fat-soluble)**, storing in adipose tissue faster than organisms can metabolise or excrete them. Water-soluble biodegradable compounds are broken down or excreted in urine, preventing trophic amplification. Students sometimes wrongly assume toxins chemically multiply on their own.",
+          "Compounds such as **DDT and PCBs** biomagnify because they are **persistent (non-biodegradable)** and **lipophilic (fat-soluble)**, storing in adipose tissue faster than organisms can metabolise or excrete them. (Methylmercury biomagnifies too, but it is held by muscle protein instead of fat.) Water-soluble biodegradable compounds are broken down or excreted in urine, preventing trophic amplification. Students sometimes wrongly assume toxins chemically multiply on their own.",
       },
       {
         id: "d3-d4-continuity-organisms-ecosystems-m5-q21",

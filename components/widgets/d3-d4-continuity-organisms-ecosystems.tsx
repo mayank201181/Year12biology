@@ -247,7 +247,7 @@ function MenstrualHomeostasisGrapher() {
         ? "Menstruation"
         : day <= 12
           ? "Follicular"
-          : day <= 15
+          : day <= 14
             ? "Ovulation"
             : cycleCond === "pregnant" && day >= 22
               ? "Pregnancy"
@@ -271,7 +271,7 @@ function MenstrualHomeostasisGrapher() {
         const amp = (carbLoad / 100) * (diabCond === "healthy" ? 3.2 : diabCond === "type1" ? 9.5 : 6.8);
         const tau = diabCond === "healthy" ? 42 : diabCond === "type1" ? 185 : 115;
         const base = diabCond === "healthy" ? 4.8 : diabCond === "type1" ? 7.6 : 6.6;
-        g = base + amp * (t / 45) * Math.exp(1 - t / tau) * (t === 0 ? 0 : 1);
+        g = base + amp * (t / tau) * Math.exp(1 - t / tau) * (t === 0 ? 0 : 1);
       }
       arr.push({ t, g: Math.max(3.2, Math.min(17.5, g)) });
     }
@@ -282,7 +282,7 @@ function MenstrualHomeostasisGrapher() {
   const gx = (t: number) => 46 + (t / 240) * 340;
   const gy = (g: number) => 176 - ((g - 2) / 16) * 144;
   const gPath = glucosePts.map((p, i) => `${i === 0 ? "M" : "L"}${gx(p.t).toFixed(1)} ${gy(p.g).toFixed(1)}`).join(" ");
-  const insulinLevel = carbLoad === 0 ? 0.15 : diabCond === "type1" ? 0.04 : diabCond === "type2" ? 0.92 : 0.78 * (carbLoad / 100);
+  const insulinLevel = diabCond === "type1" ? 0.04 : carbLoad === 0 ? 0.15 : diabCond === "type2" ? 0.92 : 0.78 * (carbLoad / 100);
   const glucagonLevel = carbLoad === 0 ? 0.82 : 0.14;
 
   // Osmoregulation (HL)
@@ -300,18 +300,22 @@ function MenstrualHomeostasisGrapher() {
           ? `Day ${day}: Sustained high oestrogen from the Graafian follicle flips hypothalamic–pituitary control to positive feedback, triggering the sharp LH surge that causes ovulation on Day 14.`
           : day >= 24 && cycleCond === "pregnant"
             ? `Day ${day} (Pregnancy): Embryonic hCG rescues the corpus luteum so progesterone remains high, preventing menstruation and preserving the vascular endometrium.`
-            : day >= 16
+            : day >= 26
+              ? `Day ${day} (Late Luteal Phase): No hCG arrives, so the corpus luteum degenerates. Progesterone and oestrogen fall, the endometrium is about to break down, and FSH starts to rise.`
+              : day >= 15
               ? `Day ${day} (Luteal Phase): The corpus luteum secretes progesterone, maintaining a thick secretory endometrium and exerting negative feedback to suppress FSH and LH.`
               : day <= 5
                 ? `Day ${day} (Menstruation): Low progesterone and oestrogen after corpus luteum degeneration cause endometrial shedding while lifting negative feedback so FSH rises again.`
                 : `Day ${day} (Follicular Phase): Rising FSH grows a dominant follicle, whose rising oestrogen repairs the endometrium and inhibits extra follicles via negative feedback.`
       : tab === "glucose"
         ? carbLoad === 0
-          ? "Fasting state: low blood glucose stimulates pancreatic α cells to secrete glucagon, driving hepatic glycogenolysis and gluconeogenesis to prevent hypoglycaemia."
+          ? diabCond === "healthy"
+            ? "Fasting state: low blood glucose stimulates pancreatic α cells to secrete glucagon, driving hepatic glycogenolysis and gluconeogenesis to prevent hypoglycaemia."
+            : "Fasting with diabetes: too little insulin action means the liver keeps releasing glucose, so blood glucose stays above the 4–5.5 mmol dm⁻³ range even without a meal."
           : diabCond === "healthy"
-            ? `Healthy post-meal response (${carbLoad} g carbs): pancreatic β cells secrete insulin, opening GLUT4 glucose uptake channels and stimulating liver glycogenesis to bring blood glucose swiftly back into 4.0–5.5 mmol dm⁻³.`
+            ? `Healthy post-meal response (${carbLoad} g carbs): pancreatic β cells secrete insulin, moving GLUT4 glucose transporters into muscle and fat cell membranes and stimulating liver glycogenesis to bring blood glucose swiftly back into 4.0–5.5 mmol dm⁻³.`
             : diabCond === "type1"
-              ? `Type 1 diabetes: autoimmune destruction of pancreatic β cells eliminates insulin production — blood glucose spikes to ${peakG.toFixed(1)} mmol dm⁻³ and remains dangerously elevated (exceeding the kidney renal threshold → glycosuria).`
+              ? `Type 1 diabetes: autoimmune destruction of pancreatic β cells eliminates insulin production — blood glucose climbs to ${peakG.toFixed(1)} mmol dm⁻³ and stays high${peakG > 10 ? " (above the ~10 mmol dm⁻³ renal threshold, so glucose appears in the urine)" : ""}.`
               : `Type 2 diabetes: β cells still secrete abundant insulin, but target-cell receptors show insulin resistance, delaying glucose clearance and keeping blood glucose elevated.`
         : fluidBal < 0
           ? `Dehydration (${fluidBal.toFixed(1)} L): blood osmolarity rises to ${osmolarity} mOsm kg⁻¹ → hypothalamic osmoreceptors trigger posterior pituitary ADH release → ${aquaCount} active aquaporin channels inserted into collecting duct membranes → water reabsorbed into hypertonic medulla → small volume (${urineRate} cm³ min⁻¹) of hypertonic urine (${urineOsm} mOsm kg⁻¹).`
@@ -452,7 +456,7 @@ function MenstrualHomeostasisGrapher() {
                 </text>
                 {/* Renal threshold ~10 mmol/dm3 */}
                 <line x1="46" x2="386" y1={gy(10)} y2={gy(10)} stroke="var(--bad)" strokeDasharray="4 3" strokeWidth="1.1" />
-                <text x="52" y={gy(10) - 4} fontSize="8.5" fill="var(--bad)">Renal threshold (~10)</text>
+                <text x="380" y={gy(10) + 10} fontSize="8.5" textAnchor="end" fill="var(--bad)">Renal threshold (~10)</text>
 
                 {[4, 8, 12, 16].map((v) => (
                   <text key={v} x="40" y={gy(v) + 3} fontSize="9.5" textAnchor="end" className="fill-ink-2">

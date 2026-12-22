@@ -79,7 +79,7 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m1-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "diversity-genomes-karyograms",
         question: "Why is the biological species concept difficult to apply to prokaryotic bacteria such as *Escherichia coli*?",
@@ -329,11 +329,11 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m1-q15",
         kind: "mcq",
         difficulty: "core",
-        level: "HL",
+        level: "SL",
         commandTerm: "Identify",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Chimpanzees have {{2n = 48}} chromosomes whereas humans have {{2n = 46}}. Which cytogenetic evidence confirms that human chromosome 2 formed by end-to-end fusion of two ancestral ape chromosomes?",
+          "Chimpanzees have {{2n = 48}} chromosomes whereas humans have {{2n = 46}}. Which cytogenetic evidence supports the hypothesis that human chromosome 2 formed by end-to-end fusion of two ancestral ape chromosomes?",
         options: [
           "Human chromosome 2 lacks telomeres at both ends and carries no protein-coding genes.",
           "Human chromosome 2 replicates twice per cell cycle using prokaryotic circular origins.",
@@ -342,7 +342,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Head-to-head telomeric fusion of ancestral ape chromosomes 2A and 2B left unmistakable molecular scars inside human chromosome 2: internal telomere repeats (TTAGGG) at band 2q13, a second vestigial inactivated centromere, and matching G-banding patterns along both arms.",
+          "Head-to-head telomeric fusion of ancestral ape chromosomes 2A and 2B (12 and 13 in the IB guide) left unmistakable molecular scars inside human chromosome 2: internal telomere repeats (TTAGGG) at band 2q13, a second vestigial inactivated centromere, and matching G-banding patterns along both arms.",
         hints: [
           "Picture gluing two linear chromosomes together end-to-end: what normally sits at the ends and middle of each chromosome?",
           "Joining two chromosomes puts telomere DNA in the interior and creates two centromere regions (one inactivated).",
@@ -473,7 +473,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Mature oak leaf length forming a smooth bell-shaped range from 6.0 cm to 15.5 cm",
           "Human ABO blood group separating individuals into four discrete, non-overlapping classes",
-          "Garden pea seed coat texture falling cleanly into either smooth or wrinkled categories",
+          "Garden pea seed shape falling cleanly into either round or wrinkled categories",
           "Presence or absence of a single recessive enzyme deficiency controlled by one gene locus",
         ],
         answerIndex: 0,
@@ -482,7 +482,7 @@ export const mcqPapers: Paper[] = [
           "Eliminate traits governed by one gene locus with discrete phenotypes.",
         ],
         explanation:
-          "**Continuous variation** displays an unbroken range of phenotypes (like mature leaf length, human height, or blood pressure) arising from **polygenic inheritance** combined with **environmental influence**. Human ABO blood groups and pea seed texture are classic examples of **discontinuous variation** governed by one or a few genes.",
+          "**Continuous variation** displays an unbroken range of phenotypes (like mature leaf length, human height, or blood pressure) arising from **polygenic inheritance** combined with **environmental influence**. Human ABO blood groups and pea seed shape are classic examples of **discontinuous variation** governed by one or a few genes.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m1-q22",
@@ -567,11 +567,11 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m2-q01",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Use the dichotomous key to identify a plant specimen with parallel leaf veins, floral parts in multiples of three, and a bulb underground:\n\n1a. Net-like branching leaf veins → go to 2\n1b. Parallel leaf veins → go to 3\n2a. Woody stem → *Quercus*\n2b. Herbaceous stem → *Ranunculus*\n3a. Underground bulb present → *Lilium*\n3b. Underground fibrous rhizome, no bulb → *Zingiber*",
+          "Use the dichotomous key to identify a plant specimen with parallel leaf veins, floral parts in multiples of three, and a bulb underground:\n\n1a. Net-like branching leaf veins → go to 2\n1b. Parallel leaf veins → go to 3\n2a. Woody stem → *Quercus*\n2b. Herbaceous stem → *Ranunculus*\n3a. Underground bulb present → *Lilium*\n3b. Underground rhizome, no bulb → *Zingiber*",
         options: [
           "*Quercus*",
           "*Lilium*",
@@ -726,7 +726,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         commandTerm: "Explain",
         guideRef: "classification-cladistics-hl",
-        question: "Why did taxonomists reclassify over 80% of genera originally placed in the figwort family (*Scrophulariaceae*)?",
+        question: "Why did taxonomists move most of the genera originally placed in the figwort family (*Scrophulariaceae*) into other families?",
         options: [
           "Fossil pollen showed that all former figwort species evolved simultaneously from one hybrid plant.",
           "Karyogram staining proved that foxgloves and snapdragons lacked homologous chromosome pairs.",
@@ -781,7 +781,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Because the palms share the same island within pollen-dispersal range (sympatric) yet release pollen and flower in non-overlapping seasons, **temporal reproductive isolation** halted gene flow between the two populations.",
+          "Because the palms share the same island within pollen-dispersal range (sympatric) yet flower about six weeks apart, **temporal reproductive isolation** cut gene flow between the two populations to almost nothing.",
         hints: [
           "Notice the key cue: 'flowering seasons six weeks apart'.",
           "Differences in the timing of mating or flowering constitute temporal isolation.",
@@ -927,7 +927,7 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m2-q16",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Evaluate",
         guideRef: "diversity-genomes-karyograms",
         question:
@@ -936,11 +936,11 @@ export const mcqPapers: Paper[] = [
           "1a. Attractive bright metallic shine → go to 2; 1b. Dull unattractive shell → go to 3",
           "1a. Prefers hunting insects at night → go to 2; 1b. Actively flies during warm mornings → go to 3",
           "1a. Relatively large heavy body → go to 2; 1b. Fairly small lightweight body → go to 3",
-          "1a. Wing cases smooth without ridges → go to 2; 1b. Wing cases with six or more raised ridges → go to 3",
+          "1a. Wing cases smooth, without ridges → go to 2; 1b. Wing cases with raised ridges → go to 3",
         ],
         answerIndex: 3,
         explanation:
-          "Effective dichotomous keys rely on **objective, unambiguous, measurable morphological traits** visible on any preserved specimen (such as presence and count of wing-case ridges). A frequent student trap is using subjective adjectives ('large', 'attractive') or transient behaviours ('hunts at night') that cannot be observed reliably on a specimen.",
+          "Effective dichotomous keys rely on **objective, unambiguous, measurable morphological traits** visible on any preserved specimen (such as the presence or absence of ridges on the wing cases). A frequent student trap is using subjective adjectives ('large', 'attractive') or transient behaviours ('hunts at night') that cannot be observed reliably on a specimen.",
         hints: [
           "Check which trait pair could be scored identically by two independent biologists examining a dead museum beetle.",
           "Avoid vague size words, aesthetic judgements, or unobserved behaviours.",
@@ -963,7 +963,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Whereas animal DNA barcoding relies on mitochondrial ***COI*** (cytochrome c oxidase I), plant mitochondrial DNA mutates too slowly for reliable species separation, so botanists sequence standardised **chloroplast genes (*rbcL* and *matK*)**. The classic exam trap is naming *COI* for plants as well as animals.",
+          "Whereas animal DNA barcoding relies on mitochondrial *COI* (cytochrome c oxidase I), plant mitochondrial DNA mutates too slowly for reliable species separation, so botanists sequence standardised **chloroplast genes (*rbcL* and *matK*)**. The classic exam trap is naming *COI* for plants as well as animals.",
         hints: [
           "Distinguish the standard animal DNA barcode (*COI*) from the standard plant DNA barcodes.",
           "Think of conserved marker genes located inside plant chloroplasts.",
@@ -1500,7 +1500,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Meiosis halves the somatic count of {{6n = 42}} to produce gametes (pollen grains and ovules) with {{3n = 21}} chromosomes. Because each ancestral grass genome ({{A, B, D}} of 7 chromosomes each) is present in duplicate ({{AABBDD}}), chromosomes form 21 matching homologous bivalents in meiosis I, ensuring full fertility.",
+          "Meiosis halves the somatic count of {{6n = 42}}, so the nuclei of pollen grains and egg cells have {{3n = 21}} chromosomes. Because each ancestral grass genome ({{A, B, D}} of 7 chromosomes each) is present in duplicate ({{AABBDD}}), chromosomes form 21 matching homologous bivalents in meiosis I, ensuring full fertility.",
         hints: [
           "Meiosis always halves the somatic chromosome count: what is half of 42?",
           "Fertility requires every chromosome to have a homologous partner (21 matching pairs from AABBDD).",
@@ -1637,7 +1637,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "An ideal DNA barcode hits an evolutionary sweet spot: mitochondrial ***COI*** accumulates substitutions fast enough to create clear genetic gaps between closely related animal species, yet slowly enough that individuals of the same species share nearly identical sequences. Students often fall into the trap of assuming useful molecular markers never mutate—an invariant gene could never tell sister species apart.",
+          "An ideal DNA barcode hits an evolutionary sweet spot: mitochondrial *COI* accumulates substitutions fast enough to create clear genetic gaps between closely related animal species, yet slowly enough that individuals of the same species share nearly identical sequences. Students often fall into the trap of assuming useful molecular markers never mutate—an invariant gene could never tell sister species apart.",
         hints: [
           "Consider what happens if a barcode gene mutates too slowly (identical across species) versus too fast (chaotic within one species).",
           "A working barcode needs low intraspecific variation paired with reliable interspecific divergence.",
@@ -1651,7 +1651,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "classification-cladistics-hl",
         question:
-          "Two whale species share **95.0% amino-acid sequence identity** across an aligned 120-amino-acid cytochrome *c* polypeptide. At how many amino-acid positions do their sequences differ?",
+          "Two whale species share **95.0% amino-acid sequence identity** across an aligned 120-amino-acid region of one protein. At how many amino-acid positions do their sequences differ?",
         options: [
           "114 positions",
           "5 positions",
@@ -1756,7 +1756,7 @@ export const mcqPapers: Paper[] = [
           "Organisms sharing the same genus are more closely related than organisms placed in different genera.",
         ],
         explanation:
-          "Under Linnaeus's **binomial system**, sharing the genus name ***Ursus*** indicates that *U. arctos*, *U. maritimus*, and *U. americanus* are more closely related to each other than to *Ailuropoda melanoleuca* (placed in a separate genus). Having different species epithets confirms they are classified as distinct species, not identical clones.",
+          "Under Linnaeus's **binomial system**, sharing the genus name *Ursus* indicates that *U. arctos*, *U. maritimus*, and *U. americanus* are more closely related to each other than to *Ailuropoda melanoleuca* (placed in a separate genus). Having different species epithets confirms they are classified as distinct species, not identical clones.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m3-q22",
@@ -2086,7 +2086,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Somatic root-tip cells are **diploid ({{2n = 36}})**—in mitotic metaphase each chromosome consists of two sister chromatids joined at one centromere, which still counts as **36 chromosomes**. Pollen grains are produced by meiosis and are **haploid ({{n = 36 / 2 = 18}})**. A common student trap is doubling the count to 72 in metaphase by confusing chromatids with separate chromosomes.",
         hints: [
-          "Distinguish diploid somatic cells (root tips) from haploid gametes (pollen grains).",
+          "Distinguish diploid somatic cells (root tips) from haploid pollen grains (which carry the male gametes).",
           "Remember that sister chromatids joined at a centromere in metaphase still count as one chromosome, so mitotic metaphase retains {{2n}} chromosomes.",
         ],
       },
@@ -2094,7 +2094,7 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m4-q05",
         kind: "mcq",
         difficulty: "core",
-        level: "HL",
+        level: "SL",
         commandTerm: "Compare",
         guideRef: "diversity-genomes-karyograms",
         question:
@@ -2199,7 +2199,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Clades are defined strictly by **shared derived traits (synapomorphies)**—homologous anatomical or molecular traits that arose in the clade's most recent common ancestor and were inherited by its descendants. Relying on analogous convergent traits (such as succulent spines or insect vs bird wings) is the classic trap that produces artificial polyphyletic groups.",
+          "Clades are defined strictly by **shared derived traits (synapomorphies)**—homologous anatomical or molecular traits that arose in the clade's most recent common ancestor and were inherited by its descendants. Relying on analogous convergent traits (such as cactus vs euphorbia spines, or insect vs bird wings) is the classic trap that produces artificial polyphyletic groups.",
         hints: [
           "Recall the technical cladistic term for traits shared because they evolved in a clade's most recent common ancestor.",
           "Ask whether convergent analogous features or shared derived homologous features reveal true ancestry.",
@@ -2498,7 +2498,7 @@ export const mcqPapers: Paper[] = [
           "Look for two trees whose scientific names begin with the same word.",
         ],
         explanation:
-          "In the **binomial system** the first name is the **genus** and the second name identifies the **species**. Scots pine (*Pinus sylvestris*) and stone pine (*Pinus pinea*) share the genus name ***Pinus***, so they are two different species placed in the same genus. Each of the other genera in the list is represented by a single species.",
+          "In the **binomial system** the first name is the **genus** and the second name identifies the **species**. Scots pine (*Pinus sylvestris*) and stone pine (*Pinus pinea*) share the genus name *Pinus*, so they are two different species placed in the same genus. Each of the other genera in the list is represented by a single species.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m4-q23",
@@ -2651,7 +2651,7 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m5-q01",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "diversity-genomes-karyograms",
         question:
@@ -2664,7 +2664,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Smooth moist skin without scales directs you from **1b to couplet 3**; retaining a long tail throughout adulthood matches **3b**, identifying the genus ***Triturus*** (newt). Selecting *Lacerta* is a common trap from looking at 'four legs' without first checking couplet 1 for scales versus moist skin.",
+          "Smooth moist skin without scales directs you from **1b to couplet 3**; retaining a long tail throughout adulthood matches **3b**, identifying the genus *Triturus* (newt). Selecting *Lacerta* is a common trap from looking at 'four legs' without first checking couplet 1 for scales versus moist skin.",
         hints: [
           "Always start strictly at couplet 1: does this specimen have scales or smooth moist skin?",
           "Follow 1b directly to couplet 3, then check whether adults retain a tail.",
@@ -2700,7 +2700,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Closely related oak species (*Quercus*) occasionally cross-pollinate to produce viable, partially fertile acorns, and wild grizzly bears and polar bears have produced fertile 'grolar' bears in the Arctic. What limitation do these cases illustrate?",
+          "Closely related oak species (*Quercus*) occasionally cross-pollinate to produce healthy hybrid trees that are at least partly fertile, and wild grizzly bears and polar bears have produced fertile 'grolar' bears in the Arctic. What limitation do these cases illustrate?",
         options: [
           "Ernst Mayr's biological species concept shows blurry boundaries when distinct species occasionally form fertile hybrids.",
           "Binomial nomenclature fails whenever two mammals inhabit overlapping Arctic ecosystems.",
@@ -2742,7 +2742,7 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m5-q05",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Explain",
         guideRef: "diversity-genomes-karyograms",
         question:
@@ -2792,7 +2792,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "classification-cladistics-hl",
         question:
-          "A fully resolved, bifurcating cladogram displays 7 internal branching nodes between its root and tips. How many terminal taxa sit at its tips, and what does each internal node represent?",
+          "A fully resolved, bifurcating cladogram has 7 internal branching nodes in total, counting the deepest one at the root. How many terminal taxa sit at its tips, and what does each internal node represent?",
         options: [
           "6 terminal taxa; each internal node represents a living intermediate species still found today",
           "7 terminal taxa; each internal node represents an arbitrary Linnaean taxonomic family rank",
@@ -2958,7 +2958,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "evolution-speciation",
         question:
-          "Two diploid knotweed species (*Fallopia*) hybridised and underwent spontaneous genome doubling to produce a fertile allotetraploid with somatic chromosome count {{4n = 44}}. If one ancestral diploid parent had {{2n = 20}}, what was the diploid somatic count ({{2n}}) of the second ancestral parent species?",
+          "Two diploid knotweed species (genus *Persicaria*) hybridised and underwent spontaneous genome doubling to produce a fertile allotetraploid with somatic chromosome count {{4n = 44}}. If one ancestral diploid parent had {{2n = 20}}, what was the diploid somatic count ({{2n}}) of the second ancestral parent species?",
         options: [
           "12 chromosomes",
           "24 chromosomes",
@@ -3153,7 +3153,7 @@ export const mcqPapers: Paper[] = [
           "Check three strict binomial formatting rules: capitalised genus, lowercase species epithet, and italics in print (or underlining by hand).",
         ],
         explanation:
-          "Linnaean **binomial nomenclature** requires the **Genus** name first with a capital initial, followed by the **species epithet** completely lowercase, and both words *italicised* in print (or underlined when handwritten): ***Rafflesia arnoldii***. Capitalising the species epithet or reversing the order breaks universal taxonomic rules.",
+          "Linnaean **binomial nomenclature** requires the **Genus** name first with a capital initial, followed by the **species epithet** completely lowercase, and both words *italicised* in print (or underlined when handwritten): *Rafflesia arnoldii*. Capitalising the species epithet or reversing the order breaks universal taxonomic rules.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m5-q22",
@@ -3457,7 +3457,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Organisms that look morphologically indistinguishable yet show deep genetic divergence in a standardised DNA barcode like ***COI*** are **cryptic species**—a major discovery enabled by DNA barcoding where traditional morphological keys fall short. Students sometimes mistake large inter-population *COI* divergence for normal intraspecific SNP variation, overlooking the >20-fold gap between 11% divergence and <0.5% within-group variation.",
+          "Organisms that look morphologically indistinguishable yet show deep genetic divergence in a standardised DNA barcode like *COI* are **cryptic species**—a major discovery enabled by DNA barcoding where traditional morphological keys fall short. Students sometimes mistake large inter-population *COI* divergence for normal intraspecific SNP variation, overlooking the >20-fold gap between 11% divergence and <0.5% within-group variation.",
         hints: [
           "Compare the huge genetic gap between populations (11%) with tiny variation within either population (<0.5%).",
           "Recall the exact HL term for genetically separate species that look physically identical.",
@@ -3467,11 +3467,11 @@ export const mcqPapers: Paper[] = [
         id: "a3-a4-unity-organisms-ecosystems-m6-q05",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Identify",
         guideRef: "diversity-genomes-karyograms",
         question:
-          "Which combined set of cytogenetic markers on human chromosome 2 confirms its origin from the end-to-end fusion of ancestral great-ape chromosomes 2A and 2B?",
+          "Which combined set of cytogenetic markers on human chromosome 2 supports its origin from the end-to-end fusion of ancestral great-ape chromosomes 2A and 2B?",
         options: [
           "Absence of all terminal telomeres, presence of circular bacterial origins, and ester-linked lipids",
           "Matching G-banding along arms 2p/2q, internal head-to-head TTAGGG telomere repeats at 2q13, and an inactivated second centromere",
@@ -3664,7 +3664,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alongside hexaploid bread wheat (*Triticum aestivum*) and knotweeds (genus *Persicaria*, the current IB example), species within genus ***Allium*** (onions, leeks, chives) exemplify **polyploid speciation** in angiosperms. A frequent exam trap is confusing *Allium* (polyploidy) with *Howea* (Lord Howe Island palms—temporal isolation), *Pan* (chimpanzees/bonobos—allopatric speciation), or *Manis* (Sunda pangolin—EDGE conservation).",
+          "Alongside hexaploid bread wheat (*Triticum aestivum*) and knotweeds (genus *Persicaria*, the current IB example), species within genus *Allium* (onions, leeks, chives) exemplify **polyploid speciation** in angiosperms. A frequent exam trap is confusing *Allium* (polyploidy) with *Howea* (Lord Howe Island palms—temporal isolation), *Pan* (chimpanzees/bonobos—allopatric speciation), or *Manis* (Sunda pangolin—EDGE conservation).",
         hints: [
           "Match each named genus to its exact Theme A case study: apes, island palms, pangolins, or onions/leeks.",
           "Look for the bulbous plant genus famous for multiple chromosome sets (polyploidy).",
@@ -3690,7 +3690,7 @@ export const mcqPapers: Paper[] = [
           "Even though the two palms prefer contrasting soil pH types, they grow side by side across the same small island **well within wind-pollination distance** with no physical barrier blocking pollen dispersal. Reproductive isolation arose from **temporal divergence** (six-week flowering shift), qualifying as **sympatric speciation**. A classic student misconception is calling any habitat/soil difference 'allopatric'—allopatry specifically requires a physical geographical barrier preventing dispersal.",
         hints: [
           "Ask whether wind-blown pollen could physically reach the other palm population on the small island.",
-          "No physical dispersal barrier + non-overlapping flowering seasons = sympatric speciation via temporal isolation.",
+          "No physical dispersal barrier + flowering at different times = sympatric speciation via temporal isolation.",
         ],
       },
       {
@@ -3710,7 +3710,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Meiosis halves each parent's somatic count: the {{4n = 32}} plant produces {{2n = 16}} pollen, and the {{2n = 16}} plant produces {{n = 8}} ovules. Fertilisation yields a **triploid ({{3n = 24}})** offspring. Crucially, even though 24 is an *even* integer, its chromosomes exist in **three sets (triploid)** rather than matching homologous pairs, disrupting synapsis in meiosis I and causing **sterility**—trapping students who assume any even chromosome number automatically guarantees fertility!",
+          "Meiosis halves each parent's somatic count: the {{4n = 32}} plant produces {{2n = 16}} pollen, and the {{2n = 16}} plant produces {{n = 8}} egg cells (inside its ovules). Fertilisation yields a **triploid ({{3n = 24}})** offspring. Crucially, even though 24 is an *even* integer, its chromosomes exist in **three sets (triploid)** rather than matching homologous pairs, disrupting synapsis in meiosis I and causing **sterility**—trapping students who assume any even chromosome number automatically guarantees fertility!",
         hints: [
           "Halve both parents' somatic counts ({{32 -> 16}} and {{16 -> 8}}) and sum them to find the offspring's chromosome count.",
           "Careful! Check the *ploidy* ({{2n + n = 3n}}, triploid) rather than just whether 24 is an even integer.",
@@ -3852,7 +3852,7 @@ export const mcqPapers: Paper[] = [
           "The second (species) name must be written entirely in lower case.",
         ],
         explanation:
-          "A binomial name consists of the **genus** name, beginning with a capital letter, followed by the **species** name written entirely in lower case. Only ***Carabus violaceus*** follows both rules. The names given for *Papilio*, *Lithobius* and *Apis* wrongly capitalise the species name, and those given for *Araneus* and *Coccinella* wrongly begin the genus name with a lower-case letter.",
+          "A binomial name consists of the **genus** name, beginning with a capital letter, followed by the **species** name written entirely in lower case. Only *Carabus violaceus* follows both rules. The names given for *Papilio*, *Lithobius* and *Apis* wrongly capitalise the species name, and those given for *Araneus* and *Coccinella* wrongly begin the genus name with a lower-case letter.",
       },
       {
         id: "a3-a4-unity-organisms-ecosystems-m6-q22",

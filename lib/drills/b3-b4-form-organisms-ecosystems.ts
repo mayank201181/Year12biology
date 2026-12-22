@@ -142,7 +142,7 @@ export const drills: Drill[] = [
       const unloadedEx = roundTo(((lungSat - exSat) / 100) * cap, 1);
       const pctUnloaded = lungSat - exSat;
       return {
-        prompt: `Arterial blood holds {{${cap} cm^3}} of O₂ per {{dm^3}} at 100% saturation. Blood leaves alveoli ${lungSat}% saturated and leaves sprinting muscle ${exSat}% saturated under the Bohr shift (down from ${restSat}% at resting pH). Calculate the volume of O₂ (in {{cm^3}}) unloaded per {{dm^3}} of blood in sprinting muscle.`,
+        prompt: `[HL] Arterial blood holds {{${cap} cm^3}} of O₂ per {{dm^3}} at 100% saturation. Blood leaves alveoli ${lungSat}% saturated and leaves sprinting muscle ${exSat}% saturated under the Bohr shift (down from ${restSat}% at resting pH). Calculate the volume of O₂ (in {{cm^3}}) unloaded per {{dm^3}} of blood in sprinting muscle.`,
         answer: { type: "number", value: unloadedEx, tolerance: 0.5, display: `${num(unloadedEx)} cm³` },
         traps: [
           {
@@ -177,7 +177,7 @@ export const drills: Drill[] = [
           const coCm3 = hr * sv;
           const coDm3 = roundTo(coCm3 / 1000, 3);
           return {
-            prompt: `A mammal's heart beats at ${hr} beats min⁻¹ with a stroke volume of {{${sv} cm^3}}. Calculate the cardiac output in {{dm^3 min^(-1)}}.`,
+            prompt: `[HL] A mammal's heart beats at ${hr} beats min⁻¹ with a stroke volume of {{${sv} cm^3}}. Calculate the cardiac output in {{dm^3 min^(-1)}}.`,
             answer: { type: "number", value: coDm3, tolerance: 0.02, display: `${num(coDm3)} dm³ min⁻¹` },
             traps: [
               {
@@ -226,7 +226,7 @@ export const drills: Drill[] = [
           const co = roundTo((hr * sv) / 1000, 2);
           const wrongHrTrap = roundTo((60 * T * sv) / 1000, 2);
           return {
-            prompt: `A cardiac pressure trace shows one complete cycle lasting {{${T} s}}, with a stroke volume of {{${sv} cm^3}}. Calculate the cardiac output in {{dm^3 min^(-1)}}.`,
+            prompt: `[HL] A cardiac pressure trace shows one complete cycle lasting {{${T} s}}, with a stroke volume of {{${sv} cm^3}}. Calculate the cardiac output in {{dm^3 min^(-1)}}.`,
             answer: { type: "number", value: co, tolerance: 0.03, display: `${num(co)} dm³ min⁻¹` },
             traps: wrongHrTrap !== co ? [
               {
@@ -249,7 +249,7 @@ export const drills: Drill[] = [
             const pHyd = roundTo(pOnc + rng.int(6, 18) * 0.1, 1);
             const net = roundTo(pHyd - pOnc, 1);
             return {
-              prompt: `At the **arteriolar end** of a capillary, blood hydrostatic pressure is {{${num(pHyd)} kPa}} and plasma oncotic pressure is {{${num(pOnc)} kPa}}. Calculate the net outward filtration pressure in kPa.`,
+              prompt: `[HL] At the **arteriolar end** of a capillary, blood hydrostatic pressure is {{${num(pHyd)} kPa}} and plasma oncotic pressure is {{${num(pOnc)} kPa}}. Calculate the net outward filtration pressure in kPa.`,
               answer: { type: "number", value: net, tolerance: 0.05, display: `${num(net)} kPa` },
               hint: "Outward filtration pressure = hydrostatic pressure − oncotic pressure.",
               solution: [
@@ -260,7 +260,7 @@ export const drills: Drill[] = [
           const pHyd = roundTo(pOnc - rng.int(7, 19) * 0.1, 1);
           const netIn = roundTo(pOnc - pHyd, 1);
           return {
-            prompt: `At the **venular end** of a capillary, blood hydrostatic pressure is {{${num(pHyd)} kPa}} and plasma oncotic pressure is {{${num(pOnc)} kPa}}. Calculate the magnitude of the net inward osmotic reabsorption pressure in kPa.`,
+            prompt: `[HL] At the **venular end** of a capillary, blood hydrostatic pressure is {{${num(pHyd)} kPa}} and plasma oncotic pressure is {{${num(pOnc)} kPa}}. Calculate the magnitude of the net inward osmotic reabsorption pressure in kPa.`,
             answer: { type: "number", value: netIn, tolerance: 0.05, display: `${num(netIn)} kPa` },
             hint: "At the venular end, oncotic pull inward exceeds hydrostatic push outward: subtract {{P_hydrostatic}} from {{P_oncotic}}.",
             solution: [
@@ -297,7 +297,7 @@ export const drills: Drill[] = [
         const co2 = roundTo((hr2 * sv2) / 1000, 3);
         const inc = roundTo(co2 - co1, 3);
         return {
-          prompt: `An athlete's resting heart rate is ${hr1} bpm (stroke volume {{${sv1} cm^3}}). During sprinting, heart rate rises to ${hr2} bpm and stroke volume reaches {{${sv2} cm^3}}. Calculate the **increase** in cardiac output in {{dm^3 min^(-1)}}.`,
+          prompt: `[HL] An athlete's resting heart rate is ${hr1} bpm (stroke volume {{${sv1} cm^3}}). During sprinting, heart rate rises to ${hr2} bpm and stroke volume reaches {{${sv2} cm^3}}. Calculate the **increase** in cardiac output in {{dm^3 min^(-1)}}.`,
           answer: { type: "number", value: inc, tolerance: 0.03, display: `${num(inc)} dm³ min⁻¹` },
           traps: [
             {
@@ -442,7 +442,7 @@ export const drills: Drill[] = [
         // Number of sarcomeres in series along a myofibril
         const sLen = rng.pick([2.0, 2.2, 2.4, 2.5] as const);
         const count = rng.int(12, 48) * 25; // 300–1200 sarcomeres
-        const mmLen = roundTo((count * sLen) / 1000, 3);
+        const mmLen = roundTo((count * sLen) / 1000, 4);
         const noConv = roundTo(mmLen / sLen, 3);
         return {
           prompt: `A relaxed myofibril measures {{${num(mmLen)} mm}} in total length, and each sarcomere measures {{${num(sLen)} μm}}. Calculate the number of sarcomeres arranged end-to-end along this myofibril.`,
@@ -510,7 +510,7 @@ export const drills: Drill[] = [
       const BIOMES = [
         {
           name: "tropical rainforest",
-          accept: ["tropical rainforest", "rainforest", "tropical rain forest"],
+          accept: ["tropical rainforest", "rainforest", "tropical rain forest", "tropical forest", "tropical wet forest"],
           temp: () => rng.int(25, 30),
           rain: () => rng.int(22, 40) * 100,
           cue: "layered canopy, buttress roots, and waxy drip-tip leaves",
@@ -524,21 +524,21 @@ export const drills: Drill[] = [
         },
         {
           name: "tundra",
-          accept: ["tundra", "arctic tundra"],
+          accept: ["tundra", "arctic tundra", "alpine tundra"],
           temp: () => rng.int(-12, -3),
           rain: () => rng.int(10, 22) * 10,
           cue: "permanently frozen permafrost subsoil and treeless cushion plants",
         },
         {
           name: "taiga",
-          accept: ["taiga", "boreal forest", "boreal", "coniferous forest", "taiga / boreal forest"],
+          accept: ["taiga", "boreal forest", "boreal", "coniferous forest", "taiga / boreal forest", "taiga forest", "boreal coniferous forest", "northern coniferous forest"],
           temp: () => rng.int(-2, 4),
           rain: () => rng.int(42, 76) * 10,
           cue: "evergreen coniferous trees with waxy needle leaves and conical crowns",
         },
         {
           name: "temperate deciduous forest",
-          accept: ["temperate deciduous forest", "temperate forest", "deciduous forest"],
+          accept: ["temperate deciduous forest", "temperate forest", "deciduous forest", "temperate deciduous woodland", "temperate woodland", "deciduous woodland", "temperate broadleaf forest"],
           temp: () => rng.int(9, 16),
           rain: () => rng.int(85, 145) * 10,
           cue: "broadleaf trees that shed leaves in autumn to avoid frost damage",
@@ -563,7 +563,7 @@ export const drills: Drill[] = [
         const minV = roundTo(rng.int(4, 24) * 0.5, 1);
         const width = roundTo(rng.int(4, 18) * 0.5, 1);
         const maxV = roundTo(minV + width, 1);
-        const factor = rng.pick(["soil salinity (‰)", "intertidal height (m)", "water temperature (°C)"] as const);
+        const factor = rng.pick(["soil salinity (‰)", "distance up the shore (m)", "water temperature (°C)"] as const);
         return {
           prompt: `Along a coastal belt transect, a species occupies a realized niche from ${num(minV)} to ${num(maxV)} in ${factor}. Calculate the width of its realized niche (enter the number only).`,
           answer: { type: "number", value: width, tolerance: 0.05, display: num(width) },
@@ -584,10 +584,10 @@ export const drills: Drill[] = [
           const fMax = roundTo(base + fundWidth, 2);
           const rMin = roundTo(fMax - realWidth, 2);
           const axis = rng.pick([
-            { label: "tidal elevation", unit: "m", species: "an intertidal barnacle" },
+            { label: "distances up the shore", unit: "m", species: "an intertidal barnacle" },
             { label: "soil salinity", unit: "‰", species: "a coastal halophyte" },
             { label: "soil moisture", unit: "% water by mass", species: "a wetland sedge" },
-            { label: "water temperature", unit: "°C", species: "a stream invertebrate" },
+            { label: "distances downstream of the source", unit: "km", species: "a stream invertebrate" },
           ] as const);
           const lostPct = 100 - pct;
           return {
@@ -612,11 +612,11 @@ export const drills: Drill[] = [
         const t = b.temp();
         const r = b.rain();
         return {
-          prompt: `A biome has mean temperature ${num(t)} °C, annual rainfall ${r} mm, and dominant flora exhibiting ${b.cue}. Name this biome.`,
+          prompt: `A biome has mean temperature ${num(t)} °C, annual rainfall ${r} mm, and is characterised by ${b.cue}. Name this biome.`,
           answer: { type: "text", accept: [...b.accept], display: b.name },
           hint: "Combine the temperature/precipitation data with the characteristic plant adaptation.",
           solution: [
-            `Both the Whittaker climate profile (${num(t)} °C, ${r} mm) and flora (${b.cue}) identify **${b.name}**.`,
+            `Both the Whittaker climate profile (${num(t)} °C, ${r} mm) and the typical features (${b.cue}) identify **${b.name}**.`,
           ],
         };
       }

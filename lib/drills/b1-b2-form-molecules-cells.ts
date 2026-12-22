@@ -97,7 +97,7 @@ export const drills: Drill[] = [
           const totalAA = lengths.reduce((a, b) => a + b, 0);
           const ans = totalAA - chains;
           return {
-            prompt: `A quaternary protein consists of ${chains} separate polypeptide chains containing ${lengths.join(", ")} amino acids respectively. How many **peptide bonds** exist in one complete molecule? Give an integer.`,
+            prompt: `A protein consists of ${chains} separate polypeptide chains containing ${lengths.join(", ")} amino acids respectively. How many **peptide bonds** exist in one complete molecule? Give an integer.`,
             answer: { type: "number", value: ans },
             hint: "Subtract 1 per separate polypeptide chain: `total amino acids − number of chains`.",
             traps: [
@@ -176,7 +176,7 @@ export const drills: Drill[] = [
         const avg = rng.pick([118, 120, 124, 128, 130]);
         const ans = n * avg - (n - 1) * 18;
         return {
-          prompt: `A linear polypeptide contains ${n} amino acids (average molar mass ${avg} Da). Given that each water molecule removed weighs 18 Da, calculate the molecular mass (in **Da**) of the polypeptide. Give an integer.`,
+          prompt: `A linear polypeptide contains ${n} amino acids (average molecular mass ${avg} Da). Given that each water molecule removed weighs 18 Da, calculate the molecular mass (in **Da**) of the polypeptide. Give an integer.`,
           answer: { type: "number", value: ans },
           hint: "Compute `n × avg` and subtract `(n − 1) × 18` for the water molecules eliminated.",
           traps: [
@@ -222,7 +222,7 @@ export const drills: Drill[] = [
         const L = rng.pick(CLEAN_L);
         const context = rng.pick([
           "a cuboidal epithelial cell",
-          "a cubic agar diffusion block",
+          "a cube-shaped model cell",
           "a plant meristem cell modelled as a cube",
         ]);
         const ask = rng.int(0, 2);
@@ -275,7 +275,8 @@ export const drills: Drill[] = [
         if (mode === 0) {
           const r = rng.pick(CLEAN_L);
           const ans = clean(3 / r);
-          const cell = rng.pick(["a spherical coccus bacterium", "a spherical lymphocyte", "a spherical sea-urchin egg"]);
+          // Match the cell to its size: cell size is part of the syllabus (B2.3.5)
+          const cell = r <= 2 ? "a spherical coccus bacterium" : r <= 8 ? "a spherical lymphocyte" : r <= 30 ? "a spherical green alga" : "a spherical sea-urchin egg";
           const wrongCube = clean(6 / r);
           return {
             prompt: `Calculate the surface-area-to-volume ratio (in μm⁻¹) of ${cell} of radius ${r} μm. Give an exact number or decimal.`,
@@ -321,7 +322,7 @@ export const drills: Drill[] = [
         return {
           prompt: `Two ${shape} cells have ${dim} ${r1} μm (Cell A) and ${r2} μm (Cell B). By what factor is Cell A's SA:V ratio larger than Cell B's? Give an integer.`,
           answer: { type: "number", value: k },
-          hint: "Since `SA:V` is inversely proportional to linear size (`∝ 1/L`), the SA:V ratio factor equals `r_B / r_A`.",
+          hint: "Since `SA:V` is inversely proportional to linear size (`∝ 1/L`), the SA:V ratio factor equals the size of Cell B divided by the size of Cell A.",
           traps: [
             { spec: { type: "number", value: k * k }, feedback: `${k * k} is the surface-area ratio (k²); SA:V scales linearly as 1/k.` },
             { spec: { type: "number", value: k * k * k }, feedback: `${k * k * k} is the volume ratio (k³); SA:V scales as 1/k.` },
@@ -491,7 +492,7 @@ export const drills: Drill[] = [
           if (scenario === 1) {
             return {
               prompt: `A polar monosaccharide (external ${outC} mmol dm⁻³, cytosolic ${inC} mmol dm⁻³) enters erythrocytes passively, unaffected by cyanide, but reaches a saturation plateau at high concentration. Name the transport mechanism.`,
-              answer: { type: "text", accept: ["facilitated diffusion"] },
+              answer: { type: "text", accept: ["facilitated diffusion", "facilitated transport", "passive facilitated diffusion"] },
               hint: "Passive down-gradient transport that saturates a finite number of carrier proteins.",
               solution: [
                 "Down-gradient, ATP-independent transport showing protein saturation is **facilitated diffusion**.",
@@ -666,15 +667,16 @@ export const drills: Drill[] = [
       if (tier === 2) {
         const mode = rng.int(0, 2);
         if (mode === 0) {
-          const basePh = rng.pick([7.0, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.8, 8.0]);
-          const diff = rng.pick([1, 2, 3]);
+          // pH values stay close to real ones; the two H⁺ gradients are HL (B2.2.4, B2.2.5)
+          const pair = rng.pick([
+            { tag: "", inner: "lysosome", outer: "cytosol", base: [7.0, 7.1, 7.2, 7.3, 7.4], diffs: [2, 3] },
+            { tag: "[HL] ", inner: "thylakoid lumen", outer: "chloroplast stroma", base: [7.5, 7.6, 7.8, 8.0], diffs: [2, 3] },
+            { tag: "[HL] ", inner: "mitochondrial intermembrane space", outer: "mitochondrial matrix", base: [7.8, 7.9, 8.0], diffs: [1] },
+          ]);
+          const basePh = rng.pick(pair.base);
+          const diff = rng.pick(pair.diffs);
           const acidPh = clean(basePh - diff);
           const ans = Math.pow(10, diff);
-          const pair = rng.pick([
-            { inner: "lysosome", outer: "cytosol" },
-            { inner: "thylakoid lumen", outer: "chloroplast stroma" },
-            { inner: "mitochondrial intermembrane space", outer: "mitochondrial matrix" },
-          ]);
           const traps = [
             { spec: { type: "number" as const, value: diff }, feedback: `${diff} is ΔpH — because pH is a base-10 log scale, raise 10 to the power ${diff}.` },
             ...(diff > 1
@@ -682,7 +684,7 @@ export const drills: Drill[] = [
               : []),
           ];
           return {
-            prompt: `A ${pair.inner} maintains pH ${acidPh.toFixed(1)} while the surrounding ${pair.outer} sits at pH ${basePh.toFixed(1)}. How many times higher is [H⁺] inside the ${pair.inner}? Give an integer.`,
+            prompt: `${pair.tag}A ${pair.inner} maintains pH ${acidPh.toFixed(1)} while the ${pair.outer} sits at pH ${basePh.toFixed(1)}. How many times higher is [H⁺] inside the ${pair.inner}? Give an integer.`,
             answer: { type: "number", value: ans },
             hint: "Subtract the two pH values (`ΔpH`), then raise 10 to the power `ΔpH`.",
             traps,
@@ -693,7 +695,7 @@ export const drills: Drill[] = [
           };
         }
         if (mode === 1) {
-          const cell = rng.pick(["a hepatocyte", "a palisade mesophyll cell", "a pancreatic acinar cell", "a skeletal muscle fibre"]);
+          const cell = rng.pick(["a hepatocyte", "a macrophage", "a pancreatic acinar cell", "a skeletal muscle fibre"]);
           const org = rng.pick([
             { name: "mitochondrion", count: 2 },
             { name: "peroxisome", count: 1 },
@@ -718,7 +720,7 @@ export const drills: Drill[] = [
         const ans = outerArea * foldFactor;
         const org = rng.bool() ? "mitochondrion (inner cristae)" : "chloroplast (internal thylakoid system)";
         return {
-          prompt: `A single ${org} has a smooth outer membrane surface area of ${outerArea} μm². If internal membrane folding multiplies surface area by a factor of ${foldFactor}, calculate the total internal membrane area in **μm²**. Give an integer.`,
+          prompt: `[HL] A single ${org} has a smooth outer membrane surface area of ${outerArea} μm². If internal membrane folding multiplies surface area by a factor of ${foldFactor}, calculate the total internal membrane area in **μm²**. Give an integer.`,
           answer: { type: "number", value: ans },
           hint: "Multiply outer membrane area by the folding factor.",
           solution: [`Internal membrane surface area = {{${outerArea} * ${foldFactor} = ${ans}}} μm².`],
@@ -733,7 +735,7 @@ export const drills: Drill[] = [
         const ans = count * areaEach;
         const cell = rng.pick(["a cardiac myocyte", "an active liver hepatocyte", "a proximal kidney tubule cell", "a flight-muscle fibre"]);
         return {
-          prompt: `Morphometric imaging of ${cell} counts ${count} mitochondria, each containing ${areaEach} μm² of folded cristae membrane. Calculate the **total cristae membrane area** (in μm²) available for oxidative phosphorylation in this cell. Give an integer.`,
+          prompt: `[HL] Morphometric imaging of ${cell} counts ${count} mitochondria, each containing ${areaEach} μm² of folded cristae membrane. Calculate the **total cristae membrane area** (in μm²) available for oxidative phosphorylation in this cell. Give an integer.`,
           answer: { type: "number", value: ans },
           hint: "Multiply the number of mitochondria by the cristae surface area per mitochondrion.",
           solution: [`Total cristae area = {{${count} * ${areaEach} = ${ans}}} μm².`],
@@ -744,27 +746,27 @@ export const drills: Drill[] = [
       const levelCase = rng.pick([
         {
           desc: `linear sequence of ${aa} amino acids joined strictly by covalent peptide bonds`,
-          accept: ["primary", "primary structure", "1°", "1st"],
+          accept: ["primary", "primary structure", "primary level", "primary protein structure", "1°", "1st", "1"],
           explain: "The exact amino-acid sequence linked by peptide bonds defines **primary** structure.",
         },
         {
           desc: `regular α-helices and β-pleated sheets across a ${aa}-residue chain stabilized purely by backbone C=O···H–N hydrogen bonds`,
-          accept: ["secondary", "secondary structure", "2°", "2nd"],
+          accept: ["secondary", "secondary structure", "secondary level", "secondary protein structure", "2°", "2nd", "2"],
           explain: "Backbone hydrogen bonding (independent of R-groups) defines **secondary** structure.",
         },
         {
           desc: `overall 3D globular fold of a single ${aa}-residue polypeptide locked by disulfide bridges, ionic bonds, and a hydrophobic R-group core`,
-          accept: ["tertiary", "tertiary structure", "3°", "3rd"],
+          accept: ["tertiary", "tertiary structure", "tertiary level", "tertiary protein structure", "3°", "3rd", "3"],
           explain: "R-group interactions folding a single polypeptide into its 3D shape define **tertiary** structure.",
         },
         {
           desc: `functional complex assembled from ${subs} separate polypeptide subunits (each ~${aa} residues long) plus iron-containing haem prosthetic groups`,
-          accept: ["quaternary", "quaternary structure", "4°", "4th"],
+          accept: ["quaternary", "quaternary structure", "quaternary level", "quaternary protein structure", "4°", "4th", "4"],
           explain: "Assembly of two or more polypeptide subunits (± prosthetic groups) defines **quaternary** structure.",
         },
       ]);
       return {
-        prompt: `Biochemical analysis of a protein reveals a ${levelCase.desc}. Identify the **level of protein structure** (primary, secondary, tertiary, or quaternary).`,
+        prompt: `[HL] Biochemical analysis of a protein reveals a ${levelCase.desc}. Identify the **level of protein structure** (primary, secondary, tertiary, or quaternary).`,
         answer: { type: "text", accept: levelCase.accept },
         hint: "Distinguish peptide sequence (1°), backbone H-bonds (2°), single-chain R-group folding (3°), and multi-subunit assembly (4°).",
         solution: [levelCase.explain],

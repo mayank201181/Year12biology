@@ -131,11 +131,11 @@ export const morePapers: Paper[] = [
             keywords: ["water uptake", "photosynthesis", "turgor"],
           },
           {
-            point: "Precaution 1: cut the stem under water to prevent air bubbles (embolisms) breaking the continuous xylem column",
+            point: "One precaution with its reason: cut the stem under water (no air enters the xylem) / make every joint airtight (no leaks) / dry the leaves (no water film) / let the shoot settle before timing / keep light, temperature and air movement constant",
             keywords: ["under water", "underwater", "air bubble", "cohesive"],
           },
           {
-            point: "Precaution 2: seal all joints airtight (e.g. petroleum jelly) or dry leaf surfaces / allow shoot to equilibrate before timing",
+            point: "A second, different precaution with its reason: cut the stem under water / airtight joints / dry leaves / time to settle / constant conditions",
             keywords: ["airtight", "petroleum jelly", "seal", "leak", "equilibrate"],
           },
         ],
@@ -192,7 +192,7 @@ export const morePapers: Paper[] = [
         id: "b3-b4-form-organisms-ecosystems-p3-q06",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "transport-circulation-plants",
         marks: 4,
@@ -447,7 +447,7 @@ export const morePapers: Paper[] = [
         guideRef: "gas-exchange-haemoglobin",
         marks: 4,
         question:
-          "Bar-headed geese migrate over the Himalayas at 8000 m where ambient {{pO_2}} is only about one-third of sea level. Analyse how their haemoglobin dissociation curve differs from sea-level birds, including both the **loading advantage** and the **unloading trade-off**.",
+          "Bar-headed geese cross the Himalayas at altitudes that can exceed 6000 m, where ambient {{pO_2}} is less than half that at sea level. Analyse how their haemoglobin dissociation curve differs from that of sea-level birds, including the **loading advantage**, the **unloading trade-off** and how their flight muscles can compensate for it.",
         modelAnswer:
           "Amino-acid substitutions in bar-headed goose haemoglobin shift its oxygen dissociation curve to the left compared with sea-level relatives, giving it a lower P₅₀ and higher affinity for O₂. This left shift allows blood passing through hypoxic high-altitude lungs to achieve high percentage O₂ saturation despite drastically reduced alveolar pO₂. However, the exact same tight O₂ affinity creates a physiological trade-off in systemic capillaries: at a given moderate tissue pO₂, haemoglobin clings more firmly to bound oxygen and releases a smaller percentage than sea-level haemoglobin. Flight muscles compensate by driving intracellular pO₂ extremely low through dense capillarity and exploiting a pronounced local rightward Bohr shift triggered by elevated CO₂ and H⁺.",
         markScheme: [
@@ -476,7 +476,7 @@ export const morePapers: Paper[] = [
         commonError:
           "Shifting the high-altitude curve to the right instead of to the left, or praising higher affinity without recognizing that tighter binding hinders routine tissue unloading.",
         hints: [
-          "At 8000 m, which shift increases % saturation at a very low lung {{pO_2}}?",
+          "At very high altitude, which shift increases % saturation at a very low lung {{pO_2}}?",
           "Then ask: if haemoglobin holds {{O_2}} more tightly, what problem arises when it reaches active flight muscles?",
         ],
       },
@@ -774,7 +774,7 @@ export const morePapers: Paper[] = [
             keywords: ["antagonistic", "endoskelet", "muscle"],
           },
           {
-            point: "Aquatic drag & thrust adaptations: fusiform streamlined body reducing viscous water drag paired with broad fins/flukes for propulsion",
+            point: "Aquatic drag & thrust adaptations: fusiform streamlined body reducing drag paired with broad fins/flukes for propulsion",
             keywords: ["fusiform", "streamlined", "drag", "fluke"],
           },
           {
@@ -797,9 +797,9 @@ export const morePapers: Paper[] = [
           { band: "5", marks: [5, 5], descriptor: "Thorough evaluation uniting antagonistic muscle mechanics, fusiform drag/buoyancy control, terrestrial girdle levers, and the ATP-saving vs dispersal trade-off in named sessile taxa." },
         ],
         commonError:
-          "Listing external body parts (fins, legs) without linking them to fluid physics (viscous drag, buoyancy vs gravity) or overlooking how sessile organisms still achieve geographic dispersal via planktonic larvae, spores, or seeds.",
+          "Listing external body parts (fins, legs) without linking them to fluid physics (drag, buoyancy vs gravity) or overlooking how sessile organisms still achieve geographic dispersal via planktonic larvae, spores, or seeds.",
         hints: [
-          "Compare the two physical challenges of water (viscous drag, buoyancy) versus air/land (gravity, rigid support).",
+          "Compare the two physical challenges of water (drag, buoyancy) versus air/land (gravity, rigid support).",
           "Name specific buoyancy structures (swim bladders vs blubber) and evaluate what sessile animals/plants gain (ATP savings) and how they still disperse.",
         ],
       },

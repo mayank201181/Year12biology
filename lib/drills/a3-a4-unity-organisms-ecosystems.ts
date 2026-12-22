@@ -72,15 +72,15 @@ const ANALOGOUS_PAIRS: ReadonlyArray<[string, string]> = [
   ["a bat's skin-membrane wing", "a dragonfly's veined wing"],
   ["a North American cactus's protective spines", "a southern African euphorbia's protective spines"],
   ["an octopus's camera eye", "a human's vertebrate camera eye"],
-  ["a penguin's streamlined flipper", "a tuna's pectoral fin"],
+  ["a penguin's streamlined body shape", "a tuna's streamlined body shape"],
   ["a marsupial sugar glider's gliding membrane", "a placental flying squirrel's gliding membrane"],
   ["a mammalian mole's digging forepaw", "an insect mole-cricket's digging leg"],
   ["an extinct ichthyosaur's fusiform body", "a modern dolphin's streamlined body"],
   ["a hummingbird's hovering wing", "a hawkmoth's hovering wing"],
   ["a monarch butterfly's wing", "a golden eagle's wing"],
-  ["a desert kangaroo's elongated hopping hindlegs", "a placental jerboa's hopping hindlegs"],
-  ["a South American giant anteater's sticky tongue", "an Asian Sunda pangolin's sticky tongue"],
-  ["a duck's webbed foot", "a platypus's webbed foot"],
+  ["a frog's jumping hind leg", "a grasshopper's jumping hind leg"],
+  ["a hummingbird's long nectar-feeding bill", "a butterfly's nectar-feeding proboscis"],
+  ["a sea urchin's protective spines", "a porcupine's protective quills"],
 ];
 
 const ALLOPATRIC_CASES: ReadonlyArray<string> = [
@@ -90,7 +90,7 @@ const ALLOPATRIC_CASES: ReadonlyArray<string> = [
   "a deepening desert canyon preventing terrestrial lizards on opposite rims from ever meeting",
   "a newly formed volcanic mountain chain blocking wind-borne pollen between two alpine plant populations",
   "expanding glaciers dividing a single forest bird population into isolated eastern and western refugia",
-  "the deep ocean trench of the Wallace Line separating ancestral mammals on Bali and Lombok",
+  "the deep-water strait of the Wallace Line separating ancestral mammals on Bali and Lombok",
   "continental rifting widening a saltwater sea between two populations of flightless tortoises",
 ];
 
@@ -110,14 +110,14 @@ const ANIMAL_GENES = [
   "mitochondrial *COI* locus",
   "β-haemoglobin gene",
   "α-globin locus",
-  "conserved nuclear intron",
+  "nuclear intron",
 ];
 
 const PLANT_GENES = [
   "chloroplast *rbcL* gene",
   "chloroplast *matK* locus",
   "chloroplast *ndhF* gene",
-  "conserved nuclear ITS locus",
+  "nuclear ITS region",
 ];
 
 const MOLECULAR_CONTEXTS: ReadonlyArray<{ kind: "animal" | "plant"; pair1: string; pair2: string }> = [
@@ -151,7 +151,7 @@ export const drills: Drill[] = [
         const mode = rng.int(0, 2);
         if (mode === 0) {
           return {
-            prompt: `A ${sp.name} has diploid chromosome number {{2n = ${sp.diploid}}}. How many chromosomes are present in one normal haploid gamete?`,
+            prompt: `The ${sp.name} has diploid chromosome number {{2n = ${sp.diploid}}}. How many chromosomes are present in one normal haploid gamete?`,
             answer: { type: "number", value: n, display: String(n) },
             traps: [
               { spec: { type: "number", value: sp.diploid * 2 }, feedback: "Meiosis halves the diploid count rather than doubling it." },
@@ -165,7 +165,7 @@ export const drills: Drill[] = [
         }
         if (mode === 1) {
           return {
-            prompt: `A normal haploid gamete of a ${sp.name} contains {{n = ${n}}} chromosomes. State the diploid chromosome number ({{2n}}) in a somatic cell.`,
+            prompt: `A normal haploid gamete of the ${sp.name} contains {{n = ${n}}} chromosomes. State the diploid chromosome number ({{2n}}) in a somatic cell.`,
             answer: { type: "number", value: sp.diploid, display: String(sp.diploid) },
             traps: [
               ...(n % 2 === 0 ? [{ spec: { type: "number" as const, value: n / 2 }, feedback: "A gamete is already haploid (n); double it to find diploid 2n." }] : []),
@@ -178,7 +178,7 @@ export const drills: Drill[] = [
         }
         const trisomy = sp.diploid + 1;
         return {
-          prompt: `A ${sp.name} normally has {{2n = ${sp.diploid}}} chromosomes. If meiotic non-disjunction produces an {{n + 1}} gamete that fuses with a normal gamete, how many chromosomes appear in the resulting trisomy karyogram?`,
+          prompt: `The ${sp.name} normally has {{2n = ${sp.diploid}}} chromosomes. If meiotic non-disjunction produces an {{n + 1}} gamete that fuses with a normal gamete, how many chromosomes appear in the resulting trisomy karyogram?`,
           answer: { type: "number", value: trisomy, display: String(trisomy) },
           traps: [
             { spec: { type: "number", value: sp.diploid + 2 }, feedback: "Only one gamete carries an extra chromosome: {{(n + 1) + n = 2n + 1}}." },
@@ -214,7 +214,7 @@ export const drills: Drill[] = [
         if (mode === 1) {
           const chromatids = sp.diploid * 2;
           return {
-            prompt: `A ${sp.name} ({{2n = ${sp.diploid}}}) somatic cell is arrested in **metaphase of mitosis** to prepare a karyogram. How many individual **sister chromatids** are present in that cell?`,
+            prompt: `A somatic cell of the ${sp.name} ({{2n = ${sp.diploid}}}) is arrested in **metaphase of mitosis** to prepare a karyogram. How many individual **sister chromatids** are present in that cell?`,
             answer: { type: "number", value: chromatids, display: String(chromatids) },
             traps: [
               { spec: { type: "number", value: sp.diploid }, feedback: "Each condensed metaphase chromosome consists of TWO sister chromatids after S-phase DNA replication." },
@@ -229,7 +229,7 @@ export const drills: Drill[] = [
         }
         const monosomy = sp.diploid - 1;
         return {
-          prompt: `A ${sp.name} normally has {{2n = ${sp.diploid}}} chromosomes. If non-disjunction forms an {{n - 1}} gamete that is fertilised by a normal haploid gamete, how many chromosomes are present in the resulting monosomy zygote?`,
+          prompt: `The ${sp.name} normally has {{2n = ${sp.diploid}}} chromosomes. If non-disjunction forms an {{n - 1}} gamete that is fertilised by a normal haploid gamete, how many chromosomes are present in the resulting monosomy zygote?`,
           answer: { type: "number", value: monosomy, display: String(monosomy) },
           traps: [
             { spec: { type: "number", value: sp.diploid + 1 }, feedback: "An {{n - 1}} gamete is missing a chromosome, producing {{2n - 1}} (monosomy), not {{2n + 1}}." },
@@ -241,7 +241,7 @@ export const drills: Drill[] = [
         };
       }
 
-      // Tier 3: interspecific hybrids & ancestral chromosome fusion [HL]
+      // Tier 3: interspecific hybrids & ancestral chromosome fusion
       if (rng.bool(0.55)) {
         const a = rng.pick(SPECIES_2N);
         let b = rng.pick(SPECIES_2N);
@@ -264,7 +264,7 @@ export const drills: Drill[] = [
       const anc2n = ancN * 2;
       const derivedN = ancN - 1;
       return {
-        prompt: `[HL] An ancestral primate lineage has {{2n = ${anc2n}}} chromosomes. Following one end-to-end fusion of two non-homologous ancestral chromosome pairs into a single pair (as in human chromosome 2), how many chromosomes are present in a normal haploid gamete of the derived species?`,
+        prompt: `An ancestral primate lineage has {{2n = ${anc2n}}} chromosomes. Following one end-to-end fusion of two non-homologous ancestral chromosome pairs into a single pair (as in human chromosome 2), how many chromosomes are present in a normal haploid gamete of the derived species?`,
         answer: { type: "number", value: derivedN, display: String(derivedN) },
         traps: [
           { spec: { type: "number", value: anc2n - 2 }, feedback: `${anc2n - 2} is the new diploid count (2n); halve it for a haploid gamete.` },
@@ -356,7 +356,7 @@ export const drills: Drill[] = [
         const noMinus = roundTo((N * N) / counts.reduce((s, n) => s + n * n, 0), 2);
         const traps = [];
         if (Math.abs(inv - D) > 0.08) traps.push({ spec: { type: "number" as const, value: inv, tolerance: 0.02 }, feedback: "You calculated {{1 / D}} instead of {{D}}." });
-        if (Math.abs(noMinus - D) > 0.08) traps.push({ spec: { type: "number" as const, value: noMinus, tolerance: 0.02 }, feedback: "You used {{N^2 / Σ n^2}} instead of {{N(N - 1) / Σ n(n - 1)}}." });
+        if (Math.abs(noMinus - D) > 0.08) traps.push({ spec: { type: "number" as const, value: noMinus, tolerance: 0.02 }, feedback: "You used {{N^2 / (Σ n^2)}} instead of {{(N(N - 1)) / (Σ n(n - 1))}}." });
         return {
           prompt: `In a ${habitat}, students record ${counts[0]} ${taxa[0]}, ${counts[1]} ${taxa[1]}, ${counts[2]} ${taxa[2]}, and ${counts[3]} ${taxa[3]}. Calculate Simpson's reciprocal diversity index {{D}} to 2 decimal places.`,
           answer: { type: "number", value: D, tolerance: 0.02, display: D.toFixed(2) },
@@ -470,7 +470,7 @@ export const drills: Drill[] = [
         const ans = isAllo ? "allopatric" : "sympatric";
         const wrong = isAllo ? "sympatric" : "allopatric";
         return {
-          prompt: `Consider ${scenario}. Does this represent **allopatric** or **sympatric** speciation?`,
+          prompt: `[HL] Consider ${scenario}. Does this represent **allopatric** or **sympatric** speciation?`,
           answer: {
             type: "text",
             accept: [ans, `${ans} speciation`],

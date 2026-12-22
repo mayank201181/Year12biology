@@ -2,12 +2,12 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Step onto the main trail of Singapore's **Bukit Timah Nature Reserve** — just 163 hectares of primary dipterocarp rainforest — and you are standing in a forest famously said to hold **more tree species in a single hectare than grow across the whole of North America**. Yet look inside the DNA of every tree, beetle, pangolin, and human walking that trail, and you will uncover the exact same four DNA bases, homologous chromosomes, and branching molecular family tree linking every living organism back to a single ancestor.",
+    "Step onto the main trail of Singapore's **Bukit Timah Nature Reserve** — just 163 hectares, with one of the largest patches of primary dipterocarp rainforest left in Singapore — and you are standing in a forest where **more than 300 tree species have been counted in one 2-hectare plot**, several times as many as are native to the whole of Britain. Yet look inside the DNA of every tree, beetle, pangolin, and human walking that trail, and you will uncover the exact same four DNA bases, homologous chromosomes, and branching molecular family tree linking every living organism back to a single ancestor.",
   didYouKnow: [
     "The tiny adder's-tongue fern (*Ophioglossum reticulatum*) packs an astonishing **{{2n = 1260}}** chromosomes into every somatic cell — over 27 times more than a human ({{2n = 46}}) — thanks to repeated ancient rounds of plant polyploidy!",
     "The rare Japanese canopy flower *Paris japonica* holds one of the largest known eukaryotic genomes at roughly **149 billion base pairs (149 Gbp)** — almost 50 times larger than the human genome (3.1 Gbp) — proving genome size does not equal organismal complexity.",
     "Humans and chimpanzees share ~98.8% of aligned DNA sequence, and **human chromosome 2** still carries a fossilised molecular scar right in its middle (band 2q13): head-to-head telomere repeats and a second inactivated centromere left over when ancestral ape chromosomes 2A and 2B fused end-to-end.",
-    "When botanists sequenced chloroplast DNA in the late 1990s, over **80% of the genera** in the classic figwort family (*Scrophulariaceae*) — including foxgloves (*Digitalis*) and snapdragons (*Antirrhinum*) — were expelled into other plant families because their shared flower shapes turned out to be convergent analogies.",
+    "When botanists sequenced chloroplast DNA in the late 1990s, **most of the genera** in the classic figwort family (*Scrophulariaceae*) — including foxgloves (*Digitalis*) and snapdragons (*Antirrhinum*) — were expelled into other plant families because their shared flower shapes turned out to be convergent analogies.",
     "Because wet equatorial rainforest trees such as Southeast Asian dipterocarps produce **recalcitrant seeds** that die when dried and frozen at −18 °C, frozen vaults like Svalbard cannot back them up — making intact **in-situ** reserves irreplaceable.",
     "The Critically Endangered **Sunda pangolin (*Manis javanica*)** ranks among the world's top **EDGE** mammals because pangolins are the sole surviving family in order Pholidota; Singapore's **Eco-Link@BKE** vegetated bridge over the Bukit Timah Expressway was built specifically to restore gene flow across fragmented forest reserves.",
   ],
@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
         "Both cups have {{S = 5}} and {{N = 20}} ({{N(N - 1) = 380}}). Plot A gives {{Σ n(n - 1) = 5 * 12 = 60}}, so {{D = 380 / 60 = 6.33}}. Plot B gives {{Σ n(n - 1) = 16 * 15 = 240}}, so {{D = 380 / 240 = 1.58}} — matching how frequently you drew two identical beads from Plot B ({{240 / 380 = 63%}}) vs Plot A ({{60 / 380 = 16%}})!",
     },
     {
-      title: "Cladistics & Node-Rotation Challenge with Everyday Fasteners",
+      title: "Cladistics & Node-Rotation Challenge with Everyday Fasteners [HL]",
       emoji: "🔩",
       materials: [
         "6 distinct small hardware/desk items: wooden toothpick (outgroup), plain metal nail, flathead screw, Phillips-head screw, metal bolt with hex head, and bolt with hex head + washer",
@@ -46,7 +46,7 @@ export const extras: TopicExtras = {
         "A strictly bifurcating rooted tree of {{k = 6}} items always contains {{k - 1 = 5}} internal branching nodes, and rotating any of those 5 nodes generates {{2^5 = 32}} visually different drawings of the **exact same** cladogram!",
     },
     {
-      title: "Campus Leaf Dichotomous Key & Cryptic-Species Stress Test",
+      title: "Campus Leaf Dichotomous Key & Cryptic-Species Stress Test [HL]",
       emoji: "🍃",
       materials: [
         "6 fallen leaves from different trees or shrubs around school or a park",
@@ -115,7 +115,7 @@ export const extras: TopicExtras = {
   <line x1="454" y1="14" x2="454" y2="216" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"/>
 
   <!-- Legend -->
-  <g transform="translate(24,196)">
+  <g transform="translate(24,208)">
     <rect x="0" y="0" width="12" height="10" rx="2" fill="#2563eb"/>
     <text x="16" y="9" font-size="9.5" fill="#334155">Humerus</text>
     <rect x="76" y="0" width="12" height="10" rx="2" fill="#0ea5e9"/>
@@ -189,6 +189,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Alfred Russel Wallace, Bukit Timah & the Malay Archipelago (1854–1862)",
     story:
-      "In April 1854, a 31-year-old British naturalist named **Alfred Russel Wallace** stepped ashore in Singapore and immediately began collecting beetles and butterflies on the forested slopes of **Bukit Timah** — gathering over 700 beetle species within two months from a single patch of primary rainforest! Over the next eight years sailing across the Malay Archipelago (Borneo, Bali, Lombok, Sulawesi, and Maluku), Wallace noticed a dramatic invisible biogeographical boundary: just 35 kilometres of deep ocean strait between Bali and Lombok separated Asian tigers, woodpeckers, and dipterocarps from Australian cockatoos and marsupials. That deep ocean trench — never bridged even during Ice Age low sea levels — acted as an ancient geographical barrier driving **allopatric speciation** on opposite sides (now celebrated as the **Wallace Line**). While recovering from malaria on the spice island of Ternate in February 1858, Wallace wrote out the complete theory of **evolution by natural selection** in a feverish burst of insight and mailed his manuscript straight to Charles Darwin — prompting their historic joint paper to the Linnean Society of London in July 1858 and launching modern evolutionary biology and island biogeography.",
+      "In April 1854, a 31-year-old British naturalist named **Alfred Russel Wallace** stepped ashore in Singapore and immediately began collecting beetles and butterflies on the forested slopes of **Bukit Timah** — gathering over 700 beetle species within two months from a single patch of primary rainforest! Over the next eight years sailing across the Malay Archipelago (Borneo, Bali, Lombok, Sulawesi, and Maluku), Wallace noticed a dramatic invisible biogeographical boundary: just 35 kilometres of deep ocean strait between Bali and Lombok separated Asian tigers, woodpeckers, and barbets from Australian cockatoos and marsupials. That deep-water channel — never bridged even during Ice Age low sea levels — acted as an ancient geographical barrier driving **allopatric speciation** on opposite sides (now celebrated as the **Wallace Line**). While recovering from malaria on the spice island of Ternate in February 1858, Wallace wrote out the complete theory of **evolution by natural selection** in a feverish burst of insight and mailed his manuscript straight to Charles Darwin — prompting their historic joint paper to the Linnean Society of London in July 1858 and launching modern evolutionary biology and island biogeography.",
   },
 };

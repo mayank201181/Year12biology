@@ -132,19 +132,19 @@ export const TOPIC_META: TopicMeta[] = [
         id: "membranes-transport",
         heading: "B2.1 Fluid Mosaic Membranes & Transport Mechanisms",
         level: "SL",
-        covers: "Phospholipid bilayer, integral & peripheral proteins, simple diffusion, facilitated diffusion (channels/carriers), osmosis (aquaporins), active transport (ATP pumps), endocytosis & exocytosis (vesicle fusion); [HL] membrane fluidity (saturated vs unsaturated tails, cholesterol regulation), gated ion channels (voltage/ligand), sodium–potassium pump (3 Na⁺ out / 2 K⁺ in), sodium–glucose cotransporter, and cell adhesion molecules.",
+        covers: "Phospholipid bilayer, integral & peripheral proteins, simple diffusion, facilitated diffusion (channels/carriers), osmosis (aquaporins), active transport (ATP pumps); [HL] endocytosis & exocytosis (vesicle fusion), membrane fluidity (saturated vs unsaturated tails, cholesterol regulation), gated ion channels (voltage/ligand), sodium–potassium pump (3 Na⁺ out / 2 K⁺ in), sodium–glucose cotransporter, and cell adhesion molecules.",
       },
       {
         id: "organelles-compartmentalization",
         heading: "B2.2 Organelles, Compartmentalization & Ultrastructure",
         level: "SL",
-        covers: "Functional adaptations of nucleus (double membrane, pores), mitochondria (cristae, small matrix volume), chloroplasts (thylakoid stacks/grana, stroma), rough/smooth ER, Golgi apparatus, lysosomes & ribosomes; [HL] separation of transcription and translation in eukaryotes, advantages of compartmentalization (concentrated enzymes, pH isolation), and clathrin-coated vesicles.",
+        covers: "Separation of transcription and translation in eukaryotes, advantages of compartmentalization (concentrated enzymes, pH isolation, lysosomes); [HL] adaptations of the nucleus (double membrane, pores), mitochondria (cristae, small intermembrane space) and chloroplasts (thylakoid stacks/grana, stroma), free ribosomes vs rough ER, Golgi apparatus, and clathrin-coated vesicles.",
       },
       {
         id: "cell-specialization-sav",
         heading: "B2.3 Stem Cells, Surface-Area-to-Volume Ratio & Specialization",
         level: "SL",
-        covers: "Totipotent, pluripotent & multipotent stem cells and stem-cell niches (bone marrow, hair follicle), SA:V ratio mathematical limits on cell size & exchange adaptations (microvilli, biconcave erythrocytes), specialized cell structure–function links (type I & II pneumocytes, cardiac & striated muscle fibres, sperm & egg gametes).",
+        covers: "Totipotent, pluripotent & multipotent stem cells and stem-cell niches (bone marrow, hair follicle), SA:V ratio mathematical limits on cell size; [HL] exchange adaptations (microvilli, biconcave erythrocytes), specialized cell structure–function links (type I & II pneumocytes, cardiac & striated muscle fibres, sperm & egg gametes).",
       },
     ],
   },
@@ -234,7 +234,7 @@ export const TOPIC_META: TopicMeta[] = [
     sections: [
       {
         id: "integration-body-systems",
-        heading: "C3.1 Nervous & Hormonal Coordination & Plant Tropisms",
+        heading: "C3.1 Nervous & Hormonal Coordination, plus Plant Tropisms [HL]",
         level: "SL",
         covers: "CNS vs PNS, spinal reflex arc (pain withdrawal), cerebellum & medulla oblongata, hypothalamus–pituitary endocrine axis, melatonin & circadian rhythms, epinephrine fight-or-flight, chemoreceptor/baroreceptor control of heart & ventilation rate, plant phototropism & auxin; [HL] auxin efflux pumps (PIN3 proteins) causing cell elongation via proton-pump wall loosening, and positive feedback of ethylene in fruit ripening.",
       },

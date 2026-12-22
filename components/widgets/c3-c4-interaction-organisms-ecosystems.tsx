@@ -22,13 +22,15 @@ function LincolnChiLab() {
   const [neither, setNeither] = useState(26);
 
   // Lincoln calculations
-  const maxRecap = Math.max(2, Math.min(markedFirst, secondSample));
+  const maxCaught = Math.min(markedFirst, secondSample);
+  // Leave room for the trap-happy case to raise m by 30% without passing M or n.
+  const maxRecap = Math.max(2, Math.floor(maxCaught / 1.3));
   const baseM = Math.min(recapturedRaw, maxRecap);
   const observedM =
     biasMode === "tagloss"
       ? Math.max(1, Math.floor(baseM * 0.75))
       : biasMode === "traphappy"
-        ? Math.min(maxRecap, Math.max(baseM + (baseM < maxRecap ? 1 : 0), Math.round(baseM * 1.3)))
+        ? Math.min(maxCaught, Math.max(baseM + 1, Math.round(baseM * 1.3)))
         : baseM;
   const trueEstimate = Math.round((markedFirst * secondSample) / baseM);
   const displayedEstimate = Math.round((markedFirst * secondSample) / observedM);
@@ -106,7 +108,7 @@ function LincolnChiLab() {
               ? "All four assumptions hold (closed population, durable marks, random mixing, equal catchability)."
               : biasMode === "tagloss"
                 ? `Losing 25% of marks reduces m from ${baseM} to ${observedM}, causing a +${biasDeltaPct}% overestimate above ${trueEstimate}.`
-                : `Trap-happy animals re-enter traps readily, inflating m from ${baseM} to ${observedM} and causing a ${biasDeltaPct}% underestimate below ${trueEstimate}.`}
+                : `Trap-happy animals re-enter traps readily, inflating m from ${baseM} to ${observedM} and causing a ${biasDeltaPct.replace("-", "")}% underestimate below ${trueEstimate}.`}
           </span>
         ) : (
           <span>

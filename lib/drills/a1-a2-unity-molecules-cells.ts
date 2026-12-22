@@ -117,7 +117,7 @@ const microscopyScaleDrill: Drill = {
         const um = clean(tenths / 10);
         const nm = clean(um * 1000);
         return {
-          prompt: `An electron micrograph shows ${spec.name} measuring **${num(um)} μm** wide. Convert this width into **nanometres (nm)**.`,
+          prompt: `An electron micrograph shows ${spec.name} measuring **${num(um)} μm** at its longest. Convert this length into **nanometres (nm)**.`,
           answer: { type: "number", value: nm, display: `${num(nm)} nm` },
           hint: "1 μm = 1000 nm, so multiply micrometres by 1000.",
           traps: [
@@ -134,10 +134,11 @@ const microscopyScaleDrill: Drill = {
       // Direct M = I / A with clean integer answer
       const spec = rng.pick(MICRO_SPECIMENS_UM);
       const actualUm = rng.int(spec.minUm, spec.maxUm);
-      const mult = rng.pick([100, 200, 400, 500, 1000, 2000, 5000]);
+      // Only magnifications that give a printed image a ruler can measure (5–250 mm).
+      const mult = rng.pick([100, 200, 400, 500, 1000, 2000, 5000].filter((m) => actualUm * m >= 5000 && actualUm * m <= 250000));
       const imgMm = clean((actualUm * mult) / 1000);
       return {
-        prompt: `In a micrograph, ${spec.name} has an actual diameter of **${num(actualUm)} μm** and its printed image measures **${num(imgMm)} mm**. Calculate the magnification (number only).`,
+        prompt: `In a micrograph, ${spec.name} has an actual maximum length of **${num(actualUm)} μm** and its printed image measures **${num(imgMm)} mm**. Calculate the magnification (number only).`,
         answer: { type: "number", value: mult, display: `${num(mult)}` },
         hint: "Convert the printed image length from mm to μm (× 1000), then divide I by A.",
         traps: [
@@ -158,7 +159,8 @@ const microscopyScaleDrill: Drill = {
         // Actual size from M and image mm
         const spec = rng.pick(MICRO_SPECIMENS_UM);
         const actualUm = rng.int(spec.minUm, spec.maxUm);
-        const mag = rng.pick([200, 400, 500, 800, 1000, 2000, 4000, 5000]);
+        // Only magnifications that give a printed image a ruler can measure (5–250 mm).
+        const mag = rng.pick([200, 400, 500, 800, 1000, 2000, 4000, 5000].filter((m) => actualUm * m >= 5000 && actualUm * m <= 250000));
         const imgMm = clean((actualUm * mag) / 1000);
         const wrongMm = clean(imgMm / mag);
         return {
@@ -298,12 +300,12 @@ const chargaffPairingDrill: Drill = {
   guideRef: "water-nucleic-acids",
   generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     const organisms = [
-      "a human liver cell",
-      "a *Thermus aquaticus* bacterium",
-      "a yeast chromosome",
-      "a wheat leaf nucleus",
+      "an unidentified soil bacterium",
+      "a newly found hot-spring bacterium",
+      "a newly isolated marine bacterium",
+      "an unknown gut bacterium",
       "a marine archaeon",
-      "a bacteriophage λ genome",
+      "a newly discovered bacteriophage",
     ];
 
     if (tier === 1) {
@@ -346,7 +348,7 @@ const chargaffPairingDrill: Drill = {
           solution: askOppositePair
             ? [
                 `The complementary partner also makes up {{${pctGiven}%}}, so that pair totals {{${2 * pctGiven}%}}.`,
-                `Remaining pair = {{100% - ${2 * pctGiven}% = ${trapSum}%}}, so ${askBase} = {{${trapSum}% / 2 = ${ans}%}}.`,
+                `Remaining pair = {{100% - ${2 * pctGiven}% = ${trapSum}%}}, so ${askBase} = {{(${trapSum}%) / 2 = ${ans}%}}.`,
               ]
             : [
                 `By Chargaff's complementary base pairing, ${askBase} equals ${givenBase}, giving **${ans}%**.`,
@@ -359,8 +361,8 @@ const chargaffPairingDrill: Drill = {
       const ans = isRna ? alignedCompRna(seq) : alignedCompDna(seq);
       const wrongDna = alignedCompDna(seq);
       return {
-        prompt: `A DNA template strand reads \`3'-${seq}-5'\`. Write the complementary **${isRna ? "mRNA" : "DNA"}** strand in the \`5' → 3'\` direction (5 capital letters only).`,
-        answer: { type: "text", accept: [ans, `5'-${ans}-3'`, `5-${ans}-3`], display: ans },
+        prompt: `[HL] A DNA template strand reads \`3'-${seq}-5'\`. Write the complementary **${isRna ? "mRNA" : "DNA"}** strand in the \`5' → 3'\` direction (5 capital letters only).`,
+        answer: { type: "text", accept: [ans, `5'-${ans}-3'`, `5-${ans}-3`, `5' ${ans} 3'`, `5'${ans}3'`], display: ans },
         hint: isRna
           ? "Pair directly left-to-right (3'→5' template builds 5'→3' mRNA): G↔C, T→A, and A→U (uracil!)."
           : "Pair directly left-to-right (3'→5' template pairs with 5'→3' partner): A↔T and C↔G.",
@@ -415,8 +417,8 @@ const chargaffPairingDrill: Drill = {
       const ans = revCompDna(seq);
       const unreversed = alignedCompDna(seq);
       return {
-        prompt: `One strand of a DNA double helix reads \`5'-${seq}-3'\`. Write the complementary DNA strand in the **\`5' → 3'\`** direction (6 capital letters only).`,
-        answer: { type: "text", accept: [ans, `5'-${ans}-3'`, `5-${ans}-3`], display: ans },
+        prompt: `[HL] One strand of a DNA double helix reads \`5'-${seq}-3'\`. Write the complementary DNA strand in the **\`5' → 3'\`** direction (6 capital letters only).`,
+        answer: { type: "text", accept: [ans, `5'-${ans}-3'`, `5-${ans}-3`, `5' ${ans} 3'`, `5'${ans}3'`], display: ans },
         hint: "Write the direct complement (3' → 5') first, then REVERSE the order of letters so it reads 5' → 3'!",
         traps: [
           {
@@ -469,7 +471,7 @@ const chargaffPairingDrill: Drill = {
     const atPairs = bp - gcPairs;
     const hBonds = 3 * gcPairs + 2 * atPairs;
     return {
-      prompt: `A double-stranded DNA plasmid has **${bp} base pairs** (${2 * bp} nucleotides) and is stabilized by exactly **${hBonds} hydrogen bonds** between strands. Calculate the **percentage of guanine (G)** bases in this plasmid.`,
+      prompt: `A double-stranded DNA molecule has **${bp} base pairs** (${2 * bp} nucleotides) and is stabilized by exactly **${hBonds} hydrogen bonds** between strands. Calculate the **percentage of guanine (G)** bases in this molecule.`,
       answer: { type: "number", value: pctG, display: `${pctG}%` },
       hint: "Let a + g = bp and 2a + 3g = H. Subtracting 2×bp from H gives g (the number of G–C pairs = number of G bases)!",
       traps: [
@@ -568,10 +570,10 @@ const originsRnaLucaDrill: Drill = {
         const rateClean = rng.pick([10, 20, 30, 40, 50]);
         const diffs = clean((rateClean * ageTenths) / 10);
         const cladePair = rng.pick([
-          "two deeply branching bacterial and archaeal lineages",
-          "a thermophilic archaeon and an ancient cyanobacterium",
+          "two deeply branching bacterial lineages",
+          "two groups of thermophilic archaea",
           "two hydrothermal-vent prokaryotic clades",
-          "a methanogenic archaeon and an α-proteobacterium",
+          "a cyanobacterium and an α-proteobacterium",
         ]);
         const gene = rng.pick(["16S rRNA", "ribosomal protein", "ATP synthase", "RNA polymerase"]);
         return {
@@ -621,7 +623,7 @@ const originsRnaLucaDrill: Drill = {
       const ageGa = roundTo(diffs / rate, 2);
       const gene = rng.pick(["16S rRNA", "elongation factor Tu", "tRNA synthetase", "cytochrome"]);
       return {
-        prompt: `A conserved **${gene}** gene of length **${geneLen} nucleotides** differs at **${pctDiff}%** of its sites between two ancient prokaryotic domains. Assuming a combined neutral divergence rate of **${rate}** substitutions per billion years (Ga), estimate how long ago their last common ancestor lived in **Ga** (give your answer to 2 decimal places).`,
+        prompt: `A conserved **${gene}** gene of length **${geneLen} nucleotides** differs at **${pctDiff}%** of its sites between two ancient prokaryotic lineages. Assuming a combined neutral divergence rate of **${rate}** substitutions per billion years (Ga), estimate how long ago their last common ancestor lived in **Ga** (give your answer to 2 decimal places).`,
         answer: { type: "number", value: ageGa, tolerance: 0.02, display: `${num(ageGa)}` },
         hint: "Step 1: calculate the actual number of differing nucleotide sites (% × gene length). Step 2: divide by the rate per Ga.",
         traps:
@@ -691,7 +693,7 @@ const virusesReplicationDrill: Drill = {
         };
       }
       // Retrovirus cDNA nucleotide count from +ssRNA genome length
-      const kbTenths = rng.int(70, 140); // 7.0 to 14.0 kb
+      const kbTenths = rng.int(90, 99); // 9.0 to 9.9 kb (HIV-1 is about 9.7 kb)
       const rnaLen = kbTenths * 100; // e.g., 9700 nt
       const ans = rnaLen * 2; // double-stranded cDNA total nucleotides!
       const retro = rng.pick(["an HIV-1 isolate", "a lentivirus strain", "a retrovirus variant", "a simian retrovirus"]);
@@ -742,7 +744,8 @@ const virusesReplicationDrill: Drill = {
       const virusChoice = rng.pick([
         { name: "an HIV-1 strain", len: rng.pick([9000, 9500, 9600, 9800, 10000]), rateMant: rng.pick([2, 3, 4, 5]), exp: -5 },
         { name: "an influenza A strain", len: rng.pick([12000, 13000, 13500, 14000, 15000]), rateMant: rng.pick([1, 2, 3]), exp: -4 },
-        { name: "a coronavirus variant", len: rng.pick([28000, 29000, 30000, 31000]), rateMant: rng.pick([2, 3, 4, 5]), exp: -5 },
+        // Not a coronavirus: those proofread their RNA, so their error rate is far lower (about 10^-6).
+        { name: "a hepatitis C virus strain", len: rng.pick([9500, 9600, 9700]), rateMant: rng.pick([2, 3, 4, 5]), exp: -5 },
       ]);
       const expected = roundTo(virusChoice.len * virusChoice.rateMant * Math.pow(10, virusChoice.exp), 2);
       return {
@@ -757,8 +760,8 @@ const virusesReplicationDrill: Drill = {
 
     // Tier 3: Daily drug-resistant virions OR total point mutations generated in one full viral burst
     if (rng.bool(0.55)) {
-      const dailyMant = rng.int(2, 9); // e.g. 4 x 10^8 or 4 x 10^9
-      const dailyExp = rng.pick([8, 9]);
+      const dailyMant = rng.int(2, 9); // e.g. 4 x 10^9 or 4 x 10^10
+      const dailyExp = rng.pick([9, 10]);
       const pMant = rng.int(1, 5);
       const pExp = rng.pick([-5, -6]);
       const ans = clean(dailyMant * pMant * Math.pow(10, dailyExp + pExp));
@@ -779,7 +782,7 @@ const virusesReplicationDrill: Drill = {
     // E_per_genome = len * rateMant * 1e-4; total = burst * E_per_genome
     const perGenome = clean(len * rateMant * 1e-4);
     const totalMut = clean(burst * perGenome);
-    const virus = rng.pick(["influenza A", "an error-prone RNA virus", "a respiratory ssRNA virus"]);
+    const virus = rng.pick(["an unidentified RNA virus", "an error-prone RNA virus", "a respiratory ssRNA virus"]);
     return {
       prompt: `A single host cell infected by **${virus}** (genome length **${len} nt**, RNA polymerase error rate **{{${rateMant}.0 * 10^(-4)}}** mutations per nt) releases a burst of **${burst}** progeny virions. Calculate the expected **total number of new point mutations** summed across all ${burst} progeny genomes.`,
       answer: { type: "number", value: totalMut, tolerance: 0.5, display: `${num(totalMut)}` },

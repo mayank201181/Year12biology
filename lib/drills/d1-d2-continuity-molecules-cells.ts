@@ -61,7 +61,7 @@ const transcriptionPcrDrill: Drill = {
           prompt: `Transcribe the **antisense (template) DNA** sequence \`3'-${dnaT}-5'\` into its complementary **mRNA** sequence (5'→3', letters only).`,
           answer: {
             type: "text",
-            accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`],
+            accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`, `5'${mrna}3'`],
             display: mrna,
           },
           traps: [{ spec: { type: "text", accept: [dnaTrap, splitTriplets(dnaTrap)] }, feedback: "RNA uses uracil (U) instead of thymine (T)!" }],
@@ -123,7 +123,7 @@ const transcriptionPcrDrill: Drill = {
             prompt: `A gene's **sense (coding) DNA strand** reads \`5'-${senseT}-3'\`. Write the resulting **mRNA** sequence (5'→3', letters only).`,
             answer: {
               type: "text",
-              accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`],
+              accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`, `5'${mrna}3'`],
               display: mrna,
             },
             traps: wrongComp !== mrna
@@ -142,7 +142,7 @@ const transcriptionPcrDrill: Drill = {
           prompt: `An **antisense (template) DNA strand** reads \`3'-${dnaT}-5'\`. Write the complementary **mRNA** sequence (5'→3', letters only).`,
           answer: {
             type: "text",
-            accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`],
+            accept: [mrna, mrnaT, `5'-${mrna}-3'`, `5'-${mrnaT}-3'`, `5'${mrna}3'`],
             display: mrna,
           },
           hint: "Pair each antisense DNA base with its RNA complement: A→U, T→A, C→G, G→C.",
@@ -196,7 +196,7 @@ const transcriptionPcrDrill: Drill = {
       const i2 = rng.int(30, 120) * 3;
       const preLen = exonBases + i1 + i2;
       return {
-        prompt: `A eukaryotic pre-mRNA is **${preLen}** nucleotides long and contains two introns of **${i1}** and **${i2}** nucleotides. The remaining spliced exon bases start with \`AUG\` and end with one stop codon. How many **amino acids** are translated?`,
+        prompt: `[HL] A eukaryotic pre-mRNA is **${preLen}** nucleotides long and contains two introns of **${i1}** and **${i2}** nucleotides. The remaining spliced exon bases start with \`AUG\` and end with one stop codon. How many **amino acids** are translated?`,
         answer: { type: "number", value: aa, display: String(aa) },
         traps: [
           { spec: { type: "number", value: aa + 1 }, feedback: "Remember to subtract 1 for the terminal stop codon after dividing by 3." },
@@ -236,7 +236,7 @@ const transcriptionPcrDrill: Drill = {
       prompt: `Given the **antisense (template) DNA strand** \`3'-${dnaT}-5'\`, write the complementary **sense (coding) DNA strand** (5'→3', letters only).`,
       answer: {
         type: "text",
-        accept: [sense, senseT, `5'-${sense}-3'`, `5'-${senseT}-3'`],
+        accept: [sense, senseT, `5'-${sense}-3'`, `5'-${senseT}-3'`, `5'${sense}3'`],
         display: sense,
       },
       traps: [{ spec: { type: "text", accept: [mrnaTrap, splitTriplets(mrnaTrap)] }, feedback: "Watch the question: it asks for the sense DNA strand (using T), not mRNA (using U)!" }],
@@ -290,7 +290,7 @@ const mitoticDivisionDrill: Drill = {
           { spec: { type: "number" as const, value: clean(div / total), tolerance: 0.002 }, feedback: "That is the decimal ratio — multiply by 100 to give the percentage (%)." },
         ];
         return {
-          prompt: `In a root-tip squash of **${total}** cells, **${div}** cells are undergoing mitosis (P+M+A+T). Calculate the **mitotic index as a percentage** (%).`,
+          prompt: `[HL] In a root-tip squash of **${total}** cells, **${div}** cells are undergoing mitosis (P+M+A+T). Calculate the **mitotic index as a percentage** (%).`,
           answer: { type: "number", value: exactPct, tolerance: 0.05, display: `${num(exactPct)}%` },
           traps,
           hint: "Mitotic index (%) = (cells in mitosis ÷ total cells) × 100.",
@@ -352,7 +352,7 @@ const mitoticDivisionDrill: Drill = {
         const pct = roundTo((div / total) * 100, 1);
         const wrongInterOnly = roundTo((div / inter) * 100, 1);
         return {
-          prompt: `A tissue slide contains **${inter}** cells in interphase, **${p}** in prophase, **${m}** in metaphase, **${a}** in anaphase, and **${t}** in telophase. Calculate the **mitotic index (%)** to 1 d.p.`,
+          prompt: `[HL] A tissue slide contains **${inter}** cells in interphase, **${p}** in prophase, **${m}** in metaphase, **${a}** in anaphase, and **${t}** in telophase. Calculate the **mitotic index (%)** to 1 d.p.`,
           answer: { type: "number", value: pct, tolerance: 0.1, display: `${num(pct)}%` },
           traps: wrongInterOnly !== pct
             ? [{ spec: { type: "number", value: wrongInterOnly, tolerance: 0.1 }, feedback: `Divide dividing cells (${div}) by ALL ${total} cells observed, not just interphase (${inter}).` }]
@@ -406,7 +406,7 @@ const mitoticDivisionDrill: Drill = {
       const mitotic = Math.round((pct * total) / 100);
       const interphase = total - mitotic;
       return {
-        prompt: `A biopsy of **${total}** epithelial cells has a mitotic index of **${pct}%**. How many of these cells are in **interphase**?`,
+        prompt: `[HL] A biopsy of **${total}** epithelial cells has a mitotic index of **${pct}%**. How many of these cells are in **interphase**?`,
         answer: { type: "number", value: interphase, display: String(interphase) },
         traps: [
           { spec: { type: "number", value: mitotic }, feedback: `${mitotic} is the number of cells in mitosis — subtract from ${total} to find interphase cells!` },
@@ -468,9 +468,9 @@ const TISSUES = ["potato", "carrot", "beetroot", "sweet-potato", "apple", "celer
 const waterPotentialDrill: Drill = {
   id: `${TOPIC_ID}.water-potential-osmosis`,
   topicId: TOPIC_ID,
-  title: "Water Potential (Ψ = Ψ_s + Ψ_p) & Osmotic Mass Change",
+  title: "Water Potential (Ψ = Ψ_s + Ψ_p) & Osmotic Mass Change [HL]",
   level: 2,
-  ibLevel: "SL",
+  ibLevel: "HL",
   guideRef: "water-potential-osmosis",
   generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     if (tier === 1) {
@@ -726,7 +726,7 @@ const epigeneticsReplicationHlDrill: Drill = {
       const safeLen = fragBp === 2000 && lenKb % 2 !== 0 ? lenKb + 1 : lenKb;
       const primers = (safeLen * 1000) / fragBp;
       return {
-        prompt: `A bacterial lagging-strand template is **${safeLen} kb** (${safeLen * 1000} bp) long and is synthesized in Okazaki fragments averaging **${fragBp} bp** each. How many **RNA primers** must RNA primase synthesize along this template?`,
+        prompt: `A bacterial lagging-strand template is **${safeLen} kb** (${safeLen * 1000} bp) long and is synthesized in Okazaki fragments averaging **${fragBp} bp** each. How many **RNA primers** must DNA primase synthesize along this template?`,
         answer: { type: "number", value: primers, display: String(primers) },
         hint: "Each Okazaki fragment requires 1 RNA primer; convert kb to bp (× 1000) and divide by fragment length.",
         solution: [
@@ -775,7 +775,6 @@ const epigeneticsReplicationHlDrill: Drill = {
           ],
         };
       }
-      const gene = rng.pick(GENES);
       const e1 = rng.int(20, 65) * 3;
       const e2 = rng.int(25, 70) * 3;
       const e3 = rng.int(18, 55) * 3;
@@ -783,7 +782,7 @@ const epigeneticsReplicationHlDrill: Drill = {
       const keptBases = e1 + e2 + e4;
       const aa = keptBases / 3 - 1;
       return {
-        prompt: `Alternative splicing of *${gene}* pre-mRNA joins Exons 1, 2, and 4 while skipping Exon 3. Exon lengths are: Exon 1 = **${e1}** nt, Exon 2 = **${e2}** nt, Exon 3 = **${e3}** nt, Exon 4 = **${e4}** nt. If the joined exons begin with \`AUG\` and end with one stop codon, how many **amino acids** are in this isoform?`,
+        prompt: `Alternative splicing of one gene's pre-mRNA joins Exons 1, 2, and 4 while skipping Exon 3. Exon lengths are: Exon 1 = **${e1}** nt, Exon 2 = **${e2}** nt, Exon 3 = **${e3}** nt, Exon 4 = **${e4}** nt. If the joined exons begin with \`AUG\` and end with one stop codon, how many **amino acids** are in this isoform?`,
         answer: { type: "number", value: aa, display: String(aa) },
         traps: [
           { spec: { type: "number", value: aa + 1 }, feedback: "Subtract 1 for the terminal stop codon after dividing by 3." },
@@ -835,12 +834,11 @@ const epigeneticsReplicationHlDrill: Drill = {
       };
     }
     if (mode === 2) {
-      const gene = rng.pick(GENES);
       const e2 = rng.int(15, 65) * 3;
       const e3 = rng.int(12, 55) * 3;
       const diffAa = (e2 + e3) / 3;
       return {
-        prompt: `Full-length *${gene}* mRNA includes Exons 1–5, whereas a neuron-specific alternative isoform skips Exon 2 (**${e2}** nt) and Exon 3 (**${e3}** nt) without shifting the reading frame. How many **fewer amino acids** does the neuron-specific isoform contain?`,
+        prompt: `The full-length mRNA of one gene includes Exons 1–5, whereas a neuron-specific alternative isoform skips Exon 2 (**${e2}** nt) and Exon 3 (**${e3}** nt) without shifting the reading frame. How many **fewer amino acids** does the neuron-specific isoform contain?`,
         answer: { type: "number", value: diffAa, display: String(diffAa) },
         traps: [
           { spec: { type: "number", value: e2 + e3 }, feedback: `${e2 + e3} is the difference in nucleotides — divide by 3 nucleotides per amino acid!` },

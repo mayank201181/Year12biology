@@ -23,7 +23,7 @@ const SVG_PALISADE_SCALE_Q01 = `<svg viewBox="0 0 440 230" xmlns="http://www.w3.
   <line x1="65" y1="68" x2="119" y2="68" stroke="#b91c1c" stroke-width="1.6"/>
   <line x1="65" y1="63" x2="65" y2="73" stroke="#b91c1c" stroke-width="1.6"/>
   <line x1="119" y1="63" x2="119" y2="73" stroke="#b91c1c" stroke-width="1.6"/>
-  <text x="92" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Chloroplast (15 mm)</text>
+  <text x="58" y="60" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">Chloroplast (15 mm)</text>
   <!-- Scale bar (printed length = 25 mm, represents 10 um) -->
   <line x1="255" y1="196" x2="345" y2="196" stroke="#0f172a" stroke-width="3.5"/>
   <line x1="255" y1="190" x2="255" y2="202" stroke="#0f172a" stroke-width="2"/>
@@ -60,11 +60,11 @@ const SVG_SPIROMETER_Q05 = `<svg viewBox="0 0 460 245" xmlns="http://www.w3.org/
   <!-- Rest wave: amplitude 0.50 dm3 (17.5px) around y=141 -->
   <path d="M 70 150 Q 82 132 95 132 Q 108 132 120 150 Q 132 132 145 132 Q 158 132 170 150 Q 182 132 195 132 Q 208 132 220 150" fill="none" stroke="#16a34a" stroke-width="2.6"/>
   <!-- Exercise wave: amplitude 1.80 dm3 (63px, from y=160 to y=97) -->
-  <path d="M 220 150 Q 230 97 240 97 Q 250 97 260 160 Q 270 97 280 97 Q 290 97 300 160 Q 310 97 320 97 Q 330 97 340 160 Q 350 97 360 97 Q 370 97 380 160 Q 390 97 400 97 Q 410 97 420 160" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <path d="M 220 150 Q 226 97 232 97 Q 238 97 244 160 Q 250 97 256 97 Q 262 97 268 160 Q 274 97 280 97 Q 286 97 292 160 Q 298 97 304 97 Q 310 97 316 160 Q 322 97 328 97 Q 334 97 340 160 Q 346 97 352 97 Q 358 97 364 160 Q 370 97 376 97 Q 382 97 388 160 Q 394 97 400 97 Q 406 97 412 160" fill="none" stroke="#2563eb" stroke-width="2.6"/>
   <!-- Amplitude callouts -->
   <line x1="95" y1="132" x2="95" y2="150" stroke="#15803d" stroke-width="1.6"/>
   <text x="142" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#15803d">Tidal volume = 0.50 dm³</text>
-  <line x1="360" y1="97" x2="360" y2="160" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="352" y1="97" x2="352" y2="160" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="3,2"/>
   <text x="330" y="182" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#1d4ed8">Tidal volume = 1.80 dm³</text>
 </svg>`;
 
@@ -123,7 +123,7 @@ export const paper: ExamPaper = {
       strategy: "Compute magnification from scale bar, then actual size A = I / M",
       diagram: SVG_PALISADE_SCALE_Q01,
       question:
-        "In the palisade mesophyll micrograph schematic above, the `10 μm` scale bar measures `25 mm` on the printed image, and the highlighted chloroplast measures `15 mm` in length on the same image. Calculate the actual length of the chloroplast in micrometres (`μm`).",
+        "In the palisade mesophyll micrograph schematic below, the `10 μm` scale bar measures `25 mm` on the printed image, and the highlighted chloroplast measures `15 mm` in length on the same image. Calculate the actual length of the chloroplast in micrometres (`μm`).",
       answer: {
         type: "number",
         value: 6,
@@ -310,7 +310,7 @@ export const paper: ExamPaper = {
       strategy: "Ventilation rate = tidal volume × breathing rate",
       diagram: SVG_SPIROMETER_Q05,
       question:
-        "Using the spirometer trace above, calculate the pulmonary ventilation rate of the subject during **exercise** in `dm³ min⁻¹`.",
+        "Using the spirometer trace below, calculate the pulmonary ventilation rate of the subject during **exercise** in `dm³ min⁻¹`.",
       answer: {
         type: "number",
         value: 45,
@@ -345,7 +345,7 @@ export const paper: ExamPaper = {
       level: "SL",
       difficulty: "core",
       commandTerm: "Explain",
-      strategy: "Link each structural xerophyte feature directly to reducing water-vapour diffusion gradient",
+      strategy: "Link each structural feature to how it cuts water loss",
       marks: 3,
       question:
         "Explain three structural adaptations of xerophytic plants (such as marram grass, *Ammophila arenaria*, or cacti) that minimise transpirational water loss in arid environments.",
@@ -357,16 +357,16 @@ export const paper: ExamPaper = {
         "First, a thick waxy cuticle covers the epidermis with waterproof lipids, drastically lowering non-stomatal cuticular evaporation. Second, rolled leaves and sunken stomata lined with tiny epidermal hairs (trichomes) trap a still, humid boundary layer of moist air directly outside stomatal pores, flattening the water-vapour concentration gradient and slowing diffusion out of the leaf. Third, reduced leaf surface area (such as narrow needles or spines in cacti) cuts the total area exposed to hot, dry air and wind while photosynthetic stems store water.",
       markScheme: [
         {
-          point: "Thick waxy cuticle creates a waterproof lipid barrier that reduces cuticular evaporation.",
+          point: "First structural adaptation, with how it cuts water loss. Any one of: thick waxy cuticle (waterproof, so less water evaporates through the epidermis); sunken stomata; rolled leaves; hairs (these three keep humid air next to the stomata, so the water-vapour gradient is smaller); small leaves, needles or spines (less area for transpiration); fewer stomata.",
           keywords: ["cuticle", "waterproof", "wax"],
         },
         {
-          point: "Sunken stomata, rolled leaves, or trichomes/hairs trap humid still air, reducing the water-vapour concentration gradient.",
+          point: "Second, different structural adaptation from the same list, with how it cuts water loss.",
           keywords: ["humid", "boundary layer", "sunken", "rolled", "trichome", "hairs"],
         },
         {
-          point: "Reduced leaf surface area (needles/spines) lowers total area available for transpiration (or CAM nocturnal stomatal opening / deep extensive roots).",
-          keywords: ["surface area", "spines", "needles", "cam", "night"],
+          point: "Third, different structural adaptation from the same list, with how it cuts water loss.",
+          keywords: ["surface area","spines","needles"],
         },
       ],
       commonError: "Listing structures ('thick cuticle, sunken stomata, spines') without explaining the physiological mechanism by which each reduces evaporation.",
@@ -425,7 +425,7 @@ export const paper: ExamPaper = {
         "Explain how the synapse resets so stimulation does not continue indefinitely.",
       ],
       modelAnswer:
-        "When an action potential arrives at the presynaptic terminal, voltage-gated calcium (`Ca²⁺`) channels open and `Ca²⁺` ions diffuse inward. Elevated intracellular `Ca²⁺` stimulates synaptic vesicles containing acetylcholine (ACh) to fuse with the presynaptic membrane, releasing ACh into the synaptic cleft by exocytosis. Acetylcholine diffuses across the cleft and binds to complementary ligand-gated `Na⁺` channel receptors on the postsynaptic membrane, causing `Na⁺` influx and depolarizing the postsynaptic neuron toward threshold. Finally, the enzyme acetylcholinesterase hydrolyses ACh into acetate and choline (which are reabsorbed into the presynaptic neuron), closing postsynaptic `Na⁺` channels and terminating the signal.",
+        "When an action potential arrives at the presynaptic terminal, voltage-gated calcium (`Ca²⁺`) channels open and `Ca²⁺` ions diffuse inward. Elevated intracellular `Ca²⁺` stimulates synaptic vesicles containing acetylcholine (ACh) to fuse with the presynaptic membrane, releasing ACh into the synaptic cleft by exocytosis. Acetylcholine diffuses across the cleft and binds to complementary ligand-gated `Na⁺` channel receptors on the postsynaptic membrane, causing `Na⁺` influx and depolarizing the postsynaptic neuron toward threshold. Finally, the enzyme acetylcholinesterase hydrolyses ACh into acetate and choline (the choline is reabsorbed into the presynaptic neuron), closing postsynaptic `Na⁺` channels and terminating the signal.",
       markScheme: [
         {
           point: "Action potential opens presynaptic voltage-gated Ca²⁺ channels, causing Ca²⁺ influx.",
@@ -561,7 +561,7 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Triplet codon rule (3 bases per codon) minus 1 terminal stop codon",
       question:
-        "A mature spliced eukaryotic mRNA coding sequence is transcribed from `1800` base pairs of exonic coding DNA. Assuming the sequence ends with a single `3`-base stop codon that does not code for an amino acid, calculate the maximum number of amino acids in the translated polypeptide.",
+        "The coding part of an mRNA is transcribed from `1800` base pairs of DNA. It ends with a single `3`-base stop codon, which does not code for an amino acid. Calculate the maximum number of amino acids in the translated polypeptide.",
       answer: {
         type: "number",
         value: 599,
@@ -599,7 +599,7 @@ export const paper: ExamPaper = {
       strategy: "Deduce carrier parents (Aa × Aa) from affected child (aa), then Punnett grid",
       diagram: SVG_PEDIGREE_Q12,
       question:
-        "In the pedigree chart above for an autosomal recessive genetic condition (`a`), unaffected parents `I-1` and `I-2` have an affected daughter `II-2`. Deduce the genotypes of `I-1` and `I-2`, and calculate the **percentage probability** that their next child will be an unaffected **heterozygous carrier (`Aa`)**.",
+        "In the pedigree chart below for an autosomal recessive genetic condition (`a`), unaffected parents `I-1` and `I-2` have an affected daughter `II-2`. Deduce the genotypes of `I-1` and `I-2`, and calculate the **percentage probability** that their next child will be an unaffected **heterozygous carrier (`Aa`)**.",
       answer: {
         type: "number",
         value: 50,
@@ -713,11 +713,11 @@ export const paper: ExamPaper = {
         "**Section B Extended Response (7 marks):** Explain how negative feedback regulates human blood glucose concentration following both a carbohydrate-rich meal and prolonged fasting, and distinguish the underlying physiological causes of Type 1 and Type 2 diabetes.",
       hints: [
         "Name the exact pancreatic islet cells: `β`-cells secrete insulin when glucose rises; `α`-cells secrete glucagon when glucose falls.",
-        "Explain the cellular effects on liver and skeletal muscle (glucose transporter channel uptake, glycogenesis vs glycogenolysis) and how this returns blood glucose to the set point (~`5 mmol dm⁻³`).",
+        "Explain the cellular effects on liver and skeletal muscle (glucose uptake through transporters, glycogenesis vs glycogenolysis) and how this returns blood glucose to the set point (~`5 mmol dm⁻³`).",
         "Contrast Type 1 (autoimmune destruction of pancreatic `β`-cells → insulin deficiency) with Type 2 (insulin resistance / reduced sensitivity of target cell receptors).",
       ],
       modelAnswer:
-        "Blood glucose homeostasis operates via **negative feedback**, in which deviations from the set point (~`5 mmol dm⁻³`) trigger hormonal corrections that oppose the change and restore stability.\n\n**After a carbohydrate-rich meal (hyperglycaemia):** Rising blood glucose is detected by **β-cells** in the islets of Langerhans of the pancreas, which secrete **insulin** into the bloodstream. Insulin binds receptors on liver, skeletal muscle, and adipose cells, stimulating insertion of glucose transport channels to increase cellular glucose uptake and activating enzymes that convert glucose into insoluble **glycogen** (**glycogenesis**), lowering blood glucose back to the set point and switching off further insulin release.\n\n**During prolonged fasting (hypoglycaemia):** Falling blood glucose stimulates pancreatic **α-cells** to secrete **glucagon**. Glucagon acts primarily on liver hepatocytes to activate **glycogenolysis** (hydrolysis of stored glycogen into glucose) and release glucose back into the blood, restoring normal concentration.\n\n**Type 1 vs Type 2 diabetes:** **Type 1 diabetes** is an autoimmune disorder (typically early-onset) in which the body's immune system destroys pancreatic β-cells, resulting in little or no insulin production and requiring insulin injections. **Type 2 diabetes** (often associated with genetic predisposition, obesity, and sedentary lifestyle) occurs when target liver and muscle cells develop **insulin resistance**—their receptors fail to respond adequately to insulin even though β-cells initially still produce it—and is managed primarily through diet, exercise, and insulin-sensitising medication.",
+        "Blood glucose homeostasis operates via **negative feedback**, in which deviations from the set point (~`5 mmol dm⁻³`) trigger hormonal corrections that oppose the change and restore stability.\n\n**After a carbohydrate-rich meal (hyperglycaemia):** Rising blood glucose is detected by **β-cells** in the islets of Langerhans of the pancreas, which secrete **insulin** into the bloodstream. Insulin binds receptors on liver, skeletal muscle, and adipose cells, stimulating insertion of glucose transporters into the plasma membrane to increase cellular glucose uptake and activating enzymes that convert glucose into insoluble **glycogen** (**glycogenesis**), lowering blood glucose back to the set point and switching off further insulin release.\n\n**During prolonged fasting (hypoglycaemia):** Falling blood glucose stimulates pancreatic **α-cells** to secrete **glucagon**. Glucagon acts primarily on liver hepatocytes to activate **glycogenolysis** (hydrolysis of stored glycogen into glucose) and release glucose back into the blood, restoring normal concentration.\n\n**Type 1 vs Type 2 diabetes:** **Type 1 diabetes** is an autoimmune disorder (typically early-onset) in which the body's immune system destroys pancreatic β-cells, resulting in little or no insulin production and requiring insulin injections. **Type 2 diabetes** (often associated with genetic predisposition, obesity, and sedentary lifestyle) occurs when target liver and muscle cells develop **insulin resistance**—their receptors fail to respond adequately to insulin even though β-cells initially still produce it—and is managed primarily through diet, exercise, and insulin-sensitising medication.",
       markScheme: [
         {
           point: "Defines negative feedback as a corrective response opposing deviation to restore a set point.",
@@ -781,17 +781,17 @@ export const paper: ExamPaper = {
       level: "SL",
       difficulty: "challenge",
       commandTerm: "Discuss",
-      strategy: "Section B (8m): 4 ecological impacts + positive feedback + balanced evaluation of 2 sequestration strategies",
+      strategy: "Section B (8m): 4 ecological consequences + a strength and a limitation for each of 2 sequestration strategies",
       marks: 8,
       question:
         "**Section B Extended Response (8 marks):** Discuss the ecological consequences of anthropogenic climate change on marine and terrestrial ecosystems, and evaluate **two** nature-based carbon-sequestration strategies (such as reforestation/afforestation and peatland restoration) for mitigating atmospheric `CO₂` rise.",
       hints: [
         "Cover marine impacts explicitly: warming causes coral bleaching (expulsion of photosynthetic *Symbiodinium* zooxanthellae), while dissolved `CO₂` forms carbonic acid (`H₂CO₃`), lowering ocean pH and carbonate ions needed for calcifying shells/reefs.",
-        "Cover terrestrial impacts: poleward/upslope range shifts, phenological mismatch (e.g. caterpillar peak shifting earlier than migratory bird breeding), and positive feedbacks (permafrost thawing releasing `CH₄`, ice–albedo decline).",
+        "Cover terrestrial impacts: poleward/upslope range shifts, boreal forests drying out and burning, and positive feedbacks (permafrost thawing releasing `CH₄`, ice–albedo decline).",
         "Evaluate BOTH reforestation/afforestation AND peatland restoration by weighing their carbon-storage strengths against realistic limitations (land competition, monoculture biodiversity loss, wildfire risk, slow peat accumulation).",
       ],
       modelAnswer:
-        "**Marine impacts:** Rising sea-surface temperatures stress reef-building corals, triggering **coral bleaching** in which polyps expel their mutualistic photosynthetic zooxanthellae algae, depriving corals of fixed carbon and leading to reef collapse. Simultaneously, increased atmospheric `CO₂` dissolves into seawater to form carbonic acid, lowering ocean pH (**ocean acidification**) and reducing carbonate ion (`CO₃²⁻`) availability needed by corals, molluscs, and calcifying plankton to build `CaCO₃` skeletons.\n\n**Terrestrial impacts & feedbacks:** Warming drives **poleward and upslope range shifts** as temperate species expand into alpine/polar zones, squeezing cold-adapted endemics toward extinction. Differential warming cues also cause **phenological mismatch**—for example, spring insects or plants emerging earlier than migratory birds arrive to breed, reducing chick survival. Positive feedbacks amplify warming further, including thawing Arctic **permafrost** releasing potent methane (`CH₄`) and melting ice lowering surface **albedo**.\n\n**Evaluating sequestration strategies:**\n1. **Reforestation / afforestation:** Growing native forest trees absorbs `CO₂` via photosynthesis into long-lived woody biomass and soils while restoring habitats. However, planting non-native monocultures harms biodiversity, trees take decades to mature, land competes with food production, and intensifying droughts/wildfires can abruptly re-release stored carbon.\n2. **Peatland restoration (rewetting drained bogs):** Waterlogged, anaerobic, acidic peatlands inhibit saprotrophic decomposition, locking vast carbon stores beneath the ground for millennia and immediately halting `CO₂` emissions from oxidising drained peat. However, newly rewetted bogs can temporarily emit methane (`CH₄`), restoration requires reversing drainage infrastructure across agricultural land, and new peat accumulates very slowly. Consequently, both nature-based strategies are valuable complements but cannot substitute for rapid fossil-fuel emission cuts.",
+        "**Marine impacts:** Rising sea-surface temperatures stress reef-building corals, triggering **coral bleaching** in which polyps expel their mutualistic photosynthetic zooxanthellae algae, depriving corals of fixed carbon and leading to reef collapse. Simultaneously, increased atmospheric `CO₂` dissolves into seawater to form carbonic acid, lowering ocean pH (**ocean acidification**) and reducing carbonate ion (`CO₃²⁻`) availability needed by corals, molluscs, and calcifying plankton to build `CaCO₃` skeletons.\n\n**Terrestrial impacts & feedbacks:** Warming drives **poleward and upslope range shifts** as temperate species expand into alpine/polar zones, squeezing cold-adapted endemics toward extinction. Heat and drought also stress **boreal forests**: more wildfires and insect outbreaks can turn them from a carbon sink into a net source of `CO₂`. Positive feedbacks amplify warming further, including thawing Arctic **permafrost** releasing potent methane (`CH₄`) and melting ice lowering surface **albedo**.\n\n**Evaluating sequestration strategies:**\n1. **Reforestation / afforestation:** Growing native forest trees absorbs `CO₂` via photosynthesis into long-lived woody biomass and soils while restoring habitats. However, planting non-native monocultures harms biodiversity, trees take decades to mature, land competes with food production, and intensifying droughts/wildfires can abruptly re-release stored carbon.\n2. **Peatland restoration (rewetting drained bogs):** Waterlogged, anaerobic, acidic peatlands inhibit saprotrophic decomposition, locking vast carbon stores beneath the ground for millennia and greatly reducing `CO₂` emissions from oxidising drained peat. However, newly rewetted bogs can temporarily emit methane (`CH₄`), restoration requires reversing drainage infrastructure across agricultural land, and new peat accumulates very slowly. Consequently, both nature-based strategies are valuable complements but cannot substitute for rapid fossil-fuel emission cuts.",
       markScheme: [
         {
           point: "Coral bleaching: elevated ocean temperature causes corals to expel symbiotic zooxanthellae algae, causing starvation/mortality.",
@@ -806,23 +806,23 @@ export const paper: ExamPaper = {
           keywords: ["poleward", "upslope", "altitude", "range shift"],
         },
         {
-          point: "Phenological mismatch: altered seasonal timing decouples interacting species (e.g. pollinators/plants or migratory birds/prey).",
-          keywords: ["phenological", "mismatch", "timing", "migratory"],
+          point: "One more consequence, explained: e.g. boreal forests hit by drought, fire and insects so that they lose carbon; loss of sea-ice habitat; or a positive feedback that speeds up the change (permafrost thaw releasing CH₄, or ice–albedo decrease). Accept phenological mismatch (HL).",
+          keywords: ["boreal","sea ice","permafrost","methane","albedo","positive feedback","phenological","mismatch"],
         },
         {
-          point: "Positive climate feedback explained (e.g. permafrost thaw releasing methane CH₄ OR ice–albedo decrease).",
-          keywords: ["permafrost", "methane", "albedo", "positive feedback"],
+          point: "First strategy, strength: e.g. reforestation/afforestation stores carbon from photosynthesis in long-lived wood and soil.",
+          keywords: ["woody","photosynthesis","biomass"],
         },
         {
-          point: "Reforestation/afforestation strength (photosynthetic woody biomass sink) balanced with a limitation (monoculture, wildfire risk, land competition, slow growth).",
-          keywords: ["woody", "monoculture", "wildfire", "land"],
+          point: "First strategy, limitation: e.g. monocultures harm biodiversity, trees take decades to grow, land is needed for food, or fire and drought release the carbon again.",
+          keywords: ["monoculture","wildfire","decades","land competes"],
         },
         {
-          point: "Peatland restoration mechanism: rewetting restores anaerobic/acidic waterlogged conditions suppressing saprotrophic decay.",
+          point: "Second strategy, strength: e.g. peatland restoration (rewetting) brings back waterlogged, anaerobic, acidic conditions that slow decomposition, so the carbon stays in the ground.",
           keywords: ["waterlogged", "anaerobic", "saprotroph", "rewetting"],
         },
         {
-          point: "Peatland limitation (slow accumulation, temporary CH₄ release, land-use conflict) or reasoned overarching conclusion that sequestration must pair with fossil-fuel cuts.",
+          point: "Second strategy, limitation: e.g. peat builds up very slowly, rewetted bogs can give off CH₄ at first, or farmland is lost. Also accept a reasoned overall judgement (e.g. sequestration cannot replace cuts in fossil-fuel emissions).",
           keywords: ["slowly", "fossil", "drained", "complement", "substitute"],
         },
       ],
@@ -845,7 +845,7 @@ export const paper: ExamPaper = {
         {
           band: "7–8",
           marks: [7, 8],
-          descriptor: "Thoroughly integrates marine (bleaching + acidification) and terrestrial (range shifts, phenological mismatch, positive feedbacks) mechanisms with a balanced, critical evaluation of both reforestation and peatland restoration.",
+          descriptor: "Explains marine (bleaching and acidification) and terrestrial consequences (e.g. range shifts, positive feedbacks) with their mechanisms, and gives a strength and a limitation for each of two sequestration strategies.",
           indicators: ["Explicitly distinguishes warming-induced bleaching from CO₂-driven acidification and weighs trade-offs for both carbon sinks."],
         },
       ],
