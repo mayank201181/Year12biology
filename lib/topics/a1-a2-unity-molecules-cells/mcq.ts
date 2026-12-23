@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m1",
-    title: "Paper 1A · Core SL: Water, Nucleic Acids & Cell Structure",
+    title: "MCQ Set 1 · Core SL: Water, Nucleic Acids & Cell Structure",
     level: "SL",
     questions: [
       {
@@ -459,7 +459,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m2",
-    title: "Paper 1A · SL & HL Extension: Ultrastructure, Endosymbiosis & Molecular Evidence",
+    title: "MCQ Set 2 · SL & HL Extension: Ultrastructure, Endosymbiosis & Molecular Evidence",
     level: "SL",
     questions: [
       {
@@ -1240,7 +1240,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "a1-a2-unity-molecules-cells-m3",
-    title: "Paper 1A · HL Mastery: Origins of Cells, Viruses & Experimental Data",
+    title: "MCQ Set 3 · HL Mastery: Origins of Cells, Viruses & Experimental Data",
     level: "HL",
     questions: [
       {

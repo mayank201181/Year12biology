@@ -240,7 +240,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "a1-a2-unity-molecules-cells-p1",
-      title: "Paper 1B & Paper 2 (SL Core) · Data Analysis, Microscopy & Structured Responses",
+      title: "Written Set 1 · SL Core: Data Analysis, Microscopy & Structured Responses",
       level: "SL",
       questions: [
         {
@@ -730,7 +730,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "a1-a2-unity-molecules-cells-p2",
-      title: "Paper 2 (HL Extension) · Molecular Genetics, Endosymbiosis, Origins & Viruses",
+      title: "Written Set 2 · HL Extension: Molecular Genetics, Endosymbiosis, Origins & Viruses",
       level: "HL",
       questions: [
         {

@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m1",
-    title: "Paper 1 · Core Enzymes, Bioenergetics & Neurons [SL/HL]",
+    title: "MCQ Set 1 · Core Enzymes, Bioenergetics & Neurons [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -469,7 +469,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m2",
-    title: "Paper 2 · Kinetics, Respiration, Signaling & Synapses [SL/HL]",
+    title: "MCQ Set 2 · Kinetics, Respiration, Signaling & Synapses [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -1274,7 +1274,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "c1-c2-interaction-molecules-cells-m3",
-    title: "Set 3 · HL Inhibition, Chemiosmosis & Cell Signaling [HL]",
+    title: "MCQ Set 3 · HL Inhibition, Chemiosmosis & Cell Signaling [HL]",
     level: "HL",
     questions: [
       {

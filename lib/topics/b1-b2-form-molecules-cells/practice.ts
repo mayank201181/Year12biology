@@ -267,7 +267,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "b1-b2-form-molecules-cells-p1",
-      title: "Practice Paper 1: Structured Molecules, Membranes & Cells",
+      title: "Written Set 1 · Structured Molecules, Membranes & Cells",
       level: "SL",
       questions: [
         {
@@ -671,7 +671,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "carbohydrates-lipids-proteins",
           strategy: "BMI = mass / height²",
-          question: "Calculate the Body Mass Index (in kg m⁻², to 1 decimal place) of an adult with body mass `78.4 kg` and height `1.75 m`.",
+          question: "*Extension (BMI is not in the 2025 guide):* calculate the Body Mass Index (in kg m⁻², to 1 decimal place) of an adult with body mass `78.4 kg` and height `1.75 m`.",
           answer: { type: "number", value: 25.6, tolerance: 0.05 },
           traps: [
             { spec: { type: "number", value: 44.8, tolerance: 0.1 }, feedback: "You divided mass by height without squaring height first (1.75² = 3.0625)." },
@@ -758,7 +758,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "b1-b2-form-molecules-cells-p2",
-      title: "Practice Paper 2: Data-Based & Extended IB Responses",
+      title: "Written Set 2 · Data-Based & Extended IB Responses",
       level: "HL",
       questions: [
         {

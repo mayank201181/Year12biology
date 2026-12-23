@@ -116,7 +116,7 @@ export const morePapers: Paper[] = [
         guideRef: "carbohydrates-lipids-proteins",
         strategy: "Connect double-bond presence and cis/trans geometry to hydrocarbon packing and melting point",
         marks: 3,
-        question: "Explain how **saturated**, **cis-unsaturated**, and **trans-unsaturated** fatty acids differ in chain shape, intermolecular packing, and melting point.",
+        question: "*Extension (cis and trans fats are not named in the 2025 guide):* explain how **saturated**, **cis-unsaturated**, and **trans-unsaturated** fatty acids differ in chain shape, intermolecular packing, and melting point.",
         modelAnswer:
           "Saturated fatty acids lack carbon–carbon double bonds, so their straight hydrocarbon chains pack tightly together, producing strong intermolecular attractions and higher melting points typical of solid animal fats. Natural cis-unsaturated fatty acids contain cis C=C double bonds that introduce pronounced kinks, preventing close packing and lowering melting points so oils remain liquid at room temperature. Trans-unsaturated fatty acids retain C=C double bonds yet adopt straighter geometries than cis isomers, letting them pack more closely and melt at higher temperatures.",
         markScheme: [

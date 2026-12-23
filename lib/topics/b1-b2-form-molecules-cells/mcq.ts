@@ -11,7 +11,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m1",
-    title: "Paper 1A · Set 1: Biomolecules & Membrane Foundations",
+    title: "MCQ Set 1 · Biomolecules & Membrane Foundations",
     level: "SL",
     questions: [
       {
@@ -160,7 +160,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "carbohydrates-lipids-proteins",
         strategy: "BMI = mass / height²",
-        question: "An athlete has a body mass of 72.0 kg and a height of 1.60 m. What is their Body Mass Index (BMI) to three significant figures?",
+        question: "*Extension (BMI is not in the 2025 guide):* an athlete has a body mass of 72.0 kg and a height of 1.60 m. What is their Body Mass Index (BMI) to three significant figures?",
         options: [
           "22.5 kg m⁻²",
           "28.1 kg m⁻²",
@@ -552,7 +552,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Distinguish",
         guideRef: "carbohydrates-lipids-proteins",
         strategy: "Compare cis and trans unsaturated fatty acid geometry",
-        question: "How does a cis double bond in a hydrocarbon tail alter the physical properties of a fatty acid compared with a trans double bond?",
+        question: "*Extension (cis and trans fats are not named in the 2025 guide):* how does a cis double bond in a hydrocarbon tail alter the physical properties of a fatty acid compared with a trans double bond?",
         options: [
           "A cis bond creates a straight linear tail that raises the melting point above body temperature",
           "A cis bond introduces a kink in the chain that lowers packing density and melting point",
@@ -641,7 +641,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m2",
-    title: "Paper 1A · Set 2: Organelles, Transport & Specialization",
+    title: "MCQ Set 2 · Organelles, Transport & Specialization",
     level: "SL",
     questions: [
       {
@@ -1343,7 +1343,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "b1-b2-form-molecules-cells-m3",
-    title: "Paper 1A · Set 3: Synthesis, Data Analysis & HL Extension",
+    title: "MCQ Set 3 · Synthesis, Data Analysis & HL Extension",
     level: "HL",
     questions: [
       {
@@ -2028,7 +2028,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Compare",
         guideRef: "carbohydrates-lipids-proteins",
         strategy: "Cis-unsaturated vs trans-unsaturated fatty acid geometry",
-        question: "Two 18-carbon monounsaturated fatty acids have the exact same chemical formula, yet the trans-isomer melts at a substantially higher temperature than the cis-isomer. Why?",
+        question: "*Extension (cis and trans fats are not named in the 2025 guide):* Two 18-carbon monounsaturated fatty acids have the exact same chemical formula, yet the trans-isomer melts at a substantially higher temperature than the cis-isomer. Why?",
         options: [
           "Trans double bonds keep the carbon chain straighter so adjacent molecules pack more tightly",
           "Trans isomers contain no carbon–carbon double bonds and therefore possess extra hydrogen atoms",
@@ -2120,7 +2120,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "carbohydrates-lipids-proteins",
         strategy: "BMI unit conversion (cm → m) before squaring",
-        question: "A university student has a mass of 64.8 kg and a measured height of 180 cm. What is their Body Mass Index (BMI)?",
+        question: "*Extension (BMI is not in the 2025 guide):* a university student has a mass of 64.8 kg and a measured height of 180 cm. What is their Body Mass Index (BMI)?",
         options: [
           "0.36 kg m⁻²",
           "36.0 kg m⁻²",
@@ -3215,7 +3215,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "membranes-transport",
         strategy: "Ranking fluidity of saturated, cis-unsaturated, and trans-unsaturated bilayers [HL]",
-        question: "Three artificial phospholipid bilayers of identical C18 tail length are cooled to 10 °C: Bilayer I has 100% saturated tails, Bilayer II has 50% cis-unsaturated tails, and Bilayer III has 50% trans-unsaturated tails. Rank them from **most fluid to least fluid**.",
+        question: "*Extension (cis and trans fats are not named in the 2025 guide):* three artificial phospholipid bilayers of identical C18 tail length are cooled to 10 °C: Bilayer I has 100% saturated tails, Bilayer II has 50% cis-unsaturated tails, and Bilayer III has 50% trans-unsaturated tails. Rank them from **most fluid to least fluid**.",
         options: [
           "Bilayer I > Bilayer III > Bilayer II",
           "Bilayer II > Bilayer III > Bilayer I",

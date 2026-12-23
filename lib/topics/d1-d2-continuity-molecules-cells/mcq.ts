@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m1",
-    title: "Paper 1A · Replication, Protein Synthesis & Mutations (SL & HL)",
+    title: "MCQ Set 1 · Replication, Protein Synthesis & Mutations (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -686,7 +686,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m2",
-    title: "Paper 1A · Cell Division, Cancer & Epigenetics (SL & HL)",
+    title: "MCQ Set 2 · Cell Division, Cancer & Epigenetics (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -1460,7 +1460,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "d1-d2-continuity-molecules-cells-m3",
-    title: "Paper 1A · Water Potential, Osmosis & Theme D Synthesis (SL & HL)",
+    title: "MCQ Set 3 · Water Potential, Osmosis & Theme D Synthesis (SL & HL)",
     level: "SL",
     questions: [
       {

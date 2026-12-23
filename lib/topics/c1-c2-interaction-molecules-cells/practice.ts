@@ -266,7 +266,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "c1-c2-interaction-molecules-cells-p1",
-      title: "Practice Paper 1 · Enzymes, Respiration & Photosynthesis [SL/HL]",
+      title: "Written Set 1 · Enzymes, Respiration & Photosynthesis [SL/HL]",
       level: "SL",
       questions: [
         {
@@ -848,7 +848,7 @@ export const practice: TopicPractice = {
     // -----------------------------------------------------------------------
     {
       id: "c1-c2-interaction-molecules-cells-p2",
-      title: "Practice Paper 2 · Chemical Signaling [HL] & Neural Signaling [SL/HL]",
+      title: "Written Set 2 · Chemical Signaling [HL] & Neural Signaling [SL/HL]",
       level: "SL",
       questions: [
         {

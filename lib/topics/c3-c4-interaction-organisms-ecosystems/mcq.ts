@@ -3,7 +3,7 @@ import type { Paper } from "../../types";
 export const mcqPapers: Paper[] = [
   {
     id: "c3-c4-interaction-organisms-ecosystems-m1",
-    title: "Paper 1A · Set 1: Core Coordination, Immunity & Ecology",
+    title: "MCQ Set 1 · Core Coordination, Immunity & Ecology",
     level: "SL",
     questions: [
       {
@@ -625,7 +625,7 @@ export const mcqPapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-m2",
-    title: "Paper 1A · Set 2: Applied Data, Sampling & Carbon Fluxes",
+    title: "MCQ Set 2 · Applied Data, Sampling & Carbon Fluxes",
     level: "SL",
     questions: [
       {
@@ -1247,7 +1247,7 @@ export const mcqPapers: Paper[] = [
 
   {
     id: "c3-c4-interaction-organisms-ecosystems-m3",
-    title: "Paper 1A · Set 3: Extension & Synoptic Questions",
+    title: "MCQ Set 3 · Extension & Synoptic Questions",
     level: "HL",
     questions: [
       {

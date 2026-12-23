@@ -1276,7 +1276,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m3",
-    title: "MCQ Set 3 — IB Paper 1A Mastery & HL Synthesis",
+    title: "MCQ Set 3 — Exam-Style Mastery & HL Synthesis",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m3-q01",
@@ -3369,7 +3369,7 @@ export const mcqPapers: Paper[] = [
   // =========================================================================
   {
     id: "a3-a4-unity-organisms-ecosystems-m6",
-    title: "MCQ Set 6 — IB Paper 1A Challenge & Cross-Topic Synthesis",
+    title: "MCQ Set 6 — Exam-Style Challenge & Cross-Topic Synthesis",
     questions: [
       {
         id: "a3-a4-unity-organisms-ecosystems-m6-q01",

@@ -275,7 +275,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "a3-a4-unity-organisms-ecosystems-p1",
-      title: "Practice Paper 1 — Core & Data-Based Questions (A3.1, A4.1, A4.2; SL & HL)",
+      title: "Written Set 1 · Core & Data-Based Questions (A3.1, A4.1, A4.2; SL & HL)",
       level: "SL",
       questions: [
         {
@@ -808,7 +808,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "a3-a4-unity-organisms-ecosystems-p2",
-      title: "Practice Paper 2 — HL Cladistics, Molecular Clocks, Polyploidy & Synthesis",
+      title: "Written Set 2 · HL Cladistics, Molecular Clocks, Polyploidy & Synthesis",
       level: "HL",
       questions: [
         {

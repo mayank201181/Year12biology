@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m1",
-    title: "Paper 1A · Core — Gas Exchange, Transport, Biomes & Niches [SL/HL]",
+    title: "MCQ Set 1 · Core — Gas Exchange, Transport, Biomes & Niches [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -461,7 +461,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m2",
-    title: "Paper 1A · SL & HL Mixed — Bohr Shift, Cardiac Cycle, Sarcomeres & Ecology",
+    title: "MCQ Set 2 · SL & HL Mixed — Bohr Shift, Cardiac Cycle, Sarcomeres & Ecology",
     questions: [
       {
         id: "b3-b4-form-organisms-ecosystems-m2-q01",
@@ -1194,7 +1194,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "b3-b4-form-organisms-ecosystems-m3",
-    title: "Paper 1A · HL Extension & Data Analysis",
+    title: "MCQ Set 3 · HL Extension & Data Analysis",
     level: "HL",
     questions: [
       {

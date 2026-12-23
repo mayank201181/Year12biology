@@ -46,7 +46,7 @@ export const guide: TopicGuide = {
         "**Glycoproteins** are membrane proteins covalently linked to short carbohydrate chains on the extracellular face; they mediate **cell–cell recognition** (for example, ABO blood-group antigens on erythrocytes).\n\n" +
         "### Lipids (B1.1)\n\n" +
         "Lipids are diverse, largely **hydrophobic** (non-polar) carbon compounds insoluble in water but soluble in non-polar solvents:\n\n" +
-        "- **Triglycerides:** formed by **3 condensation reactions** joining **1 glycerol** and **3 fatty acids** via **3 ester bonds**, releasing **3 H₂O**. Fatty acids may be **saturated** (no C=C double bonds; straight chains pack tightly → higher melting point, solid animal fats), **monounsaturated** (one C=C), or **polyunsaturated** (multiple C=C). Natural unsaturated fatty acids are predominantly **cis-isomers**, introducing a kink that prevents tight packing and lowers the melting point; **trans-isomers** are straighter and pack more tightly. Triglycerides excel at **long-term energy storage** (~38 kJ g⁻¹ vs ~17 kJ g⁻¹ for carbohydrates, stored anhydrously with zero osmotic draw), thermal insulation (blubber/adipose), buoyancy, and organ cushioning.\n" +
+        "- **Triglycerides:** formed by **3 condensation reactions** joining **1 glycerol** and **3 fatty acids** via **3 ester bonds**, releasing **3 H₂O**. Fatty acids may be **saturated** (no C=C double bonds; straight chains pack tightly → higher melting point, solid animal fats), **monounsaturated** (one C=C), or **polyunsaturated** (multiple C=C). Each C=C double bond in a natural unsaturated fatty acid puts a kink in the chain that prevents tight packing and lowers the melting point (*extension, not named in the 2025 guide:* kinked chains are **cis-isomers**; **trans-isomers** are straighter and pack more tightly). Triglycerides excel at **long-term energy storage** (~38 kJ g⁻¹ vs ~17 kJ g⁻¹ for carbohydrates, stored anhydrously with zero osmotic draw), thermal insulation (blubber/adipose), buoyancy, and organ cushioning.\n" +
         "- **Phospholipids:** 1 glycerol + 2 fatty acids + 1 polar phosphate group. They are **amphipathic** (hydrophilic phosphate head + hydrophobic fatty-acid tails), so they spontaneously self-assemble into bilayers in aqueous environments.\n" +
         "- **Steroids:** four fused carbon rings (e.g. cholesterol, oestradiol, testosterone). Their hydrophobic nature allows steroid hormones to diffuse directly through phospholipid bilayers to bind intracellular receptors.\n\n" +
         "### Proteins & Amino Acids (B1.2)\n\n" +
@@ -95,7 +95,7 @@ export const guide: TopicGuide = {
           answer: "26.8 g of carbohydrate",
           yourTurn: {
             question:
-              "Calculate the Body Mass Index (BMI = mass / height², in kg m⁻²) of an adult with mass 68.6 kg and height 1.75 m. Give your answer to 1 decimal place.",
+              "*Extension (BMI is not in the 2025 guide):* calculate the Body Mass Index (BMI = mass / height², in kg m⁻²) of an adult with mass 68.6 kg and height 1.75 m. Give your answer to 1 decimal place.",
             answer: { type: "number", value: 22.4, tolerance: 0.05 },
             solution:
               "Square the height first: {{1.75^2 = 3.0625}} m². Then divide mass by height squared: {{68.6 / 3.0625 = 22.4}} kg m⁻².",
@@ -654,9 +654,9 @@ export const guide: TopicGuide = {
       "Writing that making one triglyceride releases 1 water molecule instead of **3 water molecules** (one for each of the 3 ester bonds).",
       "[HL] Reversing the Na⁺/K⁺ pump stoichiometry — always verify **3 Na⁺ OUT** and **2 K⁺ IN** per ATP hydrolysed.",
       "Describing membrane proteins as 'pumps' during facilitated diffusion or saying active transport moves 'down' a gradient.",
-      "Confusing **cis** (kinked, lower melting point, more fluid) and **trans** (straighter, higher melting point) unsaturated fatty acids.",
+      "*Extension:* confusing **cis** (kinked, lower melting point, more fluid) and **trans** (straighter, higher melting point) unsaturated fatty acids.",
       "Listing organelles without linking each structural feature to its functional advantage (e.g. stating 'mitochondria have cristae' without adding 'to increase surface area for ETC / ATP synthase').",
-      "Forgetting to square height (or leaving height in cm instead of metres) when calculating `BMI = mass (kg) / height² (m²)`.",
+      "*Extension:* forgetting to square height (or leaving height in cm instead of metres) when calculating `BMI = mass (kg) / height² (m²)`.",
       "Saying pluripotent embryonic stem cells can grow into a whole baby/placenta — only **totipotent** cells form extra-embryonic tissues like the placenta.",
     ],
     mnemonics: [
@@ -762,7 +762,7 @@ export const guide: TopicGuide = {
       {
         name: "Body Mass Index (BMI)",
         formula: "{{BMI = m / h^2}} (kg m⁻²)",
-        note: "Convert height in cm to metres before squaring.",
+        note: "Extension, not in the 2025 guide. Convert height in cm to metres before squaring.",
         level: "SL",
       },
       {

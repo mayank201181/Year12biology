@@ -317,7 +317,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "c3-c4-interaction-organisms-ecosystems-p1",
-      title: "Paper 1B / 2 · Set 1: Quantitative Ecology, Immunity & Coordination",
+      title: "Written Set 1 · Quantitative Ecology, Immunity & Coordination",
       level: "SL",
       questions: [
         {
@@ -926,7 +926,7 @@ export const practice: TopicPractice = {
 
     {
       id: "c3-c4-interaction-organisms-ecosystems-p2",
-      title: "Paper 2 · Set 2: Data Analysis & Extended Response",
+      title: "Written Set 2 · Data Analysis & Extended Response",
       level: "HL",
       questions: [
         {

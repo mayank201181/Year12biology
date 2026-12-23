@@ -577,7 +577,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "enzyme-kinetics-inhibitor-plotter",
     title: "Enzyme Kinetics & Competitive/Non-Competitive Inhibitor Plotter [SL/HL]",
-    blurb: "Vary inhibitor mode, [I], and substrate [S] to see why competitive inhibition preserves Vmax while non-competitive lowers it at every [S].",
+    blurb: "Vary inhibitor mode, [I], and substrate [S] to see why competitive inhibition preserves Vmax while non-competitive lowers Vmax however high [S] is.",
     Component: EnzymeKineticsPlotter,
   },
   {

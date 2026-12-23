@@ -275,7 +275,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d3-d4-continuity-organisms-ecosystems-p1",
-      title: "Practice Paper 1 — Core Structured & Quantitative (SL & HL)",
+      title: "Written Set 1 · Core Structured & Quantitative (SL & HL)",
       level: "SL",
       questions: [
         {
@@ -778,7 +778,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d3-d4-continuity-organisms-ecosystems-p2",
-      title: "Practice Paper 2 — HL Quantitative Genetics, Hardy–Weinberg & Nephron",
+      title: "Written Set 2 · HL Quantitative Genetics, Hardy–Weinberg & Nephron",
       level: "HL",
       questions: [
         {

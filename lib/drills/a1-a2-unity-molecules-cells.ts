@@ -445,7 +445,7 @@ const chargaffPairingDrill: Drill = {
       const wrongGc = clean((pctG * bp) / 100);
       const wrongH = clean(3 * wrongGc + 2 * (bp - wrongGc));
       return {
-        prompt: `A double-stranded DNA segment has **${bp} base pairs** (${2 * bp} nucleotides total) in which **${pctG}%** of all bases are **guanine (G)**. Calculate the **total number of hydrogen bonds** holding the two strands together.`,
+        prompt: `A double-stranded DNA segment has **${bp} base pairs** (${2 * bp} nucleotides total) in which **${pctG}%** of all bases are **guanine (G)**. Calculate the **total number of hydrogen bonds** holding the two strands together (2 for each A–T pair, 3 for each G–C pair).`,
         answer: { type: "number", value: hBonds, display: `${hBonds}` },
         hint: "Remember: %G of all bases × (2 × bp) gives the number of G bases — and each G forms one G–C base pair (3 H-bonds)!",
         traps:
@@ -471,7 +471,7 @@ const chargaffPairingDrill: Drill = {
     const atPairs = bp - gcPairs;
     const hBonds = 3 * gcPairs + 2 * atPairs;
     return {
-      prompt: `A double-stranded DNA molecule has **${bp} base pairs** (${2 * bp} nucleotides) and is stabilized by exactly **${hBonds} hydrogen bonds** between strands. Calculate the **percentage of guanine (G)** bases in this molecule.`,
+      prompt: `A double-stranded DNA molecule has **${bp} base pairs** (${2 * bp} nucleotides) and is stabilized by exactly **${hBonds} hydrogen bonds** between strands. Calculate the **percentage of guanine (G)** bases in this molecule (2 hydrogen bonds for each A–T pair, 3 for each G–C pair).`,
       answer: { type: "number", value: pctG, display: `${pctG}%` },
       hint: "Let a + g = bp and 2a + 3g = H. Subtracting 2×bp from H gives g (the number of G–C pairs = number of G bases)!",
       traps: [

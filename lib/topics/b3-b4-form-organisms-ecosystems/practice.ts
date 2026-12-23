@@ -259,7 +259,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b3-b4-form-organisms-ecosystems-p1",
-      title: "Paper 1B & 2 · Core — Gas Exchange, Vascular Transport & Ecology [SL/HL]",
+      title: "Written Set 1 · Core — Gas Exchange, Vascular Transport & Ecology [SL/HL]",
       level: "SL",
       questions: [
         {
@@ -720,7 +720,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "b3-b4-form-organisms-ecosystems-p2",
-      title: "Paper 2 · HL Extension — Bohr Shift, Cardiac Cycle, Phloem & Sarcomeres",
+      title: "Written Set 2 · HL Extension — Bohr Shift, Cardiac Cycle, Phloem & Sarcomeres",
       level: "HL",
       questions: [
         {

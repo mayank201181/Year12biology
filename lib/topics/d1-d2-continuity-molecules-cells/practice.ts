@@ -269,7 +269,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d1-d2-continuity-molecules-cells-p1",
-      title: "Paper 1B & Paper 2 · Replication, Protein Synthesis & Mutations (SL & HL)",
+      title: "Written Set 1 · Replication, Protein Synthesis & Mutations (SL & HL)",
       level: "SL",
       questions: [
         {
@@ -735,7 +735,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "d1-d2-continuity-molecules-cells-p2",
-      title: "Paper 2 · Cell Division, Epigenetics & Water Potential (SL & HL)",
+      title: "Written Set 2 · Cell Division, Epigenetics & Water Potential (SL & HL)",
       level: "SL",
       questions: [
         {
